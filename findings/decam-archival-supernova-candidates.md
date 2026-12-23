@@ -20,8 +20,8 @@ discovered_date: "2026-12-23"
 viewer: figure
 
 images:
-  figure: findings/assets/decam-archival-supernova-candidates/wall_before_during_after.webp
-  figure_caption: "The 100 candidates in DECam photos: during, after, before. One brightness scale per light, 8.4″ tiles. Six lack a before or after photo."
+  figure: findings/assets/decam-archival-supernova-candidates/wall_of_100.webp
+  figure_caption: "The 100 candidates, each centred in its clearest DECam photo. Own brightness scale per tile, 8.4″ wide. Orange: the lead, 001."
   cutouts:
     - src: findings/assets/decam-archival-supernova-candidates/2014-09-04.webp
       label: "DGB01-001 · 4 Sep 2014 · DECam r · not there yet"
