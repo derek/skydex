@@ -1,0 +1,41 @@
+band,source,year,mag,err,nights
+G,Gaia DR3,2015.07,18.969,0.083,5
+G,Gaia DR3,2015.9,18.69,0.054,15
+G,Gaia DR3,2017.06,18.854,0.057,13
+G,Gaia DR3,2017.39,18.985,0.003,4
+W1,NEOWISE visit,2014.05,13.536,0.035,1
+W1,NEOWISE visit,2014.56,13.716,0.028,1
+W1,NEOWISE visit,2015.79,13.716,0.054,2
+W1,NEOWISE visit,2016.78,13.642,0.028,2
+W1,NEOWISE visit,2017.78,13.553,0.029,2
+W1,NEOWISE visit,2018.77,13.494,0.033,2
+W1,NEOWISE visit,2019.77,13.422,0.026,2
+W1,NEOWISE visit,2020.78,13.443,0.023,2
+W1,NEOWISE visit,2021.77,13.454,0.045,2
+W1,NEOWISE visit,2022.77,13.516,0.021,2
+W1,NEOWISE visit,2023.77,13.792,0.03,2
+W1,NEOWISE visit,2024.55,13.594,0.034,1
+i,ZTF via SNAD,2018.73,17.241,,1
+i,ZTF via SNAD,2019.7,17.15,0.067,4
+i,ZTF via SNAD,2020.77,17.336,0.017,12
+i,ZTF via SNAD,2021.85,17.423,0.055,4
+i,"ZTF photos, star-shape fit, combined",2022.64,17.604,0.016,1
+i,"ZTF photos, star-shape fit, combined",2022.77,17.525,0.018,1
+i,ZTF via SNAD,2022.84,17.369,,1
+i,"ZTF photos, star-shape fit, combined",2023.65,18.281,0.032,1
+i,"ZTF photos, star-shape fit, combined",2023.74,18.212,0.033,1
+i,"ZTF photos, star-shape fit, combined",2023.83,18.142,0.043,1
+i,ZTF via SNAD,2023.89,18.081,,2
+i,"ZTF photos, star-shape fit, combined",2023.96,18.169,0.028,1
+i,"ZTF photos, star-shape fit, combined",2024.86,17.936,0.018,1
+r,ZTF via SNAD,2018.69,18.574,0.04,34
+r,ZTF via SNAD,2019.65,18.386,0.025,22
+r,"ZTF photos, star-shape fit, combined",2022.81,18.88,0.023,1
+r,ZTF via SNAD,2022.9,18.516,,2
+r,"ZTF photos, star-shape fit, combined",2023.03,18.489,0.113,1
+r,"ZTF photos, star-shape fit, combined",2024.35,18.979,0.022,9
+r,ZTF via SNAD,2024.36,18.883,0.018,9
+r,"ZTF photos, star-shape fit, combined",2024.7,19.369,0.039,1
+r,"ZTF photos, star-shape fit, combined",2025.13,20.779,0.149,2
+r,"ZTF photos, star-shape fit, combined",2025.35,20.717,0.21,6
+r,"ZTF photos, star-shape fit, combined",2026.35,19.931,0.084,8
