@@ -86,5 +86,40 @@ print(f"  last detection: MJD {det[-1][0]:.2f}, {det[-1][2]} = {mag(det[-1][3]):
 R = max(p[3] for p in det if p[2] == "r")
 other = [p[3] for p in P if p[5] == "other season"]
 print(f"  other seasons: {len(other)} exposures, {min(other):+.2f} to {max(other):+.2f} nanomaggies ({100 * max(other) / R:.0f}% of the r peak at most)")
-for z in (0.2, 0.331, 0.4):
+for z in (0.34, 0.37, 0.41):
     print(f"  absolute r at z = {z}: {mag(R) - 2.165 * 0.0294 - dist_mod(z):.1f} (no K-correction)")
+
+# 5. distances and likely kinds (SPHEREx spectra of the neighbour galaxies; see distance_and_kind.py for the method)
+Z = {CAT[k]["shb_name"]: float(CAT[k]["galaxy_redshift_spherex"]) for k in SAMPLE if CAT[k]["galaxy_redshift_spherex"]}
+print(f"\nclear galaxy redshifts: {len(Z)}, from {min(Z.values())} to {max(Z.values())}; furthest {max(Z, key=Z.get)}")
+print("likely kinds:", dict(Counter(CAT[k]["likely_kind"] for k in SAMPLE if CAT[k]["likely_kind"])))
+L = rows("lead_comparison.csv")
+near = [r for r in L if float(r["misfit_25_points"]) < 25 and abs(float(r["offset_mag"])) < 0.5]
+print(f"superluminous supernovae compared with the lead: {len(L)}; close in shape and within 0.5 mag: {[(r['supernova'], r['misfit_25_points'], r['offset_mag']) for r in near]}")
+
+# 6. temperature of the lead at z = 0.37: black-body fits to groups of nights (6% added error, Milky Way dust removed)
+WAVE, DUST = {"g": 4810.0, "r": 6420.0, "i": 7820.0, "z": 9260.0}, {"g": 3.237, "r": 2.176, "i": 1.595, "z": 1.217}
+def planck(lam, T):
+    return 1 / (lam ** 3 * (math.exp(1.4388e8 / (lam * T)) - 1))
+for lo, hi in ((56924, 56925), (56930, 56931), (56990.5, 57000.6), (57002, 57008.5)):
+    d = [(WAVE[p[2]] / 1.37, p[3] * 10 ** (0.4 * DUST[p[2]] * 0.0294), p) for p in det if lo < p[0] < hi and p[2] in WAVE]
+    best = None
+    for T in range(4000, 40001, 50):
+        m = [planck(w, T) for w, _, _ in d]
+        w2 = [1 / (p[4] ** 2 + (0.06 * f) ** 2) for _, f, p in d]
+        A = sum(x * f * w for x, (_, f, _), w in zip(m, d, w2)) / sum(x * x * w for x, w in zip(m, w2))
+        s = sum((f - A * x) ** 2 * w for x, (_, f, _), w in zip(m, d, w2))
+        best = min(best or (s, T), (s, T))
+    print(f"  MJD {lo} to {hi}: {len(d)} measurements, about {best[1]} K")
+
+# 7. camera places (a faulty pixel stays at one place on the camera; a real light does not)
+P = rows("camera_places.csv")
+print(f"lights found at two or more places on the camera: {sum(int(r['distinct_camera_places']) >= 2 for r in P)} of {len(P)}")
+print("  only one DECam night above 5 sigma (each also seen by another telescope):", [r["shb_name"] for r in P if int(r["decam_nights"]) < 2])
+
+# 8. WISE 3.4 micron flux of the lead and its galaxy together, each season against its own quiet years
+W = [(float(r["mjd"]), float(r["flux_uJy"])) for r in rows("lead_wise.csv") if r["band"] == "W1"]
+season = lambda m: (m - 55216) % 365.25 < 100
+quiet = {s: [f for m, f in W if season(m) == s and (m < 56904 or m > 58500)] for s in (True, False)}
+late = [f - sum(quiet[season(m)]) / len(quiet[season(m)]) for m, f in W if 56960 < m < 58500]
+print(f"W1 excess, 2015 to early 2018: {sum(late) / len(late):.0f} uJy (scatter of 81 similar sources: 7 uJy)")
