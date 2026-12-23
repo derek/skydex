@@ -1,0 +1,5 @@
+file,mjd,band,east_arcsec,north_arcsec,width_arcsec,star_width_arcsec
+c4d_171208_075801_ooi_z_v1.fits.fz,58095.331966,z,-0.026,-0.06,0.87,0.94
+c4d_171211_075053_ooi_i_v1.fits.fz,58098.327008,i,-0.003,-0.023,0.91,0.88
+c4d_180211_033917_ooi_r_v1.fits.fz,58160.152289,r,-0.043,-0.054,0.88,0.88
+c4d_180211_034115_ooi_g_v1.fits.fz,58160.153657,g,-0.095,-0.002,1.02,1.09
