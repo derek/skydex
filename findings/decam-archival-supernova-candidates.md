@@ -21,14 +21,20 @@ viewer: data-plot
 
 images:
   cutouts:
-    - src: findings/assets/decam-archival-supernova-candidates/r_2014-09-04.webp
-      label: "2014-09-04 · DECam r, before"
-    - src: findings/assets/decam-archival-supernova-candidates/r_2014-09-30.webp
-      label: "2014-09-30 · DECam r, rising"
-    - src: findings/assets/decam-archival-supernova-candidates/r_2017-11-24.webp
-      label: "2017-11-24 · DECam r, gone"
-  cutout_label: "Lead candidate, DECam r-band, one shared stretch (N up, E left)"
-  fov_arcsec: 8.8
+    - src: findings/assets/decam-archival-supernova-candidates/2014-09-04.webp
+      label: "DGB01-001 · 4 Sep 2014 · DECam r · not there yet"
+    - src: findings/assets/decam-archival-supernova-candidates/2014-09-24.webp
+      label: "DGB01-001 · 24 Sep 2014 · DECam r · brightening"
+    - src: findings/assets/decam-archival-supernova-candidates/2014-09-30.webp
+      label: "DGB01-001 · 30 Sep 2014 · DECam r · bright"
+    - src: findings/assets/decam-archival-supernova-candidates/2014-12-15.webp
+      label: "DGB01-001 · 15 Dec 2014 · DECam r · fading"
+    - src: findings/assets/decam-archival-supernova-candidates/2015-12-17.webp
+      label: "DGB01-001 · 17 Dec 2015 · DECam r · gone"
+    - src: findings/assets/decam-archival-supernova-candidates/2017-11-24.webp
+      label: "DGB01-001 · 24 Nov 2017 · DECam r · gone"
+  cutout_label: "Lead candidate, real photos, DECam r-band, one shared stretch (N up, E left) · Dark Energy Survey / NOIRLab, Legacy Surveys DR10"
+  fov_arcsec: 8.4
 
 coords:
   ra_deg: 60.090765
