@@ -1,0 +1,195 @@
+---
+id: decam-archival-supernova-candidates
+name: DECam J040021.78-172434.7
+batch_count: 100
+short_description: "100 possible supernovae from 2013 to 2019, found in old telescope photos and on no list we could check"
+claim: >-
+  100 short-lived points of light from 2013 to 2019 in public DECam images are archival supernova candidates with no spectrum
+  and no match in the transient lists we could check. The lead, DECam J040021.78-172434.7, brightened from r > 23.5 to r = 19.90
+  in September and October 2014 and faded over three months, seen by DECam, VST, Pan-STARRS and Gaia.
+claim_type: archival transient candidates
+status: candidate
+kind: supernova-candidate
+uat:
+  - Supernovae
+  - Transient sources
+  - Sky surveys
+moving: false
+discoverer: "Derek Gathright (@derek), with Claude (Anthropic)"
+discovered_date: "2026-12-23"
+viewer: data-plot
+
+images:
+  cutouts:
+    - src: findings/assets/decam-archival-supernova-candidates/r_2014-09-04.webp
+      label: "2014-09-04 · DECam r, before"
+    - src: findings/assets/decam-archival-supernova-candidates/r_2014-09-30.webp
+      label: "2014-09-30 · DECam r, rising"
+    - src: findings/assets/decam-archival-supernova-candidates/r_2017-11-24.webp
+      label: "2017-11-24 · DECam r, gone"
+  cutout_label: "Lead candidate, DECam r-band, one shared stretch (N up, E left)"
+  fov_arcsec: 8.8
+
+coords:
+  ra_deg: 60.090765
+  dec_deg: -17.409656
+  epoch_mjd: 56930.34
+
+identifiers:
+  - "DECam J040021.78-172434.7"
+  - "DECam J051339.61-372932.9"
+  - "DECam J032533.80-502833.5"
+  - "DECam J042724.55-191413.4"
+  - "DECam J040848.59-385617.2"
+  - "DECam J040029.22-180841.7"
+  - "DECam J033328.20-225703.8"
+  - "DECam J030847.82-181246.8"
+  - "DECam J010230.38-493002.9"
+  - "DECam J010331.20-495723.7"
+  - "DECam J234810.74-432045.9"
+  - "DECam J041050.69-192339.4"
+  - "DECam J034344.70-200346.3"
+  - "DECam J030722.66-172330.5"
+  - "DECam J035944.93-171550.4"
+  - "DECam J001808.07-330353.6"
+  - "DECam J221118.35-554302.8"
+  - "DECam J042845.87-521528.1"
+  - "DECam J040041.54-164626.7"
+  - "DECam J035939.49-171137.9"
+
+summary_rows:
+  - label: batch
+    value: "100 candidates, first seen 2013 to 2019"
+    dim: "median 3 nights over 29 days; brightest magnitude 19.05 to 23.22, median 21.71"
+  - label: second telescope
+    value: "26 of 100"
+    dim: "18 of them in Gaia DR4; the others in Pan-STARRS, SkyMapper or VST"
+  - label: not counted
+    value: "126 more lights, in the catalogue with reasons"
+    dim: "123 with too little data, 3 probably not supernovae"
+  - label: false-alarm test
+    value: "0 of 774"
+    dim: "light-seasons with two nights above 5 sigma at the same places in other years"
+  - label: lead candidate
+    value: "19 nights, 125 days, r = 19.90 ± 0.04"
+    dim: "DECam, VST, Pan-STARRS, Gaia; 1.85 arcsec from WISEA J040021.74-172432.7 (photometric z about 0.33)"
+
+viewer_data:
+  plot:
+    mode: timeseries
+    x_label: "Days since first detection of the lead (2014-09-20)"
+    y_label: "Flux above the galaxy (µJy)"
+    y_ref: 0
+    series:
+      - label: "g band"
+        color: "#16a34a"
+        style: points
+        points:
+          - [-13.99, -0.31, 0.33]
+          - [3.96, 20.65, 0.23]
+          - [9.95, 29.8, 0.26]
+          - [70.9, 14.77, 1.16]
+          - [71.89, 16.18, 0.28]
+          - [87.84, 11.05, 0.23]
+      - label: "r band"
+        color: "#dc2626"
+        style: points
+        points:
+          - [-15.98, 0.27, 0.38]
+          - [0.0, 10.99, 0.74]
+          - [3.97, 16.83, 0.25]
+          - [9.95, 26.07, 0.29]
+          - [23.16, 39.95, 1.45]
+          - [80.01, 24.04, 1.06]
+          - [85.86, 21.09, 0.3]
+      - label: "i band"
+        color: "#7c3aed"
+        style: points
+        points:
+          - [3.96, 13.48, 0.3]
+          - [9.95, 21.44, 0.36]
+          - [43.96, 37.77, 0.47]
+          - [47.09, 39.04, 1.66]
+          - [61.91, 32.81, 0.51]
+          - [70.02, 31.8, 1.27]
+          - [82.88, 24.23, 0.4]
+          - [124.85, 15.1, 0.66]
+      - label: "z band"
+        color: "#b45309"
+        style: points
+        points:
+          - [-5.01, 2.13, 0.91]
+          - [81.81, 27.58, 0.74]
+          - [82.87, 26.46, 0.66]
+          - [84.8, 25.47, 0.73]
+      - label: "Gaia G (wide band)"
+        color: "#0284c7"
+        style: points
+        points:
+          - [26.95, 39.97, 2.05]
+          - [27.23, 39.8, 1.3]
+          - [93.13, 15.92, 1.03]
+
+reproduce:
+  command: "python3 findings/code/decam-archival-supernova-candidates/analyze.py"
+  files:
+    - path: findings/code/decam-archival-supernova-candidates/analyze.py
+      label: "Prints every measured number quoted here (standard library only)"
+    - path: findings/code/decam-archival-supernova-candidates/catalog.csv
+      label: "All 226 lights measured: position, dates, brightness, neighbour galaxy, and why each was counted or not"
+    - path: findings/code/decam-archival-supernova-candidates/photometry.csv
+      label: "Forced photometry of all 226 lights, other seasons included"
+    - path: findings/code/decam-archival-supernova-candidates/grading.py
+      label: "The selection rules (reference; needs intermediate files)"
+    - path: findings/code/decam-archival-supernova-candidates/smp.py
+      label: "Forced-photometry method for DECam exposures (reference; needs the archive images)"
+    - path: findings/code/decam-archival-supernova-candidates/xtel.py
+      label: "Same method for the other telescopes' images (reference)"
+  data_inputs: >-
+    Calibrated DECam exposures via Legacy Surveys DR10 and the NOIRLab archive; Pan-STARRS1 DR2 warps (MAST);
+    SkyMapper DR4 cutouts; VST images from the ESO archive; Gaia DR4 epoch photometry.
+
+credit:
+  observed_by: "DECam at the Blanco telescope (public programs, including the Dark Energy Survey); Pan-STARRS1; SkyMapper; ESO VST; ESA Gaia"
+  measured_by: "Claude (Anthropic), for Derek Gathright"
+  found_by: "Derek Gathright (@derek), with Claude (Anthropic)"
+
+data:
+  survey: "NOIRLab Source Catalog DR2, Legacy Surveys DR10, Pan-STARRS1 DR2, SkyMapper DR4, ESO VST archive, Gaia DR4"
+  release: "Public releases"
+  usage_rules: "Public archive data; cutouts made from public DECam images"
+
+known_check:
+  date: "2026-12-23"
+  sources:
+    - "Fink copy of the Transient Name Server list (2012 to 2020, 84,427 entries; thin before 2016): nothing within 30 arcsec of any of the 100"
+    - "Rochester bright supernova list, Open Supernova Catalog, Gaia Alerts, OGLE-IV transients: nothing within 30 arcsec; the known AT 2018pl was found in the first two and in OGLE as a test"
+    - "VSX and Milliquas: no match"
+    - "Skydex: every text file at commit 0c3ea75a, 5 arcsec, including the catalogue of gaia-dr4-unlisted-transients: no match"
+    - "Dark Energy Survey supernova fields: none of the 100 is within 1.6 degrees of one"
+    - "Transient Name Server website, searched by hand by Derek Gathright on 2026-12-22 (US Pacific), 10 arcsec: no results for the lead and for DECam J030847.80-181246.8"
+    - "NOT CHECKED: the Transient Name Server website for the other 98 (it refuses automated access from here), SIMBAD (service down), NED for part of the sample, the Pan-STARRS transient survey's own list, and paper texts"
+  result: "None of the 100 is on any list that could be checked"
+reported_to: "not yet"
+---
+
+## Plain-language summary
+One hundred points of light appeared in telescope photos between 2013 and 2019, changed the way exploding stars do, and are missing in photos from other years. We found none of them on the supernova lists we could check, but nobody took a spectrum, so they remain possible supernovae.
+
+## Introduction
+Wide surveys of those years took many images that were never searched for transients in real time. These lights turned up as a by-product of a search for slow Solar System objects in the NOIRLab Source Catalog. A [similar search of Gaia DR4](https://skydex.org/gaia-dr4-unlisted-transients) is already on Skydex; the two samples share no object.
+
+## Methods
+We measured 226 short-lived lights at a fixed position in every usable DECam exposure, modelling the galaxy from other years together with the point source. We then looked for the same lights in Pan-STARRS, SkyMapper, VST and Gaia. A light was counted if it was seen in at least two filters, on three nights over ten days (or on two nights with a clear change in brightness), and was absent in other years. After the rules, four lights that passed were set aside by hand for the reasons in the catalogue. The lead passes the rules, although no standard supernova template fits it closely.
+
+As a false-alarm test we applied the same measurement to other seasons. None of 774 light-seasons had two nights above 5 sigma, so chance and camera faults should account for less than 0.4% of such windows (95% limit).
+
+## Results
+The 100 counted lights were seen on 2 to 19 nights, and 26 were also seen by another telescope.
+
+The lead was absent on 4 September 2014 (r > 23.5), was caught at r = 21.30 by VST on 20 September, and reached r = 19.90 on 13 October. Gaia saw it at G = 19.9 on 17 October and G = 20.9 on 22 December, and it had faded to i = 20.95 by 23 January 2015. At its neighbour's photometric redshift of about 0.33 the peak would be near absolute magnitude -21.4 in r, but z = 0.2 gives -20.1, so its luminosity is not established.
+
+## Discussion
+The false-alarm test does not cover real objects that mimic supernovae. Thirteen of the 100 sit at the centre of a faint galaxy, where a flare from the galaxy's core is possible, and a few could be stellar outbursts. Our judgement, not a calculation, is that 5 to 15 of the 100 may be something other than a supernova. Some may also turn out to be known, because the Transient Name Server itself was searched for only two.
+
+We left out 126 lights: 123 with too few nights, filters or comparison photos, and 3 that are probably not supernovae. The lights are long gone, so the decisive next step is a spectrum of each neighbouring galaxy, which would fix the distances and true brightness.
