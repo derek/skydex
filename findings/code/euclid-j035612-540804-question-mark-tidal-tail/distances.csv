@@ -1,0 +1,28 @@
+what,kind,ra,dec,z,z_lo95,z_hi95,signal_to_noise
+"South galaxy, Euclid -590525061541345076",question mark,,,0.58,0.56,0.61,8.4
+"Middle galaxy, Euclid -590516262541311261",question mark,,,0.58,0.5,0.64,2.5
+"North galaxy, Euclid -590508167541297482",question mark,,,0.54,0.49,0.6,4.3
+"Hook alone, catalogue brightness, Euclid -590509555541273915","hook, too faint to trust",,,0.39,0.22,0.5,1.1
+galaxy 33_108,"control, nearby and fainter",58.90187,-53.827,0.44,0.41,0.71,1.5
+galaxy 33_43,"control, nearby and fainter",58.92508,-53.81486,0.01,0.01,0.56,0.1
+galaxy 29_15,"control, nearby and fainter",59.0589,-54.13565,0.5,0.34,0.63,1.5
+galaxy 33_124,"control, nearby and fainter",58.92205,-53.8297,0.46,0.05,0.49,0.7
+galaxy 33_25,"control, nearby and fainter",58.90935,-53.8223,0.58,0.04,1.18,0.5
+galaxy 29_59,"control, nearby and fainter",59.03768,-54.13887,0.4,0.35,0.58,2.0
+galaxy 29_33,"control, nearby and fainter",59.06351,-54.13152,0.69,0.16,0.87,0.6
+galaxy 33_59,"control, nearby and fainter",58.92062,-53.81059,0.43,0.02,0.69,0.4
+galaxy 29_14,"control, nearby and fainter",59.04671,-54.13632,0.49,0.33,0.67,2.1
+galaxy 33_60,"control, nearby and fainter",58.92546,-53.81275,0.29,0.18,0.45,1.8
+galaxy 33_8,"control, nearby and fainter",58.91088,-53.81935,0.44,0.36,0.57,1.3
+Euclid -588427676540089344,"control, same brightness",58.84277,-54.00893,0.5,0.47,0.53,4.0
+Euclid -586386535538023424,"control, same brightness",58.63865,-53.80235,0.45,0.38,0.49,2.3
+Euclid -588760014538588672,"control, same brightness",58.876,-53.85887,0.27,0.25,0.29,5.5
+Euclid -591158264537788800,"control, same brightness",59.11583,-53.77888,0.43,0.39,0.46,7.5
+Euclid -590468122539641984,"control, same brightness",59.04681,-53.9642,0.72,0.59,0.74,3.2
+Euclid -585575942541391616,"control, same brightness",58.55759,-54.13916,0.32,0.3,0.41,4.1
+Euclid -585756234541165952,"control, same brightness",58.57562,-54.1166,0.72,0.65,0.74,4.2
+Euclid -584713780541267456,"control, same brightness",58.47138,-54.12674,0.59,0.54,0.61,7.4
+Euclid -589436957537670656,"control, same brightness",58.9437,-53.76707,0.38,0.35,0.43,4.1
+Euclid -592554569539598080,"control, same brightness",59.25546,-53.95981,0.11,0.01,0.3,1.7
+Euclid -589236351538014848,"control, same brightness",58.92364,-53.80148,0.4,0.39,0.41,7.1
+Euclid -590057911538656128,"control, same brightness",59.00579,-53.86561,0.45,0.19,0.46,3.2
