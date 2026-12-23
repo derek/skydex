@@ -1,0 +1,5 @@
+plate,date,star_signal_to_noise,comparison_band,comparison_from,comparison_to,comparison_stars,lowest_comparison_s2n,median_comparison_s2n
+poss2ukstu_red,1986-11-27,-2.2,r,19.5,20.0,10,13.3,19.4
+poss2ukstu_blue,1987-09-19,-0.0,g,20.0,20.5,8,9.8,17.8
+poss1_blue,1953-10-10,0.3,g,19.5,20.0,3,23.6,26.2
+poss1_red,1953-10-10,3.2,r,19.0,19.5,5,9.2,11.6
