@@ -2,7 +2,7 @@
 id: gaia-dr3-369294830145697664-m31-repeated-dust-fades
 name: "Gaia DR3 369294830145697664"
 short_description: "A light toward Andromeda that keeps going dark within weeks and coming back, with warm dust around it"
-claim: "Candidate R Coronae Borealis type star toward M31: Gaia DR3 369294830145697664 (r = 19.9) was detected from 2010 to 2018, then fell from 99 +/- 3% to 3 +/- 9% in red ZTF light between November and December 2018. It stayed dark until August 2020, returned to about 60% in 2021 and 2023 with further drops in 2022, and has been undetected (-1 +/- 1%) from February 2024 to January 2026. Two other telescopes agree: Las Cumbres saw it at 67 +/- 9% in July 2023 and did not see it in December 2023 or later, and CFHT saw it faint in 2020 and missing in December 2025. Infrared catalogues show warm dust. We found no spectrum and no earlier report of the fades. One catalogue gives it a 90% quasar probability."
+claim: "Candidate R Coronae Borealis type star toward M31: Gaia DR3 369294830145697664 (r = 19.9) was detected from 2010 to 2018, then fell from 99 +/- 3% to 3 +/- 9% in red ZTF light between November and December 2018. It stayed dark until August 2020, returned to about 60% in 2021 and 2023 with further drops in 2022, and has been undetected (-1 +/- 1%) from February 2024 to January 2026. Two other telescopes agree: Las Cumbres saw it at 66 +/- 9% in July 2023 and did not see it in December 2023 or later, and CFHT saw it faint in 2020 and missing in December 2025. Infrared catalogues show warm dust. We found no spectrum and no earlier report of the fades. One catalogue gives it a 90% quasar probability."
 claim_type: "new behaviour of a catalogued source (candidate)"
 status: candidate
 kind: variable-star-candidate
@@ -45,7 +45,7 @@ summary_rows:
     value: "0 +/- 7% in Dec 2025"
     dim: "CFHT violet, against Oct 2016; 12% and 20% in Oct and Nov 2020"
   - label: third telescope network
-    value: "67 +/- 9% to -2 +/- 12%"
+    value: "66 +/- 9% to -1 +/- 10%"
     dim: "Las Cumbres red light, late Jul 2023 and 3-11 Dec 2023"
   - label: warm dust
     value: "3.6 to 8 micron: 16.05 to 13.12 mag"
@@ -90,7 +90,7 @@ reproduce:
     - path: findings/code/gaia-dr3-369294830145697664-m31-repeated-dust-fades/brightness_history.csv
       label: "Every brightness measurement used"
     - path: findings/code/gaia-dr3-369294830145697664-m31-repeated-dust-fades/las_cumbres.csv
-      label: "Las Cumbres brightness by period, with empty-place and comparison-star checks"
+      label: "Las Cumbres brightness by period, before and after scaling to 16 comparison stars"
     - path: findings/code/gaia-dr3-369294830145697664-m31-repeated-dust-fades/brightness_by_period.csv
       label: "ZTF averages per period"
   repo: null
@@ -123,7 +123,7 @@ A point of light toward the Andromeda galaxy keeps switching off. It shone for y
 R Coronae Borealis stars are carbon-rich giants that fade suddenly when dust forms in front of them, then recover over months or years. Four are known or suspected in M31, with peak red magnitudes of about 19.5 to 20.5 (Tang et al. 2013). This star reaches 19.7.
 
 ## Methods
-We averaged up to 14 recent red ZTF photos for each of seven camera quadrants around M31 and compared 173,245 Pan-STARRS stars with them. For this star we then fitted the light at its fixed position on 215 ZTF photos, together with its neighbours, so faint or absent light still counts. Zero is the middle ZTF level while it is dark. In CFHT photos we compared violet light with violet light from October 2016, using neighbours in the same photos. Las Cumbres photos were added up by period and measured at the star's fixed place; their errors are the scatter of empty places.
+We averaged up to 14 recent red ZTF photos for each of seven camera quadrants around M31 and compared 173,245 Pan-STARRS stars with them. For this star we then fitted the light at its fixed position on 215 ZTF photos, together with its neighbours, so faint or absent light still counts. Zero is the middle ZTF level while it is dark. In CFHT photos we compared violet light with violet light from October 2016, using neighbours in the same photos. Las Cumbres photos were added up by period and measured at the star's fixed place; we divided them by 16 similar stars on the same photos. Their errors are the scatter of empty places and of those stars.
 
 ## Results
 | When | ZTF red, % | ZTF green, % |
@@ -148,12 +148,12 @@ The nine neighbours of similar brightness that we measured the same way stayed s
 | --- | --- | --- |
 | Oct 2020 | CFHT violet | 12 +/- 4 |
 | Nov 2020 | CFHT violet | 20 +/- 4 |
-| late Jul 2023 | Las Cumbres red | 67 +/- 9 |
-| 3-11 Dec 2023 | Las Cumbres red | -2 +/- 12 |
-| Aug 2024-Dec 2025 | Las Cumbres red | -17 +/- 9 |
+| late Jul 2023 | Las Cumbres red | 66 +/- 9 |
+| 3-11 Dec 2023 | Las Cumbres red | -1 +/- 10 |
+| Aug 2024-Dec 2025 | Las Cumbres red | -15 +/- 8 |
 | Dec 2025 | CFHT violet | 0 +/- 7 |
 
-CFHT is against October 2016. Against photos from 2017 and 2018 it gives 16 to 26% (+/- 10%) in late 2020 and 1 +/- 16% in December 2025. Las Cumbres is against the star's normal light. Its last value, below zero, means no light was seen and hints at a small background error.
+CFHT is against October 2016. Against photos from 2017 and 2018 it gives 16 to 26% (+/- 10%) in late 2020 and 1 +/- 16% in December 2025. Las Cumbres is against autumn 2018, like ZTF. Its last value, below zero, means no light was seen and hints at a small background error.
 
 **Is the latest fall a camera fault?** Three other lights toward M31 also went dark around January 2024 in ZTF, two of them on this camera quadrant, so we tested all four together. This star began to fall in October 2023, two months before the others, and Las Cumbres saw the fall separately. All 4,017 comparison stars on the quadrant kept over 60% of their light in summer 2024. We found no fault.
 
