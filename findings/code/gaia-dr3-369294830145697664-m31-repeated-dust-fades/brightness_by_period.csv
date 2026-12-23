@@ -1,0 +1,26 @@
+period,band,percent,error,photos
+Jul 2018,r,77,3,4
+Jul 2018,g,79,5,4
+Aug-Nov 2018,r,99,3,5
+Aug-Nov 2018,g,98,5,4
+Dec 2018-Jan 2019,r,3,9,3
+Dec 2018-Jan 2019,g,21,14,3
+Feb 2019-Aug 2020,r,3,2,19
+Feb 2019-Aug 2020,g,2,2,19
+Sep-Dec 2020,r,22,3,5
+Sep-Dec 2020,g,9,5,5
+Jun-Oct 2021,r,58,3,8
+Jun-Oct 2021,g,46,4,6
+May-Jul 2022,r,24,5,4
+May-Jul 2022,g,11,6,2
+Oct-Nov 2022,r,60,7,4
+Oct-Nov 2022,g,42,9,3
+Dec 2022,r,18,4,2
+Dec 2022,g,22,8,2
+May-Oct 2023,r,64,3,8
+May-Oct 2023,g,63,4,6
+Nov 2023-Jan 2024,r,21,4,3
+Nov 2023-Jan 2024,g,25,8,3
+Feb 2024-Jan 2026,r,-1,1,26
+Feb 2024-Jan 2026,g,-2,2,23
+May 2026,r,16,11,1
