@@ -2,7 +2,7 @@
 id: decam-archival-supernova-candidates
 name: DGB01-001
 batch_count: 100
-short_description: "100 possible supernovae from 2013 to 2019, found in old telescope photos and on no list we could check"
+short_description: "A possible superluminous supernova from 2014 and 99 more supernova candidates, found in old telescope photos"
 claim: >-
   100 short-lived points of light from 2013 to 2019 in public DECam images are archival supernova candidates with no spectrum
   and no match in the transient lists we could check. The lead, DGB01-001 (DECam J040021.78-172434.7), peaked at r = 19.90 in
