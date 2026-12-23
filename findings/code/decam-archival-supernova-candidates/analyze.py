@@ -90,7 +90,7 @@ for z in (0.34, 0.37, 0.41):
     print(f"  absolute r at z = {z}: {mag(R) - 2.165 * 0.0294 - dist_mod(z):.1f} (no K-correction)")
 
 # 5. distances and likely kinds (SPHEREx spectra of the neighbour galaxies; see distance_and_kind.py for the method)
-Z = {CAT[k]["shb_name"]: float(CAT[k]["galaxy_redshift_spherex"]) for k in SAMPLE if CAT[k]["galaxy_redshift_spherex"]}
+Z = {CAT[k]["dgb_name"]: float(CAT[k]["galaxy_redshift_spherex"]) for k in SAMPLE if CAT[k]["galaxy_redshift_spherex"]}
 print(f"\nclear galaxy redshifts: {len(Z)}, from {min(Z.values())} to {max(Z.values())}; furthest {max(Z, key=Z.get)}")
 print("likely kinds:", dict(Counter(CAT[k]["likely_kind"] for k in SAMPLE if CAT[k]["likely_kind"])))
 L = rows("lead_comparison.csv")
@@ -115,7 +115,7 @@ for lo, hi in ((56924, 56925), (56930, 56931), (56990.5, 57000.6), (57002, 57008
 # 7. camera places (a faulty pixel stays at one place on the camera; a real light does not)
 P = rows("camera_places.csv")
 print(f"lights found at two or more places on the camera: {sum(int(r['distinct_camera_places']) >= 2 for r in P)} of {len(P)}")
-print("  only one DECam night above 5 sigma (each also seen by another telescope):", [r["shb_name"] for r in P if int(r["decam_nights"]) < 2])
+print("  only one DECam night above 5 sigma (each also seen by another telescope):", [r["dgb_name"] for r in P if int(r["decam_nights"]) < 2])
 
 # 8. WISE 3.4 micron flux of the lead and its galaxy together, each season against its own quiet years
 W = [(float(r["mjd"]), float(r["flux_uJy"])) for r in rows("lead_wise.csv") if r["band"] == "W1"]

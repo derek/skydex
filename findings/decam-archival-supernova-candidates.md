@@ -1,11 +1,11 @@
 ---
 id: decam-archival-supernova-candidates
-name: SHB01-001
+name: DGB01-001
 batch_count: 100
 short_description: "100 possible supernovae from 2013 to 2019, found in old telescope photos and on no list we could check"
 claim: >-
   100 short-lived points of light from 2013 to 2019 in public DECam images are archival supernova candidates with no spectrum
-  and no match in the transient lists we could check. The lead, SHB01-001 (DECam J040021.78-172434.7), peaked at r = 19.90 in
+  and no match in the transient lists we could check. The lead, DGB01-001 (DECam J040021.78-172434.7), peaked at r = 19.90 in
   October 2014 and is a superluminous supernova candidate if its neighbour galaxy, at a SPHEREx redshift of 0.37 (0.34 to 0.41), is its host.
 claim_type: archival transient candidates
 status: candidate
@@ -36,7 +36,7 @@ coords:
   epoch_mjd: 56930.34
 
 identifiers:
-  - "SHB01-001"
+  - "DGB01-001"
   - "DECam J040021.78-172434.7"
   - "DECam J051339.61-372932.9"
   - "DECam J032533.80-502833.5"
@@ -198,7 +198,7 @@ reported_to: "not yet"
 One hundred points of light appeared in telescope photos between 2013 and 2019, changed the way exploding stars do, and are missing in photos from other years. We found none of them on the supernova lists we could check, but nobody took a spectrum, so they remain possible supernovae. The standout may be a superluminous supernova, a rare and extreme kind, if it is as far away as the galaxy beside it.
 
 ## Introduction
-Wide surveys of those years took many images that were never searched for transients in real time. These lights turned up as a by-product of a search for slow Solar System objects in the NOIRLab Source Catalog. A [similar search of Gaia DR4](https://skydex.org/gaia-dr4-unlisted-transients) is already on Skydex; the two samples share no object. Names of the form SHB01-001 are our own labels: the lead is 001 and the rest follow in order of first sighting.
+Wide surveys of those years took many images that were never searched for transients in real time. These lights turned up as a by-product of a search for slow Solar System objects in the NOIRLab Source Catalog. A [similar search of Gaia DR4](https://skydex.org/gaia-dr4-unlisted-transients) is already on Skydex; the two samples share no object. Names of the form DGB01-001 are our own labels: the lead is 001 and the rest follow in order of first sighting.
 
 ## Methods
 We measured 226 short-lived lights at a fixed position in every usable DECam exposure, modelling the galaxy from other years together with the point source. We then looked for the same lights in Pan-STARRS, SkyMapper, VST and Gaia. A light was counted if it was seen in at least two filters, on three nights over ten days (or on two nights with a clear change in brightness), and was absent in other years. After the rules, four lights that passed were set aside by hand for the reasons in the catalogue. The lead passes the rules, although no standard supernova template fits it closely.
@@ -212,7 +212,7 @@ The 100 counted lights were seen on 2 to 19 nights, and 26 were also seen by ano
 
 The lead was absent on 4 September 2014 (r > 23.5), was caught at r = 21.30 by VST on 20 September, and reached r = 19.90 on 13 October. Gaia saw it at G = 19.9 on 17 October and G = 20.9 on 22 December, and it had faded to i = 20.95 by 23 January 2015. Its neighbour galaxy has a SPHEREx redshift of 0.37 (0.34 to 0.41), which puts the peak near absolute magnitude -21.3 in r. Six of 265 catalogued superluminous supernovae match its curve and brightness; the closest is SN 2019gqi (z = 0.36). It cooled from about 20,000 K to 7,000 K and lies off its galaxy's centre, unlike a flare from a central black hole. WISE shows no significant infrared glow from 2015 to early 2018, but would only have shown one brighter than about 9e42 erg/s, so this does not decide the kind.
 
-By curve shape and distance, five of the others lean type Ia and two lean type II. The furthest clear redshift is 0.57 (SHB01-069).
+By curve shape and distance, five of the others lean type Ia and two lean type II. The furthest clear redshift is 0.57 (DGB01-069).
 
 ## Discussion
 The false-alarm test does not cover real objects that mimic supernovae. Thirteen of the 100 sit at the centre of a faint galaxy, where a flare from the galaxy's core is possible, and a few could be stellar outbursts. Every distance assumes that the light belongs to its neighbour galaxy. The lead's galaxy is luminous, which is unusual for hydrogen-poor superluminous supernovae, so the hydrogen-rich kind is as possible. Our judgement, not a calculation, is that 5 to 15 of the 100 may be something other than a supernova. Some may also turn out to be known, because the Transient Name Server itself was searched for only one.
