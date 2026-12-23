@@ -17,9 +17,11 @@ uat:
 moving: false
 discoverer: "Derek Gathright (@derek), with Claude (Anthropic)"
 discovered_date: "2026-12-23"
-viewer: data-plot
+viewer: figure
 
 images:
+  figure: findings/assets/decam-archival-supernova-candidates/wall_of_100.webp
+  figure_caption: "The 100 candidates, each centred in its clearest DECam photo. Own brightness scale per tile, 8.4″ wide. Orange: the lead, 001."
   cutouts:
     - src: findings/assets/decam-archival-supernova-candidates/2014-09-04.webp
       label: "DGB01-001 · 4 Sep 2014 · DECam r · not there yet"
@@ -90,61 +92,7 @@ summary_rows:
     value: "5 lean type Ia, 2 lean type II"
     dim: "from brightness curves only; 3 more are maybes, 13 of the 24 with a distance can't be told"
 
-viewer_data:
-  plot:
-    mode: timeseries
-    x_label: "Days since first detection of the lead (2014-09-20)"
-    y_label: "Flux above the galaxy (µJy)"
-    y_ref: 0
-    series:
-      - label: "g band"
-        color: "#16a34a"
-        style: points
-        points:
-          - [-13.99, -0.31, 0.33]
-          - [3.96, 20.65, 0.23]
-          - [9.95, 29.8, 0.26]
-          - [70.9, 14.77, 1.16]
-          - [71.89, 16.18, 0.28]
-          - [87.84, 11.05, 0.23]
-      - label: "r band"
-        color: "#dc2626"
-        style: points
-        points:
-          - [-15.98, 0.27, 0.38]
-          - [0.0, 10.99, 0.74]
-          - [3.97, 16.83, 0.25]
-          - [9.95, 26.07, 0.29]
-          - [23.16, 39.95, 1.45]
-          - [80.01, 24.04, 1.06]
-          - [85.86, 21.09, 0.3]
-      - label: "i band"
-        color: "#7c3aed"
-        style: points
-        points:
-          - [3.96, 13.48, 0.3]
-          - [9.95, 21.44, 0.36]
-          - [43.96, 37.77, 0.47]
-          - [47.09, 39.04, 1.66]
-          - [61.91, 32.81, 0.51]
-          - [70.02, 31.8, 1.27]
-          - [82.88, 24.23, 0.4]
-          - [124.85, 15.1, 0.66]
-      - label: "z band"
-        color: "#b45309"
-        style: points
-        points:
-          - [-5.01, 2.13, 0.91]
-          - [81.81, 27.58, 0.74]
-          - [82.87, 26.46, 0.66]
-          - [84.8, 25.47, 0.73]
-      - label: "Gaia G (wide band)"
-        color: "#0284c7"
-        style: points
-        points:
-          - [26.95, 39.97, 2.05]
-          - [27.23, 39.8, 1.3]
-          - [93.13, 15.92, 1.03]
+viewer_data: {}
 
 reproduce:
   command: "python3 findings/code/decam-archival-supernova-candidates/analyze.py"
@@ -215,6 +163,8 @@ As a false-alarm test we applied the same measurement to other seasons. None of 
 
 ## Results
 The 100 counted lights were seen on 2 to 19 nights, and 26 were also seen by another telescope.
+
+![Brightness of DGB01-001 above its galaxy, by filter, in days since 20 September 2014](assets/decam-archival-supernova-candidates/brightness.webp)
 
 The lead was absent on 4 September 2014 (r > 23.5), was caught at r = 21.30 by VST on 20 September, and reached r = 19.90 on 13 October. Gaia saw it at G = 19.9 on 17 October and G = 20.9 on 22 December, and it had faded to i = 20.95 by 23 January 2015. Its neighbour galaxy has a SPHEREx redshift of 0.37 (0.34 to 0.41), which puts the peak near absolute magnitude -21.3 in r. Six of 265 catalogued superluminous supernovae match its curve and brightness; the closest is SN 2019gqi (z = 0.36). It cooled from about 20,000 K to 7,000 K and lies off its galaxy's centre, unlike a flare from a central black hole. WISE shows no significant infrared glow from 2015 to early 2018, but would only have shown one brighter than about 9e42 erg/s, so this does not decide the kind.
 
