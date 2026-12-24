@@ -1,0 +1,14 @@
+quantity,value,error,unit
+period,1397.70953,1.87899,d
+t_periastron,-440.00816,6.00466,d from J2017.5 (JD 2457936.875)
+eccentricity,0.154109,0.00421,
+inclination,94.175787,0.111344,deg
+arg_periastron,214.575906,1.61487,deg
+pos_ascending_node,74.024977,0.114768,deg
+semi_major_axis,4.228029,0.008879,mas
+parallax,4.189334,0.006247,mas
+K1,8.02,0.35,km/s
+centre_of_mass_velocity,-44.36,0.23,km/s
+m1,1.1201,0.0513,Msun (gaiadr4.nss_masses)
+m2,0.5985,0.0366,Msun (gaiadr4.nss_masses)
+fluxratio,0.0082,0.0150,(gaiadr4.nss_masses)
