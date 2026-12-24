@@ -2,7 +2,7 @@
 id: spicy-98667-protostar-candidate-faded-2021-2023
 name: "SPICY 98667"
 short_description: "A likely protostar in Aquila that shone in the infrared for at least 17 years, then lost most of its light within two"
-claim: "The protostar candidate SPICY 98667 (WISEA J190836.03+084601.0) stayed bright in the infrared from 2004 to early 2021 and then faded steeply. In WISE pictures its 4.6 um magnitude went from 9.78 (median of 2014 to 2020) to 11.94 in 2023 to 2024, which leaves 13.7% of the light. At 3.4 um it went from 11.75 to 15.0 by September 2022 and then showed no clear light. SPHEREx finds it still faint, at about 12.0 near 4.6 um, from September 2025 to October 2026, behind a deep band of frozen carbon dioxide. The colour of the fade fits new dust of about 45 to 80 visual magnitudes. The end of an accretion burst is also possible. No spectrum is known to us."
+claim: "The protostar candidate SPICY 98667 (WISEA J190836.03+084601.0) stayed bright in the infrared from 2004 to early 2021 and then faded steeply. In WISE pictures its 4.6 um magnitude went from 9.78 (median of 2014 to 2020) to 11.94 in 2023 to 2024, which leaves 13.7% of the light. At 3.4 um it went from 11.72 to about 14.6 by September 2022 and then showed no clear light. SPHEREx finds it still faint, at about 12.0 near 4.6 um, from September 2025 to October 2026, behind a deep band of frozen carbon dioxide. The colours fit both new dust of about 45 to 80 visual magnitudes and a source that cooled when an accretion burst ended, so the cause is open. No spectrum is known to us."
 claim_type: "new behaviour of a known protostar candidate (candidate)"
 status: candidate
 kind: variable-star-candidate
@@ -27,7 +27,7 @@ images:
   blink_surveys: ["dss2"]
   scale_label: null
   figure: "findings/assets/spicy-98667-protostar-candidate-faded-2021-2023/summary.webp"
-  figure_caption: "Brightness from 2004 to 2026; the source against 460 neighbours; the light by colour, with the band of frozen carbon dioxide; and the fade at 3.4 against 4.6 um, compared with two dust laws."
+  figure_caption: "Brightness from 2004 to 2026; the source against 460 neighbours; the light by colour, with the band of frozen carbon dioxide; and the fade at 3.4 against 4.6 um, compared with two dust laws and a cooling source."
 coords:
   ra_deg: 287.1502
   dec_deg: 8.7670
@@ -45,8 +45,8 @@ summary_rows:
     value: "4.6 um 10.12 (2021.3), 10.33 (2021.7), 10.98 (2022.3), 11.45 (2022.7), 11.94 (2023 to 2024)"
     dim: "13.7% of the light left"
   - label: at 3.4 um
-    value: "11.75 (median 2014 to 2020) to 15.0 (2022.7), then no clear light"
-    dim: "fainter than about 15.9 in 2023 to 2024"
+    value: "11.72 (median 2014 to 2020) to about 14.6 +- 1 (2022.7), then no clear light"
+    dim: "fainter than 13.7 (2 sigma) in 2023 to 2024; the best fit is about 15.2"
   - label: now
     value: "12.0, 12.0 and 12.1 near 4.6 um"
     dim: "432 SPHEREx images, September 2025 to October 2026"
@@ -55,9 +55,15 @@ summary_rows:
     dim: "optical depth at least about 1; five images"
   - label: dust test
     value: "fade at 3.4 um divided by fade at 4.6 um: 1.17 +- 0.17, 1.43 +- 0.10, 1.34 +- 0.34"
-    dim: "dust laws give about 1.3 to 1.5"
+    dim: "dust laws give about 1.3 to 1.5, a cooling black body 1.4, so this does not separate them"
   - label: dust needed
     value: "about 45 to 80 magnitudes in visible light, within about two years"
+  - label: earlier flickering
+    value: "3.4 um changed 0.90 times as much as 4.6 um from 2014 to 2021 (90% range 0.75 to 1.12)"
+    dim: "dust would give 1.3 to 1.5"
+  - label: position
+    value: "near-infrared light of 2008 lies 0.55 arcsec north of the Spitzer star"
+    dim: "none of 68 other stars is as far off"
   - label: control
     value: "460 stars within 8 arcmin changed by at most 0.20 mag at 4.6 um from 2014 to 2024"
   - label: what it needs
@@ -76,7 +82,7 @@ viewer_data:
       - label: "WISE 3.4 um"
         color: "#0072B2"
         style: points
-        points: [[2010.274, 11.78], [2014.776, 11.98], [2015.267, 12.02], [2015.759, 11.83], [2016.273, 11.88], [2016.741, 11.77], [2017.269, 11.68], [2017.729, 11.49], [2018.273, 11.66], [2018.724, 11.60], [2019.272, 11.62], [2019.721, 11.84], [2020.269, 11.74], [2020.722, 12.07], [2021.274, 12.04], [2021.722, 12.52], [2022.271, 13.97], [2022.720, 15.01]]
+        points: [[2010.274, 11.75], [2014.776, 11.95], [2015.267, 11.99], [2015.759, 11.80], [2016.273, 11.85], [2016.741, 11.74], [2017.269, 11.66], [2017.729, 11.47], [2018.273, 11.63], [2018.724, 11.58], [2019.272, 11.60], [2019.721, 11.81], [2020.269, 11.71], [2020.722, 12.03], [2021.274, 12.00], [2021.722, 12.46], [2022.271, 13.77], [2022.720, 14.55]]
       - label: "WISE 4.6 um"
         color: "#D55E00"
         style: points
@@ -108,6 +114,10 @@ reproduce:
       label: "363 stars much fainter in 2024 than Spitzer saw them, from the same search"
     - path: findings/code/spicy-98667-protostar-candidate-faded-2021-2023/spitzer_patches_searched.csv
       label: "The 433 sky patches searched"
+    - path: findings/code/spicy-98667-protostar-candidate-faded-2021-2023/dig23.py
+      label: "Dust against cooling, ice depth, earlier flickering, light left at 3.4 um"
+    - path: findings/code/spicy-98667-protostar-candidate-faded-2021-2023/position_ukidss_minus_spitzer.csv
+      label: "UKIDSS against Spitzer positions of the source and 68 other stars"
     - path: findings/code/spicy-98667-protostar-candidate-faded-2021-2023/wise_difference.py
       label: "Measures the star in WISE pictures"
     - path: findings/code/spicy-98667-protostar-candidate-faded-2021-2023/nw23.py
@@ -143,9 +153,11 @@ known_check:
   sources:
     - "Skydex: every finding, by name and position"
     - "VizieR: 189 catalogue tables, and VSX"
+    - "UKIDSS archive (one visit, April 2008); MAST, Gemini, ALMA and ESO archives (no targeted picture)"
     - "NED (lists the source itself, by its WISE name)"
-    - "Text of arXiv 2601.21013, 2504.21237, 2503.13971, 2604.15089; OpenAlex, Zenodo and web searches by name"
-    - "Couldn't check: SIMBAD (down), the UKIDSS archive (WSA), the full online table of arXiv 2504.21237, arXiv 2501.03929"
+    - "Text of arXiv 2601.21013, 2504.21237, 2503.13971, 2604.15089, 2501.03929; OpenAlex, Zenodo and web searches by name"
+    - "SIMBAD (lists it as a young star candidate, no variable class)"
+    - "Couldn't check: SIMBAD's list of papers (timed out), the full online table of arXiv 2504.21237"
   result: "The source is known as a protostar candidate. No report of its fade was found."
 reported_to: "Star Hunter report 208; no astronomical authority yet"
 ---
@@ -167,17 +179,22 @@ We then measured WISE pictures ourselves: up to five per half-year visit were st
 - **Still faint.** SPHEREx gives 12.04, 11.96 and 12.14 over 4.1 to 5.0 um at three times from 2025 to 2026.
 - **Ice.** Almost no light is left at 4.27 um, where frozen carbon dioxide absorbs.
 - **Controls.** 460 neighbours changed by at most 0.20 mag at 4.6 um from 2014 to 2024, and empty SPHEREx spots measured close to zero.
+- **Same spot.** The light left at 4.6 um comes from within about 0.2 arcsec of where the bright source was, after the shift seen in 11 neighbours.
+- **Near-infrared light to one side.** UKIDSS in 2008 puts the 1.2 to 2.2 um light 0.55 arcsec north of the Spitzer star. None of 68 other stars is as far off. That is 2,600 to 4,200 AU at 4.8 to 7.7 kpc. It may be light scattered off a cavity, or another star in line. At 2.2 um it was 0.8 mag fainter than 2MASS measured in 1999.
+- **Earlier flickering.** From 2014 to early 2021 the 3.4 um magnitude changed 0.90 times as much as the 4.6 um one (90% range 0.75 to 1.12). Dust in front would give 1.3 to 1.5, so these changes were probably the star's own.
 
 ## Discussion
-**New dust in front: fits the colours.** The light above the final level faded 1.17 to 1.43 times as much at 3.4 um as at 4.6 um. Dust laws give 1.30 (Indebetouw+ 2005) to 1.50 (Wang and Chen 2019). Measured against the last year before the drop instead, the ratio is 1.45 to 1.85.
+**The colours can't decide.** The light above the final level faded 1.17 to 1.43 times as much at 3.4 um as at 4.6 um, and 1.45 to 1.85 times against the last year before the drop. Dust laws give 1.30 (Indebetouw+ 2005) to 1.50 (Wang and Chen 2019). A cooling black body gives about 1.37. The light left from 3.75 to 5.0 um fits both as well.
 
-**End of an accretion burst: also possible.** The dust would have to be very thick, at least about 45 to 80 visual magnitudes, and arrive within about two years. That is a lot, and speaks for a star that stopped feeding. A cooling source can redden as well.
+**New dust in front: possible.** It needs about 45 to 80 visual magnitudes within about two years, which is a lot. The frozen carbon dioxide is deep, 1 to 2.5 x 10^18 molecules per square cm for bands 35 to 25 per cm wide. With usual ice amounts that means tens of magnitudes of cold dust or more. We can't say if any of it is new, because no spectrum was taken before the fade.
+
+**End of an accretion burst: possible.** A star that stops feeding cools and reddens in the same way. Its earlier flickering was already unlike dust, so its feeding probably did vary.
 
 **Less likely.** A measuring fault does not fit the level neighbours and the second telescope. A nova does not stay bright for 17 years, and a pulsating giant should have come back.
 
-**Weak points.** There is no spectrum, so an old, dusty star is not fully excluded. The field is crowded and SPHEREx pixels are 6 arcsec wide. The light left over may belong to a separate, steady source, which would make the real fade deeper. The ice was only seen after the fade, so we can't say if it is new. The dust ratios depend on which years are taken as the bright level.
+**Weak points.** There is no spectrum, so an old, dusty star is not fully excluded. The field is crowded and SPHEREx pixels are 6 arcsec wide. The light left over may belong to a separate, steady source, which would make the real fade deeper. The ice was only seen after the fade, so we can't say if it is new. The dust ratios depend on which years are taken as the bright level. Neighbours blur the 3.4 um light after 2021, so its last values are uncertain by up to about a magnitude.
 
 ## Open questions
 - Did the light from 5 to 30 um fall too? If it did, the star itself faded.
 - Does a spectrum show falling gas, or an old star?
-- Will it come back?
+- Will it come back? Passing dust should clear and let it brighten and turn bluer. A finished burst should leave it faint until the next one. SPHEREx can follow it about twice a year.
