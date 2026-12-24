@@ -1,0 +1,326 @@
+object,ra,dec,result,reason,w1_2014,w1_2024,w2_2014,w2_2024,rise,label,red_neighbours,expected_red,patch,patch_set
+WISE J131256.23-624445.3,198.234306,-62.745921,ruled_out,"goes up and down, most likely an old red giant or slow variable",,9.111,,8.698,,up and down,202,47.4,10413,main
+WISE J131255.04-624511.0,198.229343,-62.753067,ruled_out,"goes up and down, most likely an old red giant or slow variable",,9.216,,8.669,,up and down,199,47.4,10413,main
+WISE J131240.69-624404.2,198.169526,-62.734489,ruled_out,"flat history, a mix-up between neighbouring stars",,9.462,,8.715,,flat,212,47.4,10413,main
+WISE J131231.65-624256.6,198.131883,-62.715719,ruled_out,"flat history, a mix-up between neighbouring stars",,9.465,,9.031,,flat,283,47.4,10413,main
+WISE J131249.99-624241.7,198.208275,-62.711597,known,"outburst, alert or young star already on record in VSX: Gaia21agz GCAS",,9.503,,8.672,,climbed,255,47.4,10413,main
+WISE J131241.92-624412.8,198.174651,-62.736888,ruled_out,"flat history, a mix-up between neighbouring stars",,9.649,,9.189,,flat,208,47.4,10413,main
+WISE J130604.33-643040.8,196.518053,-64.511338,ruled_out,"goes up and down, most likely an old red giant or slow variable",,9.657,,9.236,,up and down,12,47.4,10413,main
+WISE J131229.60-623512.9,198.123323,-62.586915,couldnt_check,too few half-years of readings,,10.278,,9.772,,too few,449,47.4,10413,main
+WISE J131230.07-623338.3,198.125298,-62.560647,couldnt_check,too few half-years of readings,,10.389,,9.892,,too few,419,47.4,10413,main
+WISE J130948.05-641141.5,197.450206,-64.194851,ruled_out,"flat history, a mix-up between neighbouring stars",,10.405,,9.968,,flat,16,47.4,10413,main
+WISE J130832.33-635819.1,197.134722,-63.971975,couldnt_check,too few half-years of readings,,10.468,,9.273,,too few,25,47.4,10413,main
+WISE J131246.00-624357.2,198.191667,-62.732548,ruled_out,"goes up and down, most likely an old red giant or slow variable",,10.544,,9.939,,up and down,211,47.4,10413,main
+WISE J131235.15-624129.4,198.146476,-62.691495,couldnt_check,too few half-years of readings,,10.639,,10.154,,too few,336,47.4,10413,main
+WISE J131234.79-624034.8,198.144967,-62.676337,ruled_out,"goes up and down, most likely an old red giant or slow variable",,10.66,,9.097,,up and down,366,47.4,10413,main
+WISE J131229.04-624309.5,198.121009,-62.719311,ruled_out,"flat history, a mix-up between neighbouring stars",,10.686,,9.812,,flat,280,47.4,10413,main
+WISE J131741.64-624004.6,199.423489,-62.667939,ruled_out,"goes up and down, most likely an old red giant or slow variable",,10.695,,10.059,,up and down,44,47.4,10413,main
+WISE J131251.35-624308.9,198.213948,-62.719127,ruled_out,"goes up and down, most likely an old red giant or slow variable",,10.732,,10.118,,up and down,225,47.4,10413,main
+WISE J130946.52-641117.2,197.443848,-64.188121,ruled_out,"goes up and down, most likely an old red giant or slow variable",,10.735,,10.296,,up and down,16,47.4,10413,main
+WISE J130745.17-641934.8,196.938228,-64.326326,couldnt_check,too few half-years of readings,,10.845,,8.935,,too few,22,47.4,10413,main
+WISE J130828.35-635704.4,197.118139,-63.951227,ruled_out,"goes up and down, most likely an old red giant or slow variable",,10.911,,9.896,,up and down,24,47.4,10413,main
+WISE J131241.18-624203.6,198.171603,-62.701,couldnt_check,too few half-years of readings,,10.922,,10.229,,too few,306,47.4,10413,main
+WISE J131229.24-623310.9,198.121836,-62.553026,couldnt_check,too few half-years of readings,,10.992,,9.522,,too few,406,47.4,10413,main
+WISE J131244.66-624324.8,198.186099,-62.72356,couldnt_check,too few half-years of readings,,11.171,,9.951,,too few,230,47.4,10413,main
+WISE J131306.44-624434.1,198.276816,-62.742809,couldnt_check,too few half-years of readings,,11.24,,10.419,,too few,220,47.4,10413,main
+WISE J131825.05-625437.8,199.604359,-62.910489,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.294,,10.658,,up and down,23,47.4,10413,main
+WISE J131042.19-625501.2,197.675793,-62.917012,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.324,,10.413,,up and down,130,47.4,10413,main
+WISE J131054.98-634312.2,197.729098,-63.720054,couldnt_check,too few half-years of readings,,11.335,,10.841,,too few,14,47.4,10413,main
+WISE J131254.31-624259.3,198.226277,-62.716473,couldnt_check,too few half-years of readings,,11.521,,10.756,,too few,234,47.4,10413,main
+WISE J130738.53-642006.6,196.910561,-64.335173,ruled_out,"flat history, a mix-up between neighbouring stars",,11.622,,11.018,,flat,22,47.4,10413,main
+WISE J131820.69-625458.3,199.586221,-62.916202,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.637,,11.148,,up and down,31,47.4,10413,main
+WISE J130955.91-624753.1,197.482974,-62.798081,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.64,,11.199,,up and down,197,47.4,10413,main
+WISE J130754.33-641951.0,196.976388,-64.330832,ruled_out,"flat history, a mix-up between neighbouring stars",,11.649,,11.222,,flat,22,47.4,10413,main
+WISE J131005.99-631231.4,197.524966,-63.208722,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.759,,11.194,,up and down,26,47.4,10413,main
+WISE J131036.36-625338.2,197.651521,-62.893935,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.785,,10.951,,up and down,169,47.4,10413,main
+WISE J131309.11-631956.6,198.287965,-63.332402,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.794,,11.153,,up and down,25,47.4,10413,main
+WISE J131320.06-632047.0,198.333572,-63.346383,ruled_out,"flat history, a mix-up between neighbouring stars",,11.956,,11.551,,flat,23,47.4,10413,main
+WISE J130751.52-642124.0,196.964649,-64.356675,ruled_out,"flat history, a mix-up between neighbouring stars",,11.999,,11.594,,flat,22,47.4,10413,main
+WISE J131042.46-634217.3,197.676914,-63.704802,couldnt_check,too few half-years of readings,,11.999,,11.492,,too few,16,47.4,10413,main
+WISE J130854.80-634736.1,197.228332,-63.793356,kept,"the pick: nearly level to early 2020, slow gain, then jumped by about 2 mag from early 2022 to mid 2023; still bright in SPHEREx to July 2026; young star candidate SPICY 16026; no report of the jump found",12.199,10.602,9.635,7.505,1.6,climbed,17,47.4,10413,main
+WISE J131245.11-625833.2,198.187951,-62.975877,scored,"climbed by the numbers, not in VSX or the outburst list; SPICY 16372 ClassII G305.8+0.0; no closer look",10.731,9.525,9.684,8.788,1.21,climbed,55,47.4,10413,main
+WISE J105613.42-602919.2,164.055934,-60.488659,ruled_out,"goes up and down, most likely an old red giant or slow variable",,10.463,,9.834,,up and down,48,19.0,9482,main
+WISE J105605.95-602847.9,164.024809,-60.479965,ruled_out,"goes up and down, most likely an old red giant or slow variable",,10.498,,9.399,,up and down,46,19.0,9482,main
+WISE J105347.41-595321.3,163.447533,-59.889244,ruled_out,"goes up and down, most likely an old red giant or slow variable",,10.672,,9.745,,up and down,13,19.0,9482,main
+WISE J105857.22-612424.3,164.738428,-61.406753,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",,11.62,,11.002,,climbed,29,19.0,9482,main
+WISE J110058.83-610046.3,165.245143,-61.012868,couldnt_check,too few half-years of readings,,11.628,,11.038,,too few,72,19.0,9482,main
+WISE J105255.65-605116.2,163.231893,-60.854492,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.867,,11.15,,up and down,9,19.0,9482,main
+WISE J110345.46-601500.1,165.939401,-60.25004,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.966,,10.835,,up and down,12,19.0,9482,main
+WISE J105252.17-593702.3,163.217392,-59.617308,ruled_out,"known variable, VSX: Gaia DR3 5338399849375091200 RS",11.349,10.122,11.283,9.893,1.23,climbed,13,19.0,9482,main
+WISE J105706.52-601105.7,164.277156,-60.184926,scored,"climbed by the numbers, not in VSX or the outburst list; SPICY 8941 ClassII G289.0-0.2; no closer look",13.598,12.43,12.556,11.415,1.17,climbed,71,19.0,9482,main
+WISE J105734.25-601259.4,164.392712,-60.216506,ruled_out,"known variable, VSX: GDS_J1057342-601259 VAR",10.794,9.655,10.826,9.494,1.14,climbed,29,19.0,9482,main
+WISE J105717.34-600551.9,164.322259,-60.097762,scored,"climbed by the numbers, not in VSX or the outburst list; SPICY 8961 ClassI G289.0-0.2; no closer look",12.474,11.45,11.172,10.262,1.02,climbed,80,19.0,9482,main
+WISE J082505.08-420108.6,126.271154,-42.019058,ruled_out,"goes up and down, most likely an old red giant or slow variable",10.878,9.53,8.772,7.419,1.35,up and down,12,2.0,9818,main
+WISE J165416.83-400805.4,253.57012,-40.134835,known,"outburst, alert or young star already on record in VSX: Gaia19azm YSO",11.083,8.004,9.687,5.704,3.08,climbed,2,3.4,10604,main
+WISE J165124.17-411854.3,252.850704,-41.315081,ruled_out,"goes up and down, most likely an old red giant or slow variable",8.271,7.142,7.782,6.777,1.13,up and down,1,3.4,10604,main
+WISE J203110.26+384904.4,307.792757,38.817896,ruled_out,"known variable, VSX: ZTF J203110.26+384904.8 SR",9.684,8.665,9.533,8.323,1.02,climbed,17,8.9,3666,main
+WISE J154506.98-540649.8,236.279104,-54.113824,ruled_out,"goes up and down, most likely an old red giant or slow variable",,9.491,,7.938,,up and down,161,9.9,10455,main
+WISE J154419.50-533212.7,236.081254,-53.53686,ruled_out,"goes up and down, most likely an old red giant or slow variable",10.938,9.522,10.866,9.288,1.42,up and down,10,9.9,10455,main
+WISE J154333.94-535010.3,235.891423,-53.8362,ruled_out,"goes up and down, most likely an old red giant or slow variable",9.157,8.076,7.248,6.145,1.08,up and down,52,9.9,10455,main
+WISE J154335.11-535736.8,235.896277,-53.960213,scored,"climbed by the numbers, not in VSX or the outburst list; SPICY 28748 ClassI G326.6+0.6; no closer look",11.996,10.971,8.594,7.58,1.03,climbed,81,9.9,10455,main
+WISE J170206.06-425926.5,255.525243,-42.990692,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",9.201,7.649,6.563,4.913,1.55,climbed,46,36.1,10598,main
+WISE J170159.31-422925.4,255.497119,-42.490379,ruled_out,"goes up and down, most likely an old red giant or slow variable",10.504,9.087,7.362,5.8,1.42,up and down,97,36.1,10598,main
+WISE J165802.64-401530.5,254.511004,-40.258465,ruled_out,"goes up and down, most likely an old red giant or slow variable",11.445,10.256,9.813,8.801,1.19,up and down,18,36.1,10598,main
+WISE J165939.82-424617.0,254.915899,-42.771388,ruled_out,"goes up and down, most likely an old red giant or slow variable",8.309,7.244,6.47,4.292,1.06,up and down,106,36.1,10598,main
+WISE J105713.71-612256.7,164.307112,-61.38242,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.177,,10.034,,up and down,7,7.8,9311,main
+WISE J105044.20-613708.0,162.684162,-61.618885,kept,"smooth rise of 1.4 mag since 2020, but an ordinary-coloured star that Gaia sees well; not in VSX, SPICY or Skydex",12.05,10.68,12.036,10.503,1.37,climbed,9,7.8,9311,main
+WISE J110016.51-622655.7,165.068802,-62.448805,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",14.102,12.941,13.326,11.733,1.16,climbed,10,7.8,9311,main
+WISE J112358.95-614556.2,170.995642,-61.76562,ruled_out,"goes up and down, most likely an old red giant or slow variable",,9.925,,9.145,,up and down,21,17.3,9475,main
+WISE J112406.88-614704.1,171.028662,-61.784469,ruled_out,"goes up and down, most likely an old red giant or slow variable",,10.165,,9.717,,up and down,18,17.3,9475,main
+WISE J112354.65-614555.3,170.977728,-61.765367,ruled_out,"flat history, a mix-up between neighbouring stars",,11.062,,10.527,,flat,21,17.3,9475,main
+WISE J113631.36-625834.3,174.130647,-62.976193,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.834,,10.996,,up and down,29,17.3,9475,main
+WISE J113412.92-622801.8,173.553823,-62.467157,scored,"climbed by the numbers, not in VSX or the outburst list; SPICY 10869 ClassI G293.9-0.8; no closer look",13.389,11.444,11.185,9.511,1.95,climbed,47,17.3,9475,main
+WISE J113315.34-612546.8,173.313925,-61.429653,ruled_out,"goes up and down, most likely an old red giant or slow variable",11.375,9.874,11.006,9.413,1.5,up and down,19,17.3,9475,main
+WISE J112756.85-620706.8,171.986883,-62.118543,scored,"climbed by the numbers, not in VSX or the outburst list; SPICY 10456 FS; no closer look",12.774,11.583,11.446,9.885,1.19,climbed,16,17.3,9475,main
+WISE J100802.02-571314.8,152.008414,-57.220765,scored,"climbed by the numbers, not in VSX or the outburst list; SPICY 5328 ClassI; no closer look",13.138,11.484,11.222,9.787,1.65,climbed,29,22.0,9341,main
+WISE J101828.86-572800.2,154.620247,-57.466715,known,"outburst, alert or young star already on record in VSX: Gaia23bsj YSO|GCAS",11.741,10.328,11.498,9.968,1.41,climbed,21,22.0,9341,main
+WISE J101800.95-570649.1,154.503964,-57.113641,known,"outburst, alert or young star already on record in VSX: Gaia21bpr VAR",13.006,11.862,13.017,11.564,1.14,climbed,4,22.0,9341,main
+WISE J103752.88-564906.0,159.470343,-56.818321,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.0,,10.196,,up and down,37,3.9,9507,main
+WISE J185931.87-003749.7,284.882812,-0.630465,ruled_out,"goes up and down, most likely an old red giant or slow variable",8.381,7.32,7.677,6.856,1.06,up and down,-1,1.2,7577,bonus
+WISE J221806.49+573236.2,334.527052,57.543402,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",9.748,8.498,9.637,8.274,1.25,climbed,-1,1.5,3905,bonus
+WISE J190244.56+021715.7,285.685659,2.287691,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",12.867,11.684,10.84,9.339,1.18,climbed,21,8.5,7582,bonus
+WISE J162240.17-490626.5,245.66739,-49.107363,known,"in the published list of outbursting young stars (JKAS 58, 209)",10.474,8.399,9.277,7.438,2.07,climbed,15,64.2,10543,bonus
+WISE J162351.34-494659.8,245.963896,-49.783286,ruled_out,"goes up and down, most likely an old red giant or slow variable",8.499,7.029,6.588,4.854,1.47,up and down,128,64.2,10543,bonus
+WISE J162307.26-495422.8,245.780248,-49.906346,ruled_out,"goes up and down, most likely an old red giant or slow variable",8.802,7.434,6.92,5.38,1.37,up and down,141,64.2,10543,bonus
+WISE J095013.22-551354.7,147.555063,-55.231848,ruled_out,"known variable, VSX: Gaia DR3 5307772025244810880 L",11.992,10.987,11.908,10.745,1.0,climbed,0,2.0,9428,bonus
+WISE J090039.83-440537.4,135.165973,-44.09371,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",14.29,11.889,11.473,10.113,2.4,climbed,81,10.9,9471,bonus
+WISE J085910.35-430616.0,134.793112,-43.104458,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",11.562,9.573,10.227,8.454,1.99,climbed,6,10.9,9471,bonus
+WISE J085555.35-434417.2,133.980608,-43.738112,scored,"climbed by the numbers, not in VSX or the outburst list; SPICY 2007 ClassII; no closer look",14.231,12.977,11.838,10.608,1.25,climbed,5,10.9,9471,bonus
+WISE J085842.96-424512.7,134.679005,-42.753516,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",12.461,11.303,9.7,8.786,1.16,climbed,36,10.9,9471,bonus
+WISE J085935.61-433023.6,134.898354,-43.506568,ruled_out,"goes up and down, most likely an old red giant or slow variable",13.999,12.871,10.796,9.48,1.13,up and down,30,10.9,9471,bonus
+WISE J125956.24-612126.9,194.984323,-61.35746,ruled_out,"goes up and down, most likely an old red giant or slow variable",,9.139,,8.26,,up and down,85,15.9,10757,bonus
+WISE J125623.33-613416.8,194.097229,-61.571336,ruled_out,"flat history, a mix-up between neighbouring stars",,9.669,,9.144,,flat,44,15.9,10757,bonus
+WISE J130005.69-612029.5,195.023692,-61.341533,ruled_out,"goes up and down, most likely an old red giant or slow variable",,9.915,,9.415,,up and down,85,15.9,10757,bonus
+WISE J130012.54-612145.8,195.052253,-61.362716,couldnt_check,too few half-years of readings,,11.157,,10.714,,too few,82,15.9,10757,bonus
+WISE J130009.96-612031.1,195.041485,-61.341983,couldnt_check,too few half-years of readings,,11.274,,10.777,,too few,85,15.9,10757,bonus
+WISE J130001.33-612009.0,195.005527,-61.335837,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.412,,10.067,,up and down,85,15.9,10757,bonus
+WISE J130937.09-601442.5,197.404534,-60.24513,couldnt_check,too few half-years of readings,,11.626,,10.979,,too few,64,15.9,10757,bonus
+WISE J125937.54-612149.0,194.90642,-61.363599,ruled_out,"flat history, a mix-up between neighbouring stars",,11.791,,11.337,,flat,84,15.9,10757,bonus
+WISE J130408.87-604707.5,196.036958,-60.78541,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.898,,11.378,,up and down,33,15.9,10757,bonus
+WISE J130152.19-611655.5,195.467443,-61.282077,ruled_out,"goes up and down, most likely an old red giant or slow variable",13.416,11.976,13.181,11.505,1.44,up and down,25,15.9,10757,bonus
+WISE J202656.40+330755.3,306.73498,33.132034,ruled_out,"goes up and down, most likely an old red giant or slow variable",8.586,7.312,6.711,5.637,1.27,up and down,0,0.8,3652,bonus
+WISE J161204.76-515624.9,243.019829,-51.940245,ruled_out,"goes up and down, most likely an old red giant or slow variable",8.533,7.221,7.087,6.251,1.31,up and down,130,23.0,10539,bonus
+WISE J160938.56-511939.8,242.410679,-51.32771,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",13.94,12.747,10.664,9.762,1.19,climbed,48,23.0,10539,bonus
+WISE J161127.12-515322.7,242.863016,-51.889651,ruled_out,"goes up and down, most likely an old red giant or slow variable",8.886,7.841,7.947,6.962,1.05,up and down,116,23.0,10539,bonus
+WISE J175751.27-222059.2,269.463609,-22.349775,scored,"climbed by the numbers, not in VSX or the outburst list; SPICY 69622 FS; no closer look",,10.742,,9.499,,climbed,15,2.9,7230,bonus
+WISE J064457.89+000322.2,101.241215,0.056164,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",12.147,11.121,10.89,9.779,1.03,climbed,4,1.4,5552,bonus
+WISE J160931.42-503507.5,242.380934,-50.585427,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.862,,11.432,,up and down,10,7.1,10628,bonus
+WISE J161203.89-494508.9,243.016192,-49.752466,known,"outburst, alert or young star already on record in VSX: Gaia23czo YSO:",11.064,9.636,9.867,8.484,1.43,climbed,14,7.1,10628,bonus
+WISE J121336.76-591514.5,183.403182,-59.254031,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.372,,10.924,,up and down,7,6.6,10762,bonus
+WISE J143834.17-600426.2,219.64238,-60.073953,ruled_out,"flat history, a mix-up between neighbouring stars",,11.29,,10.792,,flat,45,25.0,10442,bonus
+WISE J143841.44-605401.8,219.672668,-60.900502,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.761,,11.245,,up and down,2,25.0,10442,bonus
+WISE J143119.75-603440.9,217.832304,-60.578015,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.863,,11.43,,up and down,38,25.0,10442,bonus
+WISE J143233.60-603818.0,218.14001,-60.638347,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.986,,11.491,,up and down,53,25.0,10442,bonus
+WISE J143917.39-604754.0,219.822464,-60.798335,ruled_out,"goes up and down, most likely an old red giant or slow variable",10.624,7.799,11.662,9.637,2.83,up and down,9,25.0,10442,bonus
+WISE J143858.93-605101.5,219.745523,-60.850428,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",11.213,9.26,11.599,8.928,1.95,climbed,2,25.0,10442,bonus
+WISE J143831.83-595311.0,219.632605,-59.886399,ruled_out,"goes up and down, most likely an old red giant or slow variable",10.762,8.971,7.494,5.987,1.79,up and down,17,25.0,10442,bonus
+WISE J143903.36-604320.6,219.763986,-60.722376,ruled_out,"known variable, VSX: Gaia DR3 5878500782899104000 L",11.841,10.603,12.08,10.628,1.24,climbed,11,25.0,10442,bonus
+WISE J143904.22-605044.3,219.767599,-60.84563,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",10.175,8.948,10.432,8.413,1.23,climbed,2,25.0,10442,bonus
+WISE J143834.61-605206.7,219.644208,-60.868532,ruled_out,"goes up and down, most likely an old red giant or slow variable",12.663,11.502,12.962,11.131,1.16,up and down,4,25.0,10442,bonus
+WISE J143915.97-604726.9,219.816538,-60.790799,ruled_out,"goes up and down, most likely an old red giant or slow variable",9.562,8.555,9.866,8.05,1.01,up and down,9,25.0,10442,bonus
+WISE J185405.02+043511.8,283.520903,4.586603,ruled_out,"goes up and down, most likely an old red giant or slow variable",,10.61,,9.543,,up and down,27,2.5,7606,bonus
+WISE J070418.48-051828.5,106.076999,-5.307921,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",,10.645,,10.137,,climbed,0,1.8,5509,bonus
+WISE J121723.97-631339.2,184.349855,-63.227569,ruled_out,"flat history, a mix-up between neighbouring stars",,9.713,,9.212,,flat,20,23.2,10754,bonus
+WISE J120648.43-632247.6,181.701808,-63.37988,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.754,,11.043,,up and down,13,23.2,10754,bonus
+WISE J121747.55-622602.6,184.448121,-62.434059,ruled_out,"flat history, a mix-up between neighbouring stars",,11.902,,11.324,,flat,23,23.2,10754,bonus
+WISE J121158.93-630027.7,182.995535,-63.007683,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",13.244,11.52,12.353,10.609,1.72,climbed,26,23.2,10754,bonus
+WISE J121755.72-625643.1,184.482164,-62.945294,ruled_out,"known variable, VSX: Gaia DR3 6054238200324420352 BE|GCAS|SDOR|WR",10.757,9.592,10.844,9.195,1.16,climbed,30,23.2,10754,bonus
+WISE J054452.25+333009.6,86.217715,33.502662,known,"in the published list of outbursting young stars (JKAS 58, 209)",11.86,9.29,10.63,8.335,2.57,climbed,1,0.7,6125,bonus
+WISE J141123.70-594000.1,212.848769,-59.666698,ruled_out,"goes up and down, most likely an old red giant or slow variable",8.341,7.127,7.136,5.998,1.21,up and down,4,5.1,10423,bonus
+WISE J091319.84-475730.9,138.332664,-47.958572,scored,"climbed by the numbers, not in VSX or the outburst list; SPICY 3925 FS; no closer look",12.779,10.62,10.537,9.003,2.16,climbed,3,2.5,9463,bonus
+WISE J175118.38-294109.2,267.826582,-29.685883,ruled_out,"goes up and down, most likely an old red giant or slow variable",8.942,7.72,6.653,4.984,1.22,up and down,7,3.5,7205,bonus
+WISE J103615.40-593553.8,159.064174,-59.598265,ruled_out,"goes up and down, most likely an old red giant or slow variable",,9.633,,8.187,,up and down,15,12.5,9333,bonus
+WISE J103345.44-603657.8,158.439333,-60.616068,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.488,,10.887,,up and down,15,12.5,9333,bonus
+WISE J104306.89-603348.7,160.778716,-60.56353,ruled_out,"flat history, a mix-up between neighbouring stars",,11.767,,11.297,,flat,15,12.5,9333,bonus
+WISE J103843.02-602723.0,159.679237,-60.456399,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.857,,10.786,,up and down,13,12.5,9333,bonus
+WISE J104019.38-595701.3,160.080729,-59.950373,ruled_out,"known variable, VSX: GDS_J1040193-595701 VAR",10.32,8.992,10.204,8.746,1.33,climbed,14,12.5,9333,bonus
+WISE J104152.67-612545.3,160.469478,-61.429245,ruled_out,"goes up and down, most likely an old red giant or slow variable",12.172,11.114,11.902,11.143,1.06,up and down,0,12.5,9333,bonus
+WISE J122310.90-614952.5,185.795398,-61.83125,couldnt_check,too few half-years of readings,,8.271,,7.829,,too few,4,14.8,10755,bonus
+WISE J122010.64-625253.4,185.044324,-62.881498,ruled_out,"goes up and down, most likely an old red giant or slow variable",,9.973,,8.919,,up and down,32,14.8,10755,bonus
+WISE J123635.34-613047.2,189.147261,-61.513111,ruled_out,"goes up and down, most likely an old red giant or slow variable",,10.69,,9.963,,up and down,13,14.8,10755,bonus
+WISE J122339.15-623417.0,185.913108,-62.57138,ruled_out,"goes up and down, most likely an old red giant or slow variable",,10.943,,9.906,,up and down,17,14.8,10755,bonus
+WISE J123644.45-613134.3,189.185197,-61.526185,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.235,,10.494,,up and down,13,14.8,10755,bonus
+WISE J122059.04-623814.6,185.246005,-62.63739,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.315,,10.786,,up and down,18,14.8,10755,bonus
+WISE J122329.94-614254.0,185.87474,-61.714986,ruled_out,"goes up and down, most likely an old red giant or slow variable",10.19,8.841,6.922,5.829,1.35,up and down,4,14.8,10755,bonus
+WISE J122740.84-612521.4,186.920156,-61.422599,ruled_out,"known variable, VSX: GDS_J1227408-612521 GCAS",9.814,8.703,9.829,8.564,1.11,climbed,14,14.8,10755,bonus
+WISE J220640.81+592938.7,331.670036,59.494072,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.861,,11.412,,up and down,4,4.2,3907,bonus
+WISE J220949.37+585643.2,332.455721,58.945325,known,"outburst, alert or young star already on record in VSX: Gaia22dkb GCAS",10.999,9.858,10.928,9.576,1.14,climbed,1,4.2,3907,bonus
+WISE J220616.36+590207.1,331.568149,59.035303,known,"outburst, alert or young star already on record in VSX: MGAB-V3069 YSO",11.266,10.261,10.697,9.609,1.0,climbed,5,4.2,3907,bonus
+WISE J022302.74+621041.1,35.761434,62.178084,ruled_out,"flat history, a mix-up between neighbouring stars",,10.689,,9.658,,flat,11,9.4,912,bonus
+WISE J021532.96+623236.9,33.88732,62.543581,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",11.782,10.299,11.726,9.979,1.48,climbed,-1,9.4,912,bonus
+WISE J022541.54+611317.1,36.423091,61.221425,ruled_out,"goes up and down, most likely an old red giant or slow variable",12.417,11.112,10.16,9.436,1.3,up and down,13,9.4,912,bonus
+WISE J164843.18-451337.5,252.179937,-45.227087,ruled_out,"goes up and down, most likely an old red giant or slow variable",11.944,10.675,8.555,7.264,1.27,up and down,176,23.6,10551,bonus
+WISE J225840.38+584515.8,344.668266,58.754384,couldnt_check,too few half-years of readings,,10.947,,10.428,,too few,53,7.3,3576,bonus
+WISE J225622.73+583152.8,344.0947,58.531345,ruled_out,"goes up and down, most likely an old red giant or slow variable",,10.966,,10.35,,up and down,26,7.3,3576,bonus
+WISE J225752.26+584913.0,344.467764,58.82027,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.672,,10.264,,up and down,57,7.3,3576,bonus
+WISE J225832.30+585700.2,344.634597,58.950048,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",15.089,12.855,12.914,11.627,2.23,climbed,13,7.3,3576,bonus
+WISE J225837.56+584614.9,344.656496,58.77081,kept,"jumped by 1.5 mag in 2021 in a rich young region, still bright in SPHEREx to 2026; not in VSX, SPICY, the outburst list or Skydex; papers not checked",11.022,9.528,10.068,8.02,1.49,climbed,55,7.3,3576,bonus
+WISE J014428.10+604003.3,26.117072,60.667592,ruled_out,"known variable, VSX: V1147 Cas BE",9.326,8.323,9.32,8.121,1.0,climbed,0,0.1,905,bonus
+WISE J192929.57+152550.9,292.373222,15.430798,ruled_out,"goes up and down, most likely an old red giant or slow variable",8.516,7.265,7.424,6.545,1.25,up and down,1,4.6,7676,bonus
+WISE J164301.93-425807.0,250.758034,-42.968606,scored,"climbed by the numbers, not in VSX or the outburst list; SPICY 40811 FS; no closer look",13.096,11.575,11.358,9.722,1.52,climbed,0,3.7,10600,bonus
+WISE J164752.12-443718.3,251.967178,-44.62174,ruled_out,"goes up and down, most likely an old red giant or slow variable",8.589,7.141,7.259,5.821,1.45,up and down,32,3.7,10600,bonus
+WISE J171904.12-364657.8,259.767176,-36.782719,kept,"steady climb of 2.5 mag over ten years, still rising in SPHEREx to 2026; may be an old star making dust; not in VSX, SPICY, the outburst list or Skydex",11.982,9.349,9.123,7.081,2.63,climbed,11,19.2,10611,bonus
+WISE J171503.89-365628.3,258.7662,-36.941186,ruled_out,"goes up and down, most likely an old red giant or slow variable",9.552,8.14,6.13,4.286,1.41,up and down,5,19.2,10611,bonus
+WISE J171826.74-374039.5,259.61141,-37.677649,ruled_out,"goes up and down, most likely an old red giant or slow variable",8.158,7.144,6.389,3.533,1.01,up and down,14,19.2,10611,bonus
+WISE J132315.18-643345.3,200.813231,-64.562593,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.111,,10.326,,up and down,13,9.3,10407,bonus
+WISE J131905.96-643828.4,199.77483,-64.641234,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.124,,10.376,,up and down,31,9.3,10407,bonus
+WISE J131554.22-644350.8,198.975904,-64.73079,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.763,,11.338,,up and down,14,9.3,10407,bonus
+WISE J132232.03-642206.6,200.63347,-64.368489,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",9.24,7.286,8.207,6.507,1.95,climbed,17,9.3,10407,bonus
+WISE J132222.26-644601.9,200.592748,-64.767205,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",13.354,12.307,12.461,11.296,1.05,climbed,8,9.3,10407,bonus
+WISE J204226.38+423851.6,310.609919,42.64766,scored,"climbed by the numbers, not in VSX or the outburst list; SPICY 115642 FS; no closer look",10.638,9.317,8.933,8.088,1.32,climbed,22,14.3,3670,bonus
+WISE J204418.06+413650.4,311.07524,41.613988,known,"in the published list of outbursting young stars (JKAS 58, 209)",8.871,7.692,6.499,5.535,1.18,climbed,6,14.3,3670,bonus
+WISE J204229.68+425512.1,310.62366,42.920024,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",11.111,9.954,11.079,9.606,1.16,climbed,23,14.3,3670,bonus
+WISE J204232.18+424048.8,310.634096,42.680213,scored,"climbed by the numbers, not in VSX or the outburst list; SPICY 115661 FS; no closer look",12.701,11.668,10.997,10.043,1.03,climbed,22,14.3,3670,bonus
+WISE J204203.30+425845.7,310.513732,42.979348,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",11.786,10.774,10.744,9.599,1.01,climbed,25,14.3,3670,bonus
+WISE J145333.59-591022.0,223.389979,-59.172777,known,"in the published list of outbursting young stars (JKAS 58, 209)",12.309,10.12,11.098,9.047,2.19,climbed,75,22.6,10444,bonus
+WISE J145844.21-600515.2,224.68421,-60.087567,ruled_out,"known variable, VSX: GDS_J1458442-600515 VAR",9.561,7.842,9.505,7.568,1.72,climbed,1,22.6,10444,bonus
+WISE J150120.20-593150.9,225.334176,-59.530806,ruled_out,"goes up and down, most likely an old red giant or slow variable",13.97,12.253,10.904,9.465,1.72,up and down,26,22.6,10444,bonus
+WISE J145620.31-593715.9,224.084631,-59.621079,ruled_out,"goes up and down, most likely an old red giant or slow variable",8.918,7.494,7.245,5.954,1.42,up and down,74,22.6,10444,bonus
+WISE J145357.92-583100.0,223.491327,-58.516658,known,"outburst, alert or young star already on record in VSX: Gaia23bcf GCAS",9.704,8.671,9.796,8.43,1.03,climbed,9,22.6,10444,bonus
+WISE J131221.85-604236.3,198.09105,-60.710087,couldnt_check,too few half-years of readings,,10.75,,10.34,,too few,17,33.9,10415,bonus
+WISE J131135.96-620333.4,197.899836,-62.059287,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.289,,10.721,,up and down,25,33.9,10415,bonus
+WISE J130930.81-622211.0,197.378375,-62.36971,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.699,,11.0,,up and down,57,33.9,10415,bonus
+WISE J130532.31-613116.6,196.384644,-61.521268,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.725,,10.959,,up and down,86,33.9,10415,bonus
+WISE J131223.21-604206.5,198.096706,-60.701817,couldnt_check,too few half-years of readings,,11.736,,11.247,,too few,17,33.9,10415,bonus
+WISE J131226.55-604329.5,198.110622,-60.724859,couldnt_check,too few half-years of readings,,11.763,,10.485,,too few,17,33.9,10415,bonus
+WISE J125935.50-614209.7,194.89792,-61.702689,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.99,,11.517,,up and down,35,33.9,10415,bonus
+WISE J130103.37-620420.6,195.264048,-62.072401,ruled_out,"goes up and down, most likely an old red giant or slow variable",9.957,8.756,8.89,8.003,1.2,up and down,42,33.9,10415,bonus
+WISE J125709.70-620316.4,194.290408,-62.054552,ruled_out,"goes up and down, most likely an old red giant or slow variable",11.708,10.704,11.464,10.427,1.0,up and down,25,33.9,10415,bonus
+WISE J100748.87-561353.1,151.953642,-56.23142,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",11.543,10.209,11.316,9.874,1.33,climbed,4,4.9,9343,bonus
+WISE J100139.11-550046.4,150.412947,-55.012887,ruled_out,"known variable, VSX: ASAS J100139-5500.8 GCAS",9.402,8.094,9.425,7.788,1.31,climbed,-1,4.9,9343,bonus
+WISE J100524.44-565650.7,151.351842,-56.947414,scored,"climbed by the numbers, not in VSX or the outburst list; SPICY 5110 ClassI; no closer look",13.043,11.798,11.5,10.377,1.25,climbed,15,4.9,9343,bonus
+WISE J100522.27-554037.2,151.342784,-55.677002,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",14.079,12.918,14.064,12.511,1.16,climbed,1,4.9,9343,bonus
+WISE J095917.84-545837.3,149.824327,-54.977039,scored,"climbed by the numbers, not in VSX or the outburst list; SPICY 4871 FS; no closer look",13.984,12.957,12.473,11.602,1.03,climbed,0,4.9,9343,bonus
+WISE J183245.16-100503.4,278.188166,-10.084274,ruled_out,"goes up and down, most likely an old red giant or slow variable",9.212,7.482,7.017,4.704,1.73,up and down,27,11.9,7380,bonus
+WISE J183319.74-095549.9,278.332267,-9.930517,scored,"climbed by the numbers, not in VSX or the outburst list; SPICY 86077 FS; no closer look",13.085,11.903,10.558,9.825,1.18,climbed,28,11.9,7380,bonus
+WISE J183049.45-103141.6,277.70606,-10.528235,ruled_out,"goes up and down, most likely an old red giant or slow variable",9.103,8.043,6.543,5.297,1.06,up and down,26,11.9,7380,bonus
+WISE J123348.23-625000.7,188.450967,-62.833524,ruled_out,"goes up and down, most likely an old red giant or slow variable",,10.648,,10.127,,up and down,21,16.4,10753,bonus
+WISE J123346.63-625005.1,188.444287,-62.834743,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.57,,11.014,,up and down,21,16.4,10753,bonus
+WISE J123746.98-623153.8,189.445754,-62.531617,ruled_out,"goes up and down, most likely an old red giant or slow variable",10.791,9.428,7.687,6.285,1.36,up and down,10,16.4,10753,bonus
+WISE J054941.38+231440.4,87.422427,23.244558,kept,"climbed 2.2 mag unevenly; many red neighbours; not in VSX, SPICY, the outburst list or Skydex",14.619,12.854,11.789,10.057,1.76,climbed,12,0.6,6088,bonus
+WISE J120448.89-620058.9,181.203706,-62.016349,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.196,,10.501,,up and down,28,13.9,10760,bonus
+WISE J120108.19-630400.3,180.284117,-63.066762,scored,"climbed by the numbers, not in VSX or the outburst list; SPICY 12046 FS G297.4-0.5; no closer look",,11.244,,10.041,,climbed,19,13.9,10760,bonus
+WISE J172514.19-370813.9,261.309134,-37.137183,known,"in the published list of outbursting young stars (JKAS 58, 209); VSX: Gaia21bty FUOR:",10.796,8.886,10.018,7.954,1.91,climbed,35,36.0,10612,bonus
+WISE J172121.62-370211.3,260.340077,-37.036462,ruled_out,"goes up and down, most likely an old red giant or slow variable",9.11,7.68,6.562,4.878,1.43,up and down,34,36.0,10612,bonus
+WISE J172858.14-363204.9,262.24226,-36.534686,scored,"climbed by the numbers, not in VSX or the outburst list; SPICY 55123 FS; no closer look",11.447,10.135,8.745,7.831,1.31,climbed,123,36.0,10612,bonus
+WISE J172520.83-370734.1,261.336808,-37.126137,ruled_out,"goes up and down, most likely an old red giant or slow variable",10.85,9.636,8.73,7.667,1.21,up and down,35,36.0,10612,bonus
+WISE J172231.37-372843.4,260.63071,-37.478731,ruled_out,"goes up and down, most likely an old red giant or slow variable",8.461,7.33,7.413,6.191,1.13,up and down,63,36.0,10612,bonus
+WISE J172350.49-364618.2,260.960387,-36.771712,ruled_out,"goes up and down, most likely an old red giant or slow variable",13.167,12.038,10.374,9.177,1.13,up and down,78,36.0,10612,bonus
+WISE J160618.75-560007.2,241.578139,-56.001999,couldnt_check,too few half-years of readings,,11.473,,10.903,,too few,1,1.1,10367,bonus
+WISE J133222.08-602301.4,203.091986,-60.383712,ruled_out,"goes up and down, most likely an old red giant or slow variable",12.595,11.266,10.829,9.742,1.33,up and down,36,6.4,10425,bonus
+WISE J170915.57-461124.8,257.314889,-46.190216,ruled_out,"known variable, VSX: GDS_J1709155-461124 VAR",9.944,8.699,9.797,8.403,1.25,climbed,-1,1.5,10593,bonus
+WISE J185931.48+055802.4,284.881172,5.967321,ruled_out,"goes up and down, most likely an old red giant or slow variable",8.115,7.099,7.166,6.455,1.02,up and down,15,4.8,7607,bonus
+WISE J200042.37+321651.5,300.176542,32.280963,ruled_out,"goes up and down, most likely an old red giant or slow variable",9.579,8.066,6.497,4.609,1.51,up and down,6,3.1,3613,bonus
+WISE J150622.52-602932.7,226.593818,-60.492424,known,"outburst, alert or young star already on record in VSX: Gaia19ckl GCAS",12.848,11.848,13.093,11.636,1.0,climbed,1,1.7,10438,bonus
+WISE J183153.61-115312.4,277.973383,-11.886765,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",12.784,11.034,10.875,9.706,1.75,climbed,11,33.3,7377,bonus
+WISE J182843.34-110921.4,277.180602,-11.155941,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",9.273,7.628,7.331,5.699,1.64,climbed,26,33.3,7377,bonus
+WISE J182929.17-120333.7,277.371551,-12.059357,ruled_out,"goes up and down, most likely an old red giant or slow variable",13.86,12.396,11.32,10.44,1.46,up and down,73,33.3,7377,bonus
+WISE J182920.71-122735.7,277.336276,-12.45991,ruled_out,"goes up and down, most likely an old red giant or slow variable",9.798,8.349,7.829,6.695,1.45,up and down,12,33.3,7377,bonus
+WISE J182801.78-112806.0,277.007415,-11.468338,ruled_out,"goes up and down, most likely an old red giant or slow variable",9.187,7.752,7.549,6.453,1.44,up and down,22,33.3,7377,bonus
+WISE J182634.49-121604.7,276.643725,-12.267986,ruled_out,"goes up and down, most likely an old red giant or slow variable",9.672,8.296,7.34,5.395,1.38,up and down,80,33.3,7377,bonus
+WISE J182625.72-112813.6,276.607169,-11.470438,ruled_out,"goes up and down, most likely an old red giant or slow variable",9.245,8.08,6.751,5.239,1.17,up and down,14,33.3,7377,bonus
+WISE J182324.78-120139.2,275.853235,-12.027551,ruled_out,"goes up and down, most likely an old red giant or slow variable",10.694,9.584,8.171,6.866,1.11,up and down,10,33.3,7377,bonus
+WISE J182910.75-110411.4,277.294773,-11.069822,ruled_out,"goes up and down, most likely an old red giant or slow variable",8.882,7.8,6.119,5.078,1.08,up and down,9,33.3,7377,bonus
+WISE J182709.83-124231.7,276.790944,-12.708817,ruled_out,"goes up and down, most likely an old red giant or slow variable",13.27,12.206,10.629,9.425,1.06,up and down,120,33.3,7377,bonus
+WISE J120654.36-643431.4,181.72649,-64.575387,ruled_out,"goes up and down, most likely an old red giant or slow variable",,10.796,,9.847,,up and down,26,8.7,10752,bonus
+WISE J120131.73-650338.6,180.382214,-65.06072,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.489,,10.558,,up and down,33,8.7,10752,bonus
+WISE J121114.80-642739.1,182.811683,-64.460848,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.513,,10.473,,up and down,26,8.7,10752,bonus
+WISE J121444.61-650803.3,183.685868,-65.134263,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.568,,11.113,,up and down,6,8.7,10752,bonus
+WISE J120712.69-652509.3,181.802879,-65.41926,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.579,,11.058,,up and down,13,8.7,10752,bonus
+WISE J144153.60-595408.6,220.473328,-59.902401,ruled_out,"flat history, a mix-up between neighbouring stars",,10.995,,10.458,,flat,55,18.3,10443,bonus
+WISE J144544.33-594240.1,221.434714,-59.711131,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.623,,11.089,,up and down,113,18.3,10443,bonus
+WISE J144446.85-595432.5,221.195193,-59.909024,ruled_out,"goes up and down, most likely an old red giant or slow variable",10.66,9.32,7.775,6.815,1.34,up and down,209,18.3,10443,bonus
+WISE J084327.97-460926.3,130.86653,-46.157299,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",11.18,10.033,11.184,9.903,1.15,climbed,1,0.9,9467,bonus
+WISE J084822.86-470219.0,132.095264,-47.038625,ruled_out,"known variable, VSX: Gaia DR3 5329562593360862208 RS",13.842,12.782,13.867,12.489,1.06,climbed,1,0.9,9467,bonus
+WISE J195514.43+312926.8,298.810116,31.490786,known,"outburst, alert or young star already on record in VSX: Gaia22dcb GCAS",11.666,10.21,11.634,10.069,1.46,climbed,-1,1.0,3612,bonus
+WISE J195157.32+304550.7,297.988852,30.764097,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",13.112,12.039,12.032,11.088,1.07,climbed,0,1.0,3612,bonus
+WISE J062253.09+100309.9,95.721199,10.05276,ruled_out,"known variable, VSX: Gaia DR3 3330441405098151680 L",12.841,11.41,12.064,10.761,1.43,climbed,1,0.4,5916,bonus
+WISE J085851.75-480557.2,134.715616,-48.099225,ruled_out,"goes up and down, most likely an old red giant or slow variable",14.021,12.761,12.665,11.663,1.26,up and down,2,1.6,9465,bonus
+WISE J162937.54-485938.8,247.406433,-48.994103,couldnt_check,too few half-years of readings,,10.165,,9.181,,too few,165,23.3,10552,bonus
+WISE J162953.10-485412.9,247.471233,-48.903572,ruled_out,"goes up and down, most likely an old red giant or slow variable",13.234,11.75,10.622,9.87,1.48,up and down,200,23.3,10552,bonus
+WISE J163142.61-491130.6,247.927521,-49.191842,ruled_out,"goes up and down, most likely an old red giant or slow variable",8.597,7.15,7.388,6.178,1.45,up and down,6,23.3,10552,bonus
+WISE J163158.39-484924.7,247.993302,-48.823514,ruled_out,"goes up and down, most likely an old red giant or slow variable",8.438,7.347,6.793,5.111,1.09,up and down,19,23.3,10552,bonus
+WISE J162917.41-492231.7,247.322543,-49.375469,ruled_out,"goes up and down, most likely an old red giant or slow variable",10.045,8.954,7.933,6.83,1.09,up and down,28,23.3,10552,bonus
+WISE J162847.36-491614.6,247.197329,-49.270734,ruled_out,"goes up and down, most likely an old red giant or slow variable",8.294,7.247,6.331,5.451,1.05,up and down,107,23.3,10552,bonus
+WISE J075133.08-315456.7,117.887828,-31.915741,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",13.954,12.273,14.021,11.97,1.68,climbed,-1,0.2,9939,bonus
+WISE J081850.16-360907.6,124.708991,-36.152124,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",13.374,12.239,12.941,11.36,1.13,climbed,2,2.0,9846,bonus
+WISE J074844.40-254601.3,117.184988,-25.767018,known,already on Skydex: j0748-2546-fuor-mid-ir-outburst.md,10.541,8.489,9.546,7.215,2.05,climbed,4,1.2,9951,bonus
+WISE J201310.31+333128.2,303.292946,33.524494,known,"in the published list of outbursting young stars (JKAS 58, 209); VSX: UGPS J201310.3+333128.1 EXOR:",12.87,9.162,11.616,8.07,3.71,climbed,2,1.8,3651,bonus
+WISE J201145.15+340337.0,302.938113,34.06029,ruled_out,"known variable, VSX: Gaia DR3 2055643885591484160 L",12.611,10.709,12.66,10.329,1.9,climbed,0,1.8,3651,bonus
+WISE J175157.51-235215.2,267.989614,-23.870889,ruled_out,"goes up and down, most likely an old red giant or slow variable",9.655,8.637,6.179,4.477,1.02,up and down,5,2.2,7227,bonus
+WISE J193226.00+194009.0,293.108348,19.669168,known,"in the published list of outbursting young stars (JKAS 58, 209)",13.388,11.319,11.421,8.701,2.07,climbed,5,4.8,3242,bonus
+WISE J193503.94+200805.2,293.766405,20.13479,scored,"climbed by the numbers, not in VSX or the outburst list; SPICY 104822 ClassI G55.8-0.0; no closer look",12.806,11.253,11.422,9.701,1.55,climbed,13,4.8,3242,bonus
+WISE J193420.26+202632.6,293.584396,20.442395,ruled_out,"known variable, VSX: Gaia DR3 1825635089681412480 L",11.683,10.405,11.407,10.08,1.28,climbed,4,4.8,3242,bonus
+WISE J124030.51-611922.7,190.127137,-61.322982,ruled_out,"goes up and down, most likely an old red giant or slow variable",,8.441,,7.92,,up and down,26,7.7,10758,bonus
+WISE J124033.74-611824.8,190.140595,-61.306889,ruled_out,"goes up and down, most likely an old red giant or slow variable",,10.952,,10.502,,up and down,27,7.7,10758,bonus
+WISE J124031.23-611834.6,190.130108,-61.30961,couldnt_check,too few half-years of readings,,11.118,,10.465,,too few,27,7.7,10758,bonus
+WISE J124012.03-611940.9,190.050128,-61.328035,ruled_out,"flat history, a mix-up between neighbouring stars",,11.676,,11.254,,flat,27,7.7,10758,bonus
+WISE J124727.87-594427.7,191.866114,-59.741035,ruled_out,"flat history, a mix-up between neighbouring stars",,11.871,,10.978,,flat,12,7.7,10758,bonus
+WISE J124024.79-611924.7,190.103304,-61.323525,couldnt_check,too few half-years of readings,,11.879,,11.445,,too few,26,7.7,10758,bonus
+WISE J123910.20-614938.9,189.792516,-61.827477,ruled_out,"goes up and down, most likely an old red giant or slow variable",9.401,8.113,6.999,5.617,1.29,up and down,4,7.7,10758,bonus
+WISE J201201.47+373514.1,303.006121,37.587255,known,"outburst, alert or young star already on record in VSX: ASASSN-V J201201.48+373514.1 YSO",10.528,9.24,10.562,8.972,1.29,climbed,-1,3.5,3660,bonus
+WISE J201528.75+371059.8,303.869776,37.183277,ruled_out,"goes up and down, most likely an old red giant or slow variable",11.977,10.805,10.916,9.617,1.17,up and down,1,3.5,3660,bonus
+WISE J201614.95+361428.3,304.062295,36.241187,known,"outburst, alert or young star already on record in VSX: Gaia23bgx GCAS",12.37,11.259,12.341,10.917,1.11,climbed,2,3.5,3660,bonus
+WISE J072849.41-233811.0,112.205891,-23.63638,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",11.5,10.222,11.526,9.896,1.28,climbed,-1,1.0,9980,bonus
+WISE J091327.89-520925.6,138.366198,-52.15712,ruled_out,"goes up and down, most likely an old red giant or slow variable",12.5,11.117,10.105,9.079,1.38,up and down,3,0.8,9435,bonus
+WISE J081714.16-403022.5,124.309016,-40.506243,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",10.824,9.551,10.779,9.278,1.27,climbed,-1,0.8,9840,bonus
+WISE J081338.84-411808.3,123.411819,-41.302299,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",13.567,12.338,13.582,12.008,1.23,climbed,1,0.8,9840,bonus
+WISE J081252.70-400350.0,123.219594,-40.063891,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",11.046,10.035,11.031,9.733,1.01,climbed,1,0.8,9840,bonus
+WISE J042920.38+530219.3,67.334934,53.038708,ruled_out,"goes up and down, most likely an old red giant or slow variable",9.84,8.757,6.943,5.77,1.08,up and down,0,0.6,483,bonus
+WISE J135827.15-585122.8,209.613113,-58.856327,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.067,,10.602,,up and down,14,4.2,10428,bonus
+WISE J135512.70-585750.2,208.802905,-58.963946,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.761,,11.29,,up and down,4,4.2,10428,bonus
+WISE J134713.05-583953.1,206.804365,-58.664754,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.984,,11.279,,up and down,5,4.2,10428,bonus
+WISE J115454.83-644848.2,178.728443,-64.813378,ruled_out,"goes up and down, most likely an old red giant or slow variable",10.406,9.056,10.438,8.989,1.35,up and down,7,7.2,9472,bonus
+WISE J235914.95+600121.9,359.812292,60.022739,ruled_out,"known variable, VSX: NSV 14792 BE",8.414,7.008,8.334,6.473,1.41,climbed,-1,1.9,3551,bonus
+WISE J200916.52+272905.4,302.318823,27.484824,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",11.664,10.385,10.076,8.858,1.28,climbed,13,3.7,3262,bonus
+WISE J080435.68-250427.7,121.14866,-25.074365,known,"outburst, alert or young star already on record in VSX: Gaia22ash GCAS",12.251,11.171,12.269,10.924,1.08,climbed,-1,0.1,10120,bonus
+WISE J173423.87-373055.2,263.599467,-37.515338,ruled_out,"goes up and down, most likely an old red giant or slow variable",9.132,7.908,9.161,7.702,1.22,up and down,-1,1.1,10591,bonus
+WISE J105212.90-561238.5,163.053736,-56.21069,couldnt_check,too few half-years of readings,,9.979,,8.841,,too few,9,5.4,9508,bonus
+WISE J172313.23-403111.4,260.805114,-40.519847,ruled_out,"known variable, VSX: Gaia DR3 5960260428879559040 SR|M",9.845,8.678,8.358,7.404,1.17,climbed,1,1.1,10587,bonus
+WISE J172841.39-405102.5,262.172439,-40.850704,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",11.258,10.232,9.965,9.194,1.03,climbed,1,1.1,10587,bonus
+WISE J043324.47+442455.9,68.351979,44.415534,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",14.23,12.864,11.514,10.145,1.37,climbed,6,0.3,448,bonus
+WISE J214040.54+581557.9,325.168929,58.266082,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",,11.438,,10.264,,climbed,27,6.8,3869,bonus
+WISE J185606.10+075858.3,284.025435,7.982862,ruled_out,"goes up and down, most likely an old red giant or slow variable",12.568,10.917,11.419,9.831,1.65,up and down,87,4.1,7656,bonus
+WISE J185530.21+072742.6,283.875867,7.46183,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",13.472,12.105,13.112,11.662,1.37,climbed,3,4.1,7656,bonus
+WISE J185559.22+075626.0,283.99674,7.940568,ruled_out,"goes up and down, most likely an old red giant or slow variable",11.009,9.768,9.273,7.972,1.24,up and down,90,4.1,7656,bonus
+WISE J185428.46+075710.7,283.61858,7.952965,known,"in the published list of outbursting young stars (JKAS 58, 209)",12.607,11.51,11.344,10.226,1.1,climbed,5,4.1,7656,bonus
+WISE J193402.29+145031.0,293.509522,14.841931,ruled_out,"goes up and down, most likely an old red giant or slow variable",12.89,11.523,12.645,11.523,1.37,up and down,-1,0.4,7670,bonus
+WISE J072728.47-215946.1,111.86864,-21.996134,kept,"climbed 2.1 mag, still rising in 2024; not in VSX, SPICY, the outburst list or Skydex",14.21,11.713,11.011,9.912,2.5,climbed,11,0.9,9982,bonus
+WISE J021928.81+570704.5,34.870054,57.117916,known,"outburst, alert or young star already on record in VSX: Gaia22avy GCAS",9.794,8.727,9.812,8.418,1.07,climbed,-1,0.2,814,bonus
+WISE J235621.79+652248.5,359.090776,65.380141,ruled_out,"known variable, VSX: ZTF J235621.79+652248.6 RS",12.285,11.207,11.663,10.471,1.08,climbed,30,2.1,3583,bonus
+WISE J064056.31+105636.0,100.234644,10.943345,ruled_out,"goes up and down, most likely an old red giant or slow variable",10.963,9.445,8.853,8.062,1.52,up and down,1,0.3,5952,bonus
+WISE J184551.18+025823.8,281.463249,2.973271,ruled_out,"goes up and down, most likely an old red giant or slow variable",8.594,7.476,7.238,6.525,1.12,up and down,0,0.8,7603,bonus
+WISE J184749.43+073426.4,281.955977,7.573998,ruled_out,"goes up and down, most likely an old red giant or slow variable",11.965,10.354,8.957,7.58,1.61,up and down,0,0.8,7613,bonus
+WISE J185200.10+064111.0,283.000422,6.686395,ruled_out,"goes up and down, most likely an old red giant or slow variable",11.332,10.067,8.263,7.185,1.27,up and down,0,0.8,7613,bonus
+WISE J060504.53+143142.7,91.268893,14.528535,ruled_out,"flat history, a mix-up between neighbouring stars",13.738,11.368,12.974,10.26,2.37,flat,4,0.3,5942,bonus
+WISE J070513.85-122106.4,106.307706,-12.35179,ruled_out,"known variable, VSX: ZTF J070513.85-122106.6 RS",12.331,10.728,11.511,9.751,1.6,climbed,16,1.6,5410,bonus
+WISE J065849.66-113035.9,104.706912,-11.509979,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",13.794,12.64,13.233,12.08,1.15,climbed,-1,1.6,5410,bonus
+WISE J231140.05+571534.2,347.916856,57.259506,ruled_out,"goes up and down, most likely an old red giant or slow variable",9.962,8.748,9.977,8.613,1.21,up and down,1,3.1,3569,bonus
+WISE J232552.64+574314.3,351.469339,57.720646,ruled_out,"known variable, VSX: ZTF J232552.64+574314.3 SR",10.773,9.635,10.446,9.315,1.14,climbed,3,3.1,3569,bonus
+WISE J073843.99-265436.9,114.683278,-26.910237,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",13.26,12.016,12.235,10.49,1.24,climbed,0,0.4,9969,bonus
+WISE J181943.45-210128.3,274.931051,-21.02452,scored,"climbed by the numbers, not in VSX or the outburst list; SPICY 81551 FS G10.8-2.4; no closer look",11.606,10.395,10.062,9.315,1.21,climbed,33,2.6,7267,bonus
+WISE J221610.29+522127.4,334.042866,52.357613,ruled_out,"goes up and down, most likely an old red giant or slow variable",,9.838,,7.682,,up and down,11,4.2,3560,bonus
+WISE J143348.41-572842.6,218.451708,-57.478498,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",13.28,12.247,13.199,11.981,1.03,climbed,3,2.6,10465,bonus
+WISE J162008.48-531809.9,245.035327,-53.302756,kept,"rose slowly from 2014, jumped in 2018-19, 2.5 mag in all, still bright in SPHEREx to 2026; not in VSX, SPICY, the outburst list or Skydex; papers not checked",11.017,8.643,9.28,6.684,2.37,climbed,0,0.8,10537,bonus
+WISE J110913.61-634121.4,167.306697,-63.689278,ruled_out,"goes up and down, most likely an old red giant or slow variable",,10.885,,9.699,,up and down,13,6.2,9309,bonus
+WISE J075950.69-351734.5,119.961226,-35.292914,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",12.182,10.624,9.918,8.918,1.56,climbed,2,0.5,9850,bonus
+WISE J200506.02+362913.4,301.275096,36.487063,known,"in the published list of outbursting young stars (JKAS 58, 209); VSX: Gaia18dvy FUOR",11.798,9.054,10.975,8.468,2.74,climbed,-1,0.6,3659,bonus
+WISE J200029.26+345309.1,300.121928,34.88587,couldnt_check,too few half-years of readings,,9.746,,9.179,,too few,-1,1.0,3658,bonus
+WISE J200130.20+354115.8,300.375853,35.687726,known,"outburst, alert or young star already on record in VSX: Gaia24bga YSO",12.348,10.134,10.002,8.89,2.21,climbed,10,1.0,3658,bonus
+WISE J102045.43-602728.3,155.189296,-60.457858,ruled_out,"flat history, a mix-up between neighbouring stars",,10.655,,10.192,,flat,9,8.2,9334,bonus
+WISE J102421.94-605553.8,156.09142,-60.931613,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.757,,10.919,,up and down,7,8.2,9334,bonus
+WISE J101804.67-591719.1,154.519463,-59.28865,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.77,,11.307,,up and down,9,8.2,9334,bonus
+WISE J185127.97-073716.1,282.866556,-7.621141,ruled_out,"goes up and down, most likely an old red giant or slow variable",9.436,7.718,8.13,6.542,1.72,up and down,0,0.7,7553,bonus
+WISE J164124.70-485951.2,250.352917,-48.997547,ruled_out,"flat history, a mix-up between neighbouring stars",,10.616,,10.171,,flat,32,2.5,10547,bonus
+WISE J083116.81-443559.4,127.820031,-44.599847,known,"outburst, alert or young star already on record in VSX: Gaia21eme GCAS",13.55,11.491,13.579,11.28,2.06,climbed,2,1.3,9810,bonus
+WISE J203017.66+444946.1,307.57359,44.829477,kept,"climbed about 2.4 mag from 2014 to 2020; fading in SPHEREx through 2026; not in VSX, SPICY, the outburst list or Skydex",13.957,11.616,11.734,10.21,2.34,climbed,5,1.2,3678,bonus
+WISE J082625.66-420629.1,126.606912,-42.108096,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",13.043,11.896,13.079,11.598,1.15,climbed,-1,1.1,9816,bonus
+WISE J090335.52-502750.5,135.897998,-50.464022,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",13.895,12.716,11.941,11.181,1.18,climbed,9,1.5,9457,bonus
+WISE J092953.09-561726.1,142.471188,-56.290576,couldnt_check,too few half-years of readings,,11.169,,10.724,,too few,-1,0.7,9427,bonus
+WISE J054326.82+341123.0,85.861753,34.18972,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",12.298,10.985,12.274,10.691,1.31,climbed,-1,0.4,6136,bonus
+WISE J163214.23-423251.6,248.059292,-42.547657,couldnt_check,too few half-years of readings,12.876,11.876,12.789,12.053,1.0,too few,-1,0.8,10559,bonus
+WISE J211039.61+520725.7,317.665034,52.1238,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",13.311,11.662,13.119,11.241,1.65,climbed,1,2.9,3864,bonus
+WISE J184350.35-100749.1,280.959795,-10.130317,scored,"climbed by the numbers, not in VSX or the outburst list; no closer look",10.389,9.229,9.361,8.226,1.16,climbed,1,0.6,7295,bonus
+WISE J184806.57-110807.0,282.027393,-11.135288,ruled_out,"goes up and down, most likely an old red giant or slow variable",13.623,12.483,13.729,12.61,1.14,up and down,-1,0.6,7295,bonus
+WISE J232925.71+645839.2,352.357105,64.977548,ruled_out,"goes up and down, most likely an old red giant or slow variable",,11.817,,10.861,,up and down,25,2.8,3924,bonus
+WISE J233528.98+653949.7,353.870739,65.663805,ruled_out,"known variable, VSX: Gaia DR3 2209481500920945664 L",9.99,8.078,8.526,6.813,1.91,climbed,6,2.8,3924,bonus
