@@ -1,0 +1,21 @@
+spell,dates,telescope,band,nights_or_photos,blend_percent_of_normal,error,star_alone_percent,star_alone_error
+normal,2018 to 2023,ZTF,green,635,99.1,0.6,99.0,1.0
+normal,2018 to 2023,ZTF,red,588,98.4,0.8,97.0,1.0
+normal,2018 to 2023,Las Cumbres,green,15,99.2,1.4,99.0,2.0
+normal,2018 to 2023,Las Cumbres,red,33,96.9,3.1,95.0,5.0
+first dark spell,late Jun to late Oct 2024,ZTF,green,24,42.2,1.3,12.0,2.0
+first dark spell,late Jun to late Oct 2024,ZTF,red,9,42.6,4.3,5.0,7.0
+first dark spell,late Jun to late Oct 2024,Las Cumbres,green,7,39.8,5.4,9.0,8.0
+first dark spell,late Jun to late Oct 2024,Las Cumbres,red,12,35.1,6.1,-8.0,10.0
+back,Dec 2024,ZTF,green,12,86.3,2.7,79.0,4.0
+back,Dec 2024,ZTF,red,11,91.4,3.3,86.0,6.0
+back,Dec 2024,Las Cumbres,green,5,80.8,3.3,71.0,5.0
+back,Dec 2024,Las Cumbres,red,4,87.0,5.3,78.0,9.0
+second dark spell,mid Aug to mid Oct 2025,ZTF,green,8,38.4,5.1,7.0,8.0
+second dark spell,mid Aug to mid Oct 2025,ZTF,red,5,45.3,4.9,9.0,8.0
+second dark spell,mid Aug to mid Oct 2025,Las Cumbres,green,7,45.3,3.8,17.0,6.0
+second dark spell,mid Aug to mid Oct 2025,Las Cumbres,red,15,43.0,5.7,5.0,9.0
+rising,Dec 2025,Las Cumbres,green,20,72.3,3.5,58.0,5.0
+rising,Dec 2025,Las Cumbres,red,10,54.9,9.5,25.0,16.0
+back,Sep to Nov 2026,Las Cumbres,green,28,102.3,2.6,103.0,4.0
+back,Sep to Nov 2026,Las Cumbres,red,30,107.7,5.3,113.0,9.0
