@@ -114,6 +114,9 @@ reproduce:
       label: "Every event looked at, with its outcome"
   repo: null
   data_inputs: "KMTNet event lists and pySIS light curves; VVV DR4.2 and 2MASS (VizieR); Gaia DR4"
+links:
+  - label: "Zenodo archive of data, code, figures and videos (DOI: 10.5281/zenodo.25594328)"
+    url: "https://doi.org/10.5281/zenodo.25594328"
 credit:
   observed_by: "KMTNet (KASI: CTIO, SAAO and SSO); VISTA (ESO, VVV survey); 2MASS; Gaia (ESA, DPAC)"
   measured_by: "KMTNet pySIS photometry; Derek Gathright with Claude (fits)"
@@ -132,7 +135,7 @@ known_check:
     - "VSX: none of the five stars is listed"
     - "Couldn't check: SIMBAD, MOA light curves, unpublished work by the survey teams"
   result: "All five events are catalogued. No published lens-size measurement was found for any of them."
-reported_to: "Star Hunter; no astronomical authority yet"
+reported_to: "Star Hunter; Zenodo doi:10.5281/zenodo.25594328 (2026-12-24); no astronomical authority yet"
 ---
 
 ## Plain-language summary
