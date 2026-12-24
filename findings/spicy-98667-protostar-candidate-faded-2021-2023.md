@@ -157,7 +157,8 @@ known_check:
     - "NED (lists the source itself, by its WISE name)"
     - "Text of arXiv 2601.21013, 2504.21237, 2503.13971, 2604.15089, 2501.03929; OpenAlex, Zenodo and web searches by name"
     - "SIMBAD (lists it as a young star candidate, no variable class)"
-    - "Couldn't check: SIMBAD's list of papers (timed out), the full online table of arXiv 2504.21237"
+    - "SIMBAD's three papers on it (2008, 2015, 2021): none reports a fade"
+    - "Couldn't check: the full online table of arXiv 2504.21237, the unpublished candidate list behind arXiv 2311.18187"
   result: "The source is known as a protostar candidate. No report of its fade was found."
 reported_to: "Star Hunter report 208; no astronomical authority yet"
 ---
