@@ -2,7 +2,7 @@
 id: cd-61-3575-51-year-eclipse-candidate
 name: "CD-61 3575 (Hen 3-814)"
 short_description: "Red supergiant that lost half its blue light in 1931-33 and again in 1982-84: probably a 51-year eclipse"
-claim: "Long-period eclipsing binary candidate: on Harvard plates (DASCH DR7) the M2 Ia-Iab supergiant CD-61 3575, which has a known B-type companion, was 0.77 mag fainter in blue light from before 1931.15 to 1933.2 (40 nights) and 0.84 mag fainter from 1982 to 1984.1 (10 nights), and near its usual level on the other plates from the 1890s to 1989. If these are successive eclipses of the B star by the supergiant, the period is 50.9 yr (95% range 50.8 to 51.0) and the next begins about 2032.2. The companion's share of the light in the Gaia DR3 spectrum predicts a fade of about the observed size. This came from a search for Betelgeuse-like mass ejections, and it shows that an eclipse can pass for one. Only two fades have been seen and no orbit has been measured, so a dust cloud or disc is not excluded."
+claim: "Long-period eclipsing binary candidate: on Harvard plates (DASCH DR7) the M2 Ia-Iab supergiant CD-61 3575, which has a known B-type companion, was 0.77 mag fainter in blue light from before 1931.15 to 1933.2 (40 nights) and 0.84 mag fainter from 1982 to 1984.1 (10 nights), and near its usual level on the other plates from the 1890s to 1989. If these are successive eclipses of the B star by the supergiant, the period is 50.9 yr (95% range 50.8 to 51.0) and the next begins about 2032.2. The companion's share of the light in the Gaia DR3 spectrum predicts a fade of about the observed size. This came from a search for Betelgeuse-like mass ejections, and it shows that an eclipse can pass for one. On red-sensitive plates the 1982-84 fade was only about 0.19 mag, where ordinary dust in front of the whole star would give about 0.5. Only two fades have been seen and no orbit has been measured, so a disc or dust hiding only the companion is not excluded."
 claim_type: "new behaviour of a catalogued source (candidate)"
 status: candidate
 kind: long-period-eclipsing-binary-candidate
@@ -52,6 +52,12 @@ summary_rows:
   - label: neighbours in the same plates
     value: "within 0.07 mag (first), 0.11 (second)"
     dim: "28 stars; one reached +0.23 in the second"
+  - label: second fade in red light
+    value: "0.19 +- 0.05 mag (12 comparison stars: -0.08 to +0.09)"
+    dim: "dust would give about 0.5; hiding the companion about 0.1"
+  - label: speed change, Gaia DR4 2014-2020
+    value: "+0.39 +- 0.16 km/s per year"
+    dim: "no orbit shown: 22 of 52 similar supergiants drift as much"
   - label: period if both are eclipses
     value: "50.9 yr (50.8 to 51.0)"
     dim: "from two fades only"
@@ -85,6 +91,16 @@ reproduce:
       label: "Every plate reading used"
     - path: findings/code/cd-61-3575-51-year-eclipse-candidate/plate_remeasurement.csv
       label: "28 plates measured again with our own aperture photometry"
+    - path: findings/code/cd-61-3575-51-year-eclipse-candidate/red_plate_test.csv
+      label: "Red-light dimming in 1982-84, this star and 12 comparison stars"
+    - path: findings/code/cd-61-3575-51-year-eclipse-candidate/redmag.py
+      label: "Red-plate image sizes turned into magnitudes"
+    - path: findings/code/cd-61-3575-51-year-eclipse-candidate/gaia_dr4_light.csv
+      label: "Gaia DR4 brightness, visit by visit"
+    - path: findings/code/cd-61-3575-51-year-eclipse-candidate/gaia_dr4_speed.csv
+      label: "Gaia DR4 radial velocities, visit by visit"
+    - path: findings/code/cd-61-3575-51-year-eclipse-candidate/gaia_dr4_speed_controls.csv
+      label: "Velocity drifts of 52 other cool supergiants"
     - path: findings/code/cd-61-3575-51-year-eclipse-candidate/neighbour_stars.csv
       label: "28 neighbours in the same two windows"
     - path: findings/code/cd-61-3575-51-year-eclipse-candidate/flagged_events.csv
@@ -106,14 +122,14 @@ reproduce:
     - path: findings/code/cd-61-3575-51-year-eclipse-candidate/tim.py
       label: "Fit of the eclipse times"
   repo: null
-  data_inputs: "DASCH DR7 light curves and plate cut-outs (StarGlass API), Gaia DR3 XP sampled spectra (VizieR I/355), Messineo & Brown 2019 (J/AJ/158/20)"
+  data_inputs: "DASCH DR7 light curves and plate cut-outs (StarGlass API), Gaia DR3 XP sampled spectra (VizieR I/355), Gaia DR4 epoch photometry and radial velocities, Messineo & Brown 2019 (J/AJ/158/20)"
 credit:
   observed_by: "Harvard College Observatory plate stacks, digitized by DASCH; Gaia; ASAS; AAVSO observers"
   measured_by: "DASCH DR7 photometry; Derek Gathright with Claude (plate remeasurement and spectrum test)"
   found_by: "The B-type companion was already known (Pantaleoni Gonzalez et al. 2020 and references there). Derek Gathright (@derek), with Claude (Anthropic), found the two fades in a Star Hunter hunt"
 data:
-  survey: "DASCH, Gaia DR3, ASAS-3, AAVSO"
-  release: "DASCH DR7; Gaia DR3"
+  survey: "DASCH, Gaia DR3, Gaia DR4, ASAS-3, AAVSO"
+  release: "DASCH DR7; Gaia DR3; Gaia DR4"
   usage_rules: "Public archival data"
 known_check:
   date: "2026-12-24"
@@ -146,9 +162,15 @@ We took 889 class I K and M stars from [Messineo & Brown 2019](https://doi.org/1
 | 1931.2-1933.1 | 0.77 mag fainter | 12.7 to 13.5 (6 plates) | -0.07 to +0.07 mag |
 | 1982.3-1984.1 | 0.84 mag fainter | 12.9 to 13.4 (3 plates) | -0.11 to +0.23 mag |
 
-In the Gaia DR3 spectrum the star is far brighter below 500 nm than similar single supergiants. Removing that extra light would dim it by 0.4 to 0.7 mag at 390-500 nm and by only about 0.03 mag in V. The plates also record light below 390 nm, where the companion dominates, so a somewhat deeper fade is expected. Fractions of the 51-year period would need other fades that the plates do not show. AAVSO visual estimates (1989-2000), ASAS-3 (2000-09) and Gaia (2014-17) show no fade.
+In the Gaia DR3 spectrum the star is far brighter below 500 nm than similar single supergiants. Removing that extra light would dim it by 0.4 to 0.7 mag at 390-500 nm and by only about 0.03 mag in V. The plates also record light below 390 nm, where the companion dominates, so a somewhat deeper fade is expected. Fractions of the 51-year period would need other fades that the plates do not show.
+
+**Red light.** On 28 red-sensitive plates we turned image sizes into magnitudes with 12 comparison stars. The 1982-84 fade was 0.19 +- 0.05 mag, against about 0.5 for ordinary dust in front of the whole star and 0.1 for a hidden companion.
+
+**Speed.** Gaia DR4 velocities (60 visits) drift by +0.39 +- 0.16 km/s per year. A circular 51-year orbit with assumed masses of 15 and 10 Suns predicts about -0.5. But 22 of 52 similar supergiants drift as much, so this neither shows nor excludes an orbit.
+
+**After 1989.** AAVSO (1989-2000), ASAS-3 (2000-09) and Gaia (2014-20) show no fade. They exclude a dust fade like 1982, but an eclipse would change V by only 0.03 mag and Gaia BP by 0.1. Single blue checks (Tycho 1990-93, APASS, the 2014-17 Gaia spectrum) also look normal.
 
 ## Discussion
-Two events cannot prove a period. The second rests on 10 nights from one plate series, plates are nearly missing from 1954 to 1969, and no colour or spectrum exists from inside either fade. A disc or dust cloud on the same orbit is possible. Radial velocities over several years could test the orbit now, and blue photometry from 2031 would settle it.
+Two events cannot prove a period. The second rests on 10 nights from one plate series, plates are nearly missing from 1954 to 1969, and no spectrum exists from inside either fade. The red plates argue against dust in front of the whole star, but a disc or cloud that hides only the companion is still possible. Radial velocities over a decade or more could test the orbit, and blue photometry from 2031 would settle it.
 
 Full hunt report: https://starhunter.fun/result/169
