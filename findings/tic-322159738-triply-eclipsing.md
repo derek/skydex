@@ -1,8 +1,8 @@
 ---
 id: tic-322159738-triply-eclipsing
 name: TIC 322159738
-short_description: "Three stars that hide one another: a touching pair slips behind its larger companion every 155 days"
-claim: "The contact binary TIC 322159738 (Gaia DR4 270031882460719360, P = 0.258 d) is a candidate triply eclipsing triple. A 27-hour dip in TESS sector 19 falls 1.7 days from the line-up forecast by its 154.73 ± 0.29 d Gaia DR4 orbit, and the pair's flicker stops at the bottom of the dip. ZTF saw it faint again on the same 154.742 ± 0.010 d beat on six more nights: three deep eclipses (pair behind) and three shallow ones (pair in front)."
+short_description: "Three stars that hide one another: a touching pair crosses its larger companion every 155 days"
+claim: "The contact binary TIC 322159738 (Gaia DR4 270031882460719360, P = 0.258 d) is a candidate triply eclipsing triple. TESS, ZTF and WISE saw five deep outer eclipses (pair crossing in front of the third star) and ZTF three shallow ones (pair behind), on a 154.731 ± 0.003 d period that matches its Gaia DR4 orbit (154.73 ± 0.29 d). In 47 Gaia spectra the third star swings by about 30 km/s on the same period, in the direction this order needs."
 claim_type: archival candidate
 kind: compact-hierarchical-triple-candidate
 uat:
@@ -20,7 +20,7 @@ images:
   fov_arcsec: 60
   survey: panstarrs
   figure: findings/assets/tic-322159738-triply-eclipsing/figure.webp
-  figure_caption: "a: the TESS dip, where the pair's flicker stops; b and c: ZTF brightness around the two kinds of outer eclipse."
+  figure_caption: "a: the TESS dip and both models; b, c: the deep and shallow outer eclipses in ZTF and WISE; d: the third star's speed around the outer orbit."
 coords:
   ra_deg: 86.380770
   dec_deg: 58.989389
@@ -32,32 +32,35 @@ identifiers:
 - ATO J086.3807+58.9893
 summary_rows:
 - label: Outer period
-  value: "154.742 ± 0.010 d (TESS + ZTF)"
+  value: "154.731 ± 0.003 d (TESS + ZTF + WISE)"
   dim: "Gaia DR4 orbit alone: 154.73 ± 0.29 d"
 - label: Inner pair
   value: "0.258 d contact binary"
   dim: "listed by ATLAS and Gaia"
 - label: Deep outer eclipse
-  value: "11.5% in TESS, 0.15-0.21 mag in ZTF, 27 h"
-  dim: "middle at BTJD 1819.14"
+  value: "about 15% in ZTF and WISE, 27 h"
+  dim: "11.5% in TESS, diluted by neighbours; middle at BTJD 1819.143"
 - label: Shallow outer eclipse
   value: "0.05-0.09 mag in ZTF"
-  dim: "60.3 d before the deep one"
-- label: Flicker at the bottom of the dip
-  value: "0.03 ± 0.05 of normal"
-  dim: "a day earlier: 0.99 ± 0.05"
+  dim: "60.2 d before the deep one"
+- label: "Misfit, pair in front or behind"
+  value: "225 against 303 (260 points)"
+  dim: "TESS, ZTF and WISE fitted together"
+- label: Swing of the third star
+  value: "about 30 ± 4 km/s"
+  dim: "47 Gaia DR4 spectra, one LAMOST spectrum"
 - label: Next deep eclipse
-  value: "13 February 2027, about 06:00 UTC (± 3 h)"
+  value: "13 February 2027, about 02:00 UTC (± 3 h)"
   dim: "then 17-18 July and 19 December 2027"
 viewer_data:
   plot:
     mode: scatter
-    title: "TIC 322159738 around its outer eclipses, folded on 154.74 days"
+    title: "TIC 322159738 around its outer eclipses, folded on 154.73 days"
     x_label: Days from predicted middle
     y_label: Fainter than usual (mag)
     invert_y: true
     series:
-    - label: ZTF, pair behind the third star
+    - label: ZTF, pair in front of the third star
       color: '#2e6db4'
       style: points
       points:
@@ -119,7 +122,7 @@ viewer_data:
       - [5.077, 0.022]
       - [5.152, 0.010]
       - [5.177, -0.006]
-    - label: ZTF, pair in front (60.3 d earlier)
+    - label: ZTF, pair behind (60.3 d earlier)
       color: '#c8551b'
       style: points
       points:
@@ -212,6 +215,25 @@ viewer_data:
       - [5.349, -0.019]
       - [5.407, 0.020]
       - [5.940, 0.019]
+    - label: WISE, February 2024, pair in front
+      color: '#2a7f5e'
+      style: points
+      points:
+      - [-0.566, 0.044]
+      - [-0.437, 0.130]
+      - [-0.308, 0.195]
+      - [-0.308, 0.151]
+      - [-0.244, 0.203]
+      - [-0.179, 0.186]
+      - [-0.116, 0.190]
+      - [-0.051, 0.178]
+      - [0.013, 0.179]
+      - [0.077, 0.159]
+      - [0.142, 0.129]
+      - [0.207, 0.160]
+      - [0.271, 0.082]
+      - [0.399, 0.032]
+      - [0.528, -0.031]
     - label: TESS sector 19
       color: '#777777'
       style: points
@@ -411,17 +433,23 @@ reproduce:
   command: python3 findings/code/tic-322159738-triply-eclipsing/analysis.py
   files:
   - path: findings/code/tic-322159738-triply-eclipsing/analysis.py
-    label: "Recomputes every number (numpy, pandas; seconds)"
+    label: "Recomputes every number (numpy, scipy, pandas; about a minute)"
   - path: findings/code/tic-322159738-triply-eclipsing/figure.py
     label: "Draws the figure"
   - path: findings/code/tic-322159738-triply-eclipsing/results.json
     label: "Output of analysis.py"
   - path: findings/code/tic-322159738-triply-eclipsing/tess_s19.csv
-    label: "TESS sector 19 light curve and model"
+    label: "TESS sector 19 light curve"
   - path: findings/code/tic-322159738-triply-eclipsing/ztf.csv
     label: "1,004 ZTF points with the pair pattern removed"
-  - path: findings/code/tic-322159738-triply-eclipsing/eclipse_shape.csv
-    label: "Eclipse shape from the TESS model"
+  - path: findings/code/tic-322159738-triply-eclipsing/wise.csv
+    label: "WISE and NEOWISE brightness, 2010-2024"
+  - path: findings/code/tic-322159738-triply-eclipsing/spectra_speeds.csv
+    label: "Speeds of the third star from Gaia and LAMOST spectra"
+  - path: findings/code/tic-322159738-triply-eclipsing/swing.py
+    label: "Finds the 155-day swing in the Gaia spectra (seconds; link to the download inside)"
+  - path: findings/code/tic-322159738-triply-eclipsing/spectra_visits.csv
+    label: "Times of the 47 Gaia spectra"
   - path: findings/code/tic-322159738-triply-eclipsing/orbit_dr4.csv
     label: "Gaia DR4 orbit and masses"
   - path: findings/code/tic-322159738-triply-eclipsing/next_eclipses.csv
@@ -431,14 +459,14 @@ reproduce:
   - path: findings/code/tic-322159738-triply-eclipsing/README.md
     label: "Where each table comes from"
   repo: null
-  data_inputs: "Gaia DR4 nss_two_body_orbit, nss_masses and vari_eclipsing_binary; TESS sector 19 full-frame images (TESScut) and QLP light curves; ZTF public light curves via the SNAD database"
+  data_inputs: "Gaia DR4 nss_two_body_orbit, nss_masses and vari_eclipsing_binary; TESS sector 19 full-frame images (TESScut) and QLP light curves; ZTF public light curves via the SNAD database; NEOWISE single exposures (IRSA); Gaia DR4 RVS visit spectra; LAMOST DR10 spectrum 180012177"
 credit:
-  observed_by: "ESA Gaia, NASA TESS, Zwicky Transient Facility"
+  observed_by: "ESA Gaia, NASA TESS, Zwicky Transient Facility, NASA WISE/NEOWISE, LAMOST"
   measured_by: "Derek Gathright (@derek), with Claude (Anthropic)"
   found_by: "Contact binary: ATLAS (Heinze et al. 2018) and Gaia DR3. Outer orbit: Gaia Collaboration, DR4. Outer eclipses: Derek Gathright (@derek), with Claude (Anthropic)"
 data:
-  survey: "Gaia, TESS and ZTF"
-  release: "Gaia DR4; TESS sector 19; ZTF public data release via SNAD"
+  survey: "Gaia, TESS, ZTF, WISE and LAMOST"
+  release: "Gaia DR4; TESS sector 19; ZTF public data release via SNAD; NEOWISE single exposures; LAMOST DR10"
   usage_rules: "Public archive data"
 known_check:
   date: "2026-12-24"
@@ -449,32 +477,33 @@ known_check:
   - "about 1,800 files under 20 MB from 290 Zenodo records on Gaia DR4 binaries, triples and eclipses"
   - "web search"
   - "Skydex"
-  result: "ATLAS lists the 0.258 d contact binary, VSX and Gaia DR3 list it as an eclipsing variable, and Gaia DR4 lists the 154.73 d orbit. We found no report of the outer eclipses or of the star as a triple. Not checked: SIMBAD (down), NASA ADS, and 325 Zenodo files over 20 MB."
+  result: "ATLAS lists the 0.258 d contact binary, VSX and Gaia DR3 list it as an eclipsing variable, and Gaia DR4 lists the 154.73 d orbit. We found no report of the outer eclipses or of the star as a triple. Three Zenodo records on eclipse-timing triples (24946743, 24961410, 25244484) do not list it. Not checked: SIMBAD (down), NASA ADS, and 325 Zenodo files over 20 MB."
 reported_to: "not yet"
 ---
 
 ## Plain-language summary
-What looks like one star, about 3,700 light-years away, is three. Two small stars touch and circle each other in six hours. Every 155 days they slip behind a larger third star and their flicker goes out; 94 days later they cross in front of it. Gaia's orbit said when to look.
+What looks like one star, about 3,700 light-years away, is three. Two small stars touch and circle each other in six hours. Every 155 days they cross in front of a larger third star and the light drops by about 15%; 94 days later they pass behind it. Gaia's orbit said when to look.
 
 ## Introduction
 Triple stars lined up well enough for the pair and the third star to hide each other are rare: little more than a hundred candidates are known. They allow unusually direct sizes and masses.
 
 ## Methods
-We took Gaia DR4 orbits of stars that also hold a short-period eclipsing pair (1,650 brighter than G = 14.3), removed each pair's own pattern from the TESS light, and looked for extra dips near Gaia's line-up times. For this star we then removed the 0.258 d pattern from ZTF photometry and folded it on the TESS dip.
+We took Gaia DR4 orbits of stars that also hold a short-period eclipsing pair (1,650 brighter than G = 14.3) and looked in TESS for extra dips near Gaia's line-up times. We folded ZTF and WISE photometry on the dip found here, fitted one three-star model to all of it with the pair in front and then behind, and combined 47 faint Gaia spectra along the orbit.
 
 ## Results
 | Test | Result |
 |---|---|
 | TESS dip against Gaia's forecast | 1.7 d early (forecast error about 14 d) |
-| ZTF points within 0.2 d of a deep eclipse | 5 of 5 fainter by over 0.1 mag |
-| All other ZTF points | 0 of 999 that faint |
+| ZTF points within 0.2 d of a deep eclipse | 5 of 5 fainter by over 0.1 mag; 0 of 999 elsewhere |
 | 2,000 random eclipse times, same period | never one point that faint |
-| Position of the lost light (TESS) | 1.0 ± 0.4 arcsec from the star |
+| WISE, 25-26 February 2024 | 15 exposures follow the predicted deep eclipse |
+| Spectra: gain from the 155-day swing | 168; best of 500 shuffled orders 85 |
+| Misfit, 260 points | 225 (pair in front), 303 (pair behind) |
 
-The search also returned five triply eclipsing stars that were already known. Three more stars showed one extra dip each (candidates.csv).
+The pair gives about 9% of the green light and 13% at 3.4 µm, so it is cooler than the third star, which is about 2.9 times as wide as the Sun.
 
 ## Discussion
-- **Which star is in front:** at the deep eclipse the flicker vanishes, so the pair is hidden. A crossing pair could mimic this only if both surfaces were equally bright, which the unequal eclipse depths argue against.
-- **Neighbours:** stars 13 and 17 arcsec away share the TESS pixels, but ZTF separates them.
-- **Limits:** the deep eclipse was caught on three ZTF nights and once by TESS, the shallow one on three nights. TESS missed the other line-ups. The pair's clock wanders by minutes, so we could not test the orbit by eclipse timing. Sizes are not measured.
-- **Decisive check:** photometry through 13 February 2027, and spectra showing the third star and the pair moving oppositely.
+- **Which star is in front:** the flicker vanishes in the deep eclipse, which looks like the pair being hidden. But a crossing pair of similar surface brightness covers as much light as it adds, and the swing's direction and the joint fit both favour a crossing. LAMOST's 2013 speed agrees, weakly (31 ± 18 km/s).
+- **Neighbours:** stars 13 to 27 arcsec away share the TESS pixels. Gaia's catalogue predicts 0.44 of the star's light; the fit needs 0.43 ± 0.04.
+- **Limits:** the pair is modelled as two stretched discs. Masses are rough: 1.5-3 Suns for the third star and 1.8-2.7 for the pair, heavy for a 0.258 d contact binary. The pair's own lines are not seen.
+- **Decisive check:** sharp spectra over one orbit, and photometry through 13 February 2027.

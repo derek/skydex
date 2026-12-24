@@ -1,0 +1,12 @@
+outer_phase,speed_kms,error_kms,visits,source
+0.05,-1.076,3.033,6,Gaia DR4 RVS
+0.144,0.043,2.96,5,Gaia DR4 RVS
+0.239,-20.177,2.864,4,Gaia DR4 RVS
+0.335,-31.692,4.016,3,Gaia DR4 RVS
+0.456,-20.589,2.333,6,Gaia DR4 RVS
+0.553,-10.461,2.583,7,Gaia DR4 RVS
+0.633,8.083,6.673,1,Gaia DR4 RVS
+0.753,34.237,2.371,5,Gaia DR4 RVS
+0.89,38.329,3.467,3,Gaia DR4 RVS
+0.974,2.337,3.482,7,Gaia DR4 RVS
+0.763,30.6,18.3,1,LAMOST DR10 (minus the Gaia mean)
