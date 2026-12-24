@@ -1,0 +1,73 @@
+place,filter,east_arcsec,north_arcsec,times_sky_noise
+north heart,VIS,0.02,0.2,2779.2
+south heart,VIS,0.41,-1.48,832.3
+"west tail, inner",VIS,-2.0,2.75,63.5
+"west tail, middle",VIS,-4.25,2.75,62.2
+"west tail, end",VIS,-5.75,2.4,25.7
+"south-east tail, inner",VIS,3.25,-2.75,50.1
+"south-east tail, middle",VIS,3.25,-4.0,33.1
+"south-east tail, end",VIS,3.5,-5.25,20.6
+north fan,VIS,1.0,4.5,15.7
+north heart,NIR_Y,0.02,0.2,1241.8
+south heart,NIR_Y,0.41,-1.48,323.1
+"west tail, inner",NIR_Y,-2.0,2.75,21.3
+"west tail, middle",NIR_Y,-4.25,2.75,18.8
+"west tail, end",NIR_Y,-5.75,2.4,9.0
+"south-east tail, inner",NIR_Y,3.25,-2.75,18.2
+"south-east tail, middle",NIR_Y,3.25,-4.0,11.6
+"south-east tail, end",NIR_Y,3.5,-5.25,8.5
+north fan,NIR_Y,1.0,4.5,5.9
+north heart,NIR_J,0.02,0.2,2117.8
+south heart,NIR_J,0.41,-1.48,484.3
+"west tail, inner",NIR_J,-2.0,2.75,28.9
+"west tail, middle",NIR_J,-4.25,2.75,24.5
+"west tail, end",NIR_J,-5.75,2.4,10.6
+"south-east tail, inner",NIR_J,3.25,-2.75,24.3
+"south-east tail, middle",NIR_J,3.25,-4.0,13.5
+"south-east tail, end",NIR_J,3.5,-5.25,7.9
+north fan,NIR_J,1.0,4.5,5.2
+north heart,NIR_H,0.02,0.2,2505.7
+south heart,NIR_H,0.41,-1.48,527.1
+"west tail, inner",NIR_H,-2.0,2.75,30.5
+"west tail, middle",NIR_H,-4.25,2.75,28.6
+"west tail, end",NIR_H,-5.75,2.4,12.3
+"south-east tail, inner",NIR_H,3.25,-2.75,24.3
+"south-east tail, middle",NIR_H,3.25,-4.0,15.0
+"south-east tail, end",NIR_H,3.5,-5.25,6.8
+north fan,NIR_H,1.0,4.5,7.2
+north heart,Legacy g,0.02,0.2,481.5
+south heart,Legacy g,0.41,-1.48,217.6
+"west tail, inner",Legacy g,-2.0,2.75,26.7
+"west tail, middle",Legacy g,-4.25,2.75,23.3
+"west tail, end",Legacy g,-5.75,2.4,10.1
+"south-east tail, inner",Legacy g,3.25,-2.75,20.8
+"south-east tail, middle",Legacy g,3.25,-4.0,10.6
+"south-east tail, end",Legacy g,3.5,-5.25,4.8
+north fan,Legacy g,1.0,4.5,5.5
+north heart,Legacy r,0.02,0.2,841.7
+south heart,Legacy r,0.41,-1.48,377.6
+"west tail, inner",Legacy r,-2.0,2.75,44.2
+"west tail, middle",Legacy r,-4.25,2.75,34.5
+"west tail, end",Legacy r,-5.75,2.4,15.2
+"south-east tail, inner",Legacy r,3.25,-2.75,36.5
+"south-east tail, middle",Legacy r,3.25,-4.0,19.7
+"south-east tail, end",Legacy r,3.5,-5.25,9.0
+north fan,Legacy r,1.0,4.5,9.3
+north heart,Legacy i,0.02,0.2,752.4
+south heart,Legacy i,0.41,-1.48,267.0
+"west tail, inner",Legacy i,-2.0,2.75,27.0
+"west tail, middle",Legacy i,-4.25,2.75,20.8
+"west tail, end",Legacy i,-5.75,2.4,8.5
+"south-east tail, inner",Legacy i,3.25,-2.75,20.7
+"south-east tail, middle",Legacy i,3.25,-4.0,11.4
+"south-east tail, end",Legacy i,3.5,-5.25,6.0
+north fan,Legacy i,1.0,4.5,6.4
+north heart,Legacy z,0.02,0.2,496.8
+south heart,Legacy z,0.41,-1.48,180.8
+"west tail, inner",Legacy z,-2.0,2.75,17.5
+"west tail, middle",Legacy z,-4.25,2.75,14.1
+"west tail, end",Legacy z,-5.75,2.4,5.9
+"south-east tail, inner",Legacy z,3.25,-2.75,13.9
+"south-east tail, middle",Legacy z,3.25,-4.0,7.4
+"south-east tail, end",Legacy z,3.5,-5.25,3.5
+north fan,Legacy z,1.0,4.5,4.3

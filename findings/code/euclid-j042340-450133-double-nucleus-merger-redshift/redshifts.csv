@@ -1,0 +1,8 @@
+source,redshift,error_or_range,how
+"this work, four infrared lines",0.20498,8e-05,spectrum
+"Euclid spectral pipeline, five equal candidates",0.181; 0.588; 1.307; 2.114; 3.061,,automatic
+Euclid DR1 photometric,0.18,0.13-0.23,colours
+Legacy Surveys DR8,0.178,0.041,colours
+Gaia DR3 galaxy candidate,0.199,0.142-0.218,"low-resolution spectrum, automatic"
+GLADE+,0.211,0.04,colours
+REGALADE,0.194,0.02,compilation
