@@ -1,0 +1,539 @@
+object,ra,dec,result,reason,radius_deg,patch,patch_set,region,gal_l,gal_b,seed,stars_compared,brightened
+"patch 3549, draw 3 of seed 866764529",359.0437,57.2201,scored,"10346 stars compared, 0 brightened",0.9,3549,main,,115.477,-4.85,866764529,10346,0
+"patch 10461, draw 10 of seed 866764529",233.0125,-51.7019,scored,"40536 stars compared, 0 brightened",0.9,10461,main,,326.538,3.654,866764529,40536,0
+"patch 9938, draw 11 of seed 866764529",116.3003,-32.1505,scored,"10966 stars compared, 0 brightened",0.9,9938,main,,247.308,-3.871,866764529,10966,0
+"patch 8023, draw 13 of seed 866764529",289.7814,20.9165,scored,"33439 stars compared, 2 brightened",0.9,8023,main,,54.635,3.589,866764529,33439,2
+"patch 6128, draw 14 of seed 866764529",89.3223,31.5986,scored,"6410 stars compared, 1 brightened",0.9,6128,main,,178.994,3.525,866764529,6410,1
+"patch 3501, draw 17 of seed 866764529",321.5026,44.6813,scored,"5993 stars compared, 0 brightened",0.9,3501,main,,89.09,-4.275,866764529,5993,0
+"patch 10018, draw 20 of seed 866764529",126.9388,-33.1087,scored,"9001 stars compared, 0 brightened",0.9,10018,main,,252.944,3.158,866764529,9001,0
+"patch 413, draw 25 of seed 866764529",64.1962,45.3473,scored,"6735 stars compared, 1 brightened",0.9,413,main,,156.298,-3.807,866764529,6735,1
+"patch 9986, draw 29 of seed 866764529",134.3223,-37.9996,scored,"9612 stars compared, 0 brightened",0.9,9986,main,,260.507,4.895,866764529,9612,0
+"patch 5990, draw 32 of seed 866764529",97.0505,18.4182,scored,"6523 stars compared, 0 brightened",0.9,5990,main,,193.934,3.36,866764529,6523,0
+"patch 864, draw 41 of seed 866764529",53.5117,61.8018,scored,"7136 stars compared, 0 brightened",0.9,864,main,,140.925,4.75,866764529,7136,0
+"patch 735, draw 44 of seed 866764529",20.5576,57.8552,scored,"8838 stars compared, 0 brightened",0.9,735,main,,127.033,-4.771,866764529,8838,0
+"patch 5350, bonus",85.7812,-9.5941,scored,"2402 stars compared, 1 brightened",0.9,5350,bonus,Orion A,213.922,-19.494,,2402,1
+"patch 5353, bonus",82.9688,-9.5941,scored,"2091 stars compared, 0 brightened",0.9,5353,bonus,Orion A,212.645,-21.997,,2091,0
+"patch 5355, bonus",81.5625,-8.3855,scored,"2213 stars compared, 0 brightened",0.9,5355,bonus,Orion A,210.816,-22.724,,2213,0
+"patch 5356, bonus",84.375,-8.3855,scored,"2195 stars compared, 1 brightened",0.9,5356,bonus,Orion A,212.124,-20.221,,2195,1
+"patch 5357, bonus",85.7812,-7.1808,scored,"2772 stars compared, 1 brightened",0.9,5357,bonus,Orion A,211.626,-18.44,,2772,1
+"patch 5358, bonus",82.9688,-7.1808,scored,"2623 stars compared, 1 brightened",0.9,5358,bonus,Orion A,210.313,-20.942,,2623,1
+"patch 5359, bonus",84.375,-5.9792,scored,"4546 stars compared, 0 brightened",0.9,5359,bonus,Orion A,209.833,-19.155,,4546,0
+"patch 5368, bonus",87.1875,-5.9792,scored,"2895 stars compared, 0 brightened",0.9,5368,bonus,Orion A,211.15,-16.655,,2895,0
+"patch 5370, bonus",85.7812,-4.7802,scored,"2676 stars compared, 0 brightened",0.9,5370,bonus,Orion A,209.371,-17.365,,2676,0
+"patch 5700, bonus",81.5625,-5.9792,scored,"2249 stars compared, 0 brightened",0.9,5700,bonus,Orion A,208.489,-21.653,,2249,0
+"patch 5701, bonus",82.9688,-4.7802,scored,"4074 stars compared, 2 brightened",0.9,5701,bonus,Orion A,208.026,-19.861,,4074,2
+"patch 5712, bonus",84.375,-3.5833,scored,"2873 stars compared, 0 brightened",0.9,5712,bonus,Orion A,207.581,-18.066,,2873,0
+"patch 5374, bonus",88.5938,-2.388,scored,"3403 stars compared, 0 brightened",0.9,5374,bonus,Orion B,208.492,-13.776,,3403,0
+"patch 5713, bonus",85.7812,-2.388,scored,"4089 stars compared, 0 brightened",0.9,5713,bonus,Orion B,207.15,-16.269,,4089,0
+"patch 5715, bonus",84.375,-1.1937,scored,"3480 stars compared, 0 brightened",0.9,5715,bonus,Orion B,205.363,-16.954,,3480,0
+"patch 5716, bonus",87.1875,-1.1937,scored,"3166 stars compared, 0 brightened",0.9,5716,bonus,Orion B,206.73,-14.469,,3166,0
+"patch 5717, bonus",88.5938,0.0,scored,"4065 stars compared, 0 brightened",0.9,5717,bonus,Orion B,206.319,-12.669,,4065,0
+"patch 5718, bonus",85.7812,0.0,scored,"3557 stars compared, 1 brightened",0.9,5718,bonus,Orion B,204.957,-15.151,,3557,1
+"patch 5719, bonus",87.1875,1.1937,scored,"3471 stars compared, 1 brightened",0.9,5719,bonus,Orion B,204.559,-13.348,,3471,1
+"patch 5724, bonus",84.375,1.1937,scored,"3029 stars compared, 0 brightened",0.9,5724,bonus,Orion B,203.173,-15.82,,3029,0
+"patch 5725, bonus",85.7812,2.388,scored,"3342 stars compared, 0 brightened",0.9,5725,bonus,Orion B,202.788,-14.013,,3342,0
+"patch 5890, bonus",88.5938,2.388,scored,"3860 stars compared, 0 brightened",0.9,5890,bonus,Orion B,204.164,-11.544,,3860,0
+"patch 5920, bonus",84.375,5.9792,scored,"3539 stars compared, 0 brightened",0.9,5920,bonus,Lambda Orionis,198.857,-13.482,,3539,0
+"patch 5921, bonus",85.7812,7.1808,scored,"3901 stars compared, 0 brightened",0.9,5921,bonus,Lambda Orionis,198.498,-11.673,,3901,0
+"patch 5922, bonus",82.9688,7.1808,scored,"3306 stars compared, 0 brightened",0.9,5922,bonus,Lambda Orionis,197.066,-14.089,,3306,0
+"patch 5923, bonus",84.375,8.3855,scored,"3708 stars compared, 0 brightened",0.9,5923,bonus,Lambda Orionis,196.72,-12.278,,3708,0
+"patch 5924, bonus",87.1875,8.3855,scored,"4630 stars compared, 0 brightened",0.9,5924,bonus,Lambda Orionis,198.133,-9.866,,4630,0
+"patch 5926, bonus",85.7812,9.5941,scored,"4413 stars compared, 0 brightened",0.9,5926,bonus,Lambda Orionis,196.366,-10.47,,4413,0
+"patch 5927, bonus",87.1875,10.8069,scored,"4926 stars compared, 0 brightened",0.9,5927,bonus,Lambda Orionis,196.003,-8.665,,4926,0
+"patch 5928, bonus",81.5625,8.3855,scored,"3271 stars compared, 0 brightened",0.9,5928,bonus,Lambda Orionis,195.262,-14.672,,3271,0
+"patch 5929, bonus",82.9688,9.5941,scored,"3890 stars compared, 0 brightened",0.9,5929,bonus,Lambda Orionis,194.93,-12.86,,3890,0
+"patch 5930, bonus",80.1562,9.5941,scored,"3109 stars compared, 0 brightened",0.9,5930,bonus,Lambda Orionis,193.446,-15.23,,3109,0
+"patch 5931, bonus",81.5625,10.8069,scored,"3598 stars compared, 0 brightened",0.9,5931,bonus,Lambda Orionis,193.128,-13.416,,3598,0
+"patch 5932, bonus",84.375,10.8069,scored,"4335 stars compared, 0 brightened",0.9,5932,bonus,Lambda Orionis,194.588,-11.05,,4335,0
+"patch 5933, bonus",85.7812,12.0247,scored,"4814 stars compared, 0 brightened",0.9,5933,bonus,Lambda Orionis,194.236,-9.244,,4814,0
+"patch 5934, bonus",82.9688,12.0247,scored,"3966 stars compared, 0 brightened",0.9,5934,bonus,Lambda Orionis,192.8,-11.605,,3966,0
+"patch 5935, bonus",84.375,13.248,scored,"4420 stars compared, 0 brightened",0.9,5935,bonus,Lambda Orionis,192.458,-9.797,,4420,0
+"patch 6017, bonus",80.1562,12.0247,scored,"3267 stars compared, 0 brightened",0.9,6017,bonus,Lambda Orionis,191.315,-13.943,,3267,0
+"patch 6020, bonus",81.5625,13.248,scored,"3773 stars compared, 0 brightened",0.9,6020,bonus,Lambda Orionis,191.0,-12.131,,3773,0
+"patch 5361, bonus",91.4062,-7.1808,scored,"3700 stars compared, 1 brightened",0.9,5361,bonus,Mon R2,214.194,-13.435,,3700,1
+"patch 5364, bonus",92.8125,-5.9792,scored,"4593 stars compared, 1 brightened",0.9,5364,bonus,Mon R2,213.727,-11.649,,4593,1
+"patch 5366, bonus",91.4062,-4.7802,scored,"3882 stars compared, 0 brightened",0.9,5366,bonus,Mon R2,211.99,-12.363,,3882,0
+"patch 87, bonus",64.6875,20.7424,scored,"2058 stars compared, 0 brightened",0.9,87,bonus,Taurus,174.722,-20.664,,2058,0
+"patch 93, bonus",63.2812,22.0243,scored,"1975 stars compared, 0 brightened",0.9,93,bonus,Taurus,172.767,-20.773,,1975,0
+"patch 95, bonus",61.875,23.318,scored,"2037 stars compared, 0 brightened",0.9,95,bonus,Taurus,170.807,-20.826,,2037,0
+"patch 256, bonus",67.5,20.7424,scored,"2238 stars compared, 0 brightened",0.9,256,bonus,Taurus,176.547,-18.673,,2238,0
+"patch 257, bonus",68.9062,22.0243,scored,"2659 stars compared, 0 brightened",0.9,257,bonus,Taurus,176.392,-16.846,,2659,0
+"patch 258, bonus",66.0937,22.0243,scored,"2173 stars compared, 0 brightened",0.9,258,bonus,Taurus,174.62,-18.834,,2173,0
+"patch 259, bonus",67.5,23.318,scored,"2502 stars compared, 0 brightened",0.9,259,bonus,Taurus,174.484,-17.006,,2502,0
+"patch 260, bonus",70.3125,23.318,scored,"2967 stars compared, 0 brightened",0.9,260,bonus,Taurus,176.205,-15.023,,2967,0
+"patch 261, bonus",71.7188,24.6243,scored,"3139 stars compared, 0 brightened",0.9,261,bonus,Taurus,175.985,-13.203,,3139,0
+"patch 262, bonus",68.9062,24.6243,scored,"2750 stars compared, 0 brightened",0.9,262,bonus,Taurus,174.314,-15.181,,2750,0
+"patch 263, bonus",70.3125,25.9445,scored,"2961 stars compared, 0 brightened",0.9,263,bonus,Taurus,174.108,-13.359,,2961,0
+"patch 264, bonus",64.6875,23.318,scored,"2270 stars compared, 0 brightened",0.9,264,bonus,Taurus,172.686,-18.942,,2270,0
+"patch 265, bonus",66.0937,24.6243,scored,"2474 stars compared, 0 brightened",0.9,265,bonus,Taurus,172.57,-17.113,,2474,0
+"patch 266, bonus",63.2812,24.6243,scored,"2220 stars compared, 0 brightened",0.9,266,bonus,Taurus,170.75,-18.995,,2220,0
+"patch 267, bonus",64.6875,25.9445,scored,"2564 stars compared, 0 brightened",0.9,267,bonus,Taurus,170.653,-17.164,,2564,0
+"patch 268, bonus",67.5,25.9445,scored,"2802 stars compared, 0 brightened",0.9,268,bonus,Taurus,172.418,-15.286,,2802,0
+"patch 269, bonus",68.9062,27.2796,scored,"3131 stars compared, 0 brightened",0.9,269,bonus,Taurus,172.226,-13.462,,3131,0
+"patch 270, bonus",66.0937,27.2796,scored,"2703 stars compared, 0 brightened",0.9,270,bonus,Taurus,170.517,-15.335,,2703,0
+"patch 271, bonus",67.5,28.631,scored,"3275 stars compared, 0 brightened",0.9,271,bonus,Taurus,170.339,-13.507,,3275,0
+"patch 272, bonus",73.125,25.9445,scored,"3718 stars compared, 0 brightened",0.9,272,bonus,Taurus,175.729,-11.387,,3718,0
+"patch 274, bonus",71.7188,27.2796,scored,"3657 stars compared, 0 brightened",0.9,274,bonus,Taurus,173.864,-11.541,,3657,0
+"patch 280, bonus",70.3125,28.631,scored,"3633 stars compared, 0 brightened",0.9,280,bonus,Taurus,171.993,-11.64,,3633,0
+"patch 281, bonus",71.7188,30.0,scored,"4141 stars compared, 0 brightened",0.9,281,bonus,Taurus,171.718,-9.822,,4141,0
+"patch 282, bonus",68.9062,30.0,scored,"3542 stars compared, 0 brightened",0.9,282,bonus,Taurus,170.117,-11.682,,3542,0
+"patch 288, bonus",61.875,25.9445,scored,"2262 stars compared, 0 brightened",0.9,288,bonus,Taurus,168.811,-18.989,,2262,0
+"patch 289, bonus",63.2812,27.2796,scored,"2562 stars compared, 0 brightened",0.9,289,bonus,Taurus,168.734,-17.156,,2562,0
+"patch 290, bonus",60.4688,27.2796,scored,"2349 stars compared, 0 brightened",0.9,290,bonus,Taurus,166.873,-18.922,,2349,0
+"patch 291, bonus",61.875,28.631,scored,"2476 stars compared, 0 brightened",0.9,291,bonus,Taurus,166.815,-17.088,,2476,0
+"patch 292, bonus",64.6875,28.631,scored,"2713 stars compared, 0 brightened",0.9,292,bonus,Taurus,168.614,-15.325,,2713,0
+"patch 293, bonus",66.0937,30.0,scored,"3234 stars compared, 0 brightened",0.9,293,bonus,Taurus,168.449,-13.494,,3234,0
+"patch 294, bonus",63.2812,30.0,scored,"2884 stars compared, 0 brightened",0.9,294,bonus,Taurus,166.71,-15.253,,2884,0
+"patch 295, bonus",64.6875,31.3882,scored,"3292 stars compared, 0 brightened",0.9,295,bonus,Taurus,166.558,-13.418,,3292,0
+"patch 304, bonus",67.5,31.3882,scored,"3768 stars compared, 0 brightened",0.9,304,bonus,Taurus,168.238,-11.664,,3768,0
+"patch 6062, bonus",71.7188,22.0243,scored,"2996 stars compared, 0 brightened",0.9,6062,bonus,Taurus,178.089,-14.813,,2996,0
+"patch 126, bonus",54.8438,27.2796,scored,"1979 stars compared, 0 brightened",0.9,126,bonus,Perseus,162.907,-22.271,,1979,0
+"patch 127, bonus",56.25,28.631,scored,"2085 stars compared, 0 brightened",0.9,127,bonus,Perseus,162.983,-20.437,,2085,0
+"patch 211, bonus",50.625,28.631,scored,"1819 stars compared, 0 brightened",0.9,211,bonus,Perseus,158.823,-23.518,,1819,0
+"patch 212, bonus",53.4375,28.631,scored,"1989 stars compared, 1 brightened",0.9,212,bonus,Perseus,160.945,-22.013,,1989,1
+"patch 213, bonus",54.8438,30.0,scored,"2214 stars compared, 0 brightened",0.9,213,bonus,Perseus,161.043,-20.178,,2214,0
+"patch 214, bonus",52.0312,30.0,scored,"1898 stars compared, 1 brightened",0.9,214,bonus,Perseus,158.996,-21.687,,1898,1
+"patch 215, bonus",53.4375,31.3882,scored,"2233 stars compared, 2 brightened",0.9,215,bonus,Perseus,159.115,-19.85,,2233,2
+"patch 220, bonus",50.625,31.3882,scored,"2038 stars compared, 0 brightened",0.9,220,bonus,Perseus,157.064,-21.291,,2038,0
+"patch 221, bonus",52.0312,32.7972,scored,"2251 stars compared, 0 brightened",0.9,221,bonus,Perseus,157.202,-19.45,,2251,0
+"patch 298, bonus",57.6562,30.0,scored,"2542 stars compared, 0 brightened",0.9,298,bonus,Perseus,163.009,-18.599,,2542,0
+"patch 384, bonus",56.25,31.3882,scored,"2836 stars compared, 2 brightened",0.9,384,bonus,Perseus,161.088,-18.337,,2836,2
+"patch 385, bonus",57.6562,32.7972,scored,"2709 stars compared, 0 brightened",0.9,385,bonus,Perseus,161.08,-16.492,,2709,0
+"patch 386, bonus",54.8438,32.7972,scored,"2393 stars compared, 0 brightened",0.9,386,bonus,Perseus,159.178,-18.005,,2393,0
+"patch 387, bonus",56.25,34.2289,scored,"2764 stars compared, 0 brightened",0.9,387,bonus,Perseus,159.184,-16.155,,2764,0
+"patch 392, bonus",53.4375,34.2289,scored,"2567 stars compared, 0 brightened",0.9,392,bonus,Perseus,157.281,-17.601,,2567,0
+"patch 310, bonus",68.9062,35.6853,scored,"4849 stars compared, 0 brightened",0.9,310,bonus,California,165.793,-7.918,,4849,0
+"patch 312, bonus",64.6875,34.2289,scored,"3876 stars compared, 0 brightened",0.9,312,bonus,California,164.473,-11.436,,3876,0
+"patch 313, bonus",66.0937,35.6853,scored,"4417 stars compared, 0 brightened",0.9,313,bonus,California,164.224,-9.595,,4417,0
+"patch 314, bonus",63.2812,35.6853,scored,"3875 stars compared, 0 brightened",0.9,314,bonus,California,162.592,-11.22,,3875,0
+"patch 315, bonus",64.6875,37.1689,scored,"4196 stars compared, 0 brightened",0.9,315,bonus,California,162.347,-9.37,,4196,0
+"patch 316, bonus",67.5,37.1689,scored,"4694 stars compared, 0 brightened",0.9,316,bonus,California,163.917,-7.754,,4694,0
+"patch 317, bonus",68.9062,38.6822,scored,"5396 stars compared, 0 brightened",0.9,317,bonus,California,163.548,-5.914,,5396,0
+"patch 318, bonus",66.0937,38.6822,scored,"4821 stars compared, 0 brightened",0.9,318,bonus,California,162.039,-7.519,,4821,0
+"patch 319, bonus",67.5,40.2282,scored,"5755 stars compared, 0 brightened",0.9,319,bonus,California,161.666,-5.666,,5755,0
+"patch 400, bonus",61.875,37.1689,scored,"3938 stars compared, 0 brightened",0.9,400,bonus,California,160.714,-10.932,,3938,0
+"patch 401, bonus",63.2812,38.6822,scored,"4359 stars compared, 0 brightened",0.9,401,bonus,California,160.47,-9.071,,4359,0
+"patch 402, bonus",60.4688,38.6822,scored,"4031 stars compared, 0 brightened",0.9,402,bonus,California,158.84,-10.568,,4031,0
+"patch 403, bonus",61.875,40.2282,scored,"4401 stars compared, 0 brightened",0.9,403,bonus,California,158.597,-8.694,,4401,0
+"patch 404, bonus",64.6875,40.2282,scored,"5040 stars compared, 0 brightened",0.9,404,bonus,California,160.16,-7.207,,5040,0
+"patch 405, bonus",66.0937,41.8103,scored,"5905 stars compared, 0 brightened",0.9,405,bonus,California,159.78,-5.34,,5905,0
+"patch 3941, bonus",334.6875,66.4435,scored,"8693 stars compared, 0 brightened",0.9,3941,bonus,Cepheus Flare,108.49,7.953,,8693,0
+"patch 3942, bonus",329.0625,66.4435,scored,"7685 stars compared, 1 brightened",0.9,3942,bonus,Cepheus Flare,106.656,9.28,,7685,1
+"patch 3943, bonus",333.0,67.9349,scored,"7395 stars compared, 0 brightened",0.9,3943,bonus,Cepheus Flare,108.8,9.552,,7395,0
+"patch 3947, bonus",321.0,67.9349,scored,"4851 stars compared, 0 brightened",0.9,3947,bonus,Cepheus Flare,105.318,12.48,,4851,0
+"patch 3948, bonus",327.0,67.9349,scored,"6046 stars compared, 0 brightened",0.9,3948,bonus,Cepheus Flare,106.995,10.938,,6046,0
+"patch 3949, bonus",331.0714,69.4225,scored,"5971 stars compared, 0 brightened",0.9,3949,bonus,Cepheus Flare,109.12,11.166,,5971,0
+"patch 3950, bonus",324.6429,69.4225,scored,"5025 stars compared, 0 brightened",0.9,3950,bonus,Cepheus Flare,107.353,12.619,,5025,0
+"patch 3951, bonus",328.8462,70.9067,scored,"4483 stars compared, 0 brightened",0.9,3951,bonus,Cepheus Flare,109.454,12.799,,4483,0
+"patch 3952, bonus",339.0,67.9349,scored,"8399 stars compared, 1 brightened",0.9,3952,bonus,Cepheus Flare,110.72,8.335,,8399,1
+"patch 3953, bonus",343.9286,69.4225,scored,"7071 stars compared, 0 brightened",0.9,3953,bonus,Cepheus Flare,113.025,8.808,,7071,0
+"patch 3954, bonus",337.5,69.4225,scored,"6601 stars compared, 0 brightened",0.9,3954,bonus,Cepheus Flare,111.016,9.892,,6601,0
+"patch 3955, bonus",342.6923,70.9067,scored,"5855 stars compared, 0 brightened",0.9,3955,bonus,Cepheus Flare,113.314,10.323,,5855,0
+"patch 3956, bonus",349.6154,70.9067,scored,"6312 stars compared, 0 brightened",0.9,3956,bonus,Cepheus Flare,115.413,9.405,,6312,0
+"patch 3958, bonus",348.75,72.3876,scored,"5081 stars compared, 0 brightened",0.9,3958,bonus,Cepheus Flare,115.701,10.883,,5081,0
+"patch 3960, bonus",335.7692,70.9067,scored,"4924 stars compared, 0 brightened",0.9,3960,bonus,Cepheus Flare,111.32,11.459,,4924,0
+"patch 3961, bonus",341.25,72.3876,scored,"4859 stars compared, 0 brightened",0.9,3961,bonus,Cepheus Flare,113.607,11.845,,4859,0
+"patch 3962, bonus",333.75,72.3876,scored,"4166 stars compared, 0 brightened",0.9,3962,bonus,Cepheus Flare,111.633,13.041,,4166,0
+"patch 3963, bonus",339.5455,73.8655,scored,"4195 stars compared, 0 brightened",0.9,3963,bonus,Cepheus Flare,113.906,13.376,,4195,0
+"patch 3964, bonus",347.7273,73.8655,scored,"4647 stars compared, 0 brightened",0.9,3964,bonus,Cepheus Flare,115.992,12.364,,4647,0
+"patch 3966, bonus",346.5,75.3407,scored,"3902 stars compared, 0 brightened",0.9,3966,bonus,Cepheus Flare,116.286,13.847,,3902,0
+"patch 4033, bonus",318.2143,69.4225,scored,"4396 stars compared, 2 brightened",0.9,4033,bonus,Cepheus Flare,105.73,14.234,,4396,2
+"patch 4035, bonus",315.0,70.9067,scored,"3706 stars compared, 0 brightened",0.9,4035,bonus,Cepheus Flare,106.183,16.023,,3706,0
+"patch 4036, bonus",321.9231,70.9067,scored,"4014 stars compared, 1 brightened",0.9,4036,bonus,Cepheus Flare,107.735,14.326,,4014,1
+"patch 4037, bonus",326.25,72.3876,scored,"3842 stars compared, 0 brightened",0.9,4037,bonus,Cepheus Flare,109.807,14.455,,3842,0
+"patch 4038, bonus",318.75,72.3876,scored,"3335 stars compared, 0 brightened",0.9,4038,bonus,Cepheus Flare,108.153,16.066,,3335,0
+"patch 4039, bonus",323.1818,73.8655,scored,"3226 stars compared, 0 brightened",0.9,4039,bonus,Cepheus Flare,110.19,16.14,,3226,0
+"patch 4044, bonus",315.0,73.8655,scored,"2919 stars compared, 0 brightened",0.9,4044,bonus,Cepheus Flare,108.62,17.845,,2919,0
+"patch 4045, bonus",319.5,75.3407,scored,"2888 stars compared, 0 brightened",0.9,4045,bonus,Cepheus Flare,110.613,17.862,,2888,0
+"patch 4048, bonus",331.3636,73.8655,scored,"3858 stars compared, 0 brightened",0.9,4048,bonus,Cepheus Flare,111.961,14.642,,3858,0
+"patch 4049, bonus",337.5,75.3407,scored,"3589 stars compared, 0 brightened",0.9,4049,bonus,Cepheus Flare,114.214,14.919,,3589,0
+"patch 4050, bonus",328.5,75.3407,scored,"3404 stars compared, 0 brightened",0.9,4050,bonus,Cepheus Flare,112.311,16.267,,3404,0
+"patch 4051, bonus",335.0,76.8135,scored,"3164 stars compared, 0 brightened",0.9,4051,bonus,Cepheus Flare,114.537,16.479,,3164,0
+"patch 4052, bonus",345.0,76.8135,scored,"3580 stars compared, 0 brightened",0.9,4052,bonus,Cepheus Flare,116.586,15.335,,3580,0
+"patch 4056, bonus",325.0,76.8135,scored,"2902 stars compared, 0 brightened",0.9,4056,bonus,Cepheus Flare,112.691,17.923,,2902,0
+"patch 3946, bonus",317.8125,66.4435,scored,"4884 stars compared, 0 brightened",0.9,3946,bonus,NGC 7023,103.338,12.369,,4884,0
+"patch 3989, bonus",312.1875,66.4435,scored,"4362 stars compared, 0 brightened",0.9,3989,bonus,NGC 7023,101.877,14.109,,4362,0
+"patch 3991, bonus",309.0,67.9349,scored,"3575 stars compared, 0 brightened",0.9,3991,bonus,NGC 7023,102.396,15.979,,3575,0
+"patch 4032, bonus",315.0,67.9349,scored,"4459 stars compared, 2 brightened",0.9,4032,bonus,NGC 7023,103.781,14.165,,4459,2
+"patch 4034, bonus",311.7857,69.4225,scored,"3728 stars compared, 0 brightened",0.9,4034,bonus,NGC 7023,104.268,15.997,,3728,0
+"patch 7330, bonus",251.7188,-22.0243,scored,"8004 stars compared, 0 brightened",0.9,7330,bonus,Ophiuchus,358.089,14.813,,8004,0
+"patch 7336, bonus",250.3125,-20.7424,scored,"6021 stars compared, 0 brightened",0.9,7336,bonus,Ophiuchus,358.293,16.635,,6021,0
+"patch 7338, bonus",248.9062,-19.4712,scored,"4761 stars compared, 0 brightened",0.9,7338,bonus,Ophiuchus,358.468,18.46,,4761,0
+"patch 10733, bonus",243.2812,-27.2796,scored,"5141 stars compared, 0 brightened",0.9,10733,bonus,Ophiuchus,348.734,17.156,,5141,0
+"patch 10736, bonus",247.5,-28.631,scored,"8436 stars compared, 0 brightened",0.9,10736,bonus,Ophiuchus,350.339,13.507,,8436,0
+"patch 10737, bonus",248.9062,-27.2796,scored,"8756 stars compared, 0 brightened",0.9,10737,bonus,Ophiuchus,352.226,13.462,,8756,0
+"patch 10738, bonus",246.0937,-27.2796,scored,"7311 stars compared, 0 brightened",0.9,10738,bonus,Ophiuchus,350.517,15.335,,7311,0
+"patch 10739, bonus",247.5,-25.9445,scored,"7163 stars compared, 0 brightened",0.9,10739,bonus,Ophiuchus,352.418,15.286,,7163,0
+"patch 10740, bonus",250.3125,-25.9445,scored,"9668 stars compared, 0 brightened",0.9,10740,bonus,Ophiuchus,354.108,13.359,,9668,0
+"patch 10741, bonus",251.7188,-24.6243,scored,"10285 stars compared, 0 brightened",0.9,10741,bonus,Ophiuchus,355.985,13.203,,10285,0
+"patch 10742, bonus",248.9062,-24.6243,scored,"6611 stars compared, 0 brightened",0.9,10742,bonus,Ophiuchus,354.314,15.181,,6611,0
+"patch 10743, bonus",250.3125,-23.318,scored,"7408 stars compared, 0 brightened",0.9,10743,bonus,Ophiuchus,356.205,15.023,,7408,0
+"patch 10744, bonus",244.6875,-25.9445,scored,"5386 stars compared, 0 brightened",0.9,10744,bonus,Ophiuchus,350.653,17.164,,5386,0
+"patch 10745, bonus",246.0937,-24.6243,scored,"5410 stars compared, 0 brightened",0.9,10745,bonus,Ophiuchus,352.57,17.113,,5410,0
+"patch 10746, bonus",243.2812,-24.6243,scored,"4544 stars compared, 0 brightened",0.9,10746,bonus,Ophiuchus,350.75,18.995,,4544,0
+"patch 10747, bonus",244.6875,-23.318,scored,"4584 stars compared, 0 brightened",0.9,10747,bonus,Ophiuchus,352.686,18.942,,4584,0
+"patch 10748, bonus",247.5,-23.318,scored,"5388 stars compared, 0 brightened",0.9,10748,bonus,Ophiuchus,354.484,17.006,,5388,0
+"patch 10749, bonus",248.9062,-22.0243,scored,"5649 stars compared, 0 brightened",0.9,10749,bonus,Ophiuchus,356.392,16.846,,5649,0
+"patch 10750, bonus",246.0937,-22.0243,scored,"4466 stars compared, 0 brightened",0.9,10750,bonus,Ophiuchus,354.62,18.834,,4466,0
+"patch 10751, bonus",247.5,-20.7424,scored,"4494 stars compared, 0 brightened",0.9,10751,bonus,Ophiuchus,356.547,18.673,,4494,0
+"patch 11088, bonus",241.875,-23.318,scored,"3872 stars compared, 0 brightened",0.9,11088,bonus,Ophiuchus,350.807,20.826,,3872,0
+"patch 11089, bonus",243.2812,-22.0243,scored,"3869 stars compared, 0 brightened",0.9,11089,bonus,Ophiuchus,352.767,20.773,,3869,0
+"patch 11092, bonus",244.6875,-20.7424,scored,"3851 stars compared, 0 brightened",0.9,11092,bonus,Ophiuchus,354.722,20.664,,3851,0
+"patch 11093, bonus",246.0937,-19.4712,scored,"3741 stars compared, 0 brightened",0.9,11093,bonus,Ophiuchus,356.673,20.502,,3741,0
+"patch 10678, bonus",237.6562,-35.6853,scored,"6536 stars compared, 0 brightened",0.9,10678,bonus,Lupus I,339.131,14.298,,6536,0
+"patch 10681, bonus",234.8437,-35.6853,scored,"5716 stars compared, 0 brightened",0.9,10681,bonus,Lupus I,337.3,15.744,,5716,0
+"patch 10683, bonus",233.4375,-34.2289,scored,"4921 stars compared, 0 brightened",0.9,10683,bonus,Lupus I,337.281,17.601,,4921,0
+"patch 10684, bonus",236.25,-34.2289,scored,"5334 stars compared, 0 brightened",0.9,10684,bonus,Lupus I,339.184,16.155,,5334,0
+"patch 10685, bonus",237.6562,-32.7972,scored,"5357 stars compared, 0 brightened",0.9,10685,bonus,Lupus I,341.08,16.492,,5357,0
+"patch 10686, bonus",234.8437,-32.7972,scored,"4757 stars compared, 0 brightened",0.9,10686,bonus,Lupus I,339.178,18.005,,4757,0
+"patch 10647, bonus",244.6875,-40.2282,scored,"20120 stars compared, 0 brightened",0.9,10647,bonus,Lupus III,340.16,7.207,,20120,0
+"patch 10652, bonus",241.875,-40.2282,scored,"14964 stars compared, 0 brightened",0.9,10652,bonus,Lupus III,338.597,8.694,,14964,0
+"patch 10653, bonus",243.2812,-38.6822,scored,"13874 stars compared, 0 brightened",0.9,10653,bonus,Lupus III,340.47,9.071,,13874,0
+"patch 10654, bonus",240.4688,-38.6822,scored,"10997 stars compared, 0 brightened",0.9,10654,bonus,Lupus III,338.84,10.568,,10997,0
+"patch 10655, bonus",241.875,-37.1689,scored,"10639 stars compared, 1 brightened",0.9,10655,bonus,Lupus III,340.714,10.932,,10639,1
+"patch 9238, bonus",163.125,-78.2841,scored,"4626 stars compared, 0 brightened",0.9,9238,bonus,Chamaeleon I,296.892,-16.832,,4626,0
+"patch 9239, bonus",165.0,-76.8135,scored,"5137 stars compared, 0 brightened",0.9,9239,bonus,Chamaeleon I,296.586,-15.335,,5137,0
+"patch 9280, bonus",175.0,-76.8135,scored,"5854 stars compared, 0 brightened",0.9,9280,bonus,Chamaeleon I,298.788,-14.52,,5854,0
+"patch 9282, bonus",166.5,-75.3407,scored,"6003 stars compared, 0 brightened",0.9,9282,bonus,Chamaeleon I,296.286,-13.847,,6003,0
+"patch 10281, bonus",196.875,-78.2841,scored,"5169 stars compared, 0 brightened",0.9,10281,bonus,Chamaeleon II,303.777,-15.439,,5169,0
+"patch 10283, bonus",195.0,-76.8135,scored,"5687 stars compared, 0 brightened",0.9,10283,bonus,Chamaeleon II,303.435,-13.95,,5687,0
+"patch 10369, bonus",193.5,-75.3407,scored,"7190 stars compared, 0 brightened",0.9,10369,bonus,Chamaeleon II,303.098,-12.47,,7190,0
+"patch 11934, bonus",285.4688,-38.6822,scored,"5816 stars compared, 0 brightened",0.9,11934,bonus,Corona Australis,358.229,-18.459,,5816,0
+"patch 11935, bonus",286.875,-37.1689,scored,"5233 stars compared, 0 brightened",0.9,11935,bonus,Corona Australis,0.133,-18.975,,5233,0
+"patch 11956, bonus",284.0625,-37.1689,scored,"7051 stars compared, 0 brightened",0.9,11956,bonus,Corona Australis,359.294,-16.881,,7051,0
+"patch 11957, bonus",285.4688,-35.6853,scored,"6798 stars compared, 0 brightened",0.9,11957,bonus,Corona Australis,1.172,-17.392,,6798,0
+"patch 7584, bonus",275.625,-3.5833,scored,"31584 stars compared, 0 brightened",0.9,7584,bonus,Serpens and Aquila,26.425,4.782,,31584,0
+"patch 7585, bonus",277.0312,-2.388,scored,"33762 stars compared, 2 brightened",0.9,7585,bonus,Serpens and Aquila,28.139,4.089,,33762,2
+"patch 7586, bonus",274.2188,-2.388,scored,"20305 stars compared, 0 brightened",0.9,7586,bonus,Serpens and Aquila,26.834,6.58,,20305,0
+"patch 7587, bonus",275.625,-1.1937,scored,"22915 stars compared, 0 brightened",0.9,7587,bonus,Serpens and Aquila,28.553,5.886,,22915,0
+"patch 7590, bonus",277.0312,0.0,scored,"25733 stars compared, 0 brightened",0.9,7590,bonus,Serpens and Aquila,30.267,5.185,,25733,0
+"patch 7591, bonus",278.4375,1.1937,scored,"31334 stars compared, 6 brightened",0.9,7591,bonus,Serpens and Aquila,31.977,4.48,,31334,6
+"patch 7593, bonus",274.2188,0.0,scored,"16409 stars compared, 0 brightened",0.9,7593,bonus,Serpens and Aquila,28.968,7.684,,16409,0
+"patch 7596, bonus",275.625,1.1937,scored,"17421 stars compared, 0 brightened",0.9,7596,bonus,Serpens and Aquila,30.688,6.982,,17421,0
+"patch 7597, bonus",277.0312,2.388,scored,"20451 stars compared, 0 brightened",0.9,7597,bonus,Serpens and Aquila,32.403,6.275,,20451,0
+"patch 7598, bonus",274.2188,2.388,scored,"13041 stars compared, 0 brightened",0.9,7598,bonus,Serpens and Aquila,31.113,8.777,,13041,0
+"patch 7599, bonus",275.625,3.5833,scored,"14560 stars compared, 0 brightened",0.9,7599,bonus,Serpens and Aquila,32.834,8.068,,14560,0
+"patch 7602, bonus",279.8437,2.388,scored,"36510 stars compared, 0 brightened",0.9,7602,bonus,Serpens and Aquila,33.685,3.772,,36510,0
+"patch 7608, bonus",278.4375,3.5833,scored,"23968 stars compared, 0 brightened",0.9,7608,bonus,Serpens and Aquila,34.114,5.566,,23968,0
+"patch 3505, bonus",328.5,44.9939,scored,"8762 stars compared, 0 brightened",0.9,3505,bonus,IC 5146,93.031,-7.331,,8762,0
+"patch 3507, bonus",327.4138,46.5718,scored,"11192 stars compared, 0 brightened",0.9,3507,bonus,IC 5146,93.444,-5.629,,11192,0
+"patch 3508, bonus",330.5172,46.5718,scored,"9060 stars compared, 0 brightened",0.9,3508,bonus,IC 5146,95.127,-6.953,,9060,0
+"patch 3510, bonus",329.4643,48.1412,scored,"11739 stars compared, 0 brightened",0.9,3510,bonus,IC 5146,95.519,-5.274,,11739,0
+"patch 3513, bonus",326.25,48.1412,scored,"13616 stars compared, 1 brightened",0.9,3513,bonus,IC 5146,93.85,-3.92,,13616,1
+"patch 10432, bonus",225.0,-64.9481,scored,"25159 stars compared, 0 brightened",0.9,10432,bonus,Circinus,316.01,-5.393,,25159,0
+"patch 10433, bonus",227.5,-63.4483,scored,"29908 stars compared, 4 brightened",0.9,10433,bonus,Circinus,317.701,-4.622,,29908,4
+"patch 10434, bonus",222.5,-63.4483,scored,"42220 stars compared, 0 brightened",0.9,10434,bonus,Circinus,315.729,-3.562,,42220,0
+"patch 10436, bonus",229.7368,-61.9438,scored,"39230 stars compared, 0 brightened",0.9,10436,bonus,Circinus,319.365,-3.874,,39230,0
+"patch 10378, bonus",183.75,-72.3876,scored,"10128 stars compared, 0 brightened",0.9,10378,bonus,Musca,300.146,-9.713,,10128,0
+"patch 10379, bonus",190.3846,-70.9067,scored,"13739 stars compared, 0 brightened",0.9,10379,bonus,Musca,302.115,-8.051,,13739,0
+"patch 10400, bonus",183.4615,-70.9067,scored,"12953 stars compared, 0 brightened",0.9,10400,bonus,Musca,299.838,-8.261,,12953,0
+"patch 10402, bonus",183.2143,-69.4225,scored,"17347 stars compared, 0 brightened",0.9,10402,bonus,Musca,299.532,-6.806,,17347,0
+"patch 7211, bonus",261.5625,-28.631,scored,"76566 stars compared, 0 brightened",0.9,7211,bonus,Pipe,357.97,3.74,,76566,0
+"patch 7297, bonus",260.1562,-27.2796,scored,"75967 stars compared, 0 brightened",0.9,7297,bonus,Pipe,358.393,5.526,,75967,0
+"patch 7299, bonus",258.75,-25.9445,scored,"48487 stars compared, 0 brightened",0.9,7299,bonus,Pipe,358.777,7.32,,48487,0
+"patch 7300, bonus",261.5625,-25.9445,scored,"80712 stars compared, 0 brightened",0.9,7300,bonus,Pipe,0.211,5.231,,80712,0
+"patch 7301, bonus",262.9688,-24.6243,scored,"81023 stars compared, 0 brightened",0.9,7301,bonus,Pipe,2.019,4.891,,81023,0
+"patch 7302, bonus",260.1562,-24.6243,scored,"55588 stars compared, 0 brightened",0.9,7302,bonus,Pipe,0.6,7.023,,55588,0
+"patch 7303, bonus",261.5625,-23.318,scored,"62788 stars compared, 0 brightened",0.9,7303,bonus,Pipe,2.413,6.681,,62788,0
+"patch 3383, bonus",340.3125,37.1689,scored,"2844 stars compared, 0 brightened",0.9,3383,bonus,Lacerta,96.004,-18.804,,2844,0
+"patch 3389, bonus",338.9062,38.6822,scored,"3400 stars compared, 0 brightened",0.9,3389,bonus,Lacerta,95.818,-16.936,,3400,0
+"patch 3391, bonus",337.5,40.2282,scored,"3600 stars compared, 0 brightened",0.9,3391,bonus,Lacerta,95.705,-15.05,,3600,0
+"patch 3426, bonus",341.7187,38.6822,scored,"2944 stars compared, 0 brightened",0.9,3426,bonus,Lacerta,97.809,-18.038,,2944,0
+"patch 3427, bonus",343.125,40.2282,scored,"3145 stars compared, 0 brightened",0.9,3427,bonus,Lacerta,99.58,-17.189,,3145,0
+"patch 3432, bonus",340.3125,40.2282,scored,"3410 stars compared, 0 brightened",0.9,3432,bonus,Lacerta,97.614,-16.158,,3410,0
+"patch 3433, bonus",341.7187,41.8103,scored,"3453 stars compared, 0 brightened",0.9,3433,bonus,Lacerta,99.378,-15.294,,3453,0
+"patch 3434, bonus",338.9062,41.8103,scored,"3954 stars compared, 0 brightened",0.9,3434,bonus,Lacerta,97.495,-14.256,,3954,0
+"patch 10536, bonus",244.5652,-55.8734,scored,"46823 stars compared, 1 brightened",0.9,10536,bonus,Milky Way band,329.121,-3.902,,46823,1
+"patch 3310, bonus",307.9688,32.7972,scored,"18408 stars compared, 0 brightened",0.9,3310,bonus,Milky Way band,73.198,-4.041,,18408,0
+"patch 915, bonus",34.4118,64.9481,scored,"10166 stars compared, 0 brightened",0.9,915,bonus,Milky Way band,131.898,3.588,,10166,0
+"patch 8005, bonus",285.4688,14.4775,scored,"28691 stars compared, 0 brightened",0.9,8005,bonus,Milky Way band,47.012,4.288,,28691,0
+"patch 9518, bonus",154.0385,-51.2558,scored,"14681 stars compared, 0 brightened",0.9,9518,bonus,Milky Way band,279.757,4.492,,14681,0
+"patch 7362, bonus",268.5937,-16.9578,scored,"67722 stars compared, 0 brightened",0.9,7362,bonus,Milky Way band,11.331,4.403,,67722,0
+"patch 7658, bonus",282.6562,9.5941,scored,"30006 stars compared, 0 brightened",0.9,7658,bonus,Milky Way band,41.397,4.537,,30006,0
+"patch 7624, bonus",289.6875,3.5833,scored,"28635 stars compared, 0 brightened",0.9,7624,bonus,Milky Way band,39.251,-4.422,,28635,0
+"patch 3925, bonus",357.1875,66.4435,scored,"11836 stars compared, 1 brightened",0.9,3925,bonus,Milky Way band,116.716,4.331,,11836,1
+"patch 10622, bonus",257.3438,-32.7972,scored,"72324 stars compared, 0 brightened",0.9,10622,bonus,Milky Way band,352.464,4.317,,72324,0
+"patch 3327, bonus",315.0,40.2282,scored,"16833 stars compared, 1 brightened",0.9,3327,bonus,Milky Way band,82.546,-3.841,,16833,1
+"patch 10362, bonus",236.25,-60.4344,scored,"35680 stars compared, 0 brightened",0.9,10362,bonus,Milky Way band,322.808,-4.445,,35680,0
+"patch 10016, bonus",129.375,-34.2289,scored,"8798 stars compared, 0 brightened",0.9,10016,bonus,Milky Way band,255.051,4.13,,8798,0
+"patch 453, bonus",75.5357,48.1412,scored,"7272 stars compared, 0 brightened",0.9,453,bonus,Milky Way band,159.386,3.842,,7272,0
+"patch 9426, bonus",141.1364,-57.3995,scored,"17504 stars compared, 0 brightened",0.9,9426,bonus,Milky Way band,277.809,-4.997,,17504,0
+"patch 7391, bonus",275.625,-5.9792,scored,"50407 stars compared, 0 brightened",0.9,7391,bonus,Milky Way band,24.298,3.668,,50407,0
+"patch 5540, bonus",98.4375,-1.1937,scored,"7366 stars compared, 0 brightened",0.9,5540,bonus,Milky Way band,211.977,-4.48,,7366,0
+"patch 3555, bonus",336.6,52.8019,scored,"12750 stars compared, 1 brightened",0.9,3555,bonus,Milky Way band,101.926,-4.051,,12750,1
+"patch 339, bonus",84.375,40.2282,scored,"6603 stars compared, 0 brightened",0.9,339,bonus,Milky Way band,169.514,4.535,,6603,0
+"patch 921, bonus",30.9375,66.4435,scored,"9485 stars compared, 0 brightened",0.9,921,bonus,Milky Way band,130.079,4.58,,9485,0
+"patch 5418, bonus",102.6563,-9.5941,scored,"7748 stars compared, 1 brightened",0.9,5418,bonus,Milky Way band,221.397,-4.537,,7748,1
+"patch 3592, bonus",289.6875,23.318,scored,"22827 stars compared, 1 brightened",0.9,3592,bonus,Milky Way band,56.727,4.78,,22827,1
+"patch 10121, bonus",122.3437,-24.6243,scored,"7504 stars compared, 0 brightened",0.9,10121,bonus,Milky Way band,243.644,4.581,,7504,0
+"patch 7312, bonus",264.375,-23.318,scored,"82300 stars compared, 1 brightened",0.9,7312,bonus,Milky Way band,3.818,4.51,,82300,1
+"patch 9808, bonus",128.7931,-46.5718,scored,"15994 stars compared, 0 brightened",0.9,9808,bonus,Milky Way band,264.654,-3.646,,15994,0
+"patch 10574, bonus",259.5,-44.9939,scored,"46490 stars compared, 0 brightened",0.9,10574,bonus,Milky Way band,343.545,-4.177,,46490,0
+"patch 7264, bonus",275.625,-23.318,scored,"78032 stars compared, 0 brightened",0.9,7264,bonus,Milky Way band,8.963,-4.449,,78032,0
+"patch 360, bonus",70.3125,40.2282,scored,"6280 stars compared, 0 brightened",0.9,360,bonus,Milky Way band,163.113,-4.075,,6280,0
+"patch 9434, bonus",136.875,-54.3409,scored,"18155 stars compared, 0 brightened",0.9,9434,bonus,Milky Way band,273.934,-4.603,,18155,0
+"patch 10469, bonus",223.125,-54.3409,scored,"32393 stars compared, 0 brightened",0.9,10469,bonus,Milky Way band,320.072,4.452,,32393,0
+"patch 10115, bonus",123.75,-25.9445,scored,"7393 stars compared, 0 brightened",0.9,10115,bonus,Milky Way band,245.45,4.927,,7393,0
+"patch 7270, bonus",277.0312,-19.4712,scored,"67804 stars compared, 0 brightened",0.9,7270,bonus,Milky Way band,12.989,-3.83,,67804,0
+"patch 5608, bonus",104.0625,8.3855,scored,"6108 stars compared, 0 brightened",0.9,5608,bonus,Milky Way band,205.996,4.875,,6108,0
+"patch 3568, bonus",346.3043,55.8734,scored,"12494 stars compared, 0 brightened",0.9,3568,bonus,Milky Way band,108.371,-3.966,,12494,0
+"patch 3870, bonus",321.1364,57.3995,scored,"14531 stars compared, 0 brightened",0.9,3870,bonus,Milky Way band,97.809,4.997,,14531,0
+"patch 10602, bonus",248.9062,-41.8103,scored,"49656 stars compared, 0 brightened",0.9,10602,bonus,Milky Way band,341.222,3.813,,49656,0
+"patch 3615, bonus",298.125,34.2289,scored,"30476 stars compared, 0 brightened",0.9,3615,bonus,Milky Way band,69.878,3.598,,30476,0
+"patch 9829, bonus",122.3437,-41.8103,scored,"12223 stars compared, 0 brightened",0.9,9829,bonus,Milky Way band,258.095,-4.745,,12223,0
+"patch 376, bonus",79.1379,46.5718,scored,"6796 stars compared, 0 brightened",0.9,376,bonus,Milky Way band,162.104,4.877,,6796,0
+"patch 3917, bonus",337.5,63.4483,scored,"14068 stars compared, 3 brightened",0.9,3917,bonus,Milky Way band,107.886,4.787,,14068,3
+"patch 9944, bonus",115.3125,-31.3882,scored,"10740 stars compared, 0 brightened",0.9,9944,bonus,Milky Way band,246.228,-4.224,,10740,0
+"patch 7194, bonus",271.4062,-30.0,scored,"78426 stars compared, 0 brightened",0.9,7194,bonus,Milky Way band,1.272,-4.298,,78426,0
+"patch 5215, bonus",106.875,-15.7139,scored,"9449 stars compared, 1 brightened",0.9,5215,bonus,Milky Way band,228.735,-3.641,,9449,1
+"patch 6106, bonus",91.4062,30.0,scored,"6398 stars compared, 1 brightened",0.9,6106,bonus,Milky Way band,181.272,4.298,,6398,1
+"patch 805, bonus",43.125,54.3409,scored,"7066 stars compared, 0 brightened",0.9,805,bonus,Milky Way band,140.072,-4.452,,7066,0
+"patch 3922, bonus",342.5,63.4483,scored,"16056 stars compared, 2 brightened",0.9,3922,bonus,Milky Way band,109.847,3.705,,16056,2
+"patch 10546, bonus",250.9615,-51.2558,scored,"48347 stars compared, 0 brightened",0.9,10546,bonus,Milky Way band,335.095,-3.516,,48347,0
+"patch 10409, bonus",188.4375,-66.4435,scored,"41511 stars compared, 1 brightened",0.9,10409,bonus,Milky Way band,301.163,-3.633,,41511,1
+"patch 3850, bonus",310.1786,48.1412,scored,"21694 stars compared, 1 brightened",0.9,3850,bonus,Milky Way band,86.476,3.845,,21694,1
+"patch 833, bonus",63.4091,57.3995,scored,"7368 stars compared, 0 brightened",0.9,833,bonus,Milky Way band,147.599,4.558,,7368,0
+"patch 6085, bonus",94.2188,24.6243,scored,"6459 stars compared, 1 brightened",0.9,6085,bonus,Milky Way band,187.202,3.925,,6459,1
+"patch 10429, bonus",210.6818,-57.3995,scored,"33483 stars compared, 1 brightened",0.9,10429,bonus,Milky Way band,312.449,4.149,,33483,1
+"patch 3596, bonus",292.5,25.9445,scored,"31772 stars compared, 1 brightened",0.9,3596,bonus,Milky Way band,60.256,3.754,,31772,1
+"patch 840, bonus",57.8571,58.9198,scored,"8377 stars compared, 0 brightened",0.9,840,bonus,Milky Way band,144.389,3.763,,8377,0
+"patch 8019, bonus",286.875,18.21,scored,"24815 stars compared, 0 brightened",0.9,8019,bonus,Milky Way band,50.963,4.778,,24815,0
+"patch 362, bonus",68.9062,41.8103,scored,"6801 stars compared, 0 brightened",0.9,362,bonus,Milky Way band,161.222,-3.813,,6801,0
+"patch 10158, bonus",116.7187,-16.9578,scored,"7479 stars compared, 0 brightened",0.9,10158,bonus,Milky Way band,234.338,4.067,,7479,0
+"patch 7466, bonus",282.6562,-9.5941,scored,"50518 stars compared, 0 brightened",0.9,7466,bonus,Milky Way band,24.286,-4.18,,50518,0
+"patch 10630, bonus",239.4643,-48.1412,scored,"39486 stars compared, 0 brightened",0.9,10630,bonus,Milky Way band,332.011,3.922,,39486,0
+"patch 462, bonus",70.9615,51.2558,scored,"7390 stars compared, 0 brightened",0.9,462,bonus,Milky Way band,155.095,3.516,,7390,0
+"patch 10607, bonus",253.125,-37.1689,scored,"44485 stars compared, 0 brightened",0.9,10607,bonus,Milky Way band,346.876,4.373,,44485,0
+"patch 7668, bonus",295.3125,13.248,scored,"24334 stars compared, 0 brightened",0.9,7668,bonus,Milky Way band,50.431,-4.721,,24334,0
+"patch 3684, bonus",300.9375,40.2282,scored,"18778 stars compared, 0 brightened",0.9,3684,bonus,Milky Way band,76.184,4.798,,18778,0
+"patch 9994, bonus",130.7812,-35.6853,scored,"9022 stars compared, 1 brightened",0.9,9994,bonus,Milky Way band,256.913,4.158,,9022,1
+"patch 345, bonus",82.9688,41.8103,scored,"6368 stars compared, 0 brightened",0.9,345,bonus,Milky Way band,167.604,4.491,,6368,0
+"patch 9331, bonus",153.9474,-61.9438,scored,"25620 stars compared, 1 brightened",0.9,9331,bonus,Milky Way band,285.696,-4.398,,25620,1
+"patch 443, bonus",55.0,49.7024,scored,"6737 stars compared, 0 brightened",0.9,443,bonus,Milky Way band,148.737,-4.533,,6737,0
+"patch 897, bonus",30.6818,57.3995,scored,"8538 stars compared, 0 brightened",0.9,897,bonus,Milky Way band,132.449,-4.149,,8538,0
+"patch 6036, bonus",87.1875,18.21,scored,"6207 stars compared, 0 brightened",0.9,6036,bonus,Milky Way band,189.567,-4.926,,6207,0
+"patch 9604, bonus",151.6667,-49.7024,scored,"12536 stars compared, 0 brightened",0.9,9604,bonus,Milky Way band,277.622,4.897,,12536,0
+"patch 6130, bonus",88.5938,32.7972,scored,"7217 stars compared, 0 brightened",0.9,6130,bonus,Milky Way band,177.646,3.591,,7217,0
+"patch 10024, bonus",126.5625,-31.3882,scored,"9340 stars compared, 0 brightened",0.9,10024,bonus,Milky Way band,251.354,3.895,,9340,0
+"patch 5204, bonus",109.6875,-20.7424,scored,"9713 stars compared, 2 brightened",0.9,5204,bonus,Milky Way band,234.439,-3.586,,9713,2
+"patch 5435, bonus",109.6875,-3.5833,scored,"6697 stars compared, 0 brightened",0.9,5435,bonus,Milky Way band,219.251,4.422,,6697,0
+"patch 9339, bonus",147.8571,-58.9198,scored,"24885 stars compared, 0 brightened",0.9,9339,bonus,Milky Way band,281.473,-3.765,,24885,0
+"patch 3679, bonus",308.7931,46.5718,scored,"22839 stars compared, 0 brightened",0.9,3679,bonus,Milky Way band,84.654,3.646,,22839,0
+"patch 3516, bonus",328.3333,49.7024,scored,"14526 stars compared, 0 brightened",0.9,3516,bonus,Milky Way band,95.904,-3.589,,14526,0
+"patch 3851, bonus",311.6667,49.7024,scored,"18700 stars compared, 0 brightened",0.9,3851,bonus,Milky Way band,88.312,4.038,,18700,0
+"patch 3554, bonus",334.0385,51.2558,scored,"13141 stars compared, 1 brightened",0.9,3554,bonus,Milky Way band,99.757,-4.492,,13141,1
+"patch 3306, bonus",305.1562,30.0,scored,"20604 stars compared, 0 brightened",0.9,3306,bonus,Milky Way band,69.52,-3.694,,20604,0
+"patch 3511, bonus",331.6667,49.7024,scored,"12093 stars compared, 0 brightened",0.9,3511,bonus,Milky Way band,97.622,-4.897,,12093,0
+"patch 3311, bonus",309.375,34.2289,scored,"17289 stars compared, 0 brightened",0.9,3311,bonus,Milky Way band,75.051,-4.13,,17289,0
+"patch 5513, bonus",99.8437,-4.7802,scored,"7539 stars compared, 0 brightened",0.9,5513,bonus,Milky Way band,215.823,-4.856,,7539,0
+"patch 9337, bonus",150.75,-60.4344,scored,"27109 stars compared, 2 brightened",0.9,9337,bonus,Milky Way band,283.56,-4.062,,27109,2
+"patch 7271, bonus",278.4375,-18.21,scored,"58992 stars compared, 0 brightened",0.9,7271,bonus,Milky Way band,14.725,-4.434,,58992,0
+"patch 3245, bonus",299.5312,22.0243,scored,"25030 stars compared, 0 brightened",0.9,3245,bonus,Milky Way band,60.061,-3.767,,25030,0
+"patch 7183, bonus",270.0,-31.3882,scored,"79085 stars compared, 1 brightened",0.9,7183,bonus,Milky Way band,359.465,-3.922,,79085,1
+"patch 792, bonus",48.6,52.8019,scored,"7348 stars compared, 0 brightened",0.9,792,bonus,Milky Way band,143.67,-4.216,,7348,0
+"patch 328, bonus",75.9375,34.2289,scored,"5840 stars compared, 0 brightened",0.9,328,bonus,Milky Way band,170.61,-4.398,,5840,0
+"patch 3307, bonus",306.5625,31.3882,scored,"19434 stars compared, 0 brightened",0.9,3307,bonus,Milky Way band,71.354,-3.895,,19434,0
+"patch 10641, bonus",244.5,-44.9939,scored,"41328 stars compared, 0 brightened",0.9,10641,bonus,Milky Way band,336.699,3.91,,41328,0
+"patch 760, bonus",6.4286,58.9198,scored,"10739 stars compared, 0 brightened",0.9,760,bonus,Milky Way band,119.61,-3.786,,10739,0
+"patch 5950, bonus",88.5938,16.9578,scored,"6526 stars compared, 0 brightened",0.9,5950,bonus,Milky Way band,191.331,-4.403,,6526,0
+"patch 9633, bonus",142.5,-44.9939,scored,"11198 stars compared, 0 brightened",0.9,9633,bonus,Milky Way band,269.819,4.539,,11198,0
+"patch 10549, bonus",255.5357,-48.1412,scored,"47432 stars compared, 1 brightened",0.9,10549,bonus,Milky Way band,339.386,-3.842,,47432,1
+"patch 10156, bonus",118.125,-18.21,scored,"7130 stars compared, 0 brightened",0.9,10156,bonus,Milky Way band,236.1,4.594,,7130,0
+"patch 755, bonus",10.7143,58.9198,scored,"9101 stars compared, 0 brightened",0.9,755,bonus,Milky Way band,121.822,-3.933,,9101,0
+"patch 3260, bonus",303.75,25.9445,scored,"16815 stars compared, 1 brightened",0.9,3260,bonus,Milky Way band,65.45,-4.927,,16815,1
+"patch 7609, bonus",279.8437,4.7802,scored,"28143 stars compared, 0 brightened",0.9,7609,bonus,Milky Way band,35.823,4.856,,28143,0
+"patch 3235, bonus",298.125,18.21,scored,"22684 stars compared, 0 brightened",0.9,3235,bonus,Milky Way band,56.1,-4.594,,22684,0
+"patch 898, bonus",26.5909,57.3995,scored,"8124 stars compared, 1 brightened",0.9,898,bonus,Milky Way band,130.304,-4.684,,8124,1
+"patch 9456, bonus",135.0,-52.8019,scored,"17739 stars compared, 0 brightened",0.9,9456,bonus,Milky Way band,272.038,-4.414,,17739,0
+"patch 10145, bonus",119.5312,-22.0243,scored,"8041 stars compared, 0 brightened",0.9,10145,bonus,Milky Way band,240.061,3.767,,8041,0
+"patch 10759, bonus",195.0,-58.9198,scored,"32525 stars compared, 1 brightened",0.9,10759,bonus,Milky Way band,304.039,3.934,,32525,1
+"patch 3500, bonus",320.8065,43.4069,scored,"12179 stars compared, 0 brightened",0.9,3500,bonus,Milky Way band,87.836,-4.833,,12179,0
+"patch 9464, bonus",131.6667,-49.7024,scored,"15978 stars compared, 0 brightened",0.9,9464,bonus,Milky Way band,268.312,-4.038,,15978,0
+"patch 3855, bonus",315.0,52.8019,scored,"6269 stars compared, 0 brightened",0.9,3855,bonus,Milky Way band,92.038,4.414,,6269,0
+"patch 10391, bonus",219.7059,-64.9481,scored,"33648 stars compared, 0 brightened",0.9,10391,bonus,Milky Way band,313.989,-4.407,,33648,0
+"patch 10459, bonus",228.6,-52.8019,scored,"34882 stars compared, 0 brightened",0.9,10459,bonus,Milky Way band,323.67,4.216,,34882,0
+"patch 9496, bonus",170.2174,-55.8734,scored,"17214 stars compared, 0 brightened",0.9,9496,bonus,Milky Way band,290.415,4.782,,17214,0
+"patch 3681, bonus",299.5312,38.6822,scored,"19578 stars compared, 0 brightened",0.9,3681,bonus,Milky Way band,74.292,4.915,,19578,0
+"patch 10631, bonus",240.5172,-46.5718,scored,"32710 stars compared, 0 brightened",0.9,10631,bonus,Milky Way band,333.582,4.643,,32710,0
+"patch 7182, bonus",268.5937,-32.7972,scored,"80221 stars compared, 0 brightened",0.9,7182,bonus,Milky Way band,357.646,-3.591,,80221,0
+"patch 7319, bonus",267.1875,-18.21,scored,"69917 stars compared, 0 brightened",0.9,7319,bonus,Milky Way band,9.567,4.926,,69917,0
+"patch 3547, bonus",350.2174,55.8734,scored,"10831 stars compared, 0 brightened",0.9,3547,bonus,Milky Way band,110.415,-4.782,,10831,0
+"patch 10768, bonus",199.2857,-58.9198,scored,"36110 stars compared, 2 brightened",0.9,10768,bonus,Milky Way band,306.252,3.786,,36110,2
+"patch 484, bonus",70.2,52.8019,scored,"6992 stars compared, 0 brightened",0.9,484,bonus,Milky Way band,153.619,4.178,,6992,0
+"patch 10585, bonus",262.9688,-41.8103,scored,"47509 stars compared, 0 brightened",0.9,10585,bonus,Milky Way band,347.604,-4.491,,47509,0
+"patch 9308, bonus",166.7647,-64.9481,scored,"28051 stars compared, 1 brightened",0.9,9308,bonus,Milky Way band,292.167,-4.281,,28051,1
+"patch 842, bonus",56.25,60.4344,scored,"7895 stars compared, 0 brightened",0.9,842,bonus,Milky Way band,142.808,4.445,,7895,0
+"patch 9971, bonus",112.5,-25.9445,scored,"10181 stars compared, 0 brightened",0.9,9971,bonus,Milky Way band,240.256,-3.754,,10181,0
+"patch 5955, bonus",101.25,13.248,scored,"5958 stars compared, 0 brightened",0.9,5955,bonus,Milky Way band,200.392,4.598,,5958,0
+"patch 3614, bonus",296.7187,32.7972,scored,"27934 stars compared, 1 brightened",0.9,3614,bonus,Milky Way band,68.047,3.887,,27934,1
+"patch 5206, bonus",108.2812,-19.4712,scored,"9004 stars compared, 0 brightened",0.9,5206,bonus,Milky Way band,232.698,-4.17,,9004,0
+"patch 7210, bonus",260.1562,-30.0,scored,"81154 stars compared, 0 brightened",0.9,7210,bonus,Milky Way band,356.144,3.984,,81154,0
+"patch 830, bonus",42.5,63.4483,scored,"9498 stars compared, 0 brightened",0.9,830,bonus,Milky Way band,135.729,3.562,,9498,0
+"patch 812, bonus",37.1739,55.8734,scored,"7899 stars compared, 0 brightened",0.9,812,bonus,Milky Way band,136.329,-4.448,,7899,0
+"patch 3557, bonus",343.125,54.3409,scored,"11433 stars compared, 0 brightened",0.9,3557,bonus,Milky Way band,106.07,-4.59,,11433,0
+"patch 7571, bonus",286.875,-1.1937,scored,"29637 stars compared, 0 brightened",0.9,7571,bonus,Milky Way band,33.701,-4.118,,29637,0
+"patch 5507, bonus",101.25,-5.9792,scored,"8192 stars compared, 0 brightened",0.9,5507,bonus,Milky Way band,217.531,-4.15,,8192,0
+"patch 10548, bonus",255.0,-49.7024,scored,"40808 stars compared, 0 brightened",0.9,10548,bonus,Milky Way band,337.932,-4.519,,40808,0
+"patch 486, bonus",69.375,54.3409,scored,"6792 stars compared, 0 brightened",0.9,486,bonus,Milky Way band,152.138,4.833,,6792,0
+"patch 455, bonus",75.0,49.7024,scored,"6932 stars compared, 0 brightened",0.9,455,bonus,Milky Way band,157.932,4.519,,6932,0
+"patch 10123, bonus",120.9375,-23.318,scored,"7656 stars compared, 0 brightened",0.9,10123,bonus,Milky Way band,241.848,4.193,,7656,0
+"patch 3512, bonus",324.3103,46.5718,scored,"13943 stars compared, 0 brightened",0.9,3512,bonus,Milky Way band,91.823,-4.236,,13943,0
+"patch 750, bonus",2.0455,57.3995,scored,"9806 stars compared, 0 brightened",0.9,750,bonus,Milky Way band,117.108,-4.982,,9806,0
+"patch 937, bonus",8.4375,66.4435,scored,"11670 stars compared, 0 brightened",0.9,937,bonus,Milky Way band,121.163,3.633,,11670,0
+"patch 934, bonus",14.0625,66.4435,scored,"11778 stars compared, 1 brightened",0.9,934,bonus,Milky Way band,123.414,3.576,,11778,1
+"patch 9466, bonus",130.1786,-48.1412,scored,"16510 stars compared, 1 brightened",0.9,9466,bonus,Milky Way band,266.476,-3.845,,16510,1
+"patch 8016, bonus",286.875,15.7139,scored,"35502 stars compared, 0 brightened",0.9,8016,bonus,Milky Way band,48.735,3.641,,35502,0
+"patch 7363, bonus",270.0,-15.7139,scored,"66788 stars compared, 0 brightened",0.9,7363,bonus,Milky Way band,13.086,3.852,,66788,0
+"patch 3685, bonus",302.3438,41.8103,scored,"18787 stars compared, 0 brightened",0.9,3685,bonus,Milky Way band,78.095,4.745,,18787,0
+"patch 10430, bonus",206.5909,-57.3995,scored,"28057 stars compared, 1 brightened",0.9,10430,bonus,Milky Way band,310.304,4.684,,28057,1
+"patch 5988, bonus",98.4375,18.21,scored,"6048 stars compared, 1 brightened",0.9,5988,bonus,Milky Way band,194.725,4.434,,6048,1
+"patch 320, bonus",78.75,31.3882,scored,"6566 stars compared, 0 brightened",0.9,320,bonus,Milky Way band,174.309,-4.178,,6566,0
+"patch 9946, bonus",113.9062,-30.0,scored,"10143 stars compared, 1 brightened",0.9,9946,bonus,Milky Way band,244.422,-4.606,,10143,1
+"patch 10467, bonus",217.1739,-55.8734,scored,"31107 stars compared, 0 brightened",0.9,10467,bonus,Milky Way band,316.329,4.448,,31107,0
+"patch 3867, bonus",318.913,55.8734,scored,"14952 stars compared, 1 brightened",0.9,3867,bonus,Milky Way band,95.857,4.796,,14952,1
+"patch 5557, bonus",105.4688,4.7802,scored,"6344 stars compared, 0 brightened",0.9,5557,bonus,Milky Way band,209.857,4.495,,6344,0
+"patch 5237, bonus",105.4688,-14.4775,scored,"8348 stars compared, 0 brightened",0.9,5237,bonus,Milky Way band,227.012,-4.288,,8348,0
+"patch 10468, bonus",221.087,-55.8734,scored,"42295 stars compared, 0 brightened",0.9,10468,bonus,Milky Way band,318.35,3.581,,42295,0
+"patch 7557, bonus",285.4688,-4.7802,scored,"35868 stars compared, 0 brightened",0.9,7557,bonus,Milky Way band,29.857,-4.495,,35868,0
+"patch 6045, bonus",85.7812,22.0243,scored,"6405 stars compared, 1 brightened",0.9,6045,bonus,Milky Way band,185.606,-4.089,,6405,1
+"patch 6104, bonus",92.8125,28.631,scored,"5963 stars compared, 0 brightened",0.9,6104,bonus,Milky Way band,183.067,4.716,,5963,0
+"patch 9489, bonus",177.9545,-57.3995,scored,"20195 stars compared, 0 brightened",0.9,9489,bonus,Milky Way band,294.941,4.544,,20195,0
+"patch 5551, bonus",95.625,3.5833,scored,"6616 stars compared, 0 brightened",0.9,5551,bonus,Milky Way band,206.425,-4.782,,6616,0
+"patch 10534, bonus",249.375,-54.3409,scored,"34058 stars compared, 0 brightened",0.9,10534,bonus,Milky Way band,332.138,-4.833,,34058,0
+"patch 5389, bonus",113.9062,-12.0247,scored,"7331 stars compared, 0 brightened",0.9,5389,bonus,Milky Way band,228.69,4.117,,7331,0
+"patch 10588, bonus",264.375,-40.2282,scored,"54194 stars compared, 0 brightened",0.9,10588,bonus,Milky Way band,349.514,-4.535,,54194,0
+"patch 6069, bonus",82.9688,24.6243,scored,"5775 stars compared, 0 brightened",0.9,6069,bonus,Milky Way band,182.019,-4.891,,5775,0
+"patch 5937, bonus",91.4062,12.0247,scored,"6446 stars compared, 0 brightened",0.9,5937,bonus,Milky Way band,196.982,-4.465,,6446,0
+"patch 829, bonus",47.5,63.4483,scored,"8377 stars compared, 0 brightened",0.9,829,bonus,Milky Way band,137.701,4.622,,8377,0
+"patch 9458, bonus",133.2692,-51.2558,scored,"16382 stars compared, 1 brightened",0.9,9458,bonus,Milky Way band,270.165,-4.227,,16382,1
+"patch 3923, bonus",346.7647,64.9481,scored,"14681 stars compared, 4 brightened",0.9,3923,bonus,Milky Way band,112.167,4.281,,14681,4
+"patch 10606, bonus",251.7188,-38.6822,scored,"44071 stars compared, 1 brightened",0.9,10606,bonus,Milky Way band,344.998,4.261,,44071,1
+"patch 7195, bonus",272.8125,-28.631,scored,"82432 stars compared, 0 brightened",0.9,7195,bonus,Milky Way band,3.067,-4.716,,82432,0
+"patch 7467, bonus",284.0625,-8.3855,scored,"38633 stars compared, 0 brightened",0.9,7467,bonus,Milky Way band,25.996,-4.875,,38633,0
+"patch 10786, bonus",182.0455,-57.3995,scored,"19402 stars compared, 0 brightened",0.9,10786,bonus,Milky Way band,297.108,4.982,,19402,0
+"patch 10589, bonus",265.7812,-38.6822,scored,"64252 stars compared, 0 brightened",0.9,10589,bonus,Milky Way band,351.406,-4.644,,64252,0
+"patch 3866, bonus",316.875,54.3409,scored,"11190 stars compared, 0 brightened",0.9,3866,bonus,Milky Way band,93.934,4.603,,11190,0
+"patch 6120, bonus",81.5625,28.631,scored,"6299 stars compared, 0 brightened",0.9,6120,bonus,Milky Way band,177.97,-3.74,,6299,0
+"patch 3854, bonus",313.2692,51.2558,scored,"10888 stars compared, 1 brightened",0.9,3854,bonus,Milky Way band,90.165,4.227,,10888,1
+"patch 5915, bonus",92.8125,10.8069,scored,"6961 stars compared, 0 brightened",0.9,5915,bonus,Milky Way band,198.717,-3.842,,6961,0
+"patch 9510, bonus",159.375,-54.3409,scored,"20234 stars compared, 0 brightened",0.9,9510,bonus,Milky Way band,284.133,3.568,,20234,0
+"patch 3323, bonus",312.1875,37.1689,scored,"16651 stars compared, 0 brightened",0.9,3323,bonus,Milky Way band,78.783,-4.122,,16651,0
+"patch 9487, bonus",166.3043,-55.8734,scored,"19872 stars compared, 0 brightened",0.9,9487,bonus,Milky Way band,288.371,3.966,,19872,0
+"patch 5999, bonus",95.625,23.318,scored,"6531 stars compared, 0 brightened",0.9,5999,bonus,Milky Way band,188.963,4.449,,6531,0
+"patch 3256, bonus",300.9375,23.318,scored,"22355 stars compared, 0 brightened",0.9,3256,bonus,Milky Way band,61.848,-4.193,,22355,0
+"patch 330, bonus",74.5312,35.6853,scored,"5944 stars compared, 0 brightened",0.9,330,bonus,Milky Way band,168.747,-4.418,,5944,0
+"patch 3322, bonus",310.7812,35.6853,scored,"16597 stars compared, 0 brightened",0.9,3322,bonus,Milky Way band,76.913,-4.158,,16597,0
+"patch 10365, bonus",243.4091,-57.3995,scored,"37381 stars compared, 0 brightened",0.9,10365,bonus,Milky Way band,327.599,-4.558,,37381,0
+"patch 9992, bonus",132.1875,-37.1689,scored,"9608 stars compared, 0 brightened",0.9,9992,bonus,Milky Way band,258.783,4.122,,9608,0
+"patch 922, bonus",25.3125,66.4435,scored,"9976 stars compared, 0 brightened",0.9,922,bonus,Milky Way band,127.888,4.052,,9976,0
+"patch 7316, bonus",267.1875,-20.7424,scored,"83667 stars compared, 1 brightened",0.9,7316,bonus,Milky Way band,7.384,3.631,,83667,1
+"patch 9302, bonus",171.5625,-66.4435,scored,"24739 stars compared, 3 brightened",0.9,9302,bonus,Milky Way band,294.554,-4.967,,24739,3
+"patch 10406, bonus",194.0625,-66.4435,scored,"42165 stars compared, 2 brightened",0.9,10406,bonus,Milky Way band,303.414,-3.576,,42165,2
+"patch 7176, bonus",267.1875,-37.1689,scored,"73965 stars compared, 0 brightened",0.9,7176,bonus,Milky Way band,353.281,-4.814,,73965,0
+"patch 7221, bonus",274.2188,-24.6243,scored,"82525 stars compared, 0 brightened",0.9,7221,bonus,Milky Way band,7.202,-3.925,,82525,0
+"patch 7581, bonus",288.2812,2.388,scored,"32960 stars compared, 0 brightened",0.9,7581,bonus,Milky Way band,37.538,-3.728,,32960,0
+"patch 3611, bonus",295.3125,31.3882,scored,"25848 stars compared, 1 brightened",0.9,3611,bonus,Milky Way band,66.228,4.224,,25848,1
+"patch 10405, bonus",199.6875,-66.4435,scored,"42078 stars compared, 2 brightened",0.9,10405,bonus,Milky Way band,305.661,-3.717,,42078,2
+"patch 5532, bonus",106.875,1.1937,scored,"6647 stars compared, 0 brightened",0.9,5532,bonus,Milky Way band,213.701,4.118,,6647,0
+"patch 352, bonus",73.125,37.1689,scored,"5976 stars compared, 0 brightened",0.9,352,bonus,Milky Way band,166.876,-4.373,,5976,0
+"patch 7659, bonus",284.0625,10.8069,scored,"34078 stars compared, 0 brightened",0.9,7659,bonus,Milky Way band,43.108,3.85,,34078,0
+"patch 5559, bonus",104.0625,5.9792,scored,"6571 stars compared, 0 brightened",0.9,5559,bonus,Milky Way band,208.15,3.789,,6571,0
+"patch 3913, bonus",330.75,60.4344,scored,"17123 stars compared, 1 brightened",0.9,3913,bonus,Milky Way band,103.56,4.062,,17123,1
+"patch 9635, bonus",140.8065,-43.4069,scored,"9784 stars compared, 0 brightened",0.9,9635,bonus,Milky Way band,267.836,4.833,,9784,0
+"patch 5948, bonus",90.0,15.7139,scored,"6650 stars compared, 0 brightened",0.9,5948,bonus,Milky Way band,193.086,-3.852,,6650,0
+"patch 916, bonus",39.7059,64.9481,scored,"8758 stars compared, 0 brightened",0.9,916,bonus,Milky Way band,133.989,4.407,,8758,0
+"patch 10618, bonus",254.5312,-35.6853,scored,"49504 stars compared, 0 brightened",0.9,10618,bonus,Milky Way band,348.747,4.418,,49504,0
+"patch 785, bonus",53.6538,51.2558,scored,"7226 stars compared, 0 brightened",0.9,785,bonus,Milky Way band,147.123,-3.786,,7226,0
+"patch 10763, bonus",186.4286,-58.9198,scored,"27931 stars compared, 0 brightened",0.9,10763,bonus,Milky Way band,299.61,3.786,,27931,0
+"patch 7373, bonus",271.4062,-12.0247,scored,"46428 stars compared, 0 brightened",0.9,7373,bonus,Milky Way band,16.982,4.465,,46428,0
+"patch 10410, bonus",182.8125,-66.4435,scored,"36649 stars compared, 1 brightened",0.9,10410,bonus,Milky Way band,298.925,-3.885,,36649,1
+"patch 491, bonus",64.5652,55.8734,scored,"7562 stars compared, 0 brightened",0.9,491,bonus,Milky Way band,149.121,3.902,,7562,0
+"patch 3916, bonus",333.9474,61.9438,scored,"16491 stars compared, 10 brightened",0.9,3916,bonus,Milky Way band,105.696,4.398,,16491,10
+"patch 7665, bonus",293.9062,12.0247,scored,"28737 stars compared, 0 brightened",0.9,7665,bonus,Milky Way band,48.69,-4.117,,28737,0
+"patch 7390, bonus",274.2188,-7.1808,scored,"41880 stars compared, 0 brightened",0.9,7390,bonus,Milky Way band,22.578,4.339,,41880,0
+"patch 9310, bonus",162.5,-63.4483,scored,"30930 stars compared, 2 brightened",0.9,9310,bonus,Milky Way band,289.847,-3.705,,30930,2
+"patch 7574, bonus",288.2812,0.0,scored,"29853 stars compared, 0 brightened",0.9,7574,bonus,Milky Way band,35.41,-4.824,,29853,0
+"patch 6039, bonus",87.1875,20.7424,scored,"6613 stars compared, 0 brightened",0.9,6039,bonus,Milky Way band,187.384,-3.631,,6613,0
+"patch 3912, bonus",327.8571,58.9198,scored,"17243 stars compared, 0 brightened",0.9,3912,bonus,Milky Way band,101.473,3.765,,17243,0
+"patch 933, bonus",19.6875,66.4435,scored,"11131 stars compared, 1 brightened",0.9,933,bonus,Milky Way band,125.661,3.717,,11131,1
+"patch 7384, bonus",272.8125,-10.8069,scored,"51479 stars compared, 0 brightened",0.9,7384,bonus,Milky Way band,18.717,3.842,,51479,0
+"patch 10396, bonus",214.4118,-64.9481,scored,"45467 stars compared, 0 brightened",0.9,10396,bonus,Milky Way band,311.898,-3.588,,45467,0
+"patch 5212, bonus",106.875,-18.21,scored,"8986 stars compared, 1 brightened",0.9,5212,bonus,Milky Way band,230.963,-4.778,,8986,1
+"patch 9432, bonus",138.913,-55.8734,scored,"18027 stars compared, 0 brightened",0.9,9432,bonus,Milky Way band,275.857,-4.796,,18027,0
+"patch 10632, bonus",235.0,-49.7024,scored,"33173 stars compared, 0 brightened",0.9,10632,bonus,Milky Way band,328.737,4.533,,33173,0
+"patch 3498, bonus",316.4062,41.8103,scored,"17546 stars compared, 0 brightened",0.9,3498,bonus,Milky Way band,84.438,-3.589,,17546,0
+"patch 5549, bonus",97.0312,2.388,scored,"7183 stars compared, 0 brightened",0.9,5549,bonus,Milky Way band,208.139,-4.089,,7183,0
+"patch 354, bonus",71.7188,38.6822,scored,"6264 stars compared, 0 brightened",0.9,354,bonus,Milky Way band,164.998,-4.261,,6264,0
+"patch 9603, bonus",148.3333,-49.7024,scored,"15781 stars compared, 0 brightened",0.9,9603,bonus,Milky Way band,275.904,3.589,,15781,0
+"patch 10603, bonus",250.3125,-40.2282,scored,"47088 stars compared, 1 brightened",0.9,10603,bonus,Milky Way band,343.113,4.075,,47088,1
+"patch 3926, bonus",351.5625,66.4435,scored,"11962 stars compared, 1 brightened",0.9,3926,bonus,Milky Way band,114.554,4.967,,11962,1
+"patch 10393, bonus",210.9375,-66.4435,scored,"33446 stars compared, 1 brightened",0.9,10393,bonus,Milky Way band,310.079,-4.58,,33446,1
+"patch 10535, bonus",250.2,-52.8019,scored,"41020 stars compared, 0 brightened",0.9,10535,bonus,Milky Way band,333.619,-4.178,,41020,0
+"patch 5610, bonus",102.6563,9.5941,scored,"6323 stars compared, 0 brightened",0.9,5610,bonus,Milky Way band,204.286,4.18,,6323,0
+"patch 9807, bonus",123.3871,-43.4069,scored,"12169 stars compared, 0 brightened",0.9,9807,bonus,Milky Way band,259.859,-4.969,,12169,0
+"patch 6139, bonus",87.1875,37.1689,scored,"6008 stars compared, 0 brightened",0.9,6139,bonus,Milky Way band,173.281,4.814,,6008,0
+"patch 3558, bonus",339.375,54.3409,scored,"13352 stars compared, 0 brightened",0.9,3558,bonus,Milky Way band,104.133,-3.568,,13352,0
+"patch 3610, bonus",293.9062,30.0,scored,"23615 stars compared, 0 brightened",0.9,3610,bonus,Milky Way band,64.422,4.606,,23615,0
+"patch 10623, bonus",258.75,-31.3882,scored,"80356 stars compared, 1 brightened",0.9,10623,bonus,Milky Way band,354.309,4.178,,80356,1
+"patch 7387, bonus",272.8125,-8.3855,scored,"36453 stars compared, 0 brightened",0.9,7387,bonus,Milky Way band,20.852,4.997,,36453,0
+"patch 9490, bonus",173.8636,-57.3995,scored,"22203 stars compared, 0 brightened",0.9,9490,bonus,Milky Way band,292.807,3.971,,22203,0
+"patch 5906, bonus",94.2188,7.1808,scored,"6880 stars compared, 0 brightened",0.9,5906,bonus,Milky Way band,202.578,-4.339,,6880,0
+"patch 5383, bonus",115.3125,-13.248,scored,"6891 stars compared, 0 brightened",0.9,5383,bonus,Milky Way band,230.431,4.721,,6891,0
+"patch 5904, bonus",95.625,5.9792,scored,"6920 stars compared, 0 brightened",0.9,5904,bonus,Milky Way band,204.298,-3.668,,6920,0
+"patch 7612, bonus",281.25,5.9792,scored,"35246 stars compared, 0 brightened",0.9,7612,bonus,Milky Way band,37.531,4.15,,35246,0
+"patch 7630, bonus",291.0938,7.1808,scored,"32788 stars compared, 0 brightened",0.9,7630,bonus,Milky Way band,43.096,-3.983,,32788,0
+"patch 9837, bonus",119.5312,-38.6822,scored,"11151 stars compared, 0 brightened",0.9,9837,bonus,Milky Way band,254.292,-4.915,,11151,0
+"patch 3696, bonus",303.3871,43.4069,scored,"17784 stars compared, 0 brightened",0.9,3696,bonus,Milky Way band,79.859,4.969,,17784,0
+"patch 8004, bonus",284.0625,13.248,scored,"23414 stars compared, 0 brightened",0.9,8004,bonus,Milky Way band,45.293,4.951,,23414,0
+"patch 807, bonus",41.087,55.8734,scored,"8293 stars compared, 1 brightened",0.9,807,bonus,Milky Way band,138.35,-3.581,,8293,1
+"patch 3593, bonus",291.0938,24.6243,scored,"26953 stars compared, 1 brightened",0.9,3593,bonus,Milky Way band,58.487,4.251,,26953,1
+"patch 9609, bonus",146.25,-48.1412,scored,"13982 stars compared, 0 brightened",0.9,9609,bonus,Milky Way band,273.85,3.92,,13982,0
+"patch 7631, bonus",292.5,8.3855,scored,"26695 stars compared, 0 brightened",0.9,7631,bonus,Milky Way band,44.821,-4.643,,26695,0
+"patch 7289, bonus",279.8437,-14.4775,scored,"56511 stars compared, 0 brightened",0.9,7289,bonus,Milky Way band,18.673,-3.937,,56511,0
+"patch 938, bonus",2.8125,66.4435,scored,"12702 stars compared, 2 brightened",0.9,938,bonus,Milky Way band,118.925,3.885,,12702,2
+"patch 756, bonus",15.0,58.9198,scored,"9118 stars compared, 0 brightened",0.9,756,bonus,Milky Way band,124.039,-3.934,,9118,0
+"patch 7313, bonus",265.7812,-22.0243,scored,"84402 stars compared, 1 brightened",0.9,7313,bonus,Milky Way band,5.606,4.089,,84402,1
+"patch 9984, bonus",135.0,-40.2282,scored,"10075 stars compared, 0 brightened",0.9,9984,bonus,Milky Way band,262.546,3.841,,10075,0
+"patch 6047, bonus",84.375,23.318,scored,"5833 stars compared, 0 brightened",0.9,6047,bonus,Milky Way band,183.818,-4.51,,5833,0
+"patch 9977, bonus",111.0937,-24.6243,scored,"9979 stars compared, 1 brightened",0.9,9977,bonus,Milky Way band,238.487,-4.251,,9979,1
+"patch 9509, bonus",163.125,-54.3409,scored,"16907 stars compared, 0 brightened",0.9,9509,bonus,Milky Way band,286.07,4.59,,16907,0
+"patch 5239, bonus",104.0625,-13.248,scored,"8059 stars compared, 0 brightened",0.9,5239,bonus,Milky Way band,225.293,-4.951,,8059,0
+"patch 10571, bonus",259.1379,-46.5718,scored,"39057 stars compared, 0 brightened",0.9,10571,bonus,Milky Way band,342.104,-4.877,,39057,0
+"patch 6122, bonus",80.1562,30.0,scored,"6556 stars compared, 0 brightened",0.9,6122,bonus,Milky Way band,176.144,-3.984,,6556,0
+"patch 9979, bonus",109.6875,-23.318,scored,"9566 stars compared, 2 brightened",0.9,9979,bonus,Milky Way band,236.727,-4.78,,9566,2
+"patch 5424, bonus",112.5,-8.3855,scored,"6538 stars compared, 0 brightened",0.9,5424,bonus,Milky Way band,224.821,4.643,,6538,0
+"patch 5521, bonus",108.2812,-2.388,scored,"7385 stars compared, 0 brightened",0.9,5521,bonus,Milky Way band,217.538,3.728,,7385,0
+"patch 7556, bonus",284.0625,-5.9792,scored,"47817 stars compared, 0 brightened",0.9,7556,bonus,Milky Way band,28.15,-3.789,,47817,0
+"patch 5526, bonus",108.2812,0.0,scored,"6493 stars compared, 0 brightened",0.9,5526,bonus,Milky Way band,215.41,4.824,,6493,0
+"patch 10644, bonus",245.3226,-43.4069,scored,"36650 stars compared, 0 brightened",0.9,10644,bonus,Milky Way band,338.239,4.623,,36650,0
+"patch 9642, bonus",136.4062,-41.8103,scored,"11170 stars compared, 0 brightened",0.9,9642,bonus,Milky Way band,264.438,3.589,,11170,0
+"patch 5426, bonus",111.0937,-7.1808,scored,"6693 stars compared, 0 brightened",0.9,5426,bonus,Milky Way band,223.096,3.983,,6693,0
+"patch 10619, bonus",255.9375,-34.2289,scored,"60593 stars compared, 0 brightened",0.9,10619,bonus,Milky Way band,350.61,4.398,,60593,0
+"patch 9516, bonus",156.6,-52.8019,scored,"16501 stars compared, 1 brightened",0.9,9516,bonus,Milky Way band,281.926,4.051,,16501,1
+"patch 5416, bonus",104.0625,-10.8069,scored,"8275 stars compared, 1 brightened",0.9,5416,bonus,Milky Way band,223.108,-3.85,,8275,1
+"patch 9301, bonus",177.1875,-66.4435,scored,"30045 stars compared, 1 brightened",0.9,9301,bonus,Milky Way band,296.716,-4.331,,30045,1
+"patch 337, bonus",85.7812,38.6822,scored,"6213 stars compared, 0 brightened",0.9,337,bonus,Milky Way band,171.406,4.644,,6213,0
+"patch 407, bonus",65.3226,43.4069,scored,"6148 stars compared, 0 brightened",0.9,407,bonus,Milky Way band,158.239,-4.623,,6148,0
+"patch 370, bonus",79.5,44.9939,scored,"7166 stars compared, 0 brightened",0.9,370,bonus,Milky Way band,163.545,4.177,,7166,0
+"patch 438, bonus",59.4643,48.1412,scored,"7031 stars compared, 0 brightened",0.9,438,bonus,Milky Way band,152.011,-3.922,,7031,0
+"patch 7292, bonus",281.25,-13.248,scored,"46717 stars compared, 1 brightened",0.9,7292,bonus,Milky Way band,20.392,-4.598,,46717,1
+"patch 3257, bonus",302.3438,24.6243,scored,"19466 stars compared, 0 brightened",0.9,3257,bonus,Milky Way band,63.644,-4.581,,19466,0
+"patch 5518, bonus",99.8437,-2.388,scored,"7882 stars compared, 0 brightened",0.9,5518,bonus,Milky Way band,213.685,-3.772,,7882,0
+"patch 5961, bonus",99.8437,14.4775,scored,"6093 stars compared, 0 brightened",0.9,5961,bonus,Milky Way band,198.673,3.937,,6093,0
+"patch 9831, bonus",120.9375,-40.2282,scored,"11970 stars compared, 0 brightened",0.9,9831,bonus,Milky Way band,256.184,-4.798,,11970,0
+"patch 322, bonus",77.3437,32.7972,scored,"6207 stars compared, 0 brightened",0.9,322,bonus,Milky Way band,172.464,-4.317,,6207,0
+"patch 9611, bonus",144.3103,-46.5718,scored,"12344 stars compared, 1 brightened",0.9,9611,bonus,Milky Way band,271.823,4.236,,12344,1
+"patch 9329, bonus",157.5,-63.4483,scored,"23878 stars compared, 1 brightened",0.9,9329,bonus,Milky Way band,287.886,-4.787,,23878,1
+"patch 436, bonus",60.5172,46.5718,scored,"6554 stars compared, 0 brightened",0.9,436,bonus,Milky Way band,153.582,-4.643,,6554,0
+"patch 10363, bonus",237.8571,-58.9198,scored,"44595 stars compared, 0 brightened",0.9,10363,bonus,Milky Way band,324.389,-3.763,,44595,0
+"patch 3234, bonus",296.7187,16.9578,scored,"26665 stars compared, 0 brightened",0.9,3234,bonus,Milky Way band,54.338,-4.067,,26665,0
+"patch 5380, bonus",115.3125,-15.7139,scored,"8388 stars compared, 0 brightened",0.9,5380,bonus,Milky Way band,232.585,3.511,,8388,0
+"patch 8022, bonus",288.2812,19.4712,scored,"28744 stars compared, 0 brightened",0.9,8022,bonus,Milky Way band,52.698,4.17,,28744,0
+"patch 10026, bonus",125.1562,-30.0,scored,"9254 stars compared, 0 brightened",0.9,10026,bonus,Milky Way band,249.52,3.694,,9254,0
+"patch 9936, bonus",118.125,-34.2289,scored,"11023 stars compared, 3 brightened",0.9,9936,bonus,Milky Way band,249.878,-3.598,,11023,3
+"patch 10394, bonus",205.3125,-66.4435,scored,"38320 stars compared, 0 brightened",0.9,10394,bonus,Milky Way band,307.888,-4.052,,38320,0
+"patch 3326, bonus",313.5938,38.6822,scored,"16964 stars compared, 0 brightened",0.9,3326,bonus,Milky Way band,80.661,-4.018,,16964,0
+"patch 5912, bonus",92.8125,8.3855,scored,"6564 stars compared, 0 brightened",0.9,5912,bonus,Milky Way band,200.852,-4.997,,6564,0
+"patch 823, bonus",49.7368,61.9438,scored,"8489 stars compared, 0 brightened",0.9,823,bonus,Milky Way band,139.365,3.874,,8489,0
+"patch 10764, bonus",190.7143,-58.9198,scored,"29356 stars compared, 1 brightened",0.9,10764,bonus,Milky Way band,301.822,3.933,,29356,1
+"patch 3550, bonus",353.8636,57.3995,scored,"11342 stars compared, 0 brightened",0.9,3550,bonus,Milky Way band,112.807,-3.971,,11342,0
