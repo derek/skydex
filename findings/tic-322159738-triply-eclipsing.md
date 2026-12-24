@@ -477,7 +477,7 @@ known_check:
   - "about 1,800 files under 20 MB from 290 Zenodo records on Gaia DR4 binaries, triples and eclipses"
   - "web search"
   - "Skydex"
-  result: "ATLAS lists the 0.258 d contact binary, VSX and Gaia DR3 list it as an eclipsing variable, and Gaia DR4 lists the 154.73 d orbit. We found no report of the outer eclipses or of the star as a triple. Three Zenodo records on eclipse-timing triples (24946743, 24961410, 25244484) do not list it. Not checked: SIMBAD (down), NASA ADS, and 325 Zenodo files over 20 MB."
+  result: "ATLAS lists the 0.258 d contact binary, VSX and Gaia DR3 list it as an eclipsing variable, and Gaia DR4 lists the 154.73 d orbit. Boubée 2026 (Zenodo 25597508, eclipse timing of 5,247 such pairings) also pairs the 0.258 d binary with this orbit, but its timing test was inconclusive for this star, which is not in its catalogue of 426 triples; it does not mention outer eclipses. We found no report of the outer eclipses. Three more Zenodo records on eclipse-timing triples (24946743, 24961410, 25244484) do not list the star. Not checked: SIMBAD (down), NASA ADS, and 325 Zenodo files over 20 MB."
 reported_to: "not yet"
 ---
 
@@ -503,7 +503,7 @@ We took Gaia DR4 orbits of stars that also hold a short-period eclipsing pair (1
 The pair gives about 9% of the green light and 13% at 3.4 µm, so it is cooler than the third star, which is about 2.9 times as wide as the Sun.
 
 ## Discussion
-- **Which star is in front:** the flicker vanishes in the deep eclipse, which looks like the pair being hidden. But a crossing pair of similar surface brightness covers as much light as it adds, and the swing's direction and the joint fit both favour a crossing. LAMOST's 2013 speed agrees, weakly (31 ± 18 km/s).
+- **Which star is in front:** the flicker vanishes in the deep eclipse, which looks like the pair being hidden. But a crossing pair of similar surface brightness covers as much light as it adds, and the swing's direction and the joint fit both favour a crossing. LAMOST's 2013 speed agrees, weakly (31 ± 18 km/s). A second analysis from the raw data, not told the first result, also found the pair in front (swing 35 ± 4 km/s).
 - **Neighbours:** stars 13 to 27 arcsec away share the TESS pixels. Gaia's catalogue predicts 0.44 of the star's light; the fit needs 0.43 ± 0.04.
 - **Limits:** the pair is modelled as two stretched discs. Masses are rough: 1.5-3 Suns for the third star and 1.8-2.7 for the pair, heavy for a 0.258 d contact binary. The pair's own lines are not seen.
 - **Decisive check:** sharp spectra over one orbit, and photometry through 13 February 2027.
