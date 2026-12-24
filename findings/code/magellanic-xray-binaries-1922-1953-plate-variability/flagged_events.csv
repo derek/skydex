@@ -1,0 +1,44 @@
+name,type,group,ra,dec,direction,year,size_mag,nights,z,telescope_series_agreeing,window
+LH2-21,O9.7 Ib,other O or B star,72.941582,-69.34053,fainter,1950.93,0.42,5,11.3,3,150d
+Sk -70 18,B0 n,other O or B star,74.068794,-69.993691,brighter,1935.94,0.53,5,7.2,4,150d
+Sk -68 35,B1 III,other O or B star,76.120377,-68.437752,brighter,1952.03,0.49,5,7.5,2,150d
+BI 64,Oe,other O or B star,76.159164,-70.911804,brighter,1934.99,0.82,5,5.4,2,150d
+BI 94,O7 V((f)),other O or B star,77.601753,-69.11425,brighter,1932.52,0.67,7,6.8,2,150d
+W16-38,O8.5 V,other O or B star,82.25042,-68.824051,brighter,1949.08,0.61,7,7.4,2,150d
+146126,K5 I,red supergiant,82.509834,-67.04583,brighter,1934.51,0.84,6,5.3,2,150d
+BI 203,B2 III,other O or B star,83.424461,-66.47361,brighter,1939.23,0.45,8,5.4,3,150d
+RXJ0535.0-6700,B0 Ve XRB,X-ray pair,83.774582,-67.004448,brighter,1934.23,0.56,10,6.7,2,150d
+RXJ0535.0-6700,B0 Ve XRB,X-ray pair,83.774582,-67.004448,brighter,1945.53,0.51,25,6.1,3,150d
+Sk -68 180,O6 II(f),other O or B star,88.980957,-68.2295,brighter,1938.89,0.45,5,5.7,2,150d
+2dFS0171,B0V,other O or B star,9.305292,-72.9925,brighter,1949.7,0.65,5,5.2,3,150d
+2dFS0848,O9.7III,other O or B star,13.05025,-72.11069,brighter,1949.84,0.64,5,8.9,2,150d
+2dFS1000,B0-5II,X-ray pair,13.639958,-73.68367,fainter,1943.34,0.51,6,5.1,3,150d
+NGC346-041,B2(Be-Fe),Be star,14.434667,-72.26964,brighter,1932.88,0.42,11,6.2,2,150d
+2dFS3795,B1-3IIIe,Be star,21.737333,-73.51497,brighter,1934.4,0.43,5,6.4,2,150d
+2MASS J05215672-6926543,B8I [N12 cat1],other O or B star,80.486333,-69.448417,fainter,1948.88,0.41,5,5.8,2,150d
+2MASS J05330794-6731593,A0Ia [N12 cat1],other massive star,83.283125,-67.533139,fainter,1933.89,0.57,7,7.5,2,150d
+2MASS J01052362-7334192,RSG [Y20],red supergiant,16.364326,-72.284541,fainter,1929.92,0.43,6,9.4,2,150d
+IGR J01217-7257,HMXB em,X-ray pair,20.419,-72.958472,brighter,1938.3,0.43,6,5.7,3,150d
+N11-004,O9.7 Ib,other O or B star,73.872581,-66.386665,brighter,1935.15,0.35,13,8.2,3,1yr
+BAT99-26,WN4b,Wolf-Rayet star,79.161835,-69.27803,fainter,1929.47,0.36,13,6.4,2,1yr
+W16-38,O8.5 V,other O or B star,82.25042,-68.824051,brighter,1948.7,0.45,12,7.8,2,1yr
+Sk -66 151,O7 Ib(f),other O or B star,83.549377,-66.233719,brighter,1935.81,0.64,13,5.7,4,1yr
+RXJ0535.0-6700,B0 Ve XRB,X-ray pair,83.774582,-67.004448,brighter,1934.23,0.44,23,5.3,2,1yr
+RXJ0535.0-6700,B0 Ve XRB,X-ray pair,83.774582,-67.004448,brighter,1946.06,0.45,51,5.4,3,1yr
+175015,M3 I,red supergiant,85.154335,-69.438919,brighter,1945.71,0.25,17,5.7,2,1yr
+2dFS1000,B0-5II,X-ray pair,13.639958,-73.68367,fainter,1943.44,0.46,18,6.1,2,1yr
+2dFS1315,O9.5III-V,other O or B star,14.626792,-72.37092,brighter,1933.25,0.28,12,6.9,3,1yr
+SMC_054111,K0-5I,red supergiant,15.655083,-72.27364,brighter,1943.44,0.42,15,8.1,2,1yr
+2dFS1777,B0V,X-ray pair,15.881792,-73.02872,brighter,1946.93,0.34,29,5.9,3,1yr
+SMC_059426,K5-7I,red supergiant,16.126083,-72.07669,brighter,1943.48,0.25,15,5.1,2,1yr
+2dFS2064,B0IV,other O or B star,16.443292,-72.11403,fainter,1948.2,0.43,20,7.3,3,1yr
+2dFS3273,B1-3IIe,X-ray pair,19.41775,-73.514,fainter,1948.53,0.41,39,6.4,3,1yr
+2dFS3795,B1-3IIIe,Be star,21.737333,-73.51497,brighter,1934.28,0.37,15,6.3,2,1yr
+2dFS4005,B0.5IV,other O or B star,23.387625,-73.55047,brighter,1933.1,0.32,32,5.6,4,1yr
+2dFS4005,B0.5IV,other O or B star,23.387625,-73.55047,brighter,1938.52,0.32,34,5.6,3,1yr
+2MASS J05261498-6640023,B8I [N12 cat1],other O or B star,81.562417,-66.667333,brighter,1928.74,0.29,34,9.6,3,1yr
+2MASS J05330794-6731593,A0Ia [N12 cat1],other massive star,83.283125,-67.533139,fainter,1933.84,0.26,13,5.0,2,1yr
+PMMR 50,RSG [Y20],red supergiant,13.14852,-72.851501,fainter,1947.05,0.33,12,5.2,2,1yr
+XTE J0055-727,HMXB ,X-ray pair,12.298042,-72.827,fainter,1944.1,0.48,12,7.7,2,1yr
+XMMU J005507.7-722240,HMXB ,X-ray pair,13.782708,-72.378,brighter,1948.53,0.34,22,7.5,3,1yr
+IGR J01217-7257,HMXB em,X-ray pair,20.419,-72.958472,brighter,1938.15,0.44,27,5.9,4,1yr
