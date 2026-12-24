@@ -1,0 +1,302 @@
+object,ra,dec,result,reason,w1_2014,w1_2024,w2_2014,w2_2024,rise,label,red_neighbours,patch,patch_set,seed
+WISE J231615.18+604724.8,349.063263,60.79023,ruled_out,goes up and down,10.124,8.945,7.929,6.956,1.18,up and down,12.0,3577,main,745616767
+WISE J231653.12+605845.6,349.221337,60.979345,known,VSX: 0.08 | ASASSN-V J231653.13+605845.7 | YSO,11.009,9.939,10.712,9.624,1.07,climbed,16.0,3577,main,745616767
+WISE J224747.75+581124.2,341.948941,58.190055,ruled_out,goes up and down,13.733,12.721,13.961,12.46,1.01,up and down,28.0,3565,main,745616767
+WISE J231406.01+613054.3,348.525031,61.515096,ruled_out,goes up and down,,8.944,,7.268,6.56,up and down,133.0,3579,main,745616767
+WISE J231348.24+612739.3,348.451015,61.460928,ruled_out,goes up and down,,9.057,,7.924,6.44,up and down,140.0,3579,main,745616767
+WISE J231344.57+612715.1,348.435718,61.454194,ruled_out,"flat history, mix-up between neighbours",,9.431,,8.13,6.07,flat,140.0,3579,main,745616767
+WISE J231611.09+613724.5,349.046201,61.623459,ruled_out,goes up and down,,9.688,,8.336,5.81,up and down,82.0,3579,main,745616767
+WISE J231357.26+612815.2,348.488582,61.470902,ruled_out,"flat history, mix-up between neighbours",,10.302,,9.257,5.2,flat,142.0,3579,main,745616767
+WISE J231341.40+612618.4,348.422504,61.438457,couldnt_check,too few half-years with readings in 2014 and later,,11.439,,10.632,4.06,too few,147.0,3579,main,745616767
+WISE J231347.18+612633.8,348.446566,61.442735,couldnt_check,too few half-years with readings in 2014 and later,,11.8,,10.205,3.7,too few,144.0,3579,main,745616767
+WISE J231354.90+612834.2,348.478736,61.47617,couldnt_check,too few half-years with readings in 2014 and later,,11.858,,11.288,3.64,too few,144.0,3579,main,745616767
+WISE J231352.89+612835.2,348.470395,61.476452,couldnt_check,too few half-years with readings in 2014 and later,,11.893,,10.568,3.61,too few,142.0,3579,main,745616767
+WISE J231038.74+613517.8,347.661399,61.588264,known,published outburst V1298 Cep (arXiv 2612.28744),14.178,11.3,12.625,9.982,2.88,climbed,8.0,3579,main,745616767
+WISE J230958.14+623211.5,347.492268,62.536534,kept,climbed; not in VSX; not followed up,14.002,12.637,12.296,11.348,1.36,climbed,8.0,3579,main,745616767
+WISE J045553.24+462403.2,73.971831,46.40088,known,"on record as Gaia17bxh, YSO in VSX",14.594,11.733,13.634,10.732,2.86,climbed,3.0,452,main,745616767
+WISE J190950.33+083709.5,287.459699,8.619301,couldnt_check,too few half-years with readings in 2014 and later,,11.465,,9.765,4.04,too few,40.0,7651,main,745616767
+WISE J191041.43+081113.7,287.672635,8.187132,ruled_out,goes up and down,12.366,10.726,11.167,9.432,1.64,up and down,17.0,7651,main,745616767
+WISE J190520.46+083610.1,286.335263,8.602819,ruled_out,"listed variable, VSX: 0.19 | Gaia18bcb | L:",9.308,7.92,8.974,7.813,1.39,climbed,6.0,7651,main,745616767
+WISE J191012.88+083824.3,287.553677,8.640071,kept,climbed; not in VSX; not followed up,12.904,11.889,12.252,11.246,1.02,climbed,40.0,7651,main,745616767
+WISE J232902.72+594431.9,352.26135,59.742203,ruled_out,goes up and down,,11.214,,10.677,4.29,up and down,8.0,3574,bonus,745616767
+WISE J232957.86+592521.1,352.491069,59.422517,ruled_out,goes up and down,,11.443,,10.585,4.06,up and down,7.0,3574,bonus,745616767
+WISE J233519.20+612250.8,353.830007,61.380772,kept,climbed; not in VSX; not followed up,14.628,12.139,12.592,10.836,2.49,climbed,1.0,3574,bonus,745616767
+WISE J233047.52+603518.5,352.69801,60.588466,ruled_out,"listed variable, VSX: 0.10 | Gaia22eba | GCAS",10.883,9.556,10.886,9.352,1.33,climbed,1.0,3574,bonus,745616767
+WISE J233635.34+604902.3,354.14727,60.817302,ruled_out,"listed variable, VSX: 0.14 | Gaia20cff | GCAS",11.754,10.636,11.74,10.321,1.12,climbed,4.0,3574,bonus,745616767
+WISE J182253.96-144135.1,275.724834,-14.693086,ruled_out,"flat history, mix-up between neighbours",,11.287,,10.657,4.21,flat,71.0,7279,bonus,745616767
+WISE J182248.10-144111.2,275.700419,-14.686438,couldnt_check,too few half-years with readings in 2014 and later,,11.952,,11.356,3.55,too few,95.0,7279,bonus,745616767
+WISE J044946.66+413905.4,72.444409,41.651502,scored,climbed; not in VSX; measured by the code only,13.641,12.2,11.019,10.022,1.44,climbed,0.0,361,bonus,745616767
+WISE J185138.39+020846.3,282.909967,2.146188,ruled_out,goes up and down,,8.39,,5.401,7.11,up and down,5.0,7601,bonus,745616767
+WISE J185505.15+021442.5,283.771451,2.245131,ruled_out,goes up and down,9.098,7.677,4.874,3.225,1.42,up and down,110.0,7601,bonus,745616767
+WISE J185457.45+021613.6,283.739391,2.270447,scored,climbed; not in VSX; measured by the code only,11.554,10.472,11.197,9.934,1.08,climbed,104.0,7601,bonus,745616767
+WISE J181710.31-161246.2,274.292946,-16.212824,couldnt_check,too few half-years with readings in 2014 and later,,10.138,,9.395,5.36,too few,119.0,7278,bonus,745616767
+WISE J181806.82-165119.6,274.5284,-16.855455,scored,climbed; not in VSX; measured by the code only; SPICY young star list,11.429,9.372,9.728,7.986,2.06,climbed,201.0,7278,bonus,745616767
+WISE J181615.71-171943.5,274.065444,-17.328738,ruled_out,goes up and down,10.158,8.372,8.472,6.791,1.79,up and down,177.0,7278,bonus,745616767
+WISE J181800.07-161306.0,274.500286,-16.218332,scored,climbed; not in VSX; measured by the code only,11.698,10.21,8.985,7.85,1.49,climbed,222.0,7278,bonus,745616767
+WISE J181221.00-170813.8,273.087507,-17.137153,ruled_out,goes up and down,9.74,8.29,7.13,4.982,1.45,up and down,5.0,7278,bonus,745616767
+WISE J181725.67-170211.7,274.356968,-17.036572,scored,climbed; not in VSX; measured by the code only; SPICY young star list,11.506,10.087,8.092,6.882,1.42,climbed,176.0,7278,bonus,745616767
+WISE J181701.01-163658.9,274.254228,-16.616358,ruled_out,goes up and down,10.07,8.652,6.664,5.002,1.42,up and down,151.0,7278,bonus,745616767
+WISE J181828.96-164248.8,274.620662,-16.713565,ruled_out,goes up and down,10.173,8.783,8.415,7.284,1.39,up and down,258.0,7278,bonus,745616767
+WISE J181652.54-155833.6,274.218913,-15.975997,ruled_out,goes up and down,8.158,7.115,6.443,5.514,1.04,up and down,27.0,7278,bonus,745616767
+WISE J181721.01-155101.4,274.337559,-15.850377,ruled_out,goes up and down,8.895,7.87,7.033,5.597,1.02,up and down,28.0,7278,bonus,745616767
+WISE J035451.47+530957.8,58.714472,53.166068,couldnt_check,too few half-years with readings in 2014 and later,,11.941,,9.408,3.56,too few,7.0,447,bonus,745616767
+WISE J053312.09+300021.8,83.300362,30.006064,ruled_out,goes up and down,13.084,12.026,12.218,11.198,1.06,up and down,0.0,6121,bonus,745616767
+WISE J200312.82+290352.4,300.803412,29.064561,ruled_out,goes up and down,11.221,9.992,10.179,8.968,1.23,up and down,2.0,3604,bonus,745616767
+WISE J215601.07+561838.2,329.004438,56.310621,ruled_out,goes up and down,,11.072,,10.547,4.43,up and down,22.0,3906,bonus,745616767
+WISE J220147.75+565650.1,330.448965,56.947258,ruled_out,"flat history, mix-up between neighbours",,11.301,,10.738,4.2,flat,5.0,3906,bonus,745616767
+WISE J024941.51+610130.9,42.422965,61.025243,known,VSX: 0.03 | Gaia19ctn | YSO,8.464,7.108,8.294,6.939,1.35,climbed,2.0,825,bonus,745616767
+WISE J024743.41+603635.5,41.930854,60.609874,ruled_out,goes up and down,11.985,10.872,11.14,9.918,1.11,up and down,7.0,825,bonus,745616767
+WISE J183904.50-062313.7,279.768759,-6.387136,known,VSX: 1.02 | Gaia22ats | YSO,,10.943,,10.513,4.56,too few,57.0,7554,bonus,745616767
+WISE J183554.98-071724.6,278.979074,-7.290164,couldnt_check,too few half-years with readings in 2014 and later,,11.172,,10.71,4.33,too few,180.0,7554,bonus,745616767
+WISE J184029.47-080421.5,280.122802,-8.07265,scored,climbed; not in VSX; measured by the code only,8.463,7.307,6.351,5.561,1.16,climbed,0.0,7554,bonus,745616767
+WISE J183535.60-071352.5,278.898314,-7.231256,ruled_out,goes up and down,9.236,8.11,6.883,5.007,1.13,up and down,140.0,7554,bonus,745616767
+WISE J183753.63-071137.6,279.473472,-7.193792,ruled_out,goes up and down,8.172,7.172,7.043,6.254,1.0,up and down,47.0,7554,bonus,745616767
+WISE J235209.37+614843.2,358.039062,61.812005,ruled_out,"flat history, mix-up between neighbours",,8.429,,8.005,7.07,flat,15.0,3575,bonus,745616767
+WISE J235306.67+624200.6,358.277778,62.700154,couldnt_check,too few half-years with readings in 2014 and later,,11.602,,10.636,3.9,too few,36.0,3575,bonus,745616767
+WISE J235206.14+615303.8,358.025601,61.884387,ruled_out,"flat history, mix-up between neighbours",,11.927,,11.479,3.57,flat,14.0,3575,bonus,745616767
+WISE J235043.23+615345.1,357.680136,61.895857,ruled_out,goes up and down,,11.951,,11.424,3.55,up and down,9.0,3575,bonus,745616767
+WISE J234402.22+613554.0,356.009248,61.598323,scored,climbed; not in VSX; measured by the code only,13.86,12.592,13.298,12.027,1.27,climbed,0.0,3575,bonus,745616767
+WISE J235532.65+614413.3,358.886047,61.737019,ruled_out,"listed variable, VSX: 0.12 | Gaia DR3 2012727541568673408 | BE|GCAS|SDOR|WR",10.631,9.558,10.602,9.221,1.07,climbed,4.0,3575,bonus,745616767
+WISE J205821.46+435735.0,314.589409,43.959712,ruled_out,goes up and down,14.481,12.658,11.788,9.748,1.82,up and down,49.0,3840,bonus,745616767
+WISE J205103.98+445912.5,312.766591,44.986819,kept,climbed; not in VSX; not followed up,15.435,12.304,12.578,10.207,3.13,climbed,35.0,3842,bonus,745616767
+WISE J204919.58+451642.5,312.331585,45.278466,ruled_out,goes up and down,12.477,11.207,11.434,10.202,1.27,up and down,2.0,3842,bonus,745616767
+WISE J205351.07+461347.9,313.462794,46.229976,scored,climbed; not in VSX; measured by the code only,13.627,12.383,13.677,12.044,1.24,climbed,-1.0,3842,bonus,745616767
+WISE J205240.74+454140.2,313.169754,45.694502,scored,climbed; not in VSX; measured by the code only,11.609,10.376,11.641,10.121,1.23,climbed,-1.0,3842,bonus,745616767
+WISE J182726.41-093404.7,276.860062,-9.567982,scored,climbed; not in VSX; measured by the code only; SPICY young star list,10.216,8.875,9.112,8.212,1.34,climbed,3.0,7382,bonus,745616767
+WISE J182731.85-092957.6,276.882691,-9.499326,ruled_out,"listed variable, VSX: 0.22 | Gaia DR3 4156029643796500608 | SR|M",8.534,7.523,8.073,7.296,1.01,up and down,3.0,7382,bonus,745616767
+WISE J193129.61+182705.5,292.87339,18.451536,couldnt_check,too few half-years with readings in 2014 and later,,11.606,,10.71,3.89,too few,38.0,7679,bonus,745616767
+WISE J192853.21+171456.8,292.221727,17.24911,ruled_out,goes up and down,13.184,10.99,11.513,9.584,2.19,up and down,2.0,7679,bonus,745616767
+WISE J193054.74+182917.1,292.728073,18.488075,ruled_out,goes up and down,11.779,10.632,9.889,9.152,1.15,up and down,49.0,7679,bonus,745616767
+WISE J040755.76+503300.0,61.982321,50.549992,scored,climbed; not in VSX; measured by the code only,13.228,12.012,12.06,10.91,1.22,climbed,16.0,439,bonus,745616767
+WISE J040802.29+494157.3,62.00955,49.699249,ruled_out,"listed variable, VSX: 0.10 | Gaia22ecz | GCAS",11.944,10.876,11.921,10.584,1.07,up and down,-1.0,439,bonus,745616767
+WISE J052728.17+333348.1,81.867379,33.563353,couldnt_check,too few half-years with readings in 2014 and later,,10.675,,9.479,4.82,too few,1.0,324,bonus,745616767
+WISE J052450.02+350100.8,81.208415,35.016901,ruled_out,goes up and down,14.026,12.982,12.797,11.712,1.04,up and down,11.0,324,bonus,745616767
+WISE J221734.21+595607.5,334.392557,59.935418,kept,climbed; not in VSX; not followed up; SPICY young star list,14.84,12.318,13.042,10.957,2.52,climbed,3.0,3910,bonus,745616767
+WISE J190954.80+053907.6,287.478336,5.65212,scored,climbed; not in VSX; measured by the code only,9.65,8.455,7.318,6.256,1.2,climbed,2.0,7648,bonus,745616767
+WISE J190456.52+052120.8,286.235495,5.355774,ruled_out,goes up and down,13.457,12.366,11.605,10.478,1.09,up and down,10.0,7648,bonus,745616767
+WISE J012548.45+634201.0,21.451861,63.700273,ruled_out,"listed variable, VSX: 0.10 | Gaia DR3 512633934816592896 | E",11.576,10.56,11.553,10.297,1.02,climbed,-1.0,910,bonus,745616767
+WISE J224445.26+595418.3,341.188582,59.905091,ruled_out,goes up and down,,11.69,,11.14,3.81,up and down,11.0,3567,bonus,745616767
+WISE J224856.68+594655.3,342.236156,59.782027,ruled_out,goes up and down,13.794,12.342,13.628,11.939,1.45,up and down,5.0,3567,bonus,745616767
+WISE J035251.35+532034.5,58.213939,53.34293,kept,climbed; not in VSX; not followed up,13.177,10.978,11.292,9.485,2.2,climbed,3.0,789,bonus,745616767
+WISE J035334.11+533622.2,58.392146,53.606163,scored,climbed; not in VSX; measured by the code only,9.903,7.996,8.114,7.022,1.91,climbed,6.0,789,bonus,745616767
+WISE J193333.70+215706.5,293.390407,21.951794,ruled_out,goes up and down,9.654,7.895,6.949,5.149,1.76,up and down,1.0,3585,bonus,745616767
+WISE J193840.23+221457.3,294.667644,22.249257,scored,climbed; not in VSX; measured by the code only,11.96,10.494,11.641,9.887,1.47,climbed,6.0,3585,bonus,745616767
+WISE J031407.31+583249.4,48.530469,58.547061,ruled_out,goes up and down,13.955,12.545,11.889,10.616,1.41,up and down,16.0,820,bonus,745616767
+WISE J194356.97+230220.7,295.987389,23.039094,scored,climbed; not in VSX; measured by the code only,13.405,11.774,12.756,10.36,1.63,climbed,11.0,3588,bonus,745616767
+WISE J194303.49+224242.4,295.764542,22.711788,scored,climbed; not in VSX; measured by the code only,11.553,10.21,11.227,9.654,1.34,climbed,5.0,3588,bonus,745616767
+WISE J194322.79+232848.8,295.844954,23.48022,scored,climbed; not in VSX; measured by the code only,10.432,9.43,10.162,8.847,1.0,climbed,47.0,3588,bonus,745616767
+WISE J193144.88+201950.0,292.937006,20.330554,kept,climbed; not in VSX; not followed up; SPICY young star list,14.111,11.477,12.588,10.218,2.63,climbed,4.0,3584,bonus,745616767
+WISE J192832.58+195011.9,292.13575,19.836628,ruled_out,"listed variable, VSX: 0.14 | Gaia21asp | GCAS:",11.758,10.43,11.735,10.212,1.33,climbed,0.0,3584,bonus,745616767
+WISE J192906.20+202756.6,292.275852,20.465736,ruled_out,goes up and down,9.049,7.938,7.686,6.736,1.11,up and down,1.0,3584,bonus,745616767
+WISE J215750.55+545502.2,329.46064,54.917277,ruled_out,goes up and down,,11.864,,11.16,3.64,up and down,5.0,3861,bonus,745616767
+WISE J195000.89+272416.5,297.503719,27.404569,ruled_out,goes up and down,10.251,9.07,8.725,7.506,1.18,up and down,3.0,3602,bonus,745616767
+WISE J194916.40+274507.3,297.318349,27.752021,ruled_out,"listed variable, VSX: 0.24 | ZTF J194916.39+274507.4 | SR",12.043,10.889,11.873,10.646,1.15,climbed,0.0,3602,bonus,745616767
+WISE J214944.59+564637.2,327.435771,56.777011,ruled_out,"listed variable, VSX: 0.28 | NSV 25774 | ",9.598,8.48,9.322,8.296,1.12,climbed,6.0,3863,bonus,745616767
+WISE J191726.85+143905.1,289.36188,14.65142,ruled_out,goes up and down,,11.785,,10.58,3.72,up and down,2.0,7674,bonus,745616767
+WISE J191336.55+105931.6,288.402287,10.992118,ruled_out,"flat history, mix-up between neighbours",,11.992,,11.494,3.51,flat,24.0,7661,bonus,745616767
+WISE J191216.83+115058.4,288.070142,11.849546,ruled_out,goes up and down,8.676,7.118,5.816,4.187,1.56,up and down,2.0,7661,bonus,745616767
+WISE J191330.24+114951.0,288.37601,11.830841,ruled_out,"listed variable, VSX: 0.33 | Gaia DR3 4312893939750480512 | L",12.27,10.972,12.278,10.673,1.3,climbed,3.0,7661,bonus,745616767
+WISE J191432.06+111236.4,288.633602,11.210106,ruled_out,goes up and down,11.966,10.696,10.32,9.356,1.27,up and down,91.0,7661,bonus,745616767
+WISE J191110.74+115702.1,287.794738,11.950576,scored,climbed; not in VSX; measured by the code only,9.425,8.283,7.18,5.749,1.14,climbed,1.0,7661,bonus,745616767
+WISE J191347.09+123504.9,288.446216,12.584689,scored,climbed; not in VSX; measured by the code only,12.842,11.705,12.822,11.406,1.14,climbed,3.0,7661,bonus,745616767
+WISE J191423.32+111928.7,288.597152,11.324638,ruled_out,"listed variable, VSX: 0.22 | Gaia DR3 4312802508474437376 | L",11.734,10.694,11.67,10.44,1.04,up and down,46.0,7661,bonus,745616767
+WISE J040827.32+524400.9,62.113851,52.73359,scored,climbed; not in VSX; measured by the code only,12.444,10.886,10.546,8.929,1.56,climbed,3.0,488,bonus,745616767
+WISE J223212.59+600604.1,338.052457,60.10113,ruled_out,goes up and down,10.0,7.562,6.066,3.127,2.44,up and down,2.0,3909,bonus,745616767
+WISE J223920.85+611626.6,339.836858,61.274061,scored,climbed; not in VSX; measured by the code only,10.745,9.286,10.549,9.038,1.46,climbed,4.0,3909,bonus,745616767
+WISE J185243.82+005602.0,283.182569,0.933901,ruled_out,"flat history, mix-up between neighbours",,11.369,,10.89,4.13,flat,68.0,7579,bonus,745616767
+WISE J185354.26+015156.9,283.47607,1.865818,couldnt_check,too few half-years with readings in 2014 and later,,11.813,,11.217,3.69,too few,60.0,7579,bonus,745616767
+WISE J185803.47+013849.3,284.514472,1.647036,scored,climbed; not in VSX; measured by the code only; SPICY young star list,11.626,9.004,10.286,8.326,2.62,climbed,131.0,7579,bonus,745616767
+WISE J185632.07+021009.2,284.133626,2.169222,scored,climbed; not in VSX; measured by the code only; SPICY young star list,12.071,10.644,9.647,8.653,1.43,climbed,64.0,7579,bonus,745616767
+WISE J185458.55+020541.4,283.743967,2.094831,ruled_out,goes up and down,8.497,7.287,7.13,5.637,1.21,up and down,34.0,7579,bonus,745616767
+WISE J185358.52+014708.6,283.493837,1.785734,ruled_out,goes up and down,10.475,9.289,9.13,8.079,1.19,up and down,66.0,7579,bonus,745616767
+WISE J185808.24+013738.2,284.534337,1.627264,scored,climbed; not in VSX; measured by the code only; SPICY young star list,8.973,7.879,6.503,5.221,1.09,climbed,131.0,7579,bonus,745616767
+WISE J185438.87+010716.6,283.661968,1.12129,ruled_out,goes up and down,8.314,7.223,7.127,6.073,1.09,up and down,22.0,7579,bonus,745616767
+WISE J185946.94+010101.6,284.945566,1.017102,ruled_out,goes up and down,13.21,12.183,9.984,9.0,1.03,up and down,87.0,7579,bonus,745616767
+WISE J190756.11+070750.1,286.983783,7.13058,scored,climbed; not in VSX; measured by the code only; SPICY young star list,13.971,11.892,10.543,9.83,2.08,climbed,3.0,7649,bonus,745616767
+WISE J213826.54+513615.3,324.610585,51.604242,scored,climbed; not in VSX; measured by the code only,14.143,12.588,12.938,11.061,1.55,climbed,5.0,3857,bonus,745616767
+WISE J192239.61+135509.3,290.665053,13.919242,couldnt_check,too few half-years with readings in 2014 and later,,10.86,,9.03,4.64,too few,42.0,7673,bonus,745616767
+WISE J192554.63+141313.0,291.477615,14.220275,couldnt_check,too few half-years with readings in 2014 and later,,11.712,,10.06,3.79,too few,13.0,7673,bonus,745616767
+WISE J192304.59+143137.7,290.769121,14.527132,scored,climbed; not in VSX; measured by the code only; SPICY young star list,11.314,10.092,11.022,9.6,1.22,climbed,214.0,7673,bonus,745616767
+WISE J192253.23+144124.5,290.721782,14.690127,ruled_out,goes up and down,12.245,11.185,10.821,9.847,1.06,up and down,49.0,7673,bonus,745616767
+WISE J184651.99-023827.4,281.716627,-2.640932,ruled_out,"flat history, mix-up between neighbours",,8.816,,8.207,6.68,flat,109.0,7565,bonus,745616767
+WISE J185044.39-021245.7,282.684939,-2.212683,ruled_out,"flat history, mix-up between neighbours",,9.964,,9.429,5.54,flat,29.0,7565,bonus,745616767
+WISE J185020.13-021806.4,282.583884,-2.301784,ruled_out,"flat history, mix-up between neighbours",,10.056,,8.891,5.44,flat,34.0,7565,bonus,745616767
+WISE J184718.88-022845.2,281.828652,-2.479225,ruled_out,goes up and down,,10.102,,9.356,5.4,up and down,166.0,7565,bonus,745616767
+WISE J184727.85-022456.9,281.86605,-2.415809,ruled_out,"flat history, mix-up between neighbours",,10.503,,9.907,5.0,flat,263.0,7565,bonus,745616767
+WISE J185042.46-021233.4,282.676929,-2.209268,ruled_out,"flat history, mix-up between neighbours",,10.818,,10.178,4.68,flat,30.0,7565,bonus,745616767
+WISE J184727.61-020009.7,281.865037,-2.002703,ruled_out,"flat history, mix-up between neighbours",,10.952,,9.978,4.55,flat,401.0,7565,bonus,745616767
+WISE J184741.64-015602.4,281.923507,-1.933996,ruled_out,"flat history, mix-up between neighbours",,11.02,,10.138,4.48,flat,336.0,7565,bonus,745616767
+WISE J184849.09-015631.3,282.204552,-1.942034,ruled_out,"flat history, mix-up between neighbours",,11.035,,10.612,4.46,flat,69.0,7565,bonus,745616767
+WISE J184739.68-014924.6,281.915324,-1.823509,ruled_out,"flat history, mix-up between neighbours",,11.12,,10.489,4.38,flat,224.0,7565,bonus,745616767
+WISE J184601.62-023429.7,281.506752,-2.574909,ruled_out,"flat history, mix-up between neighbours",,11.897,,11.486,3.6,flat,94.0,7565,bonus,745616767
+WISE J184922.50-021355.7,282.343767,-2.232144,ruled_out,goes up and down,10.253,8.051,7.146,4.495,2.2,up and down,35.0,7565,bonus,745616767
+WISE J185127.71-020552.7,282.865473,-2.09797,scored,climbed; not in VSX; measured by the code only,10.477,8.458,8.952,7.386,2.02,climbed,10.0,7565,bonus,745616767
+WISE J184555.26-022508.8,281.480234,-2.419122,scored,climbed; not in VSX; measured by the code only,10.012,8.273,8.817,7.253,1.74,climbed,89.0,7565,bonus,745616767
+WISE J185016.34-030212.4,282.568083,-3.036778,scored,climbed; not in VSX; measured by the code only; SPICY young star list,9.659,8.065,7.624,6.348,1.59,climbed,14.0,7565,bonus,745616767
+WISE J185027.52-022032.7,282.614678,-2.342415,scored,climbed; not in VSX; measured by the code only,9.628,8.275,7.026,5.35,1.35,climbed,28.0,7565,bonus,745616767
+WISE J185304.06-015139.3,283.266916,-1.860907,scored,climbed; not in VSX; measured by the code only,8.644,7.507,6.053,4.904,1.14,climbed,0.0,7565,bonus,745616767
+WISE J200852.54+353448.4,302.218898,35.580108,ruled_out,"listed variable, VSX: 0.21 | Gaia DR3 2059034092265125760 | BE|GCAS|SDOR|WR",8.744,7.17,8.62,7.103,1.57,climbed,0.0,3657,bonus,745616767
+WISE J195434.74+302140.2,298.644734,30.361164,ruled_out,goes up and down,11.642,10.324,11.753,10.432,1.32,up and down,0.0,3606,bonus,745616767
+WISE J195809.50+284033.3,299.539577,28.675906,scored,climbed; not in VSX; measured by the code only,13.881,12.652,13.553,11.802,1.23,climbed,2.0,3606,bonus,745616767
+WISE J221102.06+551659.3,332.758574,55.283143,ruled_out,goes up and down,,11.332,,10.799,4.17,up and down,2.0,3562,bonus,745616767
+WISE J000525.99+644921.2,1.358296,64.822554,known,VSX: 0.06 | Gaia19cdq | GCAS,14.281,12.704,14.3,12.338,1.58,climbed,-1.0,767,bonus,745616767
+WISE J203639.53+425032.0,309.164689,42.842215,ruled_out,"flat history, mix-up between neighbours",,11.994,,11.559,3.51,flat,26.0,3676,bonus,745616767
+WISE J203819.21+423654.6,309.580046,42.615178,scored,climbed; not in VSX; measured by the code only; SPICY young star list,9.84,8.088,8.279,6.765,1.75,climbed,76.0,3676,bonus,745616767
+WISE J203837.01+423314.4,309.654217,42.553991,scored,climbed; not in VSX; measured by the code only; SPICY young star list,14.34,12.929,13.157,12.006,1.41,climbed,75.0,3676,bonus,745616767
+WISE J194457.10+240442.3,296.2379,24.078412,ruled_out,"listed variable, VSX: 0.12 | Gaia DR3 2020523010288967424 | L",11.785,10.737,10.927,10.049,1.05,up and down,2.0,3589,bonus,745616767
+WISE J190451.64+092810.4,286.215185,9.46956,ruled_out,"listed variable, VSX: 0.08 | Gaia22chh | GCAS:",11.11,9.848,11.103,9.622,1.26,up and down,-1.0,7657,bonus,745616767
+WISE J190257.94+084730.5,285.7414,8.791805,ruled_out,goes up and down,9.276,8.147,5.76,4.718,1.13,up and down,2.0,7657,bonus,745616767
+WISE J191019.34+103221.3,287.580586,10.539237,couldnt_check,too few half-years with readings in 2014 and later,,11.82,,10.614,3.68,too few,9.0,7660,bonus,745616767
+WISE J185907.51+033451.3,284.781301,3.580915,ruled_out,"flat history, mix-up between neighbours",,10.124,,9.702,5.38,flat,42.0,7604,bonus,745616767
+WISE J185425.99+041721.2,283.608273,4.289234,known,VSX: 1.81 | Gaia DR3 4281195122588308864 | YSO,,11.647,,11.132,3.85,too few,0.0,7604,bonus,745616767
+WISE J190012.30+032107.3,285.051231,3.352027,couldnt_check,too few half-years with readings in 2014 and later,13.977,11.827,11.474,9.518,2.15,too few,21.0,7604,bonus,745616767
+WISE J185426.47+031220.3,283.610301,3.20565,ruled_out,goes up and down,8.741,7.4,6.588,5.102,1.34,up and down,10.0,7604,bonus,745616767
+WISE J185737.57+034018.5,284.406556,3.671798,scored,climbed; not in VSX; measured by the code only,8.622,7.296,6.651,5.121,1.33,climbed,16.0,7604,bonus,745616767
+WISE J185851.22+040137.9,284.713422,4.027201,scored,climbed; not in VSX; measured by the code only; SPICY young star list,8.72,7.569,6.55,4.815,1.15,climbed,77.0,7604,bonus,745616767
+WISE J033534.22+574946.2,53.892577,57.829509,known,VSX: 0.19 | Gaia DR3 449082124068703744 | YSO,13.197,12.122,12.561,11.44,1.07,climbed,2.0,797,bonus,745616767
+WISE J191110.37+094107.7,287.793213,9.685473,scored,climbed; not in VSX; measured by the code only,12.778,10.96,12.442,10.378,1.82,climbed,17.0,7654,bonus,745616767
+WISE J191144.03+095904.2,287.933468,9.984502,scored,climbed; not in VSX; measured by the code only; SPICY young star list,11.424,9.643,9.666,8.354,1.78,climbed,18.0,7654,bonus,745616767
+WISE J190153.38+044816.4,285.4724,4.804567,scored,climbed; not in VSX; measured by the code only,10.832,9.247,10.887,8.874,1.58,climbed,61.0,7605,bonus,745616767
+WISE J190508.28+042828.3,286.284514,4.47454,ruled_out,goes up and down,9.343,7.788,7.137,5.274,1.55,up and down,18.0,7605,bonus,745616767
+WISE J190403.63+050753.7,286.01512,5.131581,ruled_out,goes up and down,8.918,7.523,6.55,4.712,1.4,up and down,53.0,7605,bonus,745616767
+WISE J190037.97+035701.5,285.158191,3.950405,ruled_out,goes up and down,8.225,7.01,6.625,5.238,1.21,up and down,32.0,7605,bonus,745616767
+WISE J183854.85-054727.7,279.728549,-5.791023,ruled_out,"flat history, mix-up between neighbours",,9.939,,9.382,5.56,flat,46.0,7561,bonus,745616767
+WISE J184048.11-044633.5,280.200474,-4.77596,couldnt_check,too few half-years with readings in 2014 and later,,10.567,,9.545,4.93,too few,48.0,7561,bonus,745616767
+WISE J183924.99-052718.1,279.854145,-5.455041,ruled_out,goes up and down,8.591,7.311,7.955,6.653,1.28,up and down,35.0,7561,bonus,745616767
+WISE J184020.28-045331.1,280.084497,-4.891978,ruled_out,goes up and down,8.601,7.554,7.5,6.635,1.05,up and down,42.0,7561,bonus,745616767
+WISE J181042.36-132830.3,272.676487,-13.47509,ruled_out,"listed variable, VSX: 0.17 | Gaia DR3 4147382912517426432 | SR|M",8.329,7.262,7.815,7.074,1.07,up and down,-1.0,7367,bonus,745616767
+WISE J225614.87+620124.9,344.061968,62.023596,ruled_out,"flat history, mix-up between neighbours",,9.44,,7.716,6.06,flat,73.0,3920,bonus,745616767
+WISE J225611.28+620210.9,344.046981,62.036361,ruled_out,goes up and down,,9.912,,9.402,5.59,up and down,70.0,3920,bonus,745616767
+WISE J225613.09+620059.4,344.054521,62.01649,ruled_out,"flat history, mix-up between neighbours",,11.588,,9.928,3.91,flat,73.0,3920,bonus,745616767
+WISE J225600.08+622429.8,344.000316,62.408284,ruled_out,goes up and down,,11.982,,11.571,3.52,up and down,7.0,3920,bonus,745616767
+WISE J225625.06+620412.0,344.104411,62.069994,ruled_out,goes up and down,,11.99,,11.397,3.51,up and down,68.0,3920,bonus,745616767
+WISE J225341.99+621227.7,343.424959,62.207684,ruled_out,goes up and down,13.804,12.325,12.916,10.26,1.48,up and down,28.0,3920,bonus,745616767
+WISE J225325.97+624546.7,343.358213,62.762983,scored,climbed; not in VSX; measured by the code only,12.116,11.009,10.809,9.668,1.11,climbed,17.0,3920,bonus,745616767
+WISE J181251.79-153306.5,273.215812,-15.55181,ruled_out,goes up and down,9.01,7.619,8.744,7.196,1.39,up and down,2.0,7364,bonus,745616767
+WISE J204214.57+371002.6,310.560708,37.167378,scored,climbed; not in VSX; measured by the code only,8.554,7.315,6.414,5.269,1.24,climbed,0.0,3664,bonus,745616767
+WISE J222824.97+590842.6,337.10406,59.145162,ruled_out,"listed variable, VSX: 0.05 | Gaia DR3 2200252823095719680 | SR|M",10.878,9.717,10.866,9.443,1.16,climbed,3.0,3908,bonus,745616767
+WISE J222829.74+590740.8,337.123916,59.128014,ruled_out,goes up and down,11.212,10.201,11.159,9.835,1.01,up and down,3.0,3908,bonus,745616767
+WISE J222055.08+583000.3,335.22949,58.500096,known,VSX: 0.17 | Gaia22alj | YSO,12.048,11.041,10.834,10.068,1.01,climbed,2.0,3908,bonus,745616767
+WISE J223535.91+580520.3,338.899642,58.088964,known,VSX: 0.15 | ASASSN-V J223535.93+580520.3 | YSO,10.588,9.25,10.588,8.998,1.34,climbed,6.0,3566,bonus,745616767
+WISE J223242.67+574137.6,338.177802,57.693768,known,VSX: 0.05 | MGAB-V3171 | YSO,13.083,11.971,12.827,11.522,1.11,climbed,0.0,3566,bonus,745616767
+WISE J214205.17+544820.4,325.521553,54.805662,ruled_out,goes up and down,,10.113,,9.581,5.39,up and down,15.0,3862,bonus,745616767
+WISE J214247.40+545053.1,325.697517,54.848096,couldnt_check,too few half-years with readings in 2014 and later,,11.226,,10.468,4.27,too few,17.0,3862,bonus,745616767
+WISE J213747.16+550809.2,324.446489,55.135881,kept,climbed; not in VSX; not followed up,13.923,11.916,11.87,10.686,2.01,climbed,11.0,3862,bonus,745616767
+WISE J214258.72+545006.0,325.744665,54.834988,scored,climbed; not in VSX; measured by the code only,12.834,11.677,11.331,10.572,1.16,climbed,14.0,3862,bonus,745616767
+WISE J182036.26-143349.2,275.151099,-14.563667,ruled_out,goes up and down,8.663,7.251,6.825,4.794,1.41,up and down,45.0,7365,bonus,745616767
+WISE J182019.37-144552.6,275.080699,-14.764617,ruled_out,goes up and down,8.708,7.436,7.53,6.65,1.27,up and down,37.0,7365,bonus,745616767
+WISE J181616.85-141309.1,274.070203,-14.219192,ruled_out,goes up and down,8.206,7.12,7.309,6.357,1.09,up and down,44.0,7365,bonus,745616767
+WISE J210054.72+493704.6,315.22801,49.617942,ruled_out,goes up and down,13.661,12.351,11.078,9.884,1.31,up and down,5.0,3852,bonus,745616767
+WISE J210250.31+490940.5,315.709628,49.161246,ruled_out,goes up and down,11.516,10.488,11.55,10.345,1.03,up and down,-1.0,3852,bonus,745616767
+WISE J033510.41+535653.0,53.793394,53.948042,scored,climbed; not in VSX; measured by the code only,12.01,10.244,10.222,8.686,1.77,climbed,0.0,790,bonus,745616767
+WISE J190439.75+033208.6,286.165639,3.535717,ruled_out,"listed variable, VSX: 0.10 | ZTF J190439.75+033208.3 | M",8.891,7.21,8.046,6.853,1.68,up and down,-1.0,7583,bonus,745616767
+WISE J190718.14+044056.3,286.825577,4.682315,ruled_out,goes up and down,12.234,11.018,11.008,9.974,1.22,up and down,1.0,7583,bonus,745616767
+WISE J030427.63+561337.8,46.115118,56.22717,ruled_out,"listed variable, VSX: 0.08 | NSV 1027 | GCAS",9.389,8.358,9.169,8.094,1.03,up and down,-1.0,816,bonus,745616767
+WISE J185025.88-005516.3,282.607823,-0.921192,couldnt_check,too few half-years with readings in 2014 and later,,10.273,,9.701,5.23,too few,21.0,7578,bonus,745616767
+WISE J185232.98+001426.5,283.137404,0.240685,ruled_out,"flat history, mix-up between neighbours",,10.5,,9.818,5.0,flat,70.0,7578,bonus,745616767
+WISE J185021.56+000603.2,282.589819,0.100903,couldnt_check,too few half-years with readings in 2014 and later,,10.506,,10.068,4.99,too few,38.0,7578,bonus,745616767
+WISE J184949.56-003609.0,282.456504,-0.602488,couldnt_check,too few half-years with readings in 2014 and later,,10.625,,8.591,4.88,too few,56.0,7578,bonus,745616767
+WISE J185026.91-005540.7,282.612111,-0.927985,couldnt_check,too few half-years with readings in 2014 and later,,11.138,,10.07,4.36,too few,20.0,7578,bonus,745616767
+WISE J185213.54+004252.2,283.05643,0.714503,ruled_out,"flat history, mix-up between neighbours",,11.376,,10.774,4.12,flat,60.0,7578,bonus,745616767
+WISE J185130.20+001030.9,282.875834,0.175257,ruled_out,"flat history, mix-up between neighbours",,11.763,,11.242,3.74,flat,76.0,7578,bonus,745616767
+WISE J185136.92+002505.3,282.903814,0.418138,couldnt_check,too few half-years with readings in 2014 and later,,11.995,,11.292,3.5,too few,66.0,7578,bonus,745616767
+WISE J185030.60+003755.3,282.627496,0.632033,ruled_out,goes up and down,11.16,10.072,11.178,9.806,1.09,up and down,7.0,7578,bonus,745616767
+WISE J185118.45+003049.2,282.826893,0.513676,ruled_out,goes up and down,8.864,7.805,7.518,6.508,1.06,up and down,39.0,7578,bonus,745616767
+WISE J180819.48-191609.1,272.081156,-19.269201,ruled_out,goes up and down,,11.335,,10.473,4.16,up and down,10.0,7274,bonus,745616767
+WISE J180911.01-192313.9,272.29589,-19.387198,ruled_out,goes up and down,8.36,7.296,7.141,6.147,1.06,up and down,71.0,7274,bonus,745616767
+WISE J180738.91-200457.5,271.912144,-20.08263,ruled_out,goes up and down,8.086,7.022,7.192,6.19,1.06,up and down,39.0,7274,bonus,745616767
+WISE J204606.92+444654.9,311.528827,44.781926,couldnt_check,too few half-years with readings in 2014 and later,,10.902,,9.407,4.6,too few,35.0,3677,bonus,745616767
+WISE J204046.90+440236.9,310.195408,44.043587,scored,climbed; not in VSX; measured by the code only,12.484,11.482,12.156,11.107,1.0,climbed,8.0,3677,bonus,745616767
+WISE J002434.57+654920.6,6.144056,65.82238,scored,climbed; not in VSX; measured by the code only,11.928,9.912,9.506,8.046,2.02,climbed,16.0,936,bonus,745616767
+WISE J002556.85+645231.9,6.486856,64.875537,scored,climbed; not in VSX; measured by the code only,11.91,10.212,10.077,8.557,1.7,climbed,15.0,936,bonus,745616767
+WISE J200209.21+311403.1,300.538396,31.234187,known,VSX: 0.14 | Gaia19djd | GCAS,11.73,10.198,11.766,9.969,1.53,climbed,3.0,3607,bonus,745616767
+WISE J200318.03+303904.4,300.825118,30.651229,ruled_out,goes up and down,10.781,9.511,10.751,9.388,1.27,up and down,0.0,3607,bonus,745616767
+WISE J181447.67-181858.4,273.698631,-18.316224,couldnt_check,too few half-years with readings in 2014 and later,,11.955,,10.172,3.54,too few,58.0,7275,bonus,745616767
+WISE J181132.33-173559.0,272.884719,-17.599734,ruled_out,goes up and down,10.98,9.134,8.69,7.306,1.85,up and down,124.0,7275,bonus,745616767
+WISE J181430.14-174306.2,273.62559,-17.718397,ruled_out,goes up and down,10.369,8.549,6.07,3.828,1.82,up and down,218.0,7275,bonus,745616767
+WISE J181140.71-183929.0,272.919615,-18.658066,scored,climbed; not in VSX; measured by the code only; SPICY young star list,8.832,7.196,7.136,5.513,1.64,climbed,43.0,7275,bonus,745616767
+WISE J181211.70-174746.2,273.04874,-17.796155,ruled_out,goes up and down,8.733,7.135,5.648,4.08,1.6,up and down,42.0,7275,bonus,745616767
+WISE J181142.45-173413.3,272.92686,-17.570351,scored,climbed; not in VSX; measured by the code only,11.184,9.812,7.689,6.703,1.37,climbed,124.0,7275,bonus,745616767
+WISE J181153.38-175307.3,272.972412,-17.885365,ruled_out,goes up and down,11.81,10.694,8.591,7.556,1.12,up and down,19.0,7275,bonus,745616767
+WISE J180846.90-174222.4,272.19543,-17.706232,ruled_out,goes up and down,8.388,7.288,7.552,6.723,1.1,up and down,2.0,7275,bonus,745616767
+WISE J054330.18+362224.7,85.875742,36.373539,scored,climbed; not in VSX; measured by the code only,12.068,11.009,12.035,10.785,1.06,climbed,0.0,6138,bonus,745616767
+WISE J212255.47+544905.6,320.73113,54.81822,ruled_out,"listed variable, VSX: 0.15 | Gaia23ctj | GCAS",12.428,10.774,12.458,10.618,1.65,climbed,-1.0,3865,bonus,745616767
+WISE J212402.59+551428.1,321.010796,55.24115,kept,climbed; not in VSX; not followed up,13.816,12.707,12.719,11.585,1.11,climbed,4.0,3865,bonus,745616767
+WISE J043619.25+510754.9,69.08022,51.131924,kept,climbed; not in VSX; not followed up,14.267,12.079,12.831,10.664,2.19,climbed,10.0,459,bonus,745616767
+WISE J043224.69+483516.3,68.10289,48.587868,scored,climbed; not in VSX; measured by the code only,12.248,10.535,10.95,9.342,1.71,climbed,4.0,459,bonus,745616767
+WISE J043619.44+510635.6,69.080998,51.109902,ruled_out,goes up and down,11.842,10.215,10.65,9.006,1.63,up and down,10.0,459,bonus,745616767
+WISE J213150.27+523759.7,322.959451,52.633239,ruled_out,goes up and down,14.313,12.495,13.215,11.474,1.82,up and down,7.0,3859,bonus,745616767
+WISE J235130.84+625950.1,357.878481,62.997248,ruled_out,goes up and down,,11.873,,11.286,3.63,up and down,9.0,3581,bonus,745616767
+WISE J235536.06+633345.4,358.900234,63.562616,ruled_out,"listed variable, VSX: 0.08 | Gaia DR3 2016171418146450432 | BE|GCAS|SDOR|WR",11.559,10.29,11.535,10.076,1.27,up and down,-1.0,3581,bonus,745616767
+WISE J181758.44-120501.8,274.493491,-12.083842,couldnt_check,too few half-years with readings in 2014 and later,,10.157,,9.053,5.34,too few,20.0,7378,bonus,745616767
+WISE J181802.55-115922.0,274.510618,-11.989444,couldnt_check,too few half-years with readings in 2014 and later,,11.724,,10.898,3.78,too few,28.0,7378,bonus,745616767
+WISE J181502.75-122721.5,273.761468,-12.455982,scored,climbed; not in VSX; measured by the code only; SPICY young star list,11.702,10.697,10.224,9.307,1.01,climbed,3.0,7378,bonus,745616767
+WISE J001425.15+620929.6,3.6048,62.158234,scored,climbed; not in VSX; measured by the code only,10.659,9.618,9.101,8.056,1.04,climbed,4.0,763,bonus,745616767
+WISE J180422.50-234509.6,271.093759,-23.752675,couldnt_check,too few half-years with readings in 2014 and later,,11.888,,11.148,3.61,too few,9.0,7222,bonus,745616767
+WISE J180700.01-243143.4,271.75003,-24.528717,ruled_out,"listed variable, VSX: 0.17 | Gaia DR3 4065863776110321408 | L",9.692,7.8,9.17,7.584,1.89,climbed,0.0,7222,bonus,745616767
+WISE J180648.60-250625.6,271.702498,-25.107112,scored,climbed; not in VSX; measured by the code only; SPICY young star list,9.874,8.428,8.95,7.876,1.45,climbed,-1.0,7222,bonus,745616767
+WISE J020350.38+621315.9,30.959935,62.221081,ruled_out,goes up and down,14.551,12.716,13.618,11.496,1.83,up and down,0.0,903,bonus,745616767
+WISE J020520.78+605136.1,31.336578,60.860021,ruled_out,goes up and down,14.22,12.77,12.455,11.386,1.45,up and down,7.0,903,bonus,745616767
+WISE J015641.85+622806.7,29.174354,62.468536,ruled_out,"listed variable, VSX: 0.16 | Gaia22awp | GCAS",12.031,10.957,12.008,10.608,1.07,climbed,1.0,903,bonus,745616767
+WISE J174204.55-242732.8,265.518944,-24.459104,ruled_out,goes up and down,8.44,7.306,6.566,5.246,1.13,up and down,2.0,7226,bonus,745616767
+WISE J020608.55+632211.8,31.535624,63.369951,ruled_out,"listed variable, VSX: 0.06 | NSV 718 | ",9.469,8.146,9.392,7.96,1.32,climbed,-1.0,914,bonus,745616767
+WISE J184504.83-050628.4,281.270124,-5.107879,ruled_out,goes up and down,9.79,8.159,6.536,4.987,1.63,up and down,8.0,7555,bonus,745616767
+WISE J184405.99-052245.1,281.024944,-5.379182,ruled_out,"listed variable, VSX: 0.29 | Gaia23ddj | GCAS",9.182,8.12,9.257,7.944,1.06,up and down,7.0,7555,bonus,745616767
+WISE J182242.34-131234.9,275.676437,-13.209686,couldnt_check,too few half-years with readings in 2014 and later,,11.154,,10.686,4.35,too few,19.0,7376,bonus,745616767
+WISE J182319.18-141021.4,275.829904,-14.172623,ruled_out,goes up and down,10.195,7.562,7.006,4.297,2.63,up and down,37.0,7376,bonus,745616767
+WISE J181903.90-133647.7,274.766263,-13.613245,scored,climbed; not in VSX; measured by the code only; SPICY young star list,8.919,7.101,7.548,5.829,1.82,climbed,71.0,7376,bonus,745616767
+WISE J182545.23-130432.2,276.438449,-13.075606,ruled_out,goes up and down,9.128,7.69,6.863,5.226,1.44,up and down,89.0,7376,bonus,745616767
+WISE J182219.00-132821.1,275.579158,-13.472526,ruled_out,goes up and down,10.088,8.714,7.779,6.362,1.37,up and down,59.0,7376,bonus,745616767
+WISE J182232.70-140316.8,275.636247,-14.054665,ruled_out,goes up and down,8.832,7.612,6.776,5.354,1.22,up and down,71.0,7376,bonus,745616767
+WISE J180452.57-261705.1,271.219045,-26.28476,ruled_out,"listed variable, VSX: 5.46 | OGLE-BLG-LPV-201826 | SRS:",8.284,7.052,6.972,5.25,1.23,up and down,1.0,7217,bonus,745616767
+WISE J180506.30-280554.7,271.276244,-28.098532,ruled_out,"listed variable, VSX: 0.24 | MACHO 104.20900.3659 | RVB",9.309,8.206,8.587,7.616,1.1,up and down,2.0,7217,bonus,745616767
+WISE J030147.33+602420.9,45.447189,60.405792,scored,climbed; not in VSX; measured by the code only,12.072,10.806,10.164,8.979,1.27,climbed,19.0,822,bonus,745616767
+WISE J002350.91+623811.4,5.962135,62.636505,ruled_out,goes up and down,9.167,7.039,5.254,2.773,2.13,up and down,1.0,764,bonus,745616767
+WISE J003117.80+621830.6,7.824166,62.308503,scored,climbed; not in VSX; measured by the code only,12.0,10.33,9.925,8.845,1.67,climbed,0.0,764,bonus,745616767
+WISE J002017.41+622750.1,5.07255,62.463918,ruled_out,"listed variable, VSX: 0.17 | NSV 15074 | GCAS",8.225,7.124,8.068,7.078,1.1,climbed,-1.0,764,bonus,745616767
+WISE J192855.74+235648.1,292.232238,23.946693,ruled_out,goes up and down,11.904,10.776,11.823,10.985,1.13,up and down,-1.0,3587,bonus,745616767
+WISE J192834.86+223505.3,292.145237,22.584816,ruled_out,goes up and down,12.604,11.576,12.636,11.408,1.03,up and down,-1.0,3587,bonus,745616767
+WISE J235356.50+602226.6,358.485419,60.374044,scored,climbed; not in VSX; measured by the code only,8.719,7.084,8.715,6.875,1.64,climbed,23.0,3573,bonus,745616767
+WISE J201449.36+392218.4,303.705652,39.371766,ruled_out,"listed variable, VSX: 0.02 | ASASSN-V J201449.36+392218.3 | VAR",9.676,8.245,9.54,7.835,1.43,climbed,3.0,3663,bonus,745616767
+WISE J201702.31+392102.9,304.259634,39.350808,scored,climbed; not in VSX; measured by the code only; SPICY young star list,8.988,7.835,7.834,6.602,1.15,climbed,19.0,3663,bonus,745616767
+WISE J201227.40+404355.8,303.114163,40.732173,ruled_out,goes up and down,8.138,7.03,6.346,5.576,1.11,up and down,5.0,3663,bonus,745616767
+WISE J204445.33+435428.5,311.188886,43.907921,ruled_out,"listed variable, VSX: 0.16 | ZTF J204445.31+435428.6 | SR",9.104,7.966,9.09,7.759,1.14,climbed,0.0,3671,bonus,745616767
+WISE J204528.10+434334.3,311.36708,43.726206,ruled_out,goes up and down,11.883,10.875,11.896,10.633,1.01,up and down,3.0,3671,bonus,745616767
+WISE J201103.89+332134.2,302.766192,33.359497,kept,climbed; not in VSX; not followed up,14.309,12.232,13.517,11.47,2.08,climbed,2.0,3650,bonus,745616767
+WISE J191606.90+111738.5,289.028751,11.294015,kept,climbed; not in VSX; not followed up; SPICY young star list,14.638,11.154,11.256,9.366,3.48,climbed,63.0,7655,bonus,745616767
+WISE J191408.23+103750.9,288.534279,10.63081,ruled_out,"listed variable, VSX: 0.20 | Gaia DR3 4309738620544507776 | L",11.702,10.031,11.687,9.736,1.67,climbed,2.0,7655,bonus,745616767
+WISE J191511.56+105644.9,288.798149,10.945792,ruled_out,"listed variable, VSX: 0.07 | V1487 Aql | LMXB/BHXB/XN",11.598,10.146,11.18,9.586,1.45,climbed,11.0,7655,bonus,745616767
+WISE J191557.05+111331.7,288.987708,11.225485,ruled_out,goes up and down,10.7,9.529,7.517,6.278,1.17,up and down,59.0,7655,bonus,745616767
+WISE J214407.02+535233.0,326.029244,53.875843,ruled_out,goes up and down,14.437,12.553,12.398,11.056,1.88,up and down,5.0,3860,bonus,745616767
+WISE J180442.80-181820.8,271.178317,-18.305774,kept,giant star that lost over 99% of its light for years and came back; not a baby star; see report,11.506,7.914,10.82,7.911,3.59,climbed,0.0,7360,bonus,745616767
+WISE J050820.40+424453.6,77.084993,42.748233,ruled_out,"listed variable, VSX: 0.25 | Gaia DR3 202151431881716096 | DSCT|GDOR|SXPHE",11.844,10.659,11.864,10.389,1.19,climbed,-1.0,359,bonus,745616767
+WISE J005842.17+640300.0,14.675689,64.050003,couldnt_check,too few half-years with readings in 2014 and later,12.685,11.522,11.501,10.414,1.16,too few,1.0,931,bonus,745616767
+WISE J004656.44+652023.7,11.73516,65.339925,ruled_out,"listed variable, VSX: 0.06 | Gaia DR3 524508832196734592 | RS",8.903,7.89,8.877,7.635,1.01,climbed,-1.0,931,bonus,745616767
+WISE J052824.43+315446.0,82.101793,31.912768,scored,climbed; not in VSX; measured by the code only,13.078,11.822,13.141,11.56,1.26,climbed,-1.0,6123,bonus,745616767
+WISE J181047.87-195330.9,272.699456,-19.891919,scored,climbed; not in VSX; measured by the code only,,10.856,,9.056,4.64,climbed,171.0,7272,bonus,745616767
+WISE J180757.80-201325.4,271.990851,-20.223722,scored,climbed; not in VSX; measured by the code only,8.915,7.097,6.632,5.0,1.82,climbed,26.0,7272,bonus,745616767
+WISE J180928.66-213418.3,272.3694,-21.571748,ruled_out,goes up and down,8.873,7.127,6.948,5.042,1.75,up and down,4.0,7272,bonus,745616767
+WISE J180947.31-204508.3,272.447108,-20.752308,ruled_out,"listed variable, VSX: 0.32 | V6927 Sgr | M:",10.504,9.297,7.806,6.596,1.21,up and down,83.0,7272,bonus,745616767
+WISE J180614.86-205050.1,271.561909,-20.847249,scored,climbed; not in VSX; measured by the code only,9.075,7.874,7.617,6.525,1.2,climbed,56.0,7272,bonus,745616767
+WISE J180839.69-203833.4,272.165361,-20.642598,ruled_out,goes up and down,8.194,7.015,6.644,5.893,1.18,up and down,30.0,7272,bonus,745616767
+WISE J180955.41-202420.7,272.480884,-20.405762,ruled_out,goes up and down,8.146,7.038,6.875,5.874,1.11,up and down,96.0,7272,bonus,745616767
+WISE J211326.53+461919.8,318.360527,46.322173,kept,climbed; not in VSX; not followed up,12.167,10.312,9.702,8.44,1.86,climbed,6.0,3844,bonus,745616767
+WISE J030022.59+622441.2,45.094136,62.411453,ruled_out,goes up and down,13.055,11.665,11.593,10.04,1.39,up and down,2.0,828,bonus,745616767
+WISE J175744.46-242032.9,269.435253,-24.342464,known,VSX: 0.16 | Gaia17bzk | YSO,,11.206,,10.608,4.29,too few,63.0,7225,bonus,745616767
+WISE J175545.25-250330.1,268.938524,-25.058356,ruled_out,goes up and down,9.14,7.374,7.117,5.392,1.77,up and down,68.0,7225,bonus,745616767
+WISE J175445.03-253321.9,268.687635,-25.556085,ruled_out,goes up and down,11.685,10.042,7.281,5.91,1.64,up and down,77.0,7225,bonus,745616767
+WISE J175511.47-245607.0,268.797779,-24.935268,ruled_out,goes up and down,8.294,7.189,7.503,6.638,1.11,up and down,74.0,7225,bonus,745616767
+WISE J175134.93-251340.9,267.895537,-25.228029,ruled_out,"listed variable, VSX: 0.15 | Gaia DR3 4067595305100369152 | SR|M",8.193,7.164,7.633,6.861,1.03,up and down,1.0,7225,bonus,745616767
+WISE J175454.92-250002.3,268.728848,-25.000632,ruled_out,goes up and down,8.312,7.3,7.002,5.914,1.01,up and down,37.0,7225,bonus,745616767
+WISE J021030.76+593623.0,32.62818,59.606394,scored,climbed; not in VSX; measured by the code only,12.976,11.698,11.565,10.367,1.28,climbed,3.0,900,bonus,745616767
+WISE J020547.74+595011.8,31.448899,59.836607,ruled_out,"listed variable, VSX: 0.12 | Gaia23ahx | GCAS",10.172,9.12,10.18,8.796,1.05,climbed,-1.0,900,bonus,745616767
+WISE J032844.41+550841.5,52.185034,55.144863,ruled_out,goes up and down,12.724,11.192,11.467,9.923,1.53,up and down,10.0,796,bonus,745616767
+WISE J184318.45+003902.8,280.826878,0.650782,ruled_out,"listed variable, VSX: 0.03 | ZTF J184318.44+003902.8 | M",8.049,7.041,7.534,6.711,1.01,up and down,0.0,7600,bonus,745616767
+WISE J202757.94+401151.3,306.991426,40.197587,scored,climbed; not in VSX; measured by the code only; SPICY young star list,14.759,12.96,12.628,11.225,1.8,climbed,37.0,3672,bonus,745616767
+WISE J202208.11+400714.7,305.533788,40.120753,ruled_out,goes up and down,11.038,9.623,9.59,8.262,1.41,up and down,33.0,3672,bonus,745616767
+WISE J203057.52+400900.2,307.739652,40.150042,ruled_out,goes up and down,13.887,12.672,13.384,11.988,1.21,up and down,19.0,3672,bonus,745616767
+WISE J202531.08+394633.8,306.379488,39.776062,ruled_out,goes up and down,12.901,11.872,12.12,11.182,1.03,up and down,22.0,3672,bonus,745616767
+WISE J203001.78+400644.7,307.507435,40.112414,scored,climbed; not in VSX; measured by the code only,13.354,12.339,13.42,11.921,1.01,climbed,10.0,3672,bonus,745616767
+WISE J192622.30+161432.6,291.592921,16.242396,ruled_out,goes up and down,9.785,7.897,6.495,4.283,1.89,up and down,26.0,7678,bonus,745616767
+WISE J192543.12+162113.9,291.429653,16.353868,scored,climbed; not in VSX; measured by the code only; SPICY young star list,13.912,12.592,11.942,10.737,1.32,climbed,37.0,7678,bonus,745616767
+WISE J192741.97+163724.6,291.924883,16.623506,ruled_out,goes up and down,8.373,7.353,4.179,2.786,1.02,up and down,7.0,7678,bonus,745616767

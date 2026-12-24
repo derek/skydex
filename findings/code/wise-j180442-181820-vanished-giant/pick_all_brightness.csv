@@ -1,0 +1,108 @@
+year,band,mag,normal_mag,kind,source,dimming_mag
+1998.5,J,10.84,10.822,detection,DENIS,0.018
+1998.5,Ks,8.36,8.32,detection,DENIS,0.04
+1999.4,Ks,8.32,8.32,detection,2MASS,0.0
+1999.4,H,9.132,9.132,detection,2MASS,0.0
+1999.4,J,10.822,10.822,detection,2MASS,0.0
+2009.716,i (Pan-STARRS),17.418,17.418,detection,Pan-STARRS DR2,0.0
+2010.24,z (Pan-STARRS),15.269,15.281,detection,Pan-STARRS DR2,-0.012
+2010.25,W1,7.981,7.92,detection,AllWISE,0.061
+2010.25,W2,7.98,7.95,detection,AllWISE,0.03
+2010.284,z (Pan-STARRS),15.168,15.281,detection,Pan-STARRS DR2,-0.113
+2010.423,i (Pan-STARRS),17.303,17.418,detection,Pan-STARRS DR2,-0.115
+2010.548,i (Pan-STARRS),17.498,17.418,detection,Pan-STARRS DR2,0.08
+2010.666,z (Pan-STARRS),15.314,15.281,detection,Pan-STARRS DR2,0.033
+2010.685,y (Pan-STARRS),13.867,13.867,detection,Pan-STARRS DR2,0.0
+2012.301,z (Pan-STARRS),15.292,15.281,detection,Pan-STARRS DR2,0.011
+2013.26,y (Pan-STARRS),14.974,13.867,detection,Pan-STARRS DR2,1.107
+2013.26,z (Pan-STARRS),16.553,15.281,detection,Pan-STARRS DR2,1.272
+2013.536,i (Pan-STARRS),19.712,17.418,detection,Pan-STARRS DR2,2.294
+2014.22,W2,10.74,7.95,at least this faint (blended light of neighbours),NEOWISE,2.79
+2014.22,W1,11.46,7.92,at least this faint (blended light of neighbours),NEOWISE,3.54
+2014.27,y (Pan-STARRS),18.881,13.867,detection,Pan-STARRS DR2,5.014
+2014.72,W1,11.67,7.92,at least this faint (blended light of neighbours),NEOWISE,3.75
+2014.72,W2,11.17,7.95,at least this faint (blended light of neighbours),NEOWISE,3.22
+2015.22,W1,11.79,7.92,at least this faint (blended light of neighbours),NEOWISE,3.87
+2015.22,W2,11.39,7.95,at least this faint (blended light of neighbours),NEOWISE,3.44
+2015.71,W2,11.37,7.95,at least this faint (blended light of neighbours),NEOWISE,3.42
+2015.71,W1,11.76,7.92,at least this faint (blended light of neighbours),NEOWISE,3.84
+2016.22,W2,11.32,7.95,at least this faint (blended light of neighbours),NEOWISE,3.37
+2016.22,W1,11.7,7.92,at least this faint (blended light of neighbours),NEOWISE,3.78
+2016.551,Ks,13.225,8.32,detection,"VISTA VVVX pictures, this work",4.905
+2016.553,Ks,13.219,8.32,detection,"VISTA VVVX pictures, this work",4.899
+2016.575,Ks,13.214,8.32,detection,"VISTA VVVX pictures, this work",4.894
+2016.591,Ks,13.217,8.32,detection,"VISTA VVVX pictures, this work",4.897
+2016.608,Ks,13.199,8.32,detection,"VISTA VVVX pictures, this work",4.879
+2016.627,Ks,13.207,8.32,detection,"VISTA VVVX pictures, this work",4.887
+2016.638,Ks,13.255,8.32,detection,"VISTA VVVX pictures, this work",4.935
+2016.649,Ks,13.285,8.32,detection,"VISTA VVVX pictures, this work",4.965
+2016.657,Ks,13.38,8.32,detection,"VISTA VVVX pictures, this work",5.06
+2016.668,Ks,13.406,8.32,detection,"VISTA VVVX pictures, this work",5.086
+2016.69,W1,11.58,7.92,at least this faint (blended light of neighbours),NEOWISE,3.66
+2016.69,W2,11.25,7.95,at least this faint (blended light of neighbours),NEOWISE,3.3
+2017.22,W1,11.81,7.92,at least this faint (blended light of neighbours),NEOWISE,3.89
+2017.22,W2,11.39,7.95,at least this faint (blended light of neighbours),NEOWISE,3.44
+2017.454,Ks,14.046,8.32,detection,"VISTA VVVX pictures, this work",5.726
+2017.492,Ks,14.098,8.32,detection,"VISTA VVVX pictures, this work",5.778
+2017.5,Ks,14.121,8.32,detection,"VISTA VVVX pictures, this work",5.801
+2017.528,Ks,14.015,8.32,detection,"VISTA VVVX pictures, this work",5.695
+2017.534,J,16.584,10.822,detection,"VISTA VVVX pictures, this work",5.762
+2017.545,Ks,14.084,8.32,detection,"VISTA VVVX pictures, this work",5.764
+2017.545,Ks,13.998,8.32,detection,"VISTA VVVX pictures, this work",5.678
+2017.566,Ks,14.112,8.32,detection,"VISTA VVVX pictures, this work",5.792
+2017.572,Ks,14.044,8.32,detection,"VISTA VVVX pictures, this work",5.724
+2017.574,Ks,14.075,8.32,detection,"VISTA VVVX pictures, this work",5.755
+2017.577,Ks,14.113,8.32,detection,"VISTA VVVX pictures, this work",5.793
+2017.583,J,16.594,10.822,detection,"VISTA VVVX pictures, this work",5.772
+2017.621,J,16.598,10.822,detection,"VISTA VVVX pictures, this work",5.776
+2017.626,J,16.659,10.822,detection,"VISTA VVVX pictures, this work",5.837
+2017.632,J,16.61,10.822,detection,"VISTA VVVX pictures, this work",5.788
+2017.637,Ks,14.081,8.32,detection,"VISTA VVVX pictures, this work",5.761
+2017.637,H,14.915,9.132,detection,"VISTA VVVX pictures, this work",5.783
+2017.637,J,16.603,10.822,detection,"VISTA VVVX pictures, this work",5.781
+2017.648,Ks,14.051,8.32,detection,"VISTA VVVX pictures, this work",5.731
+2017.648,Ks,14.03,8.32,detection,"VISTA VVVX pictures, this work",5.71
+2017.68,W1,11.8,7.92,at least this faint (blended light of neighbours),NEOWISE,3.88
+2017.68,W2,11.43,7.95,at least this faint (blended light of neighbours),NEOWISE,3.48
+2018.249,Ks,13.975,8.32,detection,"VISTA VVVX pictures, this work",5.655
+2018.301,Ks,13.975,8.32,detection,"VISTA VVVX pictures, this work",5.655
+2018.588,Ks,13.994,8.32,detection,"VISTA VVVX pictures, this work",5.674
+2018.593,Ks,13.984,8.32,detection,"VISTA VVVX pictures, this work",5.664
+2018.67,W1,11.78,7.92,at least this faint (blended light of neighbours),NEOWISE,3.86
+2018.67,W2,11.37,7.95,at least this faint (blended light of neighbours),NEOWISE,3.42
+2019.22,W1,11.73,7.92,at least this faint (blended light of neighbours),NEOWISE,3.81
+2019.22,W2,11.32,7.95,at least this faint (blended light of neighbours),NEOWISE,3.37
+2019.3,Ks,13.756,8.32,detection,"VISTA VVVX pictures, this work",5.436
+2019.67,W1,10.7,7.92,detection,NEOWISE,2.78
+2019.67,W2,10.21,7.95,detection,NEOWISE,2.26
+2020.22,W1,8.63,7.92,detection,NEOWISE,0.71
+2020.22,W2,8.55,7.95,detection,NEOWISE,0.6
+2020.307,i (ZTF),17.886,16.81,detection,"ZTF DR, SNAD, 3 nights",1.076
+2020.323,i (ZTF),17.863,16.81,detection,"ZTF DR, SNAD, 5 nights",1.053
+2020.38,i (ZTF),17.981,16.81,detection,"ZTF DR, SNAD, 4 nights",1.171
+2020.41,i (ZTF),17.887,16.81,detection,"ZTF DR, SNAD, 8 nights",1.077
+2020.46,i (ZTF),17.559,16.81,detection,"ZTF DR, SNAD, 19 nights",0.749
+2020.49,i (ZTF),17.409,16.81,detection,"ZTF DR, SNAD, 14 nights",0.599
+2020.551,i (ZTF),17.469,16.81,detection,"ZTF DR, SNAD, 46 nights",0.659
+2020.569,i (ZTF),17.459,16.81,detection,"ZTF DR, SNAD, 26 nights",0.649
+2020.615,i (ZTF),17.302,16.81,detection,"ZTF DR, SNAD, 4 nights",0.492
+2020.651,i (ZTF),17.023,16.81,detection,"ZTF DR, SNAD, 1 nights",0.213
+2020.67,W2,8.01,7.95,detection,NEOWISE,0.06
+2020.67,W1,7.98,7.92,detection,NEOWISE,0.06
+2021.22,W1,7.96,7.92,detection,NEOWISE,0.04
+2021.22,W2,8.0,7.95,detection,NEOWISE,0.05
+2021.67,W1,7.9,7.92,detection,NEOWISE,-0.02
+2021.67,W2,7.98,7.95,detection,NEOWISE,0.03
+2022.22,W1,7.86,7.92,detection,NEOWISE,-0.06
+2022.22,W2,7.92,7.95,detection,NEOWISE,-0.03
+2022.67,W1,7.93,7.92,detection,NEOWISE,0.01
+2022.67,W2,7.95,7.95,detection,NEOWISE,0.0
+2023.22,W2,7.96,7.95,detection,NEOWISE,0.01
+2023.22,W1,7.92,7.92,detection,NEOWISE,0.0
+2023.67,W1,7.97,7.92,detection,NEOWISE,0.05
+2023.67,W2,8.05,7.95,detection,NEOWISE,0.1
+2024.22,W1,7.91,7.92,detection,NEOWISE,-0.01
+2024.22,W2,7.91,7.95,detection,NEOWISE,-0.04
+2025.539,i (ZTF),16.788,16.81,detection,"ZTF DR, SNAD, 12 nights",-0.022
+2025.576,i (ZTF),16.821,16.81,detection,"ZTF DR, SNAD, 7 nights",0.011
+2025.609,i (ZTF),16.841,16.81,detection,"ZTF DR, SNAD, 3 nights",0.031

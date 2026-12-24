@@ -1,0 +1,163 @@
+---
+id: wise-j180442-181820-vanished-giant
+name: "WISE J180442.80-181820.8"
+short_description: "A red giant that lost over 99% of its light for years, equally in every infrared colour, then came back"
+claim: "Long, deep, colour-free dimming of a likely red giant: WISE J180442.80-181820.8 was at its normal brightness in 1998 to May 2012, 1.1 mag fainter in April 2013 and 5.0 mag fainter at 0.96 um in April 2014. In 2017 VISTA pictures put it 5.78, 5.78 and 5.76 mag below its 2MASS brightness in J, H and Ks, a factor of about 200 in each. It recovered from September 2019 to September 2020 and has stayed at its old brightness since."
+claim_type: "new behaviour of a catalogued source (candidate)"
+status: candidate
+kind: long-deep-dimming-giant-candidate
+uat:
+  - "Giant stars"
+  - "Eclipses"
+  - "Circumstellar disks"
+moving: false
+discoverer: "Derek Gathright (@derek), with Claude (Anthropic)"
+discovered_date: "2026-12-24"
+viewer: data-plot
+images:
+  cutouts:
+    - src: "findings/assets/wise-j180442-181820-vanished-giant/wise-2010.webp"
+      label: "WISE 3.4 um, 2010"
+    - src: "findings/assets/wise-j180442-181820-vanished-giant/wise-2014.webp"
+      label: "NEOWISE 3.4 um, 2014"
+    - src: "findings/assets/wise-j180442-181820-vanished-giant/wise-2024.webp"
+      label: "NEOWISE 3.4 um, 2024"
+  fov_arcsec: 182
+  survey: auto
+  blink_surveys: ["dss2", "ps1", "unwise"]
+  scale_label: null
+  figure: null
+  figure_caption: null
+coords:
+  ra_deg: 271.178317
+  dec_deg: -18.305774
+  epoch_mjd: null
+identifiers:
+  - "WISE J180442.80-181820.8"
+  - "UGPS J180442.80-181820.4"
+  - "ZTF20abemyzw"
+summary_rows:
+  - label: depth in 2017
+    value: "J 5.78, H 5.78, Ks 5.76 mag"
+    dim: "205, 206 and 201 times fainter than 2MASS in 1999"
+  - label: fade
+    value: "normal May 2012, 1.1 mag down April 2013, 5.0 mag down April 2014"
+    dim: "Pan-STARRS z and y"
+  - label: return
+    value: "2.8 mag down September 2019, 0.7 in March 2020, 0.06 in September 2020"
+    dim: "NEOWISE 3.4 um; ZTF i follows the last part"
+  - label: length
+    value: "at least 1 mag down from April 2013 or earlier to at least September 2019"
+    dim: "more than six years"
+  - label: before and after
+    value: "3.4 um: 7.98 in 2010, 7.86 to 7.98 since late 2020"
+    dim: "W1-W2 near 0 both times: no warm dust"
+  - label: control
+    value: "8 neighbours scatter by at most 0.034 mag"
+    dim: "same 28 VISTA Ks pictures, 2016 to 2019"
+  - label: what it needs
+    value: "a spectrum, old plates, and a watch for the next one"
+    dim: "Ks about 8.3 now"
+viewer_data:
+  plot:
+    mode: timeseries
+    x_label: "Year"
+    y_label: "Magnitudes fainter than normal"
+    invert_y: true
+    series:
+      - label: "i, 0.75 um (Pan-STARRS, ZTF)"
+        color: "#6D28D9"
+        style: points
+        points: [[2009.72, 0.00], [2010.42, -0.12], [2010.55, 0.08], [2013.54, 2.29], [2020.31, 1.08], [2020.32, 1.05], [2020.38, 1.17], [2020.41, 1.08], [2020.46, 0.75], [2020.49, 0.60], [2020.55, 0.66], [2020.57, 0.65], [2020.62, 0.49], [2020.65, 0.21], [2025.54, -0.02], [2025.58, 0.01], [2025.61, 0.03]]
+      - label: "z and y, 0.87 and 0.96 um (Pan-STARRS)"
+        color: "#B45309"
+        style: points
+        points: [[2010.24, -0.01], [2010.28, -0.11], [2010.67, 0.03], [2010.68, 0.00], [2012.30, 0.01], [2013.26, 1.11], [2013.26, 1.27], [2014.27, 5.01]]
+      - label: "J and H, 1.25 and 1.65 um (VISTA)"
+        color: "#15803D"
+        style: points
+        points: [[2017.53, 5.76], [2017.58, 5.77], [2017.62, 5.78], [2017.63, 5.84], [2017.63, 5.79], [2017.64, 5.78], [2017.64, 5.78]]
+      - label: "Ks, 2.15 um (VISTA)"
+        color: "#0B6FA4"
+        style: points
+        points: [[2016.55, 4.91], [2016.55, 4.90], [2016.58, 4.89], [2016.59, 4.90], [2016.61, 4.88], [2016.63, 4.89], [2016.64, 4.93], [2016.65, 4.96], [2016.66, 5.06], [2016.67, 5.09], [2017.45, 5.73], [2017.49, 5.78], [2017.50, 5.80], [2017.53, 5.70], [2017.55, 5.76], [2017.55, 5.68], [2017.57, 5.79], [2017.57, 5.72], [2017.57, 5.75], [2017.58, 5.79], [2017.64, 5.76], [2017.65, 5.73], [2017.65, 5.71], [2018.25, 5.66], [2018.30, 5.66], [2018.59, 5.67], [2018.59, 5.66], [2019.30, 5.44]]
+      - label: "3.4 um (WISE, NEOWISE)"
+        color: "#C2410C"
+        style: points
+        points: [[2010.25, 0.06], [2019.67, 2.78], [2020.22, 0.71], [2020.67, 0.06], [2021.22, 0.04], [2021.67, -0.02], [2022.22, -0.06], [2022.67, 0.01], [2023.22, 0.00], [2023.67, 0.05], [2024.22, -0.01]]
+      - label: "3.4 um, at least this faint (NEOWISE, blended)"
+        color: "#9CA3AF"
+        style: points
+        points: [[2014.22, 3.54], [2014.72, 3.75], [2015.22, 3.87], [2015.71, 3.84], [2016.22, 3.78], [2016.69, 3.66], [2017.22, 3.89], [2017.68, 3.88], [2018.67, 3.86], [2019.22, 3.81]]
+reproduce:
+  command: "python3 findings/code/wise-j180442-181820-vanished-giant/verify.py"
+  files:
+    - path: findings/code/wise-j180442-181820-vanished-giant/verify.py
+      label: "Recomputes the quoted numbers from the tables"
+    - path: findings/code/wise-j180442-181820-vanished-giant/photometry.py
+      label: "Downloads the VISTA pictures from ESO and measures the star again"
+    - path: findings/code/wise-j180442-181820-vanished-giant/erupt.py
+      label: "The search of the patches (Star Hunter code)"
+    - path: findings/code/wise-j180442-181820-vanished-giant/pick_all_brightness.csv
+      label: "Every brightness used, with its source"
+    - path: findings/code/wise-j180442-181820-vanished-giant/pick_vista.csv
+      label: "VISTA brightness, 35 pictures"
+    - path: findings/code/wise-j180442-181820-vanished-giant/neighbours_vista.csv
+      label: "Eight steady neighbours in the same pictures"
+    - path: findings/code/wise-j180442-181820-vanished-giant/pick_ztf_i.csv
+      label: "ZTF i-band readings"
+    - path: findings/code/wise-j180442-181820-vanished-giant/vista_images.csv
+      label: "ESO file names of the VISTA pictures"
+    - path: findings/code/wise-j180442-181820-vanished-giant/brightened_301_stars.csv
+      label: "All 301 stars that brightened, with verdicts"
+    - path: findings/code/wise-j180442-181820-vanished-giant/patches.csv
+      label: "The 191 patches searched"
+  repo: null
+  data_inputs: "NEOWISE-R single exposures (AWS), AllWISE, VISTA VVVX pictures (ESO), Pan-STARRS DR2 detections (MAST), ZTF (SNAD), 2MASS, DENIS, UKIDSS GPS, VPHAS+"
+credit:
+  observed_by: "WISE and NEOWISE, VISTA (VVVX), Pan-STARRS, ZTF, 2MASS, DENIS"
+  measured_by: "Survey catalogues; Derek Gathright with Claude (VISTA photometry)"
+  found_by: "Derek Gathright (@derek), with Claude (Anthropic), in a Star Hunter eruptingstar hunt"
+data:
+  survey: "NEOWISE-R, AllWISE, VVVX, Pan-STARRS, ZTF"
+  release: "NEOWISE 2014 to 2024; VVVX 2016 to 2019; Pan-STARRS DR2; ZTF to 2025"
+  usage_rules: "Public archival data"
+known_check:
+  date: "2026-12-24"
+  sources:
+    - "Skydex: every finding, by name and position"
+    - "VizieR: 160 catalogue tables whose sky coverage includes the star"
+    - "VSX; TNS copy; Rochester supernova list; Gaia DR3 and DR4 supernova classes"
+    - "Papers citing Gaia17bpp (arXiv 2306.12409) by title; text of the Gattini-IR large-amplitude list (arXiv 2510.18959); web search"
+    - "Couldn't check: SIMBAD (did not answer)"
+  result: "Listed only in ordinary catalogues, in a machine-made young star candidate list (J/MNRAS/458/3479), and as the unclassified alert ZTF20abemyzw from its return. No published report of the dimming was found."
+reported_to: "Star Hunter report 180; no astronomical authority yet"
+---
+
+## Plain-language summary
+A red giant star shone steadily for years. Then, between 2012 and 2014, more than 99 percent of its light went away. In 2017 only half a percent was left. By late 2020 all of it was back. Something huge and dark, perhaps a disc of dust around an unseen partner, may have passed in front.
+
+## Introduction
+A few giants are known to fade for months or years when something opaque crosses them. Gaia17bpp lost 4.5 magnitudes for over 6.5 years (arXiv 2306.12409), and VVV-WIT-08 blinked for a few hundred days (arXiv 2106.05300). This star looks like a member of that group, and in Ks it faded more than 5.7 magnitudes.
+
+## Methods
+The star turned up in a search for young stars that brightened between the 2014 and 2024 NEOWISE exposures: 6,601,375 stars in 191 Milky Way patches, 301 of them brighter. Its 2010 brightness matched its 2024 brightness, so it had returned and not erupted. We then measured it in 35 VISTA pictures that were not used to find it, against 34 to 52 nearby 2MASS stars each.
+
+## Results
+| When | Fainter than normal by | Where |
+| --- | --- | --- |
+| 1998 to May 2012 | 0 | DENIS, 2MASS, WISE, Pan-STARRS |
+| April 2013 | 1.1 (y), 1.3 (z) | Pan-STARRS |
+| July 2013 | 2.3 (i) | Pan-STARRS |
+| April 2014 | 5.0 (y) | Pan-STARRS |
+| Mid 2016 | 4.9 (Ks) | VISTA |
+| Mid 2017 | 5.78 (J), 5.78 (H), 5.76 (Ks) | VISTA |
+| April 2019 | 5.4 (Ks) | VISTA |
+| September 2019 | 2.8 (3.4 um) | NEOWISE |
+| March 2020 | 0.7 (3.4 um) | NEOWISE |
+| Since September 2020 | 0 | NEOWISE, ZTF |
+
+From 2014 to early 2019 NEOWISE saw only the blended light of neighbours near this place, so those points are limits. The faint VISTA source lies within about 0.2 arcsec of the star's position and has the star's own colours.
+
+## Discussion
+Ordinary interstellar dust that dims Ks by 5.8 magnitudes would dim J by about 15, so the screen must be opaque or made of large grains. Pulsation does not change a giant 200 times at 2.15 um, and a star that wraps itself in new dust should redden and glow at 3 to 5 um. The light that was left could be starlight scattered around the screen or leaking past its edge. The giant label rests on colours alone (J-Ks 2.50, bright at 2 um, no warm dust), and Gaia has no entry at its place, so its distance is unknown. The repeat time, if any, is unknown too.
