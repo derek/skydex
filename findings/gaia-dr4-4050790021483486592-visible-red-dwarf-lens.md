@@ -44,16 +44,16 @@ summary_rows:
     dim: "+/- 2.1 and 2.0; free fit to the light curve"
   - label: red dwarf vs no Earth motion
     value: "delta chi2 90"
-    dim: "26 if each telescope may drift slowly"
-  - label: ordinary events that copy it
-    value: "0 of 130"
-    dim: "10 have a signal as strong, 2 land near the prediction"
+    dim: "31 (KMTNet alone) once conditions and curved drifts are removed"
+  - label: fakes in real noise that copy it
+    value: "4 of 358"
+    dim: "no Earth motion injected; 226 of 358 with the red dwarf injected"
   - label: mass from brightness
     value: "0.31 solar masses"
     dim: "Ks 13.46 and the parallax; the event itself allows 0.2 to 1.0"
   - label: separation now
     value: "about 200 mas"
-    dim: "December 2026; within reach of adaptive optics"
+    dim: "far star west-southwest of the red dwarf, December 2026"
 viewer_data:
   plot:
     mode: timeseries
@@ -86,6 +86,14 @@ reproduce:
       label: "Fits a visible star as the lens"
     - path: findings/code/gaia-dr4-4050790021483486592-visible-red-dwarf-lens/weigh.py
       label: "Lens curves with Earth's motion, and data readers"
+    - path: findings/code/gaia-dr4-4050790021483486592-visible-red-dwarf-lens/harder_tests.py
+      label: "Refits with seeing, sky, airmass and drifts removed"
+    - path: findings/code/gaia-dr4-4050790021483486592-visible-red-dwarf-lens/noise_test.py
+      label: "Injects the event into 358 other stars' noise (about 4 minutes)"
+    - path: findings/code/gaia-dr4-4050790021483486592-visible-red-dwarf-lens/quiet_stars.csv
+      label: "The 358 stars used"
+    - path: findings/code/gaia-dr4-4050790021483486592-visible-red-dwarf-lens/noise_test.csv
+      label: "The fits to every injected event"
     - path: findings/code/gaia-dr4-4050790021483486592-visible-red-dwarf-lens/light_curve_points.csv
       label: "The KMTNet points as times brighter"
     - path: findings/code/gaia-dr4-4050790021483486592-visible-red-dwarf-lens/tested_stars.csv
@@ -112,7 +120,8 @@ known_check:
     - "Gaia DR4 microlensing list: this star is not on it"
     - "VSX, TESS candidate and eclipsing-binary lists, Gaia variable and orbit tables: not listed"
     - "Web, arXiv and Zenodo searches for both event names: no paper found"
-    - "Couldn't check: SIMBAD, MAST (Hubble images), unpublished work by the survey teams"
+    - "MAST, ESA Hubble and Webb, Keck NIRC2, Gemini and ESO archives: no high-resolution image of this position"
+    - "Couldn't check: SIMBAD, NOIRLab archive, unpublished work by the survey teams"
   result: "The event and the star are both catalogued. No published link between them was found."
 reported_to: "Star Hunter; no astronomical authority yet"
 ---
@@ -124,7 +133,7 @@ In March 2018 a far star looked about 35 times brighter for a few weeks, because
 Most microlenses are never seen, so their masses and distances stay uncertain. When the lens is a visible star with a Gaia parallax, the light curve can be predicted instead of only fitted. We looked for such cases among 28,447 public KMTNet events by matching them with nearby stars in Gaia DR4.
 
 ## Methods
-We tested 42 events with a nearby star at the event position. For each we compared three curves: no Earth motion, free Earth motion, and Earth motion fixed by the star's own parallax and proper motion, with the unknown motion of the source held to that of bulge stars around it. The compared quantity is the microlens parallax times the Einstein crossing time, which the curve fixes better than either alone.
+We tested 42 events with a nearby star at the event position. For each we compared three curves: no Earth motion, free Earth motion, and Earth motion fixed by the star's own parallax and proper motion, with the unknown motion of the source held to that of bulge stars around it. We then removed each telescope's seeing, sky and airmass trends and slow drifts, and injected copies of the event into the real KMTNet noise of 358 other stars. The compared quantity is the microlens parallax times the Einstein crossing time, which the curve fixes better than either alone.
 
 ## Results
 | Data | East (days) | North (days) |
@@ -133,9 +142,13 @@ We tested 42 events with a nearby star at the event position. For each we compar
 | All telescopes | 57.3 +/- 2.1 | 8.7 +/- 2.0 |
 | Chile only | 57.2 +/- 2.1 | 5.4 +/- 2.7 |
 | Australia and South Africa only | 59.0 +/- 4.6 | 16.8 +/- 3.4 |
-| All, curved drift allowed | 61.0 +/- 2.1 | 5.4 +/- 1.7 |
+| All, conditions and curved drift removed | 61.3 +/- 1.9 | 5.2 +/- 1.5 |
 
 With the red dwarf as the lens, chi2 is 558.7 for 560 points, against 648.4 with no Earth motion and 550.6 for the free fit. The crossing time is about 47 days and the Einstein radius about 3.5 mas. Without the Gaia parallax, the light curve and the star's motion give 4.11 +/- 0.55 mas. Reversing the star's motion raises chi2 by 147.
 
 ## Discussion
-The evidence is not final. Allowing each telescope a slow drift cuts the preference for the red dwarf over no Earth motion from 90 to 26, and most of the signal comes from Chile. The light curve alone would accept other stars' distances and motions, because the source motion is free, so the case also rests on this star being at the event position. That position is the nearest catalogued star, which makes the match weaker than it looks. With 42 stars tested, the control events put a lucky match at roughly 1 in 20 before counting that separate telescopes agree. An unseen companion of the red dwarf could also be the lens. The two stars should now be about 200 mas apart. An image from Hubble, Webb or adaptive optics that shows a faint star there, moving away at about 23 mas per year, would settle the question and could give a direct mass for the red dwarf.
+The evidence is not final. On KMTNet data alone the red dwarf leads a lens with no Earth motion by delta chi2 100. Removing seeing, sky and airmass leaves 106, a straight drift 67 and a curved drift 31, and the signal stays in place. Most of it comes from Chile.
+
+Ordinary noise can copy it. With no Earth motion injected, 4 of 358 fakes reach the same lead (1.1%); with the red dwarf injected, 226 do (63%). We tested 42 stars, so if every one were as easy to fool, a lucky match would turn up about 1 time in 3. The curve alone would accept other stars too, because the source motion is free, and an unseen companion could be the lens. We have not used OGLE photometry, which needs its team's permission to publish; it is an obvious independent check.
+
+One sharp image would settle it. The far star should now be 197 +/- 9 mas from the red dwarf, at position angle 256 +/- 2 degrees (west-southwest), moving away at about 22 mas per year and 4 to 5 magnitudes fainter in I. We found no such image in the Hubble, Webb, Keck, Gemini or ESO archives. The field is best placed from April to September.
