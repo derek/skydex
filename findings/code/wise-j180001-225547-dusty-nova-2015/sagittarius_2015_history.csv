@@ -1,0 +1,49 @@
+band,year,magnitude,error,kind,source,date
+3.4 um,2015.218,11.02,,upper limit,"NEOWISE, a neighbour star alone",2015-03-21
+3.4 um,2015.7,3.55,,saturated,NEOWISE median of 13,2015-09-13
+3.4 um,2016.22,6.77,,saturated,NEOWISE median of 11,2016-03-21
+3.4 um,2016.69,9.74,,detected,NEOWISE median of 12,2016-09-09
+3.4 um,2017.21,10.83,,detected,NEOWISE median of 23,2017-03-18
+3.4 um,2017.68,11.12,,neighbour mixed in,NEOWISE median of 4,2017-09-06
+4.6 um,2015.218,11.11,,upper limit,"NEOWISE, a neighbour star alone",2015-03-21
+4.6 um,2015.7,0.6,,saturated,NEOWISE median of 13,2015-09-13
+4.6 um,2016.22,5.18,,saturated,NEOWISE median of 11,2016-03-21
+4.6 um,2016.69,8.57,,detected,NEOWISE median of 12,2016-09-09
+4.6 um,2017.21,10.26,,detected,NEOWISE median of 23,2017-03-18
+4.6 um,2017.68,10.83,,neighbour mixed in,NEOWISE median of 4,2017-09-06
+H (1.65 um),2010.269,17.535,,upper limit,VISTA profile fit,2010-04-09
+H (1.65 um),2010.354,17.646,,upper limit,VISTA profile fit,2010-05-10
+H (1.65 um),2015.725,11.68,0.05,detected,VISTA profile fit,2015-09-23
+H (1.65 um),2018.679,17.666,0.336,detected,VISTA profile fit,2018-09-06
+J (1.25 um),2010.269,18.603,,upper limit,VISTA profile fit,2010-04-09
+J (1.25 um),2010.354,18.55,,upper limit,VISTA profile fit,2010-05-10
+J (1.25 um),2015.725,14.71,0.05,detected,VISTA profile fit,2015-09-23
+J (1.25 um),2018.676,18.189,0.173,detected,VISTA profile fit,2018-09-05
+J (1.25 um),2018.679,18.142,0.196,detected,VISTA profile fit,2018-09-06
+J (1.25 um),2018.693,18.725,0.317,detected,VISTA profile fit,2018-09-11
+J (1.25 um),2019.228,18.197,,upper limit,VISTA profile fit,2019-03-25
+Ks (2.15 um),2010.269,17.087,,upper limit,VISTA profile fit,2010-04-09
+Ks (2.15 um),2014.707,17.249,,upper limit,VISTA profile fit,2014-09-16
+Ks (2.15 um),2015.55,6.6,0.2,saturated,"VISTA, from the glare 3 to 4 arcsec out",2015-07-21
+Ks (2.15 um),2015.671,7.1,0.2,saturated,"VISTA, from the glare 3 to 4 arcsec out",2015-09-03
+Ks (2.15 um),2015.725,8.2,0.2,saturated,"VISTA, from the glare 3 to 4 arcsec out",2015-09-23
+Ks (2.15 um),2016.536,12.14,0.012,detected,VISTA profile fit,2016-07-15
+Ks (2.15 um),2017.478,15.554,0.079,detected,VISTA profile fit,2017-06-24
+Ks (2.15 um),2017.492,15.478,0.066,detected,VISTA profile fit,2017-06-29
+Ks (2.15 um),2018.253,16.703,0.293,detected,VISTA profile fit,2018-04-03
+Ks (2.15 um),2018.397,16.254,0.078,detected,VISTA profile fit,2018-05-26
+Ks (2.15 um),2018.398,16.59,0.185,detected,VISTA profile fit,2018-05-26
+Ks (2.15 um),2018.401,16.792,,upper limit,VISTA profile fit,2018-05-27
+Ks (2.15 um),2018.594,16.76,0.144,detected,VISTA profile fit,2018-08-06
+Ks (2.15 um),2018.613,17.194,0.252,detected,VISTA profile fit,2018-08-13
+Ks (2.15 um),2018.652,16.478,,upper limit,VISTA profile fit,2018-08-27
+Ks (2.15 um),2018.663,17.382,0.348,detected,VISTA profile fit,2018-08-31
+Ks (2.15 um),2018.668,16.86,0.232,detected,VISTA profile fit,2018-09-02
+Ks (2.15 um),2018.679,16.703,0.258,detected,VISTA profile fit,2018-09-06
+Ks (2.15 um),2019.67,16.985,,upper limit,VISTA profile fit,2019-09-03
+r (0.63 um),2013.573,22.3,,upper limit,"VST, VPHAS+ processed picture, 3 sigma",2013-07-29
+r (0.63 um),2015.326,15.84,0.03,detected,VST raw photo,2015-04-30
+r (0.63 um),2015.362,15.72,0.03,detected,VST raw photo,2015-05-13
+z (0.88 um),2011.668,19.1,,upper limit,"VISTA, 1 arcsec circle that includes neighbour light",2011-09-02
+z (0.88 um),2015.403,12.03,0.1,saturated,"VISTA, nearly saturated",2015-05-28
+z (0.88 um),2015.668,19.0,,upper limit,"VISTA, 1 arcsec circle that includes neighbour light",2015-09-02

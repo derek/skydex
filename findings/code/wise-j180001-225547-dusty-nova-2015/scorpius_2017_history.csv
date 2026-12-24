@@ -1,0 +1,20 @@
+band,year,magnitude,error,kind,source
+3.4 um,2017.2,4.87,,saturated,NEOWISE median of 16
+3.4 um,2017.65,6.51,,saturated,NEOWISE median of 13
+3.4 um,2018.2,10.16,,detected,NEOWISE median of 14
+4.6 um,2017.2,3.27,,saturated,NEOWISE median of 16
+4.6 um,2017.65,5.03,,saturated,NEOWISE median of 13
+4.6 um,2018.2,8.7,,detected,NEOWISE median of 14
+H (1.65 um),2015.706,18.24,,upper limit,VISTA profile fit
+J (1.25 um),2015.706,19.89,,upper limit,VISTA profile fit
+J (1.25 um),2018.65,19.99,0.36,detected,VISTA profile fit
+J (1.25 um),2018.655,19.87,0.2,detected,VISTA profile fit
+J (1.25 um),2019.18,20.31,0.28,detected,VISTA profile fit
+Ks (2.15 um),2016.549,17.22,,upper limit,VISTA profile fit
+Ks (2.15 um),2017.474,8.5,0.3,saturated,VISTA glare
+Ks (2.15 um),2017.494,8.7,0.3,saturated,VISTA glare
+Ks (2.15 um),2018.288,15.41,0.14,detected,VISTA profile fit
+Ks (2.15 um),2018.395,16.24,0.09,detected,VISTA profile fit
+Ks (2.15 um),2018.62,16.78,0.29,detected,VISTA profile fit
+Ks (2.15 um),2018.63,17.02,0.31,detected,VISTA profile fit
+Ks (2.15 um),2019.62,16.5,,upper limit,VISTA profile fit
