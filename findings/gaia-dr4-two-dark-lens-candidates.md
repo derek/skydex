@@ -114,7 +114,7 @@ credit:
 data:
   survey: "Gaia, ZTF, VISTA"
   release: "Gaia DR4; ZTF via SNAD; VIRAC2"
-  usage_rules: "Gaia: ESA/Gaia/DPAC, CC BY-NC 3.0 IGO. ZTF: Bellm et al. 2019, Masci et al. 2019; SNAD: Malanchev et al. 2023. KMTNet light curves (Kim et al. 2016, JKAS 49, 37) enter some of the comparison fits"
+  usage_rules: "Gaia: ESA/Gaia/DPAC, CC BY-NC 3.0 IGO. ZTF: Bellm et al. 2019, Masci et al. 2019; SNAD: Malanchev et al. 2023. KMTNet light curves (Kim et al. 2016, JKAS 49, 37) enter some of the comparison fits. This research has made use of publicly available data (https://kmtnet.kasi.re.kr/ulens/) from the KMTNet system operated by the Korea Astronomy and Space Science Institute (KASI) at three host sites of CTIO in Chile, SAAO in South Africa, and SSO in Australia. Data transfer from the host site to KASI was supported by the Korea Research Environment Open NETwork (KREONET)."
 known_check:
   date: "2026-12-24"
   sources:
