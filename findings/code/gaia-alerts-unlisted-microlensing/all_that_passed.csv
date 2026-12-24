@@ -1,0 +1,142 @@
+name,ra,dec,outcome,listed_as,strict_rule,two_telescope_rule
+Gaia23cvo,187.88881,-67.42886,Gaia itself suggested lensing,,True,False
+Gaia23cvm,189.05341,-67.44694,Gaia itself suggested lensing,,True,False
+Gaia23cbf,132.06468,-44.31054,Gaia itself suggested lensing,,True,False
+Gaia23bdc,243.16432,-55.91609,Gaia itself suggested lensing,,True,False
+Gaia23bcr,18.92636,60.4329,Gaia itself suggested lensing,,True,False
+Gaia22ekq,246.32859,-58.54947,Gaia itself suggested lensing,,True,False
+Gaia22eki,243.64872,-54.92157,Gaia itself suggested lensing,,True,False
+Gaia22edf,276.67349,-33.62688,Gaia itself suggested lensing,,True,False
+Gaia22ebh,171.4267,-60.52196,Gaia itself suggested lensing,,True,False
+Gaia22dze,305.42865,30.48906,Gaia itself suggested lensing,,True,True
+Gaia22dtf,264.35061,-18.50239,Gaia itself suggested lensing,,True,False
+Gaia22dsr,268.46218,-31.19249,Gaia itself suggested lensing,"OGLE/KMT:OGLE-2022-BLG-0132 (0.1""); OGLE/KMT:KMT-2022-BLG-0600 (0.2"")",True,False
+Gaia22dsf,260.01989,-25.96962,Gaia itself suggested lensing,,True,False
+Gaia22drx,266.18583,-33.59612,Gaia itself suggested lensing,"OGLE/KMT:OGLE-2022-BLG-0309 (0.1"")",True,False
+Gaia22czv,203.04828,-67.06944,Gaia itself suggested lensing,,True,False
+Gaia22cyo,234.21373,-57.38459,Gaia itself suggested lensing,,True,False
+Gaia22bsj,276.96957,-14.36991,Gaia itself suggested lensing,,True,False
+Gaia22brk,242.82935,-44.97121,Gaia itself suggested lensing,,True,False
+Gaia22bmp,221.76108,-63.57963,Gaia itself suggested lensing,,True,False
+Gaia22avq,272.8756,-25.05311,Gaia itself suggested lensing,"OGLE/KMT:KMT-2022-BLG-0118 (0.2"")",True,False
+Gaia22aiy,208.73239,-55.91609,Gaia itself suggested lensing,,True,False
+Gaia22aat,132.7912,-46.431,Gaia itself suggested lensing,,True,False
+Gaia21feu,201.45411,-65.3252,Gaia itself suggested lensing,,True,False
+Gaia21evb,281.84934,-5.56439,Gaia itself suggested lensing,"Zhai high:ZTF22aabpdbm (0.1"")",True,True
+Gaia21elx,300.04014,32.81467,Gaia itself suggested lensing,,True,False
+Gaia21efs,307.42454,31.29525,Gaia itself suggested lensing,"Zhai high:ZTF21abqhbuh (0.1""); Zhai high:ZTF21abqhbuh (0.1"")",True,False
+Gaia21edg,287.85964,12.54488,Gaia itself suggested lensing,,True,True
+Gaia21ecz,288.42704,4.91547,Gaia itself suggested lensing,"Zhai high:ZTF21abhqzzh (0.2"")",True,True
+Gaia21dyl,269.45885,-33.6696,Gaia itself suggested lensing,"OGLE/KMT:KMT-2021-BLG-0254 (0.1"")",True,False
+Gaia21cuj,193.19423,-63.94643,Gaia itself suggested lensing,,True,False
+Gaia21ckj,283.3459,-1.23513,Gaia itself suggested lensing,"Zhai high:ZTF21aaxldzb (0.1""); Zhai high:ZTF21aaxldzb (0.1"")",True,False
+Gaia21cki,288.96524,-7.21158,Gaia itself suggested lensing,,True,False
+Gaia21cjc,289.16141,5.32148,Gaia itself suggested lensing,"Zhai high:ZTF21aaymbrh (0.0"")",True,False
+Gaia21chq,286.96661,18.62254,Gaia itself suggested lensing,,True,False
+Gaia21bol,171.59038,-69.35853,Gaia itself suggested lensing,,True,False
+Gaia21bfr,281.53458,-10.20734,Gaia itself suggested lensing,,True,True
+Gaia21bbi,292.76086,19.24254,Gaia itself suggested lensing,,True,False
+Gaia21azb,290.63896,6.51886,Gaia itself suggested lensing,,True,False
+Gaia21ayr,260.84244,-41.61353,Gaia itself suggested lensing,,True,False
+Gaia21ayh,281.6248,-13.0644,Gaia itself suggested lensing,,True,True
+Gaia21axr,268.64534,-36.20817,Gaia itself suggested lensing,,True,False
+Gaia21axq,276.22248,-21.56787,Gaia itself suggested lensing,,True,False
+Gaia21axk,279.00669,-12.04848,Gaia itself suggested lensing,,True,True
+Gaia21aws,218.15933,-55.5611,Gaia itself suggested lensing,,True,False
+Gaia21asq,293.34164,20.439,Gaia itself suggested lensing,,True,True
+Gaia20fsn,291.91197,26.80292,Gaia itself suggested lensing,"Zhai possible:ZTF20aculhzd (0.1"")",True,True
+Gaia20fje,287.32173,14.96938,Gaia itself suggested lensing,"Zhai high:ZTF20acutkiq (0.0"")",True,False
+Gaia20fit,285.97353,-18.10136,Gaia itself suggested lensing,,True,False
+Gaia20epj,261.87605,-39.59097,Gaia itself suggested lensing,,True,False
+Gaia20enh,245.84457,-55.55372,Gaia itself suggested lensing,,True,False
+Gaia20edz,286.30893,-6.66877,Gaia itself suggested lensing,,True,False
+Gaia20ecz,269.65225,-28.18557,Gaia itself suggested lensing,"OGLE/KMT:KMT-2020-BLG-0695 (0.1"")",True,False
+Gaia20dwf,276.62254,-20.08113,Gaia itself suggested lensing,,True,False
+Gaia20biu,265.11538,-34.97566,Gaia itself suggested lensing,"OGLE/KMT:KMT-2020-BLG-0122 (0.1"")",True,False
+Gaia20bhj,271.74628,-45.02503,Gaia itself suggested lensing,,True,False
+Gaia20bgv,220.14578,-62.40285,Gaia itself suggested lensing,,True,False
+Gaia20bgu,205.559,-64.31565,Gaia itself suggested lensing,,True,False
+Gaia20avj,255.93247,-44.21329,Gaia itself suggested lensing,,True,False
+Gaia20ahk,294.39281,24.29102,Gaia itself suggested lensing,,True,False
+Gaia23cvx,201.34782,-65.67452,new candidate,,True,False
+Gaia23cuq,167.73991,-61.65105,new candidate,,True,False
+Gaia23crp,296.77828,29.53545,new candidate,,True,True
+Gaia23bsn,165.66412,-60.40082,new candidate,,True,False
+Gaia23bra,155.62945,-63.26392,published (Harris et al. 2026),,True,False
+Gaia23bqy,262.55868,-30.02957,already listed,"OGLE/KMT:OGLE-2023-BLG-0172 (0.2""); OGLE/KMT:KMT-2023-BLG-0027 (0.1"")",True,False
+Gaia23bof,258.12462,-23.06531,new candidate,,True,False
+Gaia23bcs,269.40137,-37.52359,weak: way down not seen,,True,False
+Gaia23bba,266.2322,-23.68706,already listed,"OGLE/KMT:OGLE-2022-BLG-0247 (0.2""); OGLE/KMT:KMT-2022-BLG-2531 (0.2"")",True,False
+Gaia23bae,292.54176,12.21079,new candidate,,True,False
+Gaia23ail,234.05088,-56.57714,"weak: half a rise only, very slow; Gaia DR4 calls it variable",,True,False
+Gaia22egv,319.46649,48.24409,new candidate,,True,True
+Gaia22eel,231.99092,-45.99694,new candidate,,True,False
+Gaia22eek,271.5755,-24.05495,new candidate,,True,False
+Gaia22dth,266.75858,-19.70378,new candidate,,True,False
+Gaia22dqt,259.80758,-38.16122,weak: very slow; not enough coverage of the peak,,True,False
+Gaia20aym,274.26805,-24.932,listed in VSX,,True,False
+Gaia20ayc,275.59307,-30.71905,new candidate,,True,False
+Gaia20ayb,274.87197,-31.50297,new candidate,,True,False
+Gaia22buv,279.53295,-32.24787,new candidate,,True,False
+Gaia22btd,232.1473,-53.00357,new candidate,,True,False
+Gaia22bip,254.78337,-26.68876,new candidate,,True,False
+Gaia22bbj,293.25406,30.20828,new candidate,,True,False
+Gaia22axj,161.44488,-56.81905,new candidate,,True,False
+Gaia22awa,286.21651,-8.56685,already listed,"Zhai high:ZTF21acqomnw (0.1"")",True,True
+Gaia22aqu,299.43908,29.95695,already listed,"Zhai possible:ZTF22aadgtva (0.1"")",True,False
+Gaia22aix,228.14726,-72.53526,new candidate,,True,False
+Gaia22acc,191.88024,-64.81374,new candidate,,True,False
+Gaia21ekr,265.5809,-17.00958,new candidate,,True,False
+Gaia21dyh,266.44766,-34.70035,already listed,"OGLE/KMT:KMT-2021-BLG-0978 (0.1"")",True,False
+Gaia21dcp,216.7228,-62.68293,new candidate,,True,False
+Gaia21cvu,205.88283,-58.45681,new candidate,,True,False
+Gaia21bxy,191.67156,-63.24086,"weak: very slow (about 670 days), Gaia DR4 calls it variable",,True,False
+Gaia21bst,261.26597,-28.75232,already listed,"OGLE/KMT:KMT-2021-BLG-0243 (0.1"")",True,False
+Gaia21bqa,172.1598,-56.60996,new candidate,,True,False
+Gaia21bde,286.30308,14.85998,already listed,"Zhai high:ZTF21aaowecs (0.1""); Zhai high:ZTF21aaowecs (0.1"")",True,False
+Gaia21anm,302.53683,36.94224,already listed,"Zhai possible:ZTF20acvazdi (0.2"")",True,False
+Gaia21ajp,319.65912,59.11284,new candidate,,True,False
+Gaia20fju,285.08796,0.57534,new candidate,,True,False
+Gaia20fji,287.44774,-5.47263,"weak: one or two bright visits, Gaia DR4 calls it variable",,True,False
+Gaia20fig,291.93782,-0.33634,already listed,"Zhai high:ZTF20acjzftp (0.1""); Zhai high:ZTF20acjzftp (0.1"")",True,True
+Gaia20erh,82.45271,15.42842,already listed,"Zhai high:ZTF20abztmco (0.1""); Zhai high:ZTF20abztmco (0.1"")",True,True
+Gaia20epr,267.84985,-40.17589,new candidate,,True,False
+Gaia20ekw,162.51706,-65.38306,new candidate,,True,False
+Gaia20eha,301.54978,35.63169,already listed,"Zhai high:ZTF20abxwenr (0.1""); Zhai high:ZTF20abxwenr (0.1""); Rodriguez 2022:ZTF20abxwenr (0.1"")",True,True
+Gaia20dyr,284.13624,-7.41961,listed in VSX,,True,True
+Gaia20dtv,262.6669,-27.81316,listed in VSX,,True,False
+Gaia20diu,246.92896,-46.11173,new candidate,,True,False
+Gaia20cqh,97.51951,-45.60911,"weak: one bright visit carries the fit, far from the Milky Way band",,True,False
+Gaia20cnv,296.88418,23.5108,listed in VSX,,True,False
+Gaia20buo,269.85026,-21.34757,"weak: very slow, no colour check; Gaia DR4 calls it variable",,True,False
+Gaia20buc,270.12279,-26.76827,already listed,"OGLE/KMT:KMT-2020-BLG-0286 (0.2"")",True,False
+Gaia22ado,243.19117,-39.26684,"weak: very slow, Gaia comment mentions an infrared rise too",,True,False
+Gaia24cvd,281.76375,5.80183,Gaia itself suggested lensing,,False,True
+Gaia22eff,286.71417,3.31435,Gaia itself suggested lensing,"Zhai high:ZTF22abambyf (0.0""); Zhai high:ZTF22abambyf (0.0"")",False,True
+Gaia22duy,280.28854,-10.3964,Gaia itself suggested lensing,"OGLE/KMT:OGLE-2023-DG-0001 (0.0""); Zhai high:ZTF22aamzzsp (0.0""); Zhai high:ZTF22aamzzsp (0.0"")",False,True
+Gaia22btc,284.55188,-8.58098,Gaia itself suggested lensing,"Zhai high:ZTF22aafvwxf (0.1"")",False,True
+Gaia21eku,274.71369,-5.68175,Gaia itself suggested lensing,"Zhai high:ZTF21abrgqfr (0.7"")",False,True
+Gaia20dwp,276.91919,-18.04127,Gaia itself suggested lensing,"Zhai high:ZTF20abgrpjg (0.1"")",False,True
+Gaia24ctf,282.35354,-12.87654,new candidate,,False,True
+Gaia24cru,108.89138,34.27665,new candidate,,False,True
+Gaia24cfb,266.02942,-21.42252,already listed,"OGLE/KMT:OGLE-2024-BLG-1109 (0.2"")",False,True
+Gaia24bne,289.15698,20.05788,new candidate,,False,True
+Gaia24bjb,270.64599,-15.92667,already listed,"OGLE/KMT:OGLE-2024-BLG-0440 (0.1"")",False,True
+Gaia24bii,267.2963,-21.17222,already listed,"OGLE/KMT:OGLE-2024-BLG-0062 (0.1"")",False,True
+Gaia24aup,313.09672,57.05518,new candidate,,False,True
+Gaia24aun,324.42844,58.80615,weak: listed in VSX as a possible EXor young star,,False,True
+Gaia23dau,80.84309,21.78164,new candidate,,False,True
+Gaia23cvq,54.04849,74.3902,new candidate,,False,True
+Gaia23cmr,268.40406,-18.56411,already listed,"OGLE/KMT:OGLE-2023-BLG-0899 (0.2"")",False,True
+Gaia23brx,270.84778,-18.16524,already listed,"OGLE/KMT:OGLE-2023-BLG-0227 (0.2"")",False,True
+Gaia23ahi,34.2651,52.69946,weak: uneven match between colours and telescopes,,False,True
+Gaia22eem,297.60345,5.23604,already listed,"Zhai high:ZTF22abgwuap (0.1""); Zhai high:ZTF22abgwuap (0.1"")",False,True
+Gaia22dux,280.30091,-15.82496,already listed,"Zhai high:ZTF22aawajjj (0.1"")",False,True
+Gaia22cls,295.99724,18.50648,already listed,"Zhai high:ZTF22aanukpr (0.1"")",False,True
+Gaia22bob,75.53615,0.79368,weak: slow or lopsided,,False,True
+Gaia21ftj,295.82986,24.37148,listed in VSX,,False,True
+Gaia21ety,272.28864,-10.85496,weak: slow or lopsided,,False,True
+Gaia21eaz,277.07477,-17.71722,already listed,"Zhai high:ZTF21abmnkml (0.1""); Zhai high:ZTF21abmnkml (0.1"")",False,True
+Gaia21azd,286.8825,-5.33042,already listed,"Zhai high:ZTF21aahfznf (0.1"")",False,True
+Gaia20ebu,324.57731,48.47924,already listed,"Zhai high:ZTF20abvwhlb (0.1""); Medford 2023:ZTF20abvwhlb (0.1""); Rodriguez 2022:ZTF20abvwhlb (0.1"")",False,True
+Gaia24crp,110.68141,33.84915,weak: slow or lopsided,,False,True
