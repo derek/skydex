@@ -194,7 +194,7 @@ One z reading from October 2012 (13.13) is left out, because its own aperture va
 
 **Dust.** Clearing dust would have brightened J far more than K. The rises were 5.25 and 4.37 mag, so dust explains at most about 1 mag at K.
 
-**Nebula.** A cloud south of the star is absent in November 2011 and clear from April 2012. In r it kept 2 to 3% of the star's light from 2012 to 2017. Dust clearing only along our line of sight would have left the cloud as bright before as after.
+**Nebula.** A cloud south of the star is absent in November 2011 and clear from April 2012. In r it kept about 3% of the star's light from 2012 to 2017. Dust clearing only along our line of sight would have left the cloud as bright before as after.
 
 **Spectrum.** From 0.95 to 2.42 um it matches the FU Orionis star Gaia18dvy behind 0.45 mag of extra dust at K. No plain K or M giant from the IRTF library fits. A giant wrapped in warm dust can fit.
 
