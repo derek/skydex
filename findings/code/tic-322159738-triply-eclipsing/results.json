@@ -1,0 +1,50 @@
+{
+ "tess_bottom_flux_flicker_error": [
+  0.883,
+  0.028,
+  0.05
+ ],
+ "tess_before_flux_flicker_error": [
+  0.997,
+  0.986,
+  0.045
+ ],
+ "period_range_2sigma": [
+  154.723,
+  154.751
+ ],
+ "deep_shallow_depth_mag": [
+  0.18,
+  0.09
+ ],
+ "outer_period_days": 154.742,
+ "period_range": [
+  154.739,
+  154.746
+ ],
+ "shallow_minus_deep_days": -60.35,
+ "gaia_period_days": [
+  154.731,
+  0.293
+ ],
+ "misfit_gain_over_no_eclipses": 149.4,
+ "points_in_deep_window": 5,
+ "of_these_fainter_than_0.1": 5,
+ "all_points_fainter_than_0.1": [
+  5,
+  1004
+ ],
+ "most_faint_points_at_random_times": 0,
+ "deep_minus_gaia_forecast_days": -1.73,
+ "shallow_minus_gaia_forecast_days": 4.42,
+ "next_deep_btjd": [
+  4449.76,
+  4604.5,
+  4759.24
+ ],
+ "next_shallow_btjd": [
+  4544.15,
+  4698.89,
+  4853.63
+ ]
+}
