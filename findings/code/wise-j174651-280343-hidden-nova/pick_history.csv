@@ -1,0 +1,29 @@
+year,instrument,w1_mag,w2_mag,flux_46_mJy,flux_46_err,readings,note
+2014.212,NEOWISE,,,,,0.0,nothing listed within 3 arcsec
+2014.711,NEOWISE,,,,,0.0,nothing listed within 3 arcsec
+2015.211,NEOWISE,,,,,0.0,nothing listed within 3 arcsec
+2015.694,NEOWISE,,,,,0.0,nothing listed within 3 arcsec
+2016.208,NEOWISE,,,,,0.0,nothing listed within 3 arcsec
+2016.676,NEOWISE,,,,,0.0,nothing listed within 3 arcsec
+2017.205,NEOWISE,,,,,0.0,nothing listed within 3 arcsec
+2017.663,NEOWISE,,,,,0.0,nothing listed within 3 arcsec
+2018.21,NEOWISE,,,,,0.0,nothing listed within 3 arcsec
+2018.658,NEOWISE,,,,,0.0,nothing listed within 3 arcsec
+2019.207,NEOWISE,,,,,0.0,nothing listed within 3 arcsec
+2019.655,NEOWISE,,,,,0.0,nothing listed within 3 arcsec
+2020.204,NEOWISE,,,,,0.0,nothing listed within 3 arcsec
+2020.652,NEOWISE,,,,,0.0,nothing listed within 3 arcsec
+2021.209,NEOWISE,,,,,0.0,nothing listed within 3 arcsec
+2021.657,NEOWISE,,,,,0.0,nothing listed within 3 arcsec
+2022.206,NEOWISE,,,,,0.0,nothing listed within 3 arcsec
+2022.655,NEOWISE,,,,,0.0,nothing listed within 3 arcsec
+2023.213,NEOWISE,7.141,5.591,990.2,152.7,11.0,median of visit; error is scatter over root n
+2023.661,NEOWISE,8.194,6.89,299.5,3.2,12.0,median of visit; error is scatter over root n
+2024.209,NEOWISE,8.956,7.713,140.3,1.9,12.0,median of visit; error is scatter over root n
+2025.649,SPHEREx 4.1-5 um,,,35.42,3.01,26.0,median of image fits
+2026.226,SPHEREx 4.1-5 um,,,19.73,2.75,23.0,median of image fits
+2026.657,SPHEREx 4.1-5 um,,,12.91,1.77,24.0,median of image fits
+2026.78,Roman F129,,,,,,"0.0120 mJy, catalogue error 0.0002"
+2026.78,Roman F158,,,,,,"0.0527 mJy, catalogue error 0.0003"
+2026.78,Roman F184,,,,,,"0.2720 mJy, catalogue error 0.0012"
+2026.78,Roman F213,,,,,,"0.2907 mJy, catalogue error 0.0014"
