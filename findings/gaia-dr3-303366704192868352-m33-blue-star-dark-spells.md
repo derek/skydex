@@ -1,8 +1,8 @@
 ---
 id: gaia-dr3-303366704192868352-m33-blue-star-dark-spells
 name: "Gaia DR3 303366704192868352"
-short_description: "A hot blue star in M33 that went dark in 2024 and again in 2025, seen by two telescope networks"
-claim: "Candidate deeply obscured hot massive star in M33: Gaia DR3 303366704192868352 (LGGS J013415.72+303433.2, V = 20.06, B-V = -0.18) was steady in CFHT, Pan-STARRS, Gaia and ZTF data covering 2003-2005 and 2010-2023. It then lost about 90% of its own light from June to October 2024, was mostly back in December 2024, had faded again by August 2025, and was at full light in September-November 2026. ZTF and Las Cumbres photos agree, in green and red. The cause is unknown; dust or a dusty companion passing in front is our best guess. We found no spectrum and no earlier report of the fades."
+short_description: "A hot blue star in M33 that went dark in 2024 and again in 2025, in ultraviolet and visible light"
+claim: "Candidate deeply obscured hot massive star in M33: Gaia DR3 303366704192868352 (LGGS J013415.72+303433.2, V = 20.06, B-V = -0.18) was steady in CFHT, Pan-STARRS, Gaia and ZTF data covering 2003-2005 and 2010-2023. It then lost about 90% of its own light from June to October 2024, was mostly back in December 2024, had faded again by August 2025, and was at full light in September-November 2026. ZTF and Las Cumbres photos agree, in green and red, and Swift shows the ultraviolet fell as far: 5 +/- 5% left in June 2024 and 19 +/- 6% in October-November 2025. Even dimming fits better than ordinary thin dust or a cooler star. The cause is unknown; something opaque passing in front is our best guess. We found no spectrum and no earlier report of the fades."
 claim_type: "new behaviour of a catalogued source (candidate)"
 status: candidate
 kind: variable-star-candidate
@@ -23,8 +23,8 @@ images:
   survey: auto
   blink_surveys: ["dss2", "ps1"]
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/gaia-dr3-303366704192868352-m33-blue-star-dark-spells/figure.webp"
+  figure_caption: "Left: the star's own light since 2023 from ZTF, Las Cumbres and Swift. Right: light left in autumn 2025 by wavelength, with even dimming and ordinary thin dust (Milky Way law) fitted."
 coords:
   ra_deg: 23.565429
   dec_deg: 30.575842
@@ -44,6 +44,9 @@ summary_rows:
   - label: second telescope
     value: "9 +/- 8% and 17 +/- 6%"
     dim: "Las Cumbres green, same two spells"
+  - label: ultraviolet
+    value: "5 +/- 5% and 19 +/- 6%"
+    dim: "Swift, June 2024 and October-November 2025"
   - label: now
     value: "103 +/- 4%"
     dim: "Las Cumbres green, September to November 2026"
@@ -81,6 +84,14 @@ viewer_data:
         color: "#E08A00"
         style: points
         points: [[2022.875, 96.4, 6.5], [2023.472, 94.2, 4.0], [2023.757, 100.3, 14.1], [2023.792, 105.1, 14.3], [2024.53, 34.8, 12.7], [2024.624, 32.8, 8.6], [2024.703, 42.8, 13.3], [2024.916, 87.0, 5.3], [2025.728, 40.9, 6.1], [2025.815, 53.6, 6.1], [2025.967, 54.9, 9.5], [2026.179, 92.7, 12.0], [2026.696, 101.6, 8.2], [2026.755, 113.4, 8.6]]
+      - label: "ZTF g (single photos)"
+        color: "#4FA58A"
+        style: points
+        points: [[2024.124, 83.3, 8.0], [2024.515, 41.9, 3.6], [2025.96, 71.7, 5.9], [2026.055, 71.9, 7.9]]
+      - label: "ZTF r (single photos)"
+        color: "#E27D72"
+        style: points
+        points: [[2024.185, 62.6, 9.5], [2024.418, 40.0, 5.3], [2024.522, 29.5, 5.2], [2025.96, 64.0, 7.3], [2026.061, 74.7, 7.0], [2026.407, 80.0, 7.4], [2026.487, 85.0, 7.8]]
 reproduce:
   command: "python3 findings/code/gaia-dr3-303366704192868352-m33-blue-star-dark-spells/analyze.py"
   files:
@@ -110,14 +121,32 @@ reproduce:
       label: "CFHT brightness photo by photo"
     - path: findings/code/gaia-dr3-303366704192868352-m33-blue-star-dark-spells/where_the_lost_light_was.csv
       label: "Position of the lost light, arcseconds from the star"
+    - path: findings/code/gaia-dr3-303366704192868352-m33-blue-star-dark-spells/colour_test.py
+      label: "Even dimming against dust, for each period"
+    - path: findings/code/gaia-dr3-303366704192868352-m33-blue-star-dark-spells/swift_uvot.py
+      label: "Swift ultraviolet measurements"
+    - path: findings/code/gaia-dr3-303366704192868352-m33-blue-star-dark-spells/plate_test.py
+      label: "Tautenburg plate stacks and prediction test"
+    - path: findings/code/gaia-dr3-303366704192868352-m33-blue-star-dark-spells/dig12.py
+      label: "Fixed-place brightness on single ZTF and CFH12K photos"
+    - path: findings/code/gaia-dr3-303366704192868352-m33-blue-star-dark-spells/ph12b.py
+      label: "The photo fit used by dig12.py"
+    - path: findings/code/gaia-dr3-303366704192868352-m33-blue-star-dark-spells/tau12.py
+      label: "Tautenburg plate magnitudes"
+    - path: findings/code/gaia-dr3-303366704192868352-m33-blue-star-dark-spells/plates12.py
+      label: "Tautenburg plate cut-outs"
+    - path: findings/code/gaia-dr3-303366704192868352-m33-blue-star-dark-spells/closer_look_measurements.csv
+      label: "Swift, new ZTF, CFH12K and plate results"
+    - path: findings/code/gaia-dr3-303366704192868352-m33-blue-star-dark-spells/ztf_new_photos.csv
+      label: "New ZTF measurements photo by photo"
   repo: null
-  data_inputs: "ZTF DR24 bulk light curves (IRSA); Las Cumbres Observatory public archive; CFHT MegaCam (CADC); Hubble PHATTER photometry; Gaia DR4 epoch photometry; Pan-STARRS (MAST)"
+  data_inputs: "ZTF DR24 bulk light curves (IRSA); Las Cumbres Observatory public archive; ZTF science photos (IRSA); Swift UVOT (HEASARC); Tautenburg plates (APPLAUSE); CFHT CFH12K and MegaCam (CADC); Hubble PHATTER photometry; Gaia DR4 epoch photometry; Pan-STARRS (MAST)"
 credit:
-  observed_by: "ZTF, Las Cumbres Observatory, CFHT, Hubble, ESA Gaia, Pan-STARRS"
+  observed_by: "ZTF, Las Cumbres Observatory, Swift, CFHT, Tautenburg Observatory, Hubble, ESA Gaia, Pan-STARRS"
   measured_by: "Survey catalogues; Derek Gathright with Claude (Las Cumbres and CFHT image measurements)"
   found_by: "Derek Gathright (@derek), with Claude (Anthropic), in a Star Hunter vanished-star hunt"
 data:
-  survey: "ZTF, Las Cumbres, CFHT, Hubble, Gaia, Pan-STARRS"
+  survey: "ZTF, Las Cumbres, Swift, Tautenburg plates, CFHT, Hubble, Gaia, Pan-STARRS"
   release: "ZTF DR24 (to October 2025); Las Cumbres to November 2026; Gaia DR4; Hubble PHATTER; Pan-STARRS"
   usage_rules: "Public archival data"
 known_check:
@@ -128,13 +157,13 @@ known_check:
     - "Skydex: search of the public repository for the star's Gaia number"
     - "ALeRCE (ZTF alerts): no object within 15 arcsec"
     - "Web search for the star's name and for similar events in M33"
-    - "Not checked: SIMBAD (both copies did not answer), live TNS, other alert brokers"
+    - "Not checked: SIMBAD (offline on every try, 24 December 2026), live TNS, other alert brokers"
   result: "No earlier report of the dark spells found. The source is catalogued as a blue star (Massey et al. 2006, LGGS). Gaia DR4 flags it as variable, but its 64 visits from 2015 to 2019 show no dips. Hartman et al. 2006 list a variable (221029) 0.86 arcsec away, seen in g only; we did not fetch its light curve, and our CFHT measurements from the same years show no dark spell."
 reported_to: "Star Hunter; no astronomical authority yet"
 ---
 
 ## Plain-language summary
-A hot blue star in the Triangulum galaxy shone steadily in every survey we could check from 2003 to 2023. In 2024 it lost about nine tenths of its light for months, came back, and then did it again in 2025. It is bright again now. Two telescope networks saw it. Something may be passing in front of the star, but we don't know what.
+A hot blue star in the Triangulum galaxy shone steadily in every survey we could check from 2003 to 2023. In 2024 it lost about nine tenths of its light for months, came back, and then did it again in 2025. It is bright again now. Two telescope networks saw it, and a space telescope shows its ultraviolet light went too. Something opaque may be passing in front of the star, but we don't know what.
 
 ## Introduction
 Hot massive stars vary, but rarely lose nearly all their light and recover. Long, deep dips are known in a few stars in our own galaxy, such as ASASSN-24fw (about eight months, 4.1 magnitudes, the same in every colour; arXiv 2507.03080), and are put down to dusty material around an unseen companion.
@@ -143,6 +172,12 @@ Hot massive stars vary, but rarely lose nearly all their light and recover. Long
 We searched ZTF DR24 bulk light curves near M33 for stars that lost light after 2023. For this star we corrected each night with steady stars on the same chip quadrant (93 in green, 207 in red). We then measured 216 good Las Cumbres photos at the star's fixed place, divided by comparison stars, so faint light still counts.
 
 From the ground the star blends with two neighbours seen by Hubble: a small gas cloud 0.6 arcsec away and a red star 1.3 arcsec away. We measured their share on sharp CFHT photos with positions fixed from Hubble: 34% of the blend in green, 40% in red.
+
+**Ultraviolet.** Swift's telescope photographed the spot in 2007-2019, on 9-17 June 2024, and from 15 October to 6 November 2025. We matched 63 to 79 comparison stars, subtracted each dark-spell picture from the normal one, and fitted a star shape at the star's place. Nine normal measurements scatter by 5.8%, which is added to the errors.
+
+**Gaps in 2024 and 2026.** We measured 103 single ZTF photos that the bulk light curves leave out or that are newer than them, against 60 comparison stars each.
+
+**Older light.** We measured three CFHT CFH12K photos (2001-02) and 37 scanned Tautenburg plates (1963-96). For the plates we predicted what the star should look like if normal, or at a tenth of its light, from the CFH12K photos blurred to plate sharpness.
 
 ## Results
 | When | ZTF green, star alone % | ZTF red % | Las Cumbres green % | Las Cumbres red % |
@@ -156,13 +191,23 @@ From the ground the star blends with two neighbours seen by Hubble: a small gas 
 
 The errors leave out the uncertainty of the neighbours' share, which could move every dark value by several percent.
 
+**The ultraviolet went too.** Star alone, Swift: 5 +/- 5% in June 2024, 19 +/- 6% in October-November 2025 (mean of three ultraviolet filters). Green and red over the same weeks: 13 +/- 4%.
+
+**The light was lost about evenly.** For autumn 2025, even dimming gives chi2 6.8 for 12 values; the Milky Way dust law gives 16.9 and Small Magellanic Cloud dust 17.6, with one free amount each. Four periods of partial light together give 21.8 for even dimming and 37.7 for Milky Way dust, though December 2024 alone slightly prefers dust (3.7 against 5.9).
+
+**Shape of the fades.** The first began slowly: 64 +/- 5% in green by early February 2024, already dark by late May or June (0 +/- 9%, ZTF red), and back from about 15% to 82% between late October and early December 2024. The second ended slowly: 57 +/- 9% (green) and 40 +/- 12% (red) in December 2025, 67 +/- 12% (red) in May-June 2026 and full light by September 2026.
+
 **The star is what faded, not a neighbour.** The lost green light in 2025 sat within 0.1 +/- 0.1 arcsec of the star, and what remained sat on the gas cloud.
 
-**No earlier dips.** The star alone was steady in 53 CFHT photos from 2003-2004 and 8 from 2020. Pan-STARRS (2010-14) and 64 Gaia visits (2015-19) also show it at normal brightness. Hubble saw it bright in 1998, 2007 and 2017.
+**No earlier dips.** The star alone was steady in 53 CFHT photos from 2003-2004 and 8 from 2020. Pan-STARRS (2010-14) and 64 Gaia visits (2015-19) also show it at normal brightness. Hubble saw it bright in 1998, 2007 and 2017, and Swift in 2007-2019. The CFH12K photos of 2001-02 agree within their 7 to 23% scale error. On the plates, every season from 1963 to 1996 matches a star at normal light, and the full stack is at least 3.8 sigma from a star at a tenth of it. A half-light spell could hide there. Between observations, short spells could also have been missed.
 
 ## Discussion
-The fade is about equally deep in green and red. Fine dust would dim green more, so this points to large grains or an opaque body, such as a dusty disc around a companion, or thick clumps thrown off by the star. The two spells are about 1.2 years apart, but a strict repeat would have dimmed the star in earlier years, so there is no proven rhythm.
+The ultraviolet, green and red fell by similar amounts. Ordinary thin dust would have hidden the ultraviolet far more, so large grains or an opaque body fit better: a dusty disc around a companion, or thick clumps thrown off by the star. A star that only cooled would have kept or gained visible light, which did not happen. For it to be a cooler star at 10,000 K, the total light would also have had to fall to about 2% and then recover.
 
-**What we can't exclude:** a rare kind of outburst or change in the star itself. The colours (U-B = -0.995) say it is hot, but we found no spectrum, and its place in M33 rests on its colours, brightness and position.
+A dusty screen with some light scattered round it could look even too, and is not excluded.
 
-A spectrum now, while the star is bright, would show its type and any companion or disc. New photos would show whether it fades again.
+**No simple rhythm.** The spells are about 1.2 years apart, but any strict repeat shorter than 6.4 years would have shown an earlier dark spell.
+
+**What we can't exclude:** a rare change in the star itself, or a shell thrown off by it. The colours (U-B = -0.995) say it is hot, but we found no spectrum, and its place in M33 rests on its colours, brightness and position. Warm dust can't be tested with old infrared surveys, because this patch of M33 is too crowded for their sharpness.
+
+A spectrum now, while the star is bright, would show its type and any companion or disc. JWST programme 9622 has planned infrared pictures that cover this spot, which could show leftover warm dust.
