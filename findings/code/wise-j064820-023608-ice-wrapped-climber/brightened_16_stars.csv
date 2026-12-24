@@ -1,0 +1,17 @@
+object,ra,dec,result,reason,w1_2014,w1_2024,w2_2014,w2_2024,rise,label,red_neighbours,patch
+WISE J110115.45-590405.8,165.31439,-59.068279,ruled_out,"glare beside a bright star, not a real star",,10.888,,10.187,4.612,up and down,10,9483
+WISE J110123.69-590504.6,165.34872,-59.084619,ruled_out,"glare beside a bright star, not a real star",,11.592,,11.028,3.908,up and down,11,9483
+WISE J064820.34-023608.4,102.084727,-2.602388,kept,"the pick: ice-wrapped protostar, up 4.4 mag at 4.6 um since 2010, still bright in SPHEREx Oct 2026",14.482,11.741,10.807,8.483,2.741,climbed,6,5517
+WISE J201552.24+420014.7,303.967683,42.004131,kept,"flat to 2018, jumped 2019, climbed, level in SPHEREx; star or background galaxy not settled",13.342,11.146,12.059,9.629,2.196,climbed,2,3674
+WISE J064751.11-020431.3,101.962965,-2.075396,kept,"known Class II candidate; climbed since 2019, level in SPHEREx; no report of the brightening found",12.242,10.348,10.904,9.094,1.894,climbed,12,5517
+WISE J070546.74-103725.6,106.444769,-10.623764,kept,"red source, sudden rise in 2024 only; too early to tell",13.361,11.474,10.28,8.696,1.887,up and down,19,5411
+WISE J211709.19+505443.0,319.28831,50.91195,known,"Gaia24akr, VSX type GCAS: hot star with a disc",13.625,11.905,13.677,11.707,1.72,up and down,-1,3858
+WISE J071021.91-103447.8,107.591311,-10.579987,ruled_out,"came back after dimming in 2017-18; looks like dust, in a crowded nursery",11.588,10.121,9.326,8.445,1.466,climbed,34,5411
+WISE J070426.70-102848.1,106.11128,-10.480031,ruled_out,bumpy climb in a crowded nursery; ordinary young-star flicker likely,11.977,10.686,10.257,9.301,1.292,climbed,33,5411
+WISE J070815.39-095903.0,107.064144,-9.984175,known,"in VarWISE; young star candidate, rise only in 2024",11.732,10.441,10.245,8.716,1.29,up and down,3,5411
+WISE J195431.83+290820.6,298.632659,29.139073,known,"VSX type L, slow red variable",12.56,11.377,12.595,11.137,1.183,climbed,-1,3603
+WISE J105531.42-583005.2,163.880921,-58.501444,known,"Gaia20clu, VSX type YSO",11.951,10.799,10.575,9.686,1.152,climbed,12,9483
+WISE J064548.57-013157.0,101.452355,-1.532517,ruled_out,compact radio source and AGN candidate: likely a galaxy behind the Milky Way,13.545,12.395,12.444,11.115,1.15,climbed,0,5519
+WISE J070921.39-102934.5,107.339109,-10.492921,known,"iPTF 15afq = Gaia19fct, known outbursting young star",11.015,9.942,9.809,8.75,1.073,up and down,49,5411
+WISE J105622.04-581235.5,164.091844,-58.209868,kept,"rose to 2022, then fading; short outburst",13.383,12.31,12.756,11.445,1.073,climbed,9,9483
+WISE J212012.73+520310.0,320.053058,52.052791,known,"VSX semiregular, 151 d: red giant",12.6,11.556,12.483,11.325,1.044,climbed,4,3858
