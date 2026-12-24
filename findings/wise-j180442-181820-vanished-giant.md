@@ -52,6 +52,9 @@ summary_rows:
   - label: before and after
     value: "3.4 um: 7.98 in 2010, 7.86 to 7.98 since late 2020"
     dim: "W1-W2 near 0 both times: no warm dust"
+  - label: now
+    value: "4.4 to 4.8 um: 8.08, 7.99, 7.97"
+    dim: "SPHEREx medians on the WISE W2 scale, three visits from 2025 to September 2026; W2 was 7.98 in 2010"
   - label: control
     value: "8 neighbours scatter by at most 0.034 mag"
     dim: "same 28 VISTA Ks pictures, 2016 to 2019"
@@ -106,6 +109,8 @@ reproduce:
       label: "Eight steady neighbours in the same pictures"
     - path: findings/code/wise-j180442-181820-vanished-giant/pick_ztf_i.csv
       label: "ZTF i-band readings"
+    - path: findings/code/wise-j180442-181820-vanished-giant/pick_spherex.csv
+      label: "SPHEREx measurements, 86 images"
     - path: findings/code/wise-j180442-181820-vanished-giant/vista_images.csv
       label: "ESO file names of the VISTA pictures"
     - path: findings/code/wise-j180442-181820-vanished-giant/brightened_301_stars.csv
@@ -113,14 +118,14 @@ reproduce:
     - path: findings/code/wise-j180442-181820-vanished-giant/patches.csv
       label: "The 191 patches searched"
   repo: null
-  data_inputs: "NEOWISE-R single exposures (AWS), AllWISE, VISTA VVVX pictures (ESO), Pan-STARRS DR2 detections (MAST), ZTF (SNAD), 2MASS, DENIS, UKIDSS GPS, VPHAS+"
+  data_inputs: "NEOWISE-R single exposures (AWS), AllWISE, VISTA VVVX pictures (ESO), Pan-STARRS DR2 detections (MAST), ZTF (SNAD), SPHEREx public images (IRSA), 2MASS, DENIS, UKIDSS GPS, VPHAS+"
 credit:
-  observed_by: "WISE and NEOWISE, VISTA (VVVX), Pan-STARRS, ZTF, 2MASS, DENIS"
-  measured_by: "Survey catalogues; Derek Gathright with Claude (VISTA photometry)"
+  observed_by: "WISE and NEOWISE, VISTA (VVVX), Pan-STARRS, ZTF, SPHEREx, 2MASS, DENIS"
+  measured_by: "Survey catalogues; Derek Gathright with Claude (VISTA and SPHEREx photometry)"
   found_by: "Derek Gathright (@derek), with Claude (Anthropic), in a Star Hunter eruptingstar hunt"
 data:
   survey: "NEOWISE-R, AllWISE, VVVX, Pan-STARRS, ZTF"
-  release: "NEOWISE 2014 to 2024; VVVX 2016 to 2019; Pan-STARRS DR2; ZTF to 2025"
+  release: "NEOWISE 2014 to 2024; VVVX 2016 to 2019; Pan-STARRS DR2; ZTF to 2025; SPHEREx public images to September 2026"
   usage_rules: "Public archival data"
 known_check:
   date: "2026-12-24"
@@ -141,7 +146,7 @@ A red giant star shone steadily for years. Then, between 2012 and 2014, more tha
 A few giants are known to fade for months or years when something opaque crosses them. Gaia17bpp lost 4.5 magnitudes for over 6.5 years (arXiv 2306.12409), and VVV-WIT-08 blinked for a few hundred days (arXiv 2106.05300). This star looks like a member of that group, and in Ks it faded more than 5.7 magnitudes.
 
 ## Methods
-The star turned up in a search for young stars that brightened between the 2014 and 2024 NEOWISE exposures: 6,601,375 stars in 191 Milky Way patches, 301 of them brighter. Its 2010 brightness matched its 2024 brightness, so it had returned and not erupted. We then measured it in 35 VISTA pictures that were not used to find it, against 34 to 52 nearby 2MASS stars each.
+The star turned up in a search for young stars that brightened between the 2014 and 2024 NEOWISE exposures: 6,601,375 stars in 191 Milky Way patches, 301 of them brighter. Its 2010 brightness matched its 2024 brightness, so it had returned and not erupted. We then measured it in 35 VISTA pictures that were not used to find it, against 34 to 52 nearby 2MASS stars each, and in 86 usable SPHEREx images from 2025 and 2026, fitted together with its neighbours.
 
 ## Results
 | When | Fainter than normal by | Where |
@@ -155,7 +160,7 @@ The star turned up in a search for young stars that brightened between the 2014 
 | April 2019 | 5.4 (Ks) | VISTA |
 | September 2019 | 2.8 (3.4 um) | NEOWISE |
 | March 2020 | 0.7 (3.4 um) | NEOWISE |
-| Since September 2020 | 0 | NEOWISE, ZTF |
+| Since September 2020 | 0 | NEOWISE, ZTF, SPHEREx |
 
 From 2014 to early 2019 NEOWISE saw only the blended light of neighbours near this place, so those points are limits. The faint VISTA source lies within about 0.2 arcsec of the star's position and has the star's own colours.
 

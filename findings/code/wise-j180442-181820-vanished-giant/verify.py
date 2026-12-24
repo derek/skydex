@@ -1,4 +1,5 @@
 """Recomputes the numbers quoted in the entry from the tables beside this file."""
+import numpy as np
 import pandas as pd
 from pathlib import Path
 D = Path(__file__).parent
@@ -15,3 +16,8 @@ n = pd.read_csv(D/"neighbours_vista.csv")
 print("neighbours: largest scatter between pictures", round(n.sd.max(), 3), "mag; largest 2016 to 2019 change", round((n.ks2016 - n.ks2019).abs().max(), 3))
 a = pd.read_csv(D/"pick_all_brightness.csv")
 print(a[~a.source.str.contains("VISTA")][["year", "band", "mag", "dimming_mag", "kind", "source"]].to_string(index=False))
+s = pd.read_csv(D/"pick_spherex.csv")
+s = s[s.wavelength_um.between(4.4, 4.8)]
+for lo, hi in ((2025, 2026), (2026, 2026.45), (2026.45, 2027)):  # three visits
+    f = s[s.year.between(lo, hi)].flux_mjy
+    print(f"SPHEREx {lo} to {hi}: {len(f)} images, 4.4 to 4.8 um, magnitude {-2.5*np.log10(f.median()/171787):.2f} (WISE W2 zero point; 7.98 in 2010)")
