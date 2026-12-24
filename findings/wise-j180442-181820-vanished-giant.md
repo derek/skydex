@@ -51,7 +51,10 @@ summary_rows:
     dim: "more than six years"
   - label: before and after
     value: "3.4 um: 7.98 in 2010, 7.86 to 7.98 since late 2020"
-    dim: "W1-W2 near 0 both times: no warm dust"
+    dim: "W1-W2 near 0 both times"
+  - label: glow in the dark years
+    value: "about 3.5% of normal light left at 4.6 um, 1.1% at 3.4 um, 0.5% at 1.25 to 2.15 um"
+    dim: "NEOWISE 2015 to 2018, neighbours fitted; fits a grey 0.5% leak plus dust near 540 K"
   - label: now
     value: "4.4 to 4.8 um: 8.08, 7.99, 7.97"
     dim: "SPHEREx medians on the WISE W2 scale, three visits from 2025 to September 2026; W2 was 7.98 in 2010"
@@ -88,10 +91,14 @@ viewer_data:
         color: "#C2410C"
         style: points
         points: [[2010.25, 0.06], [2019.67, 3.27], [2020.22, 0.77], [2020.67, 0.06], [2021.22, 0.04], [2021.67, -0.02], [2022.22, -0.06], [2022.67, 0.01], [2023.22, 0.00], [2023.67, 0.05], [2024.22, -0.01]]
-      - label: "3.4 um, at least this faint (NEOWISE, blended)"
-        color: "#9CA3AF"
+      - label: "3.4 um in the dark years, neighbours fitted (NEOWISE)"
+        color: "#D97706"
         style: points
-        points: [[2014.22, 3.54], [2014.72, 3.75], [2015.22, 3.87], [2015.71, 3.84], [2016.22, 3.78], [2016.69, 3.66], [2017.22, 3.89], [2017.68, 3.88], [2018.67, 3.86], [2019.22, 3.81]]
+        points: [[2014.23, 4.13], [2014.72, 4.79], [2015.22, 4.99], [2015.70, 4.86], [2016.22, 4.78], [2016.69, 4.42], [2017.22, 5.12], [2017.68, 4.96], [2018.22, 4.98], [2018.67, 4.95], [2019.22, 4.81]]
+      - label: "4.6 um in the dark years, neighbours fitted (NEOWISE)"
+        color: "#BE123C"
+        style: points
+        points: [[2014.23, 2.80], [2014.72, 3.54], [2015.22, 3.63], [2015.70, 3.67], [2016.22, 3.52], [2016.69, 3.43], [2017.22, 3.78], [2017.68, 3.73], [2018.22, 3.67], [2018.67, 3.61], [2019.22, 3.51]]
 reproduce:
   command: "python3 findings/code/wise-j180442-181820-vanished-giant/verify.py"
   files:
@@ -111,6 +118,16 @@ reproduce:
       label: "ZTF i-band readings"
     - path: findings/code/wise-j180442-181820-vanished-giant/neowise_exposures.csv
       label: "NEOWISE single exposures at the star, 2014 to 2024"
+    - path: findings/code/wise-j180442-181820-vanished-giant/leftover_infrared.py
+      label: "Downloads the NEOWISE exposures and measures the light left while the star was dark"
+    - path: findings/code/wise-j180442-181820-vanished-giant/leftover_infrared.csv
+      label: "Light left at 3.4 and 4.6 um, half year by half year"
+    - path: findings/code/wise-j180442-181820-vanished-giant/leftover_empty_places.csv
+      label: "The same measurement at 29 empty places nearby"
+    - path: findings/code/wise-j180442-181820-vanished-giant/wise_images.csv
+      label: "The NEOWISE exposures used"
+    - path: findings/code/wise-j180442-181820-vanished-giant/wise_neighbours.csv
+      label: "Neighbours fitted, from VISTA pictures of the dark years"
     - path: findings/code/wise-j180442-181820-vanished-giant/pick_spherex.csv
       label: "SPHEREx measurements, 86 images"
     - path: findings/code/wise-j180442-181820-vanished-giant/vista_images.csv
@@ -136,7 +153,7 @@ known_check:
     - "VizieR: 160 catalogue tables whose sky coverage includes the star"
     - "VSX; TNS copy; Rochester supernova list; Gaia DR3 and DR4 supernova classes"
     - "Papers citing Gaia17bpp (arXiv 2306.12409) by title; text of the Gattini-IR large-amplitude list (arXiv 2510.18959); web search"
-    - "Couldn't check: SIMBAD (did not answer)"
+    - "SIMBAD, through its South African mirror: nothing within 20 arcsec (11 other stars within 3 arcmin, so the search works)"
   result: "Listed only in ordinary catalogues, in a machine-made young star candidate list (J/MNRAS/458/3479), and as the unclassified alert ZTF20abemyzw from its return. No published report of the dimming was found."
 reported_to: "Star Hunter report 180; no astronomical authority yet"
 ---
@@ -165,9 +182,17 @@ The star turned up in a search for young stars that brightened between the 2014 
 | April to August 2020 | 1.1 to 0.2 (i), with dips near 23 May and 23 July | ZTF |
 | Since September 2020 | 0 | NEOWISE, ZTF, SPHEREx |
 
-From 2014 to early 2019 NEOWISE saw only the blended light of neighbours near this place, so those points are limits. The faint VISTA source lies within about 0.2 arcsec of the star's position and has the star's own colours. The September 2019 and March 2020 NEOWISE values have that steady neighbour light taken off.
+The faint VISTA source lies within about 0.2 arcsec of the star's position and has the star's own colours. The September 2019 and March 2020 NEOWISE values have the steady light of the dark years taken off.
+
+**A glow in the dark years.** We fitted the star's place and its neighbours together in about 430 NEOWISE exposures. In 2015 to 2018, 3.4 to 3.5% of the normal 4.6 um light was still there, and 1.0 to 1.2% at 3.4 um, against 0.5% at 1.25 to 2.15 um. The same fit at 29 empty places nearby never gave more than 0.12%. The light sits within 0.6 arcsec of the star, and an unrelated source that red falls so close about once in a million tries. The separate unTimely catalogue gives the same 4.6 um brightness. From late 2014 to early 2019 it stayed between 3.1 and 4.3% at 4.6 um. A grey 0.5% leak plus dust near 540 K (460 to 620 K) fits all five wavelengths, and that dust would send out about 0.3% of the giant's light. In 2010, before the fade, the star was about 0.5 magnitudes brighter at 12 um than similar stars nearby, roughly what such dust would add. That is only a hint, because 13% of those stars show as much.
 
 A straight line through the 2013 and 2014 readings, in magnitudes, starts near December 2012. The last normal reading is from 20 April 2012, and no picture we found fills the gap. So the event lasted about 7.8 years, with a slow fall and a faster return.
 
 ## Discussion
-Ordinary interstellar dust that dims Ks by 5.8 magnitudes would dim J by about 15, so the screen must be opaque or made of large grains. Pulsation does not change a giant 200 times at 2.15 um, and a star that wraps itself in new dust should redden and glow at 3 to 5 um. The light that was left could be starlight scattered around the screen or leaking past its edge. The giant label rests on colours alone (J-Ks 2.50, bright at 2 um, no warm dust), and Gaia has no entry at its place, so its distance is unknown. No repeat is seen: readings from 1980 to 2026 leave no room for one every 22 years or less. The two dips in 2020 could be structure in the screen or the star's own small changes.
+The dimming needs a screen in front of the star. A pulsating giant would have to shrink about 14 times in radius with no change of temperature to lose the same share of light at 1.25, 1.65 and 2.15 um.
+
+The middle of the event was opaque, so the equal loss there says little about the size of the dust grains: the last 0.5% may be starlight leaking or scattered around the edge. The edges are a little red (1.3 mag in z against 1.1 in y in April 2013), as ordinary dust would be.
+
+The steady glow argues for dust that is warmed by a star, and not for a cold interstellar cloud drifting by. It fits a disc of dust around an unseen partner. Epsilon Aurigae, a star eclipsed by such a disc every 27 years, has a disc at 550 K (arXiv 1003.3694). Two other readings stay open. The 4.6 um light could be starlight coming through a very deep and very even screen. Or the giant could have made the dust itself, as R Coronae Borealis stars do. Against that, the glow is weak, the star fell for over a year and came back faster than it fell, and no other fade is known.
+
+The giant label rests on colours alone (J-Ks 2.50, bright at 2 um), and Gaia has no entry at its place, so its distance is unknown. No repeat is seen: readings from 1980 to 2026 leave no room for one every 22 years or less. The two dips in 2020 could be structure in the screen or the star's own small changes. A spectrum now would show whether it is an ordinary giant or a carbon-rich dust maker. Dark Energy Camera pictures from May 2013 and June 2014 exist but could not be fetched.
