@@ -1,0 +1,87 @@
+year,band,magnitude,readings,source
+2010.3,W1 3.4 um,13.24,,"AllWISE, pair of stars together"
+2010.3,W2 4.6 um,11.81,,"AllWISE, pair of stars together"
+2009-2013,3.6 um,13.402,,"Spitzer GLIMPSE360, this star alone"
+2009-2013,4.5 um,12.244,,"Spitzer GLIMPSE360, this star alone"
+2014.81,W1 3.4 um,13.08,16.0,"NEOWISE, pair together"
+2014.81,W2 4.6 um,11.58,16.0,"NEOWISE, pair together"
+2015.27,W1 3.4 um,13.15,13.0,"NEOWISE, pair together"
+2015.27,W2 4.6 um,11.67,13.0,"NEOWISE, pair together"
+2015.8,W1 3.4 um,12.88,15.0,"NEOWISE, pair together"
+2015.8,W2 4.6 um,11.48,15.0,"NEOWISE, pair together"
+2016.25,W1 3.4 um,12.84,14.0,"NEOWISE, pair together"
+2016.25,W2 4.6 um,11.38,14.0,"NEOWISE, pair together"
+2016.8,W1 3.4 um,12.74,14.0,"NEOWISE, pair together"
+2016.8,W2 4.6 um,11.29,14.0,"NEOWISE, pair together"
+2017.24,W1 3.4 um,12.68,16.0,"NEOWISE, pair together"
+2017.24,W2 4.6 um,11.18,16.0,"NEOWISE, pair together"
+2017.81,W1 3.4 um,12.54,25.0,"NEOWISE, pair together"
+2017.81,W2 4.6 um,11.05,25.0,"NEOWISE, pair together"
+2018.24,W1 3.4 um,12.47,15.0,"NEOWISE, pair together"
+2018.24,W2 4.6 um,11.0,15.0,"NEOWISE, pair together"
+2018.8,W1 3.4 um,12.3,15.0,"NEOWISE, pair together"
+2018.8,W2 4.6 um,10.87,15.0,"NEOWISE, pair together"
+2019.23,W1 3.4 um,12.49,14.0,"NEOWISE, pair together"
+2019.23,W2 4.6 um,10.97,14.0,"NEOWISE, pair together"
+2019.81,W1 3.4 um,12.43,32.0,"NEOWISE, pair together"
+2019.81,W2 4.6 um,10.95,32.0,"NEOWISE, pair together"
+2020.23,W1 3.4 um,12.29,13.0,"NEOWISE, pair together"
+2020.23,W2 4.6 um,10.82,13.0,"NEOWISE, pair together"
+2020.8,W1 3.4 um,12.26,17.0,"NEOWISE, pair together"
+2020.8,W2 4.6 um,10.83,17.0,"NEOWISE, pair together"
+2021.23,W1 3.4 um,12.17,15.0,"NEOWISE, pair together"
+2021.23,W2 4.6 um,10.74,15.0,"NEOWISE, pair together"
+2021.8,W1 3.4 um,11.96,16.0,"NEOWISE, pair together"
+2021.8,W2 4.6 um,10.57,16.0,"NEOWISE, pair together"
+2022.23,W1 3.4 um,11.92,13.0,"NEOWISE, pair together"
+2022.23,W2 4.6 um,10.56,13.0,"NEOWISE, pair together"
+2022.81,W1 3.4 um,11.84,18.0,"NEOWISE, pair together"
+2022.81,W2 4.6 um,10.51,18.0,"NEOWISE, pair together"
+2023.23,W1 3.4 um,11.74,11.0,"NEOWISE, pair together"
+2023.23,W2 4.6 um,10.44,11.0,"NEOWISE, pair together"
+2023.8,W1 3.4 um,11.37,16.0,"NEOWISE, pair together"
+2023.8,W2 4.6 um,10.14,16.0,"NEOWISE, pair together"
+2024.23,W1 3.4 um,10.29,13.0,"NEOWISE, pair together"
+2024.23,W2 4.6 um,8.9,13.0,"NEOWISE, pair together"
+2025.8,W1 3.4 um,10.21,159.0,"SPHEREx, pair together"
+2025.8,W2 4.6 um,8.74,159.0,"SPHEREx, pair together"
+2026.28,W1 3.4 um,10.05,136.0,"SPHEREx, pair together"
+2026.28,W2 4.6 um,8.7,136.0,"SPHEREx, pair together"
+2026.8,W1 3.4 um,10.03,175.0,"SPHEREx, pair together"
+2026.8,W2 4.6 um,8.73,175.0,"SPHEREx, pair together"
+2026.3,K 2.2 um,11.27,,"SPHEREx, all images"
+2018.169,Ks 2.2 um,15.75,,VISTA VVVX
+2018.949,Ks 2.2 um,15.56,,VISTA VVVX
+2018.963,Ks 2.2 um,15.82,,VISTA VVVX
+2018.998,Ks 2.2 um,15.2,,VISTA VVVX
+2019.012,Ks 2.2 um,15.66,,VISTA VVVX
+2019.015,Ks 2.2 um,15.6,,VISTA VVVX
+2019.017,Ks 2.2 um,15.74,,VISTA VVVX
+2019.02,Ks 2.2 um,15.61,,VISTA VVVX
+2019.034,Ks 2.2 um,15.55,,VISTA VVVX
+2019.056,Ks 2.2 um,15.72,,VISTA VVVX
+2019.058,Ks 2.2 um,15.39,,VISTA VVVX
+2019.058,Ks 2.2 um,15.82,,VISTA VVVX
+2019.277,Ks 2.2 um,15.94,,VISTA VVVX
+2019.28,Ks 2.2 um,15.96,,VISTA VVVX
+2019.283,Ks 2.2 um,16.03,,VISTA VVVX
+2019.294,Ks 2.2 um,15.82,,VISTA VVVX
+2018.99,ZTF r,>21.69,8.0,"ZTF, measured at the star"
+2019.93,ZTF r,>21.41,5.0,"ZTF, measured at the star"
+2021.13,ZTF r,>21.86,9.0,"ZTF, measured at the star"
+2022.01,ZTF r,>21.75,8.0,"ZTF, measured at the star"
+2023.04,ZTF r,>21.64,10.0,"ZTF, measured at the star"
+2023.84,ZTF r,>21.63,10.0,"ZTF, measured at the star"
+2023.94,ZTF r,20.91,3.0,"ZTF, measured at the star"
+2023.89,ZTF r,21.22,18.0,"ZTF, measured at the star"
+2024.09,ZTF r,20.27,9.0,"ZTF, measured at the star"
+2024.15,ZTF r,19.98,5.0,"ZTF, measured at the star"
+2024.23,ZTF r,19.69,5.0,"ZTF, measured at the star"
+2025.01,ZTF r,19.39,82.0,"ZTF, measured at the star"
+2025.27,ZTF r,19.46,5.0,"ZTF, measured at the star"
+2025.93,ZTF r,19.59,5.0,"ZTF, measured at the star"
+2023.99,ZTF i,>18.37,3.0,"ZTF, measured at the star"
+2024.07,ZTF i,>18.64,1.0,"ZTF, measured at the star"
+2026.18,ZTF i,18.27,5.0,"ZTF, measured at the star"
+2026.39,ZTF i,18.27,4.0,"ZTF, measured at the star"
+2026.79,ZTF i,18.33,5.0,"ZTF, measured at the star"

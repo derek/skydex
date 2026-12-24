@@ -1,0 +1,102 @@
+name,ra,dec,search,patch,w1_2014,w2_2014,w1_2024,w2_2024,rise,new,label,red_neighbours,spherex_w1_last,spherex_w2_last,result,reason,w1_minus_w2
+WISE J054724.91+282404.2,86.853806,28.401173,main,6116,13.469,11.313,12.358,10.379,1.111,False,climbed,0,,,scored,"gentle red climber, not followed up",1.979
+WISE J221428.42+562313.5,333.618398,56.387091,main,3563,,,9.254,8.682,6.246,True,up and down,0,,,ruled_out,mix-up of two stars: not one rising star,0.572
+WISE J045629.65+391238.2,74.123535,39.21061,main,353,11.087,11.124,10.034,9.834,1.053,False,climbed,-1,,,known,"Gaia23bpn, a hot disc star",0.2
+WISE J063238.07+054142.9,98.158638,5.69526,main,5563,13.369,13.227,12.204,11.928,1.165,False,up and down,-1,,,known,"Gaia23cob, a hot disc star",0.276
+WISE J220217.89+544412.4,330.57456,54.736771,main,3904,,,11.889,11.387,3.611,True,up and down,5,,,ruled_out,mix-up of two stars: not one rising star,0.502
+WISE J174652.03-280343.3,266.716808,-28.062039,main,7207,,,8.968,7.714,6.532,True,too few,177,,,scored,"new in 2023 and fading, nova-like",1.254
+WISE J174658.15-283923.0,266.742296,-28.656391,main,7207,,,9.042,8.188,6.458,True,up and down,458,,,ruled_out,"goes up and down, no lasting rise",0.854
+WISE J174659.62-284942.5,266.74842,-28.828468,main,7207,,,9.664,8.439,5.836,True,up and down,425,,,ruled_out,"goes up and down, no lasting rise",1.225
+WISE J174506.14-285200.9,266.275585,-28.866904,main,7207,,,10.214,8.598,5.286,True,up and down,367,,,ruled_out,"goes up and down, no lasting rise",1.616
+WISE J175026.25-285230.6,267.609372,-28.875175,main,7207,12.356,9.32,8.828,6.928,3.528,False,climbed,128,,,known,in the published list of young-star outbursts (no. 167),1.9
+WISE J174856.57-275047.7,267.235713,-27.846572,main,7207,,,11.999,9.948,3.501,True,flat,664,,,scored,"flat by the rule, not looked at closer",2.051
+WISE J174736.85-283723.1,266.90355,-28.62309,main,7207,12.0,7.493,9.593,4.879,2.407,False,up and down,431,,,ruled_out,"goes up and down, no lasting rise",4.714
+WISE J174734.91-283429.5,266.895451,-28.574874,main,7207,11.872,8.064,10.004,6.452,1.867,False,up and down,467,,,ruled_out,"goes up and down, no lasting rise",3.552
+WISE J174730.94-290433.8,266.878926,-29.076065,main,7207,9.654,7.014,8.054,4.693,1.6,False,up and down,130,,,ruled_out,"goes up and down, no lasting rise",3.361
+WISE J174500.42-285954.7,266.251752,-28.998537,main,7207,8.755,7.002,7.16,5.804,1.595,False,climbed,276,,,ruled_out,bright pulsating giant type,1.356
+WISE J174555.81-284518.6,266.48254,-28.755159,main,7207,9.156,6.581,7.625,4.586,1.531,False,up and down,313,,,known,listed variable: V4531 Sgr M,3.039
+WISE J175315.76-283917.6,268.315669,-28.654895,main,7207,9.878,8.504,8.444,7.741,1.434,False,climbed,6,,,scored,"slow climb since 2019, not followed up",0.703
+WISE J174529.94-283354.2,266.374739,-28.565069,main,7207,8.379,5.323,7.022,4.604,1.357,False,up and down,71,,,ruled_out,"goes up and down, no lasting rise",2.418
+WISE J174830.21-290723.0,267.125864,-29.123067,main,7207,8.531,6.525,7.192,4.878,1.339,False,up and down,108,,,ruled_out,"goes up and down, no lasting rise",2.314
+WISE J174722.52-292633.8,266.843844,-29.442722,main,7207,8.38,7.325,7.049,6.371,1.331,False,up and down,57,,,ruled_out,"goes up and down, no lasting rise",0.678
+WISE J174658.95-281701.0,266.745628,-28.283607,main,7207,9.432,6.734,8.153,4.587,1.278,False,up and down,394,,,ruled_out,"goes up and down, no lasting rise",3.566
+WISE J174811.77-275626.2,267.04903,-27.940604,main,7207,8.395,6.194,7.159,4.665,1.236,False,up and down,539,,,ruled_out,"goes up and down, no lasting rise",2.494
+WISE J174543.89-282520.2,266.432893,-28.422267,main,7207,9.512,6.921,8.297,5.663,1.215,False,up and down,81,,,ruled_out,"goes up and down, no lasting rise",2.634
+WISE J174916.39-275521.2,267.318279,-27.922563,main,7207,10.041,7.597,8.843,6.577,1.198,False,up and down,639,,,ruled_out,"goes up and down, no lasting rise",2.266
+WISE J174922.25-275350.8,267.342706,-27.897449,main,7207,8.154,6.333,7.03,5.425,1.124,False,up and down,590,,,ruled_out,"goes up and down, no lasting rise",1.605
+WISE J174446.56-285109.6,266.194005,-28.852656,main,7207,8.202,7.261,7.117,5.972,1.085,False,up and down,230,,,known,listed variable: V4746 Sgr M,1.145
+WISE J174556.73-290630.9,266.486376,-29.108578,main,7207,8.3,6.501,7.216,5.54,1.084,False,up and down,342,,,known,listed variable: V4969 Sgr M,1.676
+WISE J174701.23-281437.5,266.755115,-28.243752,main,7207,8.105,7.284,7.047,6.185,1.058,False,up and down,365,,,ruled_out,"goes up and down, no lasting rise",0.862
+WISE J174621.07-290846.1,266.587782,-29.146136,main,7207,9.171,7.79,8.151,6.794,1.02,False,up and down,239,,,known,listed variable: V5065 Sgr M,1.357
+WISE J174623.00-285844.7,266.595844,-28.979072,main,7207,9.621,7.687,8.604,5.655,1.017,False,up and down,314,,,ruled_out,"goes up and down, no lasting rise",2.949
+WISE J174714.03-274826.4,266.808457,-27.80732,main,7207,8.918,6.478,7.905,5.044,1.013,False,up and down,131,,,ruled_out,"goes up and down, no lasting rise",2.861
+WISE J174539.36-285631.1,266.413992,-28.941986,main,7207,9.702,7.524,8.694,5.738,1.008,False,up and down,421,,,ruled_out,"goes up and down, no lasting rise",2.956
+WISE J072609.63-190244.9,111.539942,-19.045602,main,5205,13.075,11.58,10.291,8.898,2.784,False,climbed,1,10.03,8.73,kept,"the pick: about 17 times brighter at 4.6 um than in 2010, still bright in SPHEREx Oct 2026",1.393
+WISE J202451.43+382512.9,306.214294,38.420239,bonus,3661,12.968,11.285,10.981,9.929,1.987,False,climbed,8,11.08,9.98,kept,"rose 2 mag 2014-2018 and stayed level, still bright in SPHEREx 2026",1.052
+WISE J202238.57+391150.6,305.660695,39.197386,bonus,3661,14.189,13.351,12.758,12.087,1.431,False,climbed,6,,,scored,"climbed, no list matched, not looked at closer",0.671
+WISE J202006.35+395005.9,305.026447,39.834984,bonus,3661,9.518,9.491,8.496,8.236,1.023,False,climbed,11,,,known,"Gaia22dhk, a hot disc star",0.26
+WISE J165103.52-443157.2,252.764658,-44.532567,bonus,10594,,,10.567,9.747,4.933,True,up and down,131,,,ruled_out,"goes up and down, no lasting rise",0.82
+WISE J165014.77-440330.7,252.561552,-44.05853,bonus,10594,14.521,11.414,10.671,9.121,3.85,False,climbed,102,,,known,in the published list of young-star outbursts (v42),1.55
+WISE J165254.12-440948.7,253.225516,-44.163533,bonus,10594,10.264,6.882,8.654,4.779,1.61,False,up and down,43,,,ruled_out,"goes up and down, no lasting rise",3.875
+WISE J165816.57-455210.5,254.569048,-45.86958,bonus,10594,14.448,12.05,12.991,10.959,1.457,False,climbed,31,,,scored,"climbed, no list matched, not looked at closer",2.032
+WISE J165250.42-443908.4,253.210082,-44.65234,bonus,10594,11.128,7.369,9.684,5.808,1.444,False,up and down,119,,,ruled_out,"goes up and down, no lasting rise",3.876
+WISE J165055.34-442349.5,252.73058,-44.39709,bonus,10594,8.079,7.455,7.028,6.693,1.051,False,up and down,96,,,ruled_out,"goes up and down, no lasting rise",0.335
+WISE J061227.80+175454.4,93.115845,17.915114,bonus,5992,13.84,12.862,11.458,10.722,2.381,False,climbed,46,11.08,10.4,kept,"rose 2.4 mag 2020-2023, still bright in SPHEREx 2026",0.736
+WISE J025209.46+564648.6,43.039437,56.780157,bonus,818,10.623,10.62,9.336,9.105,1.287,False,climbed,-1,,,known,"Gaia23bch, a hot disc star",0.231
+WISE J054648.84+250412.0,86.703512,25.070005,bonus,6090,12.867,11.07,11.409,10.317,1.458,False,climbed,2,,,known,listed variable: Gaia DR3 3428627965257977856 L,1.092
+WISE J085525.21-464351.5,133.855025,-46.730986,bonus,9468,14.468,12.98,12.049,10.858,2.42,False,up and down,4,,,ruled_out,"goes up and down, no lasting rise",1.191
+WISE J090003.88-463431.2,135.016168,-46.575334,bonus,9468,14.114,11.465,12.0,9.927,2.114,False,climbed,5,12.05,,ruled_out,"goes up and down by magnitudes: variable, not one outburst",2.073
+WISE J085548.43-462244.3,133.951788,-46.37896,bonus,9468,11.845,10.424,10.5,9.294,1.345,False,climbed,10,,,scored,"climbed, no list matched, not looked at closer",1.206
+WISE J090249.43-464442.0,135.705954,-46.745,bonus,9468,13.242,12.635,12.17,11.445,1.072,False,climbed,11,,,known,listed variable: Gaia18cls CTTS,0.725
+WISE J064052.04+093422.2,100.216827,9.572823,bonus,5909,15.1,12.841,12.993,10.91,2.107,False,climbed,64,14.62,11.99,ruled_out,faded again by 2025: W1 13.0 to 14.4,2.083
+WISE J064104.25+093459.6,100.267692,9.58321,bonus,5909,10.776,8.822,9.633,7.877,1.143,False,climbed,64,,,known,listed variable: V0809 Mon IN,1.756
+WISE J122931.13-645652.5,187.379711,-64.947927,bonus,10411,8.973,8.201,7.381,6.393,1.592,False,too few,16,,,scored,"too few by the rule, not looked at closer",0.988
+WISE J071813.08-132403.0,109.554516,-13.400829,bonus,5387,14.084,13.275,12.771,11.882,1.313,False,up and down,0,,,ruled_out,"goes up and down, no lasting rise",0.889
+WISE J180703.66-215123.4,271.765237,-21.856512,bonus,7229,,,11.146,9.966,4.354,True,up and down,136,,,ruled_out,"goes up and down, no lasting rise",1.18
+WISE J180413.70-223354.2,271.057078,-22.565059,bonus,7229,14.515,10.801,12.93,10.088,1.585,False,up and down,19,,,ruled_out,"goes up and down, no lasting rise",2.842
+WISE J180733.64-214655.5,271.890152,-21.782079,bonus,7229,11.106,7.54,9.779,6.412,1.328,False,climbed,62,,,scored,"climbed, no list matched, not looked at closer",3.367
+WISE J180816.66-220458.6,272.069433,-22.082945,bonus,7229,9.056,6.483,7.799,5.74,1.258,False,climbed,33,,,scored,"climbed, no list matched, not looked at closer",2.059
+WISE J180722.35-213054.7,271.843117,-21.515193,bonus,7229,8.547,4.77,7.483,3.978,1.064,False,up and down,114,,,ruled_out,"goes up and down, no lasting rise",3.505
+WISE J180714.66-221031.1,271.811074,-22.175314,bonus,7229,11.233,10.869,10.169,9.646,1.064,False,up and down,9,,,ruled_out,"goes up and down, no lasting rise",0.523
+WISE J180215.94-213948.2,270.566432,-21.663382,bonus,7229,8.793,6.856,7.745,6.121,1.048,False,up and down,32,,,ruled_out,"goes up and down, no lasting rise",1.624
+WISE J180409.26-222553.8,271.038567,-22.431616,bonus,7229,8.923,6.904,7.895,5.443,1.028,False,up and down,31,,,ruled_out,"goes up and down, no lasting rise",2.452
+WISE J180336.76-224425.7,270.90318,-22.740462,bonus,7229,10.476,7.454,9.473,6.287,1.003,False,up and down,20,,,ruled_out,"goes up and down, no lasting rise",3.186
+WISE J172055.16-333546.1,260.229833,-33.596135,bonus,10621,12.791,11.057,10.695,9.286,2.096,False,climbed,30,11.06,9.24,kept,"rose about 2 mag by 2021 and stayed up, still bright in SPHEREx 2026",1.409
+WISE J171932.32-314059.1,259.884666,-31.683093,bonus,10621,9.177,7.99,8.04,6.875,1.137,False,up and down,9,,,ruled_out,"goes up and down, no lasting rise",1.165
+WISE J034033.59+554613.1,55.139958,55.770316,bonus,791,,,11.138,10.039,4.362,True,too few,1,,,scored,"too few by the rule, not looked at closer",1.099
+WISE J034828.56+562915.2,57.118984,56.48755,bonus,791,12.268,12.048,11.166,10.874,1.102,False,climbed,-1,,,known,listed variable: Gaia DR3 445746038292044160 RS,0.292
+WISE J023339.33+573350.3,38.41386,57.563967,bonus,813,10.808,10.836,9.644,9.465,1.164,False,up and down,-1,,,known,"Gaia23cfy, a hot disc star",0.179
+WISE J023628.17+573028.8,39.117393,57.50799,bonus,813,11.788,11.811,10.742,10.492,1.046,False,climbed,-1,,,known,"Gaia22bvb, a hot disc star",0.25
+WISE J232505.75+633632.8,351.27395,63.609116,bonus,3582,10.498,8.728,8.412,6.626,2.086,False,up and down,0,,,ruled_out,"goes up and down, no lasting rise",1.786
+WISE J132732.07-621541.2,201.883616,-62.261446,bonus,10424,,,10.043,9.625,5.457,True,up and down,34,,,ruled_out,"goes up and down, no lasting rise",0.418
+WISE J132006.81-623132.1,200.028369,-62.525576,bonus,10424,,,10.295,8.72,5.205,True,up and down,52,,,ruled_out,"goes up and down, no lasting rise",1.575
+WISE J132207.51-611939.0,200.5313,-61.327494,bonus,10424,,,10.896,10.111,4.604,True,up and down,15,,,ruled_out,"goes up and down, no lasting rise",0.785
+WISE J131842.34-624631.7,199.676422,-62.77548,bonus,10424,,,11.091,10.34,4.409,True,up and down,58,,,ruled_out,"goes up and down, no lasting rise",0.751
+WISE J132140.70-622937.3,200.419575,-62.493689,bonus,10424,,,11.362,10.67,4.139,True,up and down,48,,,ruled_out,"goes up and down, no lasting rise",0.692
+WISE J132537.50-624403.8,201.406256,-62.734393,bonus,10424,,,11.77,11.01,3.73,True,flat,20,,,scored,"flat by the rule, not looked at closer",0.76
+WISE J132502.07-614429.4,201.258628,-61.741496,bonus,10424,15.221,12.748,12.535,10.998,2.686,False,climbed,7,12.96,11.03,kept,"slow climb of 2.7 mag, now slowly fading in SPHEREx",1.537
+WISE J132550.26-620446.8,201.459415,-62.079659,bonus,10424,12.541,11.496,10.244,9.306,2.297,False,climbed,23,10.24,9.22,kept,"rose 2014-2016 and has stayed level for ten years, still bright in SPHEREx Aug 2026",0.938
+WISE J131930.93-625841.3,199.878864,-62.978129,bonus,10424,13.513,10.942,12.394,9.822,1.119,False,up and down,44,,,ruled_out,"goes up and down, no lasting rise",2.572
+WISE J160553.20-504718.8,241.471679,-50.788549,bonus,10625,,,10.119,9.22,5.381,True,flat,37,,,scored,"flat by the rule, not looked at closer",0.899
+WISE J160509.74-515800.3,241.290599,-51.96674,bonus,10625,12.65,10.437,10.088,8.058,2.563,False,climbed,47,14.18,10.0,ruled_out,short flare: peaked in 2024 and faded by 2 to 4 mag by 2025,2.03
+WISE J160433.24-520828.8,241.138509,-52.14134,bonus,10625,13.055,11.117,11.707,9.982,1.348,False,climbed,24,,,scored,"climbed, no list matched, not looked at closer",1.725
+WISE J160234.72-522225.2,240.644651,-52.373668,bonus,10625,8.521,7.23,7.364,6.119,1.157,False,up and down,29,,,ruled_out,"goes up and down, no lasting rise",1.245
+WISE J160252.78-521104.9,240.7199,-52.184701,bonus,10625,9.815,8.285,8.795,7.453,1.02,False,climbed,22,,,scored,"climbed, no list matched, not looked at closer",1.342
+WISE J084829.50-423522.0,132.122909,-42.589442,bonus,9812,,,10.88,9.191,4.62,True,climbed,14,11.34,10.09,kept,"jumped by 2021, about 1 mag down from its 2024 peak in SPHEREx, still far above 2014",1.689
+WISE J084929.79-441041.7,132.374133,-44.178258,bonus,9812,,,11.811,10.914,3.689,True,too few,20,,,scored,"too few by the rule, not looked at closer",0.897
+WISE J174824.87-271019.8,267.103611,-27.172158,bonus,7224,9.728,7.85,7.338,5.856,2.39,False,climbed,16,,,scored,"climbed, no list matched, not looked at closer",1.482
+WISE J175018.14-260430.0,267.57558,-26.075002,bonus,7224,9.426,8.298,7.156,6.659,2.27,False,climbed,26,,,scored,"climbed, no list matched, not looked at closer",0.497
+WISE J174739.39-264339.9,266.914126,-26.72776,bonus,7224,9.842,7.02,8.228,5.486,1.614,False,up and down,4,,,ruled_out,"goes up and down, no lasting rise",2.742
+WISE J174737.65-262033.5,266.90687,-26.342651,bonus,7224,8.526,6.899,7.141,5.94,1.385,False,up and down,7,,,ruled_out,"goes up and down, no lasting rise",1.201
+WISE J175213.41-261218.8,268.055859,-26.20521,bonus,7224,9.222,7.288,8.212,6.282,1.01,False,up and down,198,,,ruled_out,"goes up and down, no lasting rise",1.93
+WISE J005152.22+621629.7,12.967572,62.274918,bonus,759,13.608,12.264,12.564,11.497,1.044,False,up and down,7,,,ruled_out,"goes up and down, no lasting rise",1.067
+WISE J152459.29-581041.0,231.24704,-58.178045,bonus,10450,,,9.894,8.696,5.605,True,up and down,9,,,ruled_out,"goes up and down, no lasting rise",1.198
+WISE J152404.96-581038.3,231.020679,-58.177301,bonus,10450,12.564,11.796,11.243,10.243,1.321,False,up and down,8,,,ruled_out,"goes up and down, no lasting rise",1.0
+WISE J152549.17-581852.2,231.45489,-58.314497,bonus,10450,11.282,11.288,9.98,9.841,1.303,False,climbed,2,,,scored,"climbed, no list matched, not looked at closer",0.139
+WISE J151721.79-573039.9,229.340804,-57.511096,bonus,10450,13.459,12.008,12.172,10.9,1.287,False,climbed,28,,,scored,"climbed, no list matched, not looked at closer",1.272
+WISE J152319.56-564555.1,230.831512,-56.765318,bonus,10450,11.714,10.243,10.539,9.44,1.175,False,climbed,16,,,scored,"climbed, no list matched, not looked at closer",1.099
+WISE J132737.51-591855.9,201.906272,-59.315528,bonus,10427,,,11.375,10.561,4.125,True,up and down,24,,,ruled_out,"goes up and down, no lasting rise",0.814
+WISE J133147.99-590427.8,202.949974,-59.074389,bonus,10427,,,11.458,10.965,4.042,True,up and down,4,,,ruled_out,"goes up and down, no lasting rise",0.493
+WISE J132710.52-584649.9,201.793843,-58.780524,bonus,10427,,,11.792,11.307,3.708,True,up and down,12,,,ruled_out,"goes up and down, no lasting rise",0.485
+WISE J132749.67-592051.7,201.956973,-59.347694,bonus,10427,,,11.998,11.56,3.502,True,too few,24,,,scored,"too few by the rule, not looked at closer",0.438
+WISE J132807.41-590337.3,202.030867,-59.060366,bonus,10427,11.074,11.111,10.058,9.871,1.017,False,climbed,7,,,scored,"climbed, no list matched, not looked at closer",0.187
