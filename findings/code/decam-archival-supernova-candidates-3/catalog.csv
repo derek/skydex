@@ -1,0 +1,19 @@
+name,decam_name,nsc_dr2_id,ra_deg,dec_deg,counted,reason,patch,first_seen,last_seen,nights_clearly_seen,days_covered,filters,brightest_mag,brightest_filter,best_signal_to_noise,strongest_change_sigma,other_year_nights_checked,other_year_nights_seen,other_year_limit_mag,camera_chips,galaxy_offset_arcsec,galaxy_r_mag,galaxy_redshift,constellation
+DGB03-001,DECam J024652.16-405412.5,162619_5537,41.717349,-40.903469,yes,passes every rule,b72,3 Dec 2013,22 Jan 2014,7,49.9,grz,20.4,r,84.9,23.7,12,0,24.1,N2 N28 S21 S6,4.5,19.4,0.17,Eridanus
+DGB03-002,DECam J030745.20-550126.3,178417_12881,46.938335,-55.023966,yes,passes every rule,b24,30 Dec 2016,21 Jan 2017,4,22.1,griz,19.61,r,130.0,29.0,12,0,24.0,N10 S25,2.3,17.0,0.08,Horologium
+DGB03-003,DECam J233846.29-542450.0,178362_7031,354.692887,-54.413901,yes,passes every rule,b56,3 Sep 2013,7 Dec 2013,6,94.9,grz,20.4,z,77.3,13.7,14,0,23.9,N10 N28 S23 S9,3.3,19.8,,Phoenix
+DGB03-004,DECam J213951.20-421012.0,164554_5496,324.963351,-42.169986,yes,passes every rule,b36,4 Sep 2014,13 Nov 2014,9,70.0,griz,20.27,i,69.3,24.9,11,0,23.8,N12 N19 N21 N31 S20,1.9,18.0,0.06397,Grus
+DGB03-005,DECam J014012.98-235640.0,138019_9309,25.054063,-23.944455,yes,passes every rule,b32,10 Sep 2018,18 Sep 2018,3,8.1,gri,21.47,r,41.5,22.0,13,0,24.4,N21 S18,11.0,23.6,,Cetus
+DGB03-006,DECam J233329.08-542737.4,178360_23252,353.371175,-54.460398,yes,passes every rule,b56,23 Jul 2015,19 Aug 2015,2,26.9,ri,21.98,r,34.9,20.6,12,0,23.8,N10 N3 N4 S17,3.4,23.2,,Phoenix
+DGB03-007,DECam J011834.65-371602.6,157980_8505,19.644374,-37.267377,yes,passes every rule,b55,13 Oct 2017,10 Nov 2017,3,27.8,griz,21.5,i,34.2,0.5,11,0,24.3,S28 S8,7.0,18.8,,Sculptor
+DGB03-008,DECam J004046.64-502949.1,173936_9262,10.194325,-50.496983,yes,passes every rule,b4,16 Aug 2016,1 Sep 2016,3,16.0,griz,21.76,r,31.2,11.6,13,0,24.2,N25,,,,Phoenix
+DGB03-009,DECam J024615.57-404615.2,162107_7434,41.564878,-40.770896,yes,passes every rule,b72,9 Sep 2016,6 Dec 2016,4,88.0,gri,21.34,i,26.3,13.4,13,0,24.0,N13 N5 N9,4.9,20.2,,Eridanus
+DGB03-010,DECam J012257.41-213857.0,133917_8612,20.739213,-21.649154,yes,passes every rule,b13,8 Oct 2015,18 Nov 2015,5,40.9,gri,21.8,r,25.4,8.3,10,0,24.2,N16 S1 S12,3.9,19.9,,Cetus
+DGB03-011,DECam J032918.76-170111.3,126794_5340,52.328171,-17.019805,yes,passes every rule,b18,27 Oct 2014,14 Jan 2015,6,78.8,griz,22.15,i,14.8,10.8,11,0,24.0,N18 N20 S3,3.5,20.2,,Eridanus
+DGB03-012,DECam J012417.17-215502.1,134430_8901,21.071533,-21.917255,yes,passes every rule,b13,28 Nov 2016,2 Dec 2016,2,4.0,gri,22.73,r,14.2,7.6,13,0,24.3,N26 S16,9.4,21.0,,Cetus
+DGB03-013,DECam J033115.51-165153.7,126283_7238,52.814633,-16.864905,yes,passes every rule,b18,26 Oct 2016,5 Dec 2016,3,39.9,riz,22.69,i,9.7,2.5,8,0,23.9,N22 S10,4.1,20.7,,Eridanus
+,DECam J024318.21-094623.5,115002_8836,40.825878,-9.773191,no,too few nights,main,22 Oct 2016,28 Oct 2016,3,5.9,griz,20.45,r,64.3,0.0,9,0,23.8,S9,3.6,18.5,0.08,Cetus
+,DECam J012552.97-404620.5,162590_8128,21.470726,-40.772356,no,three days or less,b3,21 Jan 2014,23 Jan 2014,2,2.0,gr,21.38,r,46.0,23.7,12,0,24.1,N21,5.7,19.7,,Phoenix
+,DECam J041255.58-462934.6,169545_9227,63.231599,-46.492947,no,too few nights,b12,9 Feb 2016,11 Feb 2016,2,2.0,gri,21.26,i,34.2,0.3,13,0,24.2,S10,3.9,22.7,,Horologium
+,DECam J031000.73-553154.3,179173_20591,47.503031,-55.531761,no,three days or less,b24,24 Sep 2016,25 Sep 2016,2,1.0,gr,21.59,r,31.6,19.6,11,0,24.2,S15,4.1,18.9,,Horologium
+,DECam J050252.50-312453.4,149355_7476,75.718748,-31.414835,no,too few nights,b77,8 Feb 2015,16 Feb 2015,4,8.0,gri,22.23,r,22.5,5.0,14,0,24.0,S18 S8,3.2,19.7,,Caelum
