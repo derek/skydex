@@ -1,0 +1,181 @@
+name,spectral_type,search,direction,year,size_mag,nights,cameras_with_data,cameras_that_agree,times_own_scatter
+HD 51478,M3,long,fade,1940.962,0.702,31,6,5,4.595
+IRAS 12515-6241,M3,long,fade,1937.786,0.994,39,4,4,3.985
+VV Cep,M2,short,fade,1936.985,0.992,31,4,4,8.448
+VV Cep,M2,long,fade,1936.67,0.97,62,4,4,8.346
+W Per,M4.5,long,fade,1928.815,0.785,35,4,4,3.036
+V* AZ Cyg,M3,long,fade,1937.655,0.614,50,4,4,3.343
+IRAS 02462+6212,M3.5Ib,long,fade,1928.158,0.546,19,4,4,3.251
+BD+59 594,M1,long,fade,1932.922,0.509,20,4,4,3.016
+R Sct,K0Ibe; K0Ib: pec Ca-1; G3Ib; G0Iae,short,fade,1932.706,0.999,8,3,3,4.433
+VY CMa,M5Ibe; M4.5Ia+?e; M5:Iae; M5Iae,long,fade,1939.436,0.993,14,4,3,3.92
+HD 229234,O9Ib,long,brightening,1951.125,0.921,12,4,3,13.868
+VY CMa,M5Ibe; M4.5Ia+?e; M5:Iae; M5Iae,long,brightening,1941.407,0.825,17,3,3,3.257
+rho Cas,F7Ia; F8Ia; G2 0-Ia; K0 0-Iap,long,fade,1946.279,0.806,85,3,3,4.193
+HD 54786,B1/2Ib:,short,fade,1930.186,0.791,12,3,3,8.489
+HD 44320,G1Ib,short,brightening,1932.607,0.775,6,3,3,4.686
+BD +39 4208,M3,long,fade,1953.097,0.723,15,3,3,3.102
+HD 54786,B1/2Ib:,long,fade,1929.954,0.652,17,3,3,6.736
+HD 236871,M2,short,fade,1933.588,0.606,8,3,3,4.913
+HD 94546,WC; WN4 + B0n?; WN8:e; WR,short,brightening,1947.49,0.568,7,3,3,5.786
+HD 174107,A:I:,long,brightening,1918.784,3.901,17,2,2,11.536
+HD 174107,A:I:,short,brightening,1919.126,3.277,6,2,2,30.07
+V383 Sco,F0Ia,long,fade,1941.573,1.73,12,2,2,17.198
+HD 229234,O9Ib,short,brightening,1949.606,1.543,5,2,2,15.246
+VY CMa,M5Ibe; M4.5Ia+?e; M5:Iae; M5Iae,short,fade,1934.179,1.322,5,2,2,6.59
+R Sct,K0Ibe; K0Ib: pec Ca-1; G3Ib; G0Iae,short,fade,1946.874,1.069,6,2,2,4.745
+SOPS IIa- 18,A7Ia+ pec,short,fade,1933.787,1.048,5,2,2,4.106
+VY CMa,M5Ibe; M4.5Ia+?e; M5:Iae; M5Iae,short,brightening,1945.267,1.027,5,2,2,5.123
+BD +36 4025,M3.5,long,fade,1948.582,1.025,15,2,2,3.295
+RW Cep,M0: 0-Ia; M0:Ia; G8Ia; M0Ia,short,fade,1950.055,1.015,5,2,2,4.134
+IRAS 11267-5653,M1.5Iab-Ib; M2+ Iab; M1I:,short,fade,1935.374,0.995,5,2,2,4.469
+U LAC,M4,long,fade,1952.69,0.974,17,2,2,3.926
+rho Cas,F7Ia; F8Ia; G2 0-Ia; K0 0-Iap,short,fade,1946.444,0.964,7,2,2,6.801
+CD-61 3575,M2,short,fade,1932.078,0.951,8,2,2,8.163
+U Mon,F8Ibe; K0Ibp; G2Ib,long,fade,1985.202,0.94,13,2,2,4.619
+BM VIII 26,M3.5,short,brightening,1930.107,0.875,5,2,2,6.64
+BD+00 2006,G5Iab,long,fade,1920.963,0.871,15,2,2,3.711
+RW Cep,M0: 0-Ia; M0:Ia; G8Ia; M0Ia,long,fade,1949.631,0.86,23,2,2,4.635
+HD 54786,B1/2Ib:,short,fade,1946.408,0.849,5,2,2,9.111
+R Sge,G0Ib; G8Ib; G2Ib,short,fade,1941.122,0.826,6,3,2,4.351
+VY CMa,M5Ibe; M4.5Ia+?e; M5:Iae; M5Iae,long,brightening,1945.185,0.807,14,2,2,3.186
+CD-61 3575,M2,long,fade,1932.147,0.804,26,2,2,8.166
+R Sge,G0Ib; G8Ib; G2Ib,short,fade,1928.938,0.784,5,2,2,4.13
+HD 76181,K1,long,fade,1935.284,0.772,14,3,2,4.677
+TW Cam,F8Ib; G8Ib; G0Ib; G5Ib,short,fade,1947.643,0.766,10,2,2,5.612
+R Sge,G0Ib; G8Ib; G2Ib,short,fade,1950.293,0.765,9,2,2,4.032
+PER127,K5,short,fade,1947.961,0.764,21,2,2,13.559
+PER145,M3.5,short,fade,1948.098,0.714,8,2,2,4.217
+SOPS IIa- 18,A7Ia+ pec,long,fade,1930.83,0.703,29,2,2,3.407
+VV Cep,M2,short,fade,1916.246,0.66,22,2,2,5.622
+V386 Cyg,F5Ib; G1Ib; F5.5Ib; G0Ib,short,brightening,1944.267,0.64,5,2,2,4.301
+[A72c] 14,M1,short,fade,1938.8,0.639,5,2,2,4.883
+BD +60 2613,M3,long,fade,1948.722,0.619,22,2,2,3.786
+U Mon,F8Ibe; K0Ibp; G2Ib,long,fade,1911.115,0.614,26,2,2,3.02
+SOPS IIa- 53,A5Ia,short,brightening,1938.461,0.598,5,2,2,5.752
+HS Cas,M4,long,fade,1924.262,0.592,13,5,2,3.454
+HD 51478,M3,long,brightening,1924.042,0.592,19,4,2,3.881
+V* AZ Cyg,M3,long,fade,1920.736,0.568,21,2,2,3.094
+W Cru,G0Ia/abe; G2Iab/b; F8/G1Ia/Iabe,short,fade,1902.583,0.56,7,2,2,5.391
+HD 88605/6,A3Ia/Ib; A2Iab; A3Iab; A5Iab,long,fade,1929.924,0.548,14,2,2,6.15
+HD 227836,B5Iae; A2Iae,short,brightening,1905.105,0.548,12,2,2,5.804
+HR 2066,A2Ib,short,fade,1937.954,0.531,6,2,2,4.654
+SOPS IIa-294,F8Ia,short,fade,1946.808,0.513,6,2,2,5.225
+BD+00 4064,M0Iab:; M2+ Iab,long,fade,1903.835,0.51,13,2,2,4.585
+HD 98678,M5,short,fade,1925.541,2.612,19,2,1,4.164
+HD 98678,M5,long,fade,1925.226,2.577,24,2,1,5.255
+HD 98678,M5,short,fade,1938.614,2.569,13,2,1,4.096
+V383 Sco,F0Ia,short,fade,1941.368,1.807,8,1,1,22.044
+HD 14528,M3Iae; M5Iae; M4Ia; M4.5Ia,short,fade,1976.089,1.779,5,1,1,4.463
+AH Sco,M5,long,fade,1935.339,1.45,19,3,1,3.54
+VY CMa,M5Ibe; M4.5Ia+?e; M5:Iae; M5Iae,short,fade,1938.97,1.395,5,1,1,6.953
+HD 74712,F8/G0Ib,short,brightening,1913.432,1.372,5,1,1,4.524
+AH Sco,M5,long,fade,1914.477,1.346,17,1,1,3.287
+HD 73502,F5/6Ia/Ib; G1Ib,short,brightening,1935.837,1.291,5,1,1,6.26
+HD 76181,K1,short,fade,1935.791,1.283,6,1,1,4.142
+HD 186688,F5Ib,short,fade,1935.711,1.214,5,2,1,12.112
+VY CMa,M5Ibe; M4.5Ia+?e; M5:Iae; M5Iae,short,brightening,1940.955,1.172,6,2,1,5.842
+HD 51478,M3,short,fade,1946.616,1.159,5,1,1,4.113
+LS 3515,B0.5:Ia:,short,brightening,1938.463,1.129,5,1,1,9.441
+R Sct,K0Ibe; K0Ib: pec Ca-1; G3Ib; G0Iae,short,fade,1919.222,1.127,9,2,1,5.002
+HD 94096,M2,short,fade,1928.322,0.957,6,1,1,4.216
+IRAS 12515-6241,M3,short,fade,1937.964,0.941,5,1,1,4.023
+LS IV +07 6,K5,short,fade,1949.184,0.919,5,1,1,18.376
+BD +60 2613,M3,short,fade,1985.3,0.882,5,1,1,4.851
+HD 187921,F8Ib; G5Ib; F7Ia; F7Iab,short,brightening,1929.135,0.875,5,1,1,4.102
+HD 10898,B3.5Ib; B2Ib; B2.5Iab,short,fade,1948.045,0.866,5,1,1,7.462
+IRAS 02462+6212,M3.5Ib,short,fade,1985.229,0.83,5,1,1,4.814
+HD 163428,K5,short,fade,1925.661,0.812,6,1,1,9.36
+PER127,K5,short,fade,1929.275,0.793,5,1,1,14.081
+[BBB73] 150,B2Ib:,short,brightening,1948.024,0.776,5,1,1,8.463
+SOPS IIa-294,F8Ia,short,fade,1922.236,0.773,6,1,1,7.87
+PER073,M5,short,brightening,1905.946,0.764,5,1,1,5.807
+LS II +27 3,A4Ibe:,short,fade,1935.977,0.754,5,1,1,6.947
+CD-61 3575,M2,short,fade,1983.96,0.748,6,1,1,6.425
+HD 163428,K5,short,fade,1938.529,0.744,5,2,1,8.575
+HD 167506,G5Ib,short,fade,1929.891,0.733,5,1,1,6.746
+HD 87438,K3,short,fade,1912.156,0.712,5,1,1,6.018
+HD 48640,K2,short,fade,1949.201,0.71,5,1,1,9.711
+33 Sgr,K1,short,fade,1912.193,0.709,5,1,1,8.499
+HD 227634,B0Ib,short,fade,1925.316,0.708,5,2,1,6.176
+HD 83199,M5.5,long,fade,1914.646,0.697,17,1,1,3.339
+HD 98817,M0,long,fade,1927.153,0.696,12,1,1,3.311
+Cl Trumpler 27 46,B9Ia+?; B8Ia,short,fade,1944.092,0.695,5,1,1,4.231
+PER047,M2,short,fade,1950.041,0.695,5,2,1,8.89
+HD 121518,M4,short,fade,1917.223,0.693,5,1,1,4.379
+PER127,K5,short,fade,1985.128,0.692,13,1,1,12.284
+PER125,M2,short,brightening,1983.827,0.688,12,1,1,4.485
+HD 164562,K5,short,brightening,1936.27,0.687,7,1,1,7.892
+HD 92632,M2,short,fade,1934.006,0.682,7,1,1,6.682
+HR 2197,M2+ Ib; M1Ia; M1Iae?; M1-M2Ia-Iab,long,brightening,1913.067,0.678,24,2,1,3.24
+HD 143183,M3,short,brightening,1936.547,0.674,5,1,1,5.175
+HD 168894,B0Ia,short,brightening,1934.706,0.664,5,2,1,9.317
+BD +60 335,M4,long,brightening,1978.064,0.661,12,1,1,3.539
+HD 94305,WC; WC6 + OB; WCe; WR,short,brightening,1928.048,0.66,6,1,1,6.351
+V383 Sco,F0Ia,short,fade,1928.431,0.657,7,1,1,8.019
+HD 88092,G0Ib,short,fade,1912.089,0.655,5,1,1,6.423
+CPD-51 9170,B0Ia; B0.5Ia,short,brightening,1925.732,0.654,7,1,1,5.795
+BD+00 4064,M0Iab:; M2+ Iab,short,fade,1903.452,0.654,5,1,1,4.46
+HD 161995,B9Ib,short,fade,1926.466,0.653,5,1,1,12.289
+LS II +26 12,F8Ia,short,brightening,1938.168,0.649,5,1,1,4.349
+V386 Cyg,F5Ib; G1Ib; F5.5Ib; G0Ib,short,brightening,1917.641,0.643,5,1,1,4.325
+[W63] 16,A1Ia; A0Ia; A0Iab; B9/A0Iab,short,brightening,1930.457,0.641,5,1,1,5.651
+HD 166126,F8/G2Iaep + A:,short,fade,1925.176,0.639,6,1,1,4.082
+[NBM54] 61,M2,short,brightening,1945.355,0.638,5,1,1,4.521
+SOPS IIa-212,A5Ib,short,fade,1943.676,0.636,6,1,1,12.716
+KL Aql,G0Ib; F6Iab,short,brightening,1978.795,0.624,6,1,1,4.248
+HD 39985,B9Ib,short,brightening,1931.758,0.623,6,1,1,5.086
+PER499,M3,long,fade,1984.944,0.619,20,1,1,5.138
+PER125,M2,short,fade,1916.544,0.618,7,2,1,4.026
+HD 88056,G0Ib,short,fade,1912.163,0.615,5,1,1,6.713
+HD 167506,G5Ib,short,fade,1940.637,0.612,10,2,1,5.631
+HD 90301,F8/G0Iab/Ib,short,fade,1929.078,0.607,6,1,1,10.069
+CPD-49 9731,O9.5Ia:,short,fade,1933.327,0.604,5,2,1,6.542
+HD 95536,B1Ibnk,short,brightening,1928.353,0.601,5,1,1,7.627
+HD 104172,K4.5,short,fade,1937.423,0.599,6,2,1,6.652
+W Cru,G0Ia/abe; G2Iab/b; F8/G1Ia/Iabe,short,fade,1916.752,0.598,11,1,1,5.761
+HD 313643,WR; WC7+; WC8 + O:; WC9,short,fade,1941.672,0.598,7,1,1,10.724
+CD-25 4579,M1Ia:,short,fade,1941.715,0.596,6,1,1,5.417
+LS 1614,O9.5Ib,short,brightening,1928.256,0.595,5,1,1,9.433
+SOPS IIa-160,F2Iab,long,brightening,1911.137,0.595,17,1,1,3.696
+[A72c] 154,M0,short,fade,1933.729,0.581,14,2,1,10.111
+HD 339034,K3,short,fade,1945.765,0.579,6,1,1,4.713
+VV Cas,F8Ib; G0Ib,short,brightening,1939.337,0.574,5,2,1,4.048
+HD 93795,A0Ia; B9Iab,short,brightening,1935.991,0.565,5,1,1,7.425
+CD-59 5594,F2:Ia,short,brightening,1926.688,0.562,10,2,1,5.467
+LS 3299,WRe,short,brightening,1936.681,0.559,6,2,1,4.502
+HD 143084,G5Ib,short,fade,1930.603,0.559,6,1,1,8.454
+SOPS IIa-160,F2Iab,long,brightening,1912.78,0.559,16,1,1,3.471
+HD 165782,K0,long,fade,1907.586,0.558,22,1,1,3.792
+HD 60369,B7Ib,short,brightening,1932.295,0.557,6,1,1,5.529
+LS 1988,B0.5Ib; B0I:,short,brightening,1949.746,0.556,5,1,1,11.117
+PER127,K5,short,fade,1975.682,0.555,5,1,1,9.861
+PER485,M0,short,fade,1983.449,0.555,5,1,1,6.851
+HR 641,A3Ib; A2Ia; A3Iab; A1Ia,short,fade,1941.132,0.55,5,1,1,4.127
+HD 94096,M2,long,fade,1913.661,0.545,17,1,1,3.344
+PER200,M2,short,fade,1977.086,0.544,5,1,1,4.588
+HD 13658,M1,short,fade,1985.466,0.54,6,1,1,7.347
+PER305,M5,short,brightening,1911.068,0.539,6,1,1,4.215
+LS 4537,B0.5Ib,short,brightening,1929.289,0.538,5,1,1,7.351
+HD 76181,K1,long,fade,1915.243,0.537,18,1,1,3.254
+W Cru,G0Ia/abe; G2Iab/b; F8/G1Ia/Iabe,short,fade,1948.032,0.535,5,2,1,5.157
+LS I +63 44,F0Ib,short,brightening,1952.818,0.533,6,1,1,9.378
+KQ Pup,M2,short,fade,1913.497,0.531,5,1,1,6.123
+HD 165655,B1Ia/Iab:n:,short,fade,1949.261,0.53,5,1,1,8.087
+HD 165582,B1Ib,short,brightening,1935.339,0.526,5,1,1,8.343
+Cl* NGC 129 Arp A,F5Ib; F2Iab,short,brightening,1948.027,0.523,6,1,1,8.517
+HD 91629,G0Ia; G0Iab,short,fade,1928.051,0.52,5,1,1,6.093
+IRAS 02462+6212,M3.5Ib,long,fade,1984.832,0.52,13,1,1,3.098
+HD 339034,K3,short,brightening,1949.735,0.519,6,1,1,4.228
+BM VIII 19,M1Iab,short,brightening,1935.216,0.518,6,1,1,4.131
+BD+28 3434,B1Ibp; B0.5Ib,short,brightening,1973.855,0.518,5,1,1,10.362
+CD-30 5193,K4,short,fade,1949.913,0.518,5,2,1,5.346
+HD 306159,M2,short,fade,1928.051,0.517,5,1,1,4.881
+PER031,M2,short,fade,1985.261,0.516,5,1,1,8.845
+KK Per,M2,short,fade,1982.386,0.512,5,1,1,4.941
+BD+60 2532,F7Ib; F9Ib,short,brightening,1935.468,0.502,5,1,1,5.683
+[W61] R 79,M2,long,brightening,1945.507,0.885,12,2,0,7.931
+[W61] R 79,M2,short,brightening,1945.425,0.866,7,1,0,7.797
+IRAS 10179-5810,M1,long,fade,1926.638,0.819,15,2,0,4.78
+HD 91093,M2,long,fade,1926.997,0.766,13,1,0,3.852
+HD 155416,B8Iab/Ib; B8Iab; B9Iab,short,fade,1941.25,0.544,5,0,0,7.243
