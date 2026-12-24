@@ -183,7 +183,7 @@ KMT-2015-BLG-0853,271.357792,-30.472222,couldnt_check,no light curve on the KMTN
 KMT-2016-BLG-0091,269.185917,-28.865139,scored,fitted automatically; no clear star-size signal,4097.5,0.0011,0.4,15.53
 KMT-2016-BLG-0144,270.865833,-28.373189,scored,fitted automatically; no clear star-size signal,1.627,1.186,13.5,17.81
 KMT-2016-BLG-0174,269.202417,-28.655281,scored,fitted automatically; no clear star-size signal,2.056,0.1572,-1.2,19.34
-KMT-2016-BLG-0181,268.86525,-29.124011,scored,"weak or grazing star-size signal, not followed up",0.95,2.8616,57.6,15.66
+KMT-2016-BLG-0181,268.86525,-29.124011,ruled_out,star-size signal did not pass the careful fit and tests,0.95,2.8616,57.6,15.66
 KMT-2016-BLG-0197,270.674792,-28.035919,scored,fitted automatically; no clear star-size signal,104.051,0.0336,50.1,16.49
 KMT-2016-BLG-0206,269.741875,-28.779811,scored,fitted automatically; no clear star-size signal,11.777,0.0127,0.9,18.96
 KMT-2016-BLG-0211,268.411208,-29.080669,scored,fitted automatically; no clear star-size signal,9.319,0.2974,3.4,15.21
@@ -192,7 +192,7 @@ KMT-2016-BLG-0300,268.121208,-31.017689,scored,fitted automatically; no clear st
 KMT-2016-BLG-0414,268.568292,-31.826419,scored,fitted automatically; no clear star-size signal,1.721,0.2916,10.3,19.64
 KMT-2016-BLG-0466,268.984417,-28.963211,scored,fitted automatically; no clear star-size signal,2.074,2.0641,3.0,16.24
 KMT-2016-BLG-0587,267.582,-29.888969,scored,fitted automatically; no clear star-size signal,1.458,0.7677,3.1,20.0
-KMT-2016-BLG-0612,270.021792,-27.802469,scored,"weak or grazing star-size signal, not followed up",0.671,1.5466,122.0,18.68
+KMT-2016-BLG-0612,270.021792,-27.802469,ruled_out,star-size signal did not pass the careful fit and tests,0.671,1.5466,122.0,18.68
 KMT-2016-BLG-0768,270.625125,-30.736219,scored,fitted automatically; no clear star-size signal,4.103,0.4835,0.1,16.45
 KMT-2016-BLG-0822,261.437875,-27.160739,scored,fitted automatically; no clear star-size signal,2.089,2.3858,1.0,16.76
 KMT-2016-BLG-0849,264.265958,-34.413861,scored,fitted automatically; no clear star-size signal,5.723,0.2849,0.3,16.72
@@ -203,21 +203,21 @@ KMT-2016-BLG-1704,269.190458,-30.786,scored,fitted automatically; no clear star-
 KMT-2016-BLG-1773,269.637458,-28.878331,scored,fitted automatically; no clear star-size signal,1.314,2.4681,6.0,17.68
 KMT-2016-BLG-1809,269.048875,-29.704219,scored,fitted automatically; no clear star-size signal,1.874,0.2271,7.0,19.42
 KMT-2016-BLG-1817,268.707625,-29.827831,scored,fitted automatically; no clear star-size signal,1.551,0.4311,1.1,19.39
-KMT-2016-BLG-1890,271.521125,-27.058831,scored,"weak or grazing star-size signal, not followed up",2.315,1.6112,31.1,15.91
+KMT-2016-BLG-1890,271.521125,-27.058831,ruled_out,star-size signal did not pass the careful fit and tests,2.315,1.6112,31.1,15.91
 KMT-2016-BLG-1992,268.375083,-29.435331,scored,fitted automatically; no clear star-size signal,6.274,0.0342,0.2,18.16
 KMT-2016-BLG-2036,262.203875,-28.338581,scored,fitted automatically; no clear star-size signal,1.361,1.1511,0.2,18.44
 KMT-2016-BLG-2150,269.9035,-27.105139,scored,fitted automatically; no clear star-size signal,0.023,0.1,0.0,20.0
-KMT-2016-BLG-2168,263.875292,-28.603361,scored,"weak or grazing star-size signal, not followed up",3.058,0.5334,50.8,16.64
+KMT-2016-BLG-2168,263.875292,-28.603361,ruled_out,star-size signal did not pass the careful fit and tests,3.058,0.5334,50.8,16.64
 KMT-2016-BLG-2249,262.512125,-30.249089,scored,fitted automatically; no clear star-size signal,0.033,8.0169,66.2,20.0
 KMT-2016-BLG-2446,267.992958,-28.123189,scored,fitted automatically; no clear star-size signal,0.92,2.1311,1.5,20.0
 KMT-2016-BLG-2448,267.632375,-28.139019,scored,fitted automatically; no clear star-size signal,0.543,0.2409,-0.0,20.0
-KMT-2016-BLG-2456,268.864333,-28.357361,scored,"weak or grazing star-size signal, not followed up",2.74,0.1625,30.6,20.0
+KMT-2016-BLG-2456,268.864333,-28.357361,ruled_out,star-size signal did not pass the careful fit and tests,2.74,0.1625,30.6,20.0
 KMT-2016-BLG-2525,267.76925,-31.572011,scored,fitted automatically; no clear star-size signal,2.641,0.0371,-0.0,20.0
 KMT-2016-BLG-2583,268.812417,-28.940631,scored,fitted automatically; no clear star-size signal,2.334,0.1108,0.1,19.86
 KMT-2017-BLG-0064,269.476042,-30.261061,scored,fitted automatically; no clear star-size signal,18.748,1.3981,-3413.3,19.08
 KMT-2017-BLG-0155,268.2205,-28.535681,scored,fitted automatically; no clear star-size signal,2.813,0.0466,0.1,18.23
 KMT-2017-BLG-0158,268.204333,-28.301811,scored,fitted automatically; no clear star-size signal,2.206,0.1706,2.0,18.09
-KMT-2017-BLG-0232,269.297125,-29.82625,scored,"weak or grazing star-size signal, not followed up",1.28,3.0235,47.8,18.73
+KMT-2017-BLG-0232,269.297125,-29.82625,ruled_out,star-size signal did not pass the careful fit and tests,1.28,3.0235,47.8,18.73
 KMT-2017-BLG-0276,268.571292,-29.563361,scored,fitted automatically; no clear star-size signal,0.613,0.1,0.0,18.67
 KMT-2017-BLG-0280,268.383333,-30.060281,scored,fitted automatically; no clear star-size signal,4.338,0.3157,1.5,17.13
 KMT-2017-BLG-0324,267.63725,-29.935531,scored,fitted automatically; no clear star-size signal,3.308,0.3375,1.3,17.47
@@ -227,7 +227,7 @@ KMT-2017-BLG-0456,270.265708,-28.860189,scored,fitted automatically; no clear st
 KMT-2017-BLG-0491,269.819958,-28.302389,scored,fitted automatically; no clear star-size signal,11.477,0.0608,-0.1,19.9
 KMT-2017-BLG-0510,269.417042,-28.68125,scored,fitted automatically; no clear star-size signal,3.544,0.0495,0.5,17.63
 KMT-2017-BLG-0652,260.736083,-30.56775,scored,fitted automatically; no clear star-size signal,1.006,2.0809,0.4,17.52
-KMT-2017-BLG-0791,264.996042,-27.494111,scored,"weak or grazing star-size signal, not followed up",2.993,0.1324,136.3,19.97
+KMT-2017-BLG-0791,264.996042,-27.494111,ruled_out,star-size signal did not pass the careful fit and tests,2.993,0.1324,136.3,19.97
 KMT-2017-BLG-0818,264.061625,-27.043361,known,already in a published paper,1.853,0.2912,428.2,16.3
 KMT-2017-BLG-1034,266.442333,-25.652039,scored,fitted automatically; no clear star-size signal,2.514,0.9228,1.6,15.69
 KMT-2017-BLG-1139,269.617083,-32.600719,scored,fitted automatically; no clear star-size signal,4.707,0.128,0.2,15.65
@@ -237,23 +237,23 @@ KMT-2017-BLG-1536,268.907333,-31.684361,scored,fitted automatically; no clear st
 KMT-2017-BLG-1574,268.017792,-28.631761,scored,fitted automatically; no clear star-size signal,0.86,0.1,0.0,17.42
 KMT-2017-BLG-1607,268.598042,-28.7308,scored,fitted automatically; no clear star-size signal,1.677,0.0805,0.4,16.78
 KMT-2017-BLG-1619,269.492917,-29.730139,scored,fitted automatically; no clear star-size signal,1.354,0.6892,4.5,19.06
-KMT-2017-BLG-1630,269.179208,-29.877531,scored,"weak or grazing star-size signal, not followed up",10.662,0.2728,552.1,16.09
+KMT-2017-BLG-1630,269.179208,-29.877531,ruled_out,star-size signal did not pass the careful fit and tests,10.662,0.2728,552.1,16.09
 KMT-2017-BLG-1638,269.086458,-29.350111,scored,fitted automatically; no clear star-size signal,1.065,2.2387,8.3,17.2
-KMT-2017-BLG-1666,268.592917,-29.595111,scored,"weak or grazing star-size signal, not followed up",2.155,0.8912,25.3,15.82
+KMT-2017-BLG-1666,268.592917,-29.595111,ruled_out,star-size signal did not pass the careful fit and tests,2.155,0.8912,25.3,15.82
 KMT-2017-BLG-1720,267.687583,-29.377581,scored,fitted automatically; no clear star-size signal,14.656,0.0016,50.9,19.64
 KMT-2017-BLG-1766,271.218458,-27.489969,scored,fitted automatically; no clear star-size signal,3.327,0.01,0.0,16.94
 KMT-2017-BLG-1776,270.927625,-27.28825,scored,fitted automatically; no clear star-size signal,0.928,0.7975,5.3,20.0
 KMT-2017-BLG-1815,270.624125,-28.541331,scored,fitted automatically; no clear star-size signal,2.2,0.6116,1.2,17.75
 KMT-2017-BLG-1823,270.49125,-28.317611,scored,fitted automatically; no clear star-size signal,1.508,0.1653,2.7,17.42
 KMT-2017-BLG-1831,270.192708,-28.668331,scored,fitted automatically; no clear star-size signal,1.885,2.6364,15.3,17.15
-KMT-2017-BLG-1836,270.013833,-28.882061,scored,"weak or grazing star-size signal, not followed up",3.747,0.8885,25.2,15.18
+KMT-2017-BLG-1836,270.013833,-28.882061,ruled_out,star-size signal did not pass the careful fit and tests,3.747,0.8885,25.2,15.18
 KMT-2017-BLG-1838,269.937542,-28.795,scored,fitted automatically; no clear star-size signal,3.316,0.1319,0.0,18.89
-KMT-2017-BLG-1864,268.363208,-30.3755,scored,"weak or grazing star-size signal, not followed up",10.569,0.0227,191.7,18.11
-KMT-2017-BLG-2090,268.843458,-32.093939,scored,"weak or grazing star-size signal, not followed up",1.519,3.3518,96.8,16.71
+KMT-2017-BLG-1864,268.363208,-30.3755,ruled_out,star-size signal did not pass the careful fit and tests,10.569,0.0227,191.7,18.11
+KMT-2017-BLG-2090,268.843458,-32.093939,ruled_out,star-size signal did not pass the careful fit and tests,1.519,3.3518,96.8,16.71
 KMT-2017-BLG-2096,268.36925,-28.956719,scored,fitted automatically; no clear star-size signal,0.133,2.3507,33.2,20.0
 KMT-2017-BLG-2118,271.573917,-28.504719,scored,fitted automatically; no clear star-size signal,1.281,1.6123,7.3,19.5
 KMT-2017-BLG-2152,269.00325,-27.979161,scored,fitted automatically; no clear star-size signal,93.893,0.0011,0.0,20.0
-KMT-2017-BLG-2337,263.760417,-29.852169,scored,"weak or grazing star-size signal, not followed up",1.005,0.6032,41.4,20.0
+KMT-2017-BLG-2337,263.760417,-29.852169,ruled_out,star-size signal did not pass the careful fit and tests,1.005,0.6032,41.4,20.0
 KMT-2017-BLG-2389,265.312833,-27.25505,scored,fitted automatically; no clear star-size signal,12.961,0.0083,0.3,20.0
 KMT-2017-BLG-2401,265.030167,-27.171461,scored,fitted automatically; no clear star-size signal,1.995,0.0357,0.8,20.0
 KMT-2017-BLG-2446,264.380875,-24.995269,scored,fitted automatically; no clear star-size signal,7.047,0.136,0.1,20.0
@@ -267,10 +267,10 @@ KMT-2017-BLG-2748,264.167375,-29.948931,scored,fitted automatically; no clear st
 KMT-2017-BLG-2753,263.492917,-26.188139,scored,fitted automatically; no clear star-size signal,0.02,8.0069,3.6,20.0
 KMT-2017-BLG-2773,265.4585,-32.303811,scored,fitted automatically; no clear star-size signal,10.12,0.0262,5.1,20.0
 KMT-2018-BLG-0050,263.883833,-27.0335,scored,fitted automatically; no clear star-size signal,4.132,0.1062,1.3,15.26
-KMT-2018-BLG-0074,264.040875,-27.908269,scored,"weak or grazing star-size signal, not followed up",3.146,0.2155,117.4,20.0
+KMT-2018-BLG-0074,264.040875,-27.908269,ruled_out,star-size signal did not pass the careful fit and tests,3.146,0.2155,117.4,20.0
 KMT-2018-BLG-0082,263.706167,-26.845819,scored,fitted automatically; no clear star-size signal,0.022,0.1,-0.0,20.0
 KMT-2018-BLG-0136,264.174083,-27.138,scored,fitted automatically; no clear star-size signal,32.227,0.0143,0.9,20.0
-KMT-2018-BLG-0166,266.598875,-22.320189,scored,"weak or grazing star-size signal, not followed up",0.868,3.7186,171.9,20.0
+KMT-2018-BLG-0166,266.598875,-22.320189,ruled_out,star-size signal did not pass the careful fit and tests,0.868,3.7186,171.9,20.0
 KMT-2018-BLG-0209,264.166583,-28.549781,scored,fitted automatically; no clear star-size signal,23.216,0.0013,0.0,18.0
 KMT-2018-BLG-0220,265.843,-27.172531,scored,fitted automatically; no clear star-size signal,3.93,6.4549,4.9,20.0
 KMT-2018-BLG-0244,266.576583,-25.045911,known,already in a published paper,4.592,0.338,1651.8,16.02
@@ -280,18 +280,18 @@ KMT-2018-BLG-0338,266.462875,-23.098831,scored,fitted automatically; no clear st
 KMT-2018-BLG-0399,264.107708,-24.932161,scored,fitted automatically; no clear star-size signal,10.272,0.0442,1.0,19.92
 KMT-2018-BLG-0425,267.465083,-23.826431,scored,fitted automatically; no clear star-size signal,2.486,0.7205,0.1,17.54
 KMT-2018-BLG-0510,265.993125,-25.533431,scored,fitted automatically; no clear star-size signal,5.254,0.9818,225.3,19.99
-KMT-2018-BLG-0545,265.747333,-24.2651,scored,"weak or grazing star-size signal, not followed up",3.545,0.7626,702.8,20.0
+KMT-2018-BLG-0545,265.747333,-24.2651,ruled_out,star-size signal did not pass the careful fit and tests,3.545,0.7626,702.8,20.0
 KMT-2018-BLG-0555,261.347625,-30.837461,scored,fitted automatically; no clear star-size signal,2.818,0.0341,0.0,16.72
 KMT-2018-BLG-0634,266.218167,-27.294989,scored,fitted automatically; no clear star-size signal,56.331,0.0042,52.0,20.0
 KMT-2018-BLG-0836,267.627625,-31.926661,scored,fitted automatically; no clear star-size signal,0.133,8.0639,75.3,19.78
 KMT-2018-BLG-0837,267.62675,-31.92895,scored,fitted automatically; no clear star-size signal,0.071,0.3918,0.2,20.0
 KMT-2018-BLG-0878,269.177042,-28.596831,scored,fitted automatically; no clear star-size signal,2.534,0.1174,-2.3,16.18
 KMT-2018-BLG-0883,269.058458,-28.624689,scored,fitted automatically; no clear star-size signal,3.651,0.006,501.0,16.19
-KMT-2018-BLG-0887,268.982417,-28.370339,scored,"weak or grazing star-size signal, not followed up",1.477,2.4958,49.5,20.0
+KMT-2018-BLG-0887,268.982417,-28.370339,ruled_out,star-size signal did not pass the careful fit and tests,1.477,2.4958,49.5,20.0
 KMT-2018-BLG-0928,269.24725,-29.842,scored,fitted automatically; no clear star-size signal,2.335,2.53,14.5,19.1
 KMT-2018-BLG-0980,268.161,-29.678439,scored,fitted automatically; no clear star-size signal,3.835,0.6679,0.4,18.5
 KMT-2018-BLG-0997,267.726625,-29.858719,scored,fitted automatically; no clear star-size signal,0.896,0.1433,1.2,20.0
-KMT-2018-BLG-1002,270.422542,-27.784419,scored,"weak or grazing star-size signal, not followed up",3.127,0.4513,113.7,18.96
+KMT-2018-BLG-1002,270.422542,-27.784419,ruled_out,star-size signal did not pass the careful fit and tests,3.127,0.4513,113.7,18.96
 KMT-2018-BLG-1187,271.047792,-29.265061,scored,fitted automatically; no clear star-size signal,9.539,0.0342,-1.6,13.55
 KMT-2018-BLG-1228,261.308,-29.298189,scored,fitted automatically; no clear star-size signal,2.114,0.0213,-0.0,16.14
 KMT-2018-BLG-1324,263.214042,-28.107931,scored,fitted automatically; no clear star-size signal,0.994,2.8874,24.9,20.0
@@ -313,7 +313,7 @@ KMT-2018-BLG-2187,268.637667,-30.141381,scored,fitted automatically; no clear st
 KMT-2018-BLG-2304,270.868625,-28.182831,scored,fitted automatically; no clear star-size signal,1.354,0.167,15.1,19.86
 KMT-2018-BLG-2326,269.876417,-28.852939,scored,fitted automatically; no clear star-size signal,0.85,0.0037,-0.0,19.13
 KMT-2018-BLG-2327,269.876542,-28.851361,scored,fitted automatically; no clear star-size signal,2.57,0.7623,3.2,19.85
-KMT-2018-BLG-2336,269.756792,-28.228389,scored,"weak or grazing star-size signal, not followed up",1.171,7.7386,18393.8,18.96
+KMT-2018-BLG-2336,269.756792,-28.228389,ruled_out,star-size signal did not pass the careful fit and tests,1.171,7.7386,18393.8,18.96
 KMT-2018-BLG-2356,268.35225,-30.351719,scored,fitted automatically; no clear star-size signal,2.484,0.01,0.2,20.0
 KMT-2018-BLG-2724,267.360667,-31.00345,scored,fitted automatically; no clear star-size signal,7.208,0.0213,-0.4,20.0
 KMT-2018-BLG-2781,269.467167,-29.104219,scored,fitted automatically; no clear star-size signal,0.029,64.8434,4439.7,16.59
@@ -324,7 +324,7 @@ KMT-2019-BLG-0319,271.040375,-26.620389,scored,fitted automatically; no clear st
 KMT-2019-BLG-0357,267.559375,-30.849531,scored,fitted automatically; no clear star-size signal,1.258,2.7016,10.9,18.29
 KMT-2019-BLG-0431,269.086458,-29.350111,scored,fitted automatically; no clear star-size signal,1.185,2.878,24.8,17.2
 KMT-2019-BLG-0491,271.078708,-29.067469,scored,fitted automatically; no clear star-size signal,60.625,0.4131,-2.6,20.0
-KMT-2019-BLG-0519,269.869792,-28.8405,scored,"weak or grazing star-size signal, not followed up",0.405,3.829,249.1,13.69
+KMT-2019-BLG-0519,269.869792,-28.8405,ruled_out,star-size signal did not pass the careful fit and tests,0.405,3.829,249.1,13.69
 KMT-2019-BLG-0575,268.574833,-29.602439,scored,fitted automatically; no clear star-size signal,19.069,0.1117,3.0,16.95
 KMT-2019-BLG-0578,269.484667,-27.794861,scored,fitted automatically; no clear star-size signal,0.023,0.4,0.0,16.74
 KMT-2019-BLG-0587,273.955667,-26.07375,scored,fitted automatically; no clear star-size signal,2634.136,3.747,-0.1,20.0
@@ -339,7 +339,7 @@ KMT-2019-BLG-0732,269.537083,-29.598389,scored,fitted automatically; no clear st
 KMT-2019-BLG-0793,268.025708,-30.623939,scored,fitted automatically; no clear star-size signal,1.055,0.3385,0.8,19.21
 KMT-2019-BLG-0801,270.154542,-27.385689,scored,fitted automatically; no clear star-size signal,2.182,0.0477,5.8,18.81
 KMT-2019-BLG-0813,269.22925,-30.137311,scored,fitted automatically; no clear star-size signal,37.562,0.0012,17.6,16.0
-KMT-2019-BLG-0832,269.307375,-29.284669,scored,"weak or grazing star-size signal, not followed up",0.244,8.4859,450.7,19.3
+KMT-2019-BLG-0832,269.307375,-29.284669,ruled_out,star-size signal did not pass the careful fit and tests,0.244,8.4859,450.7,19.3
 KMT-2019-BLG-0848,263.3545,-23.881311,scored,fitted automatically; no clear star-size signal,0.116,5.5958,0.9,19.79
 KMT-2019-BLG-0942,267.941792,-22.8226,scored,fitted automatically; no clear star-size signal,0.018,0.1,0.0,19.43
 KMT-2019-BLG-0956,268.252792,-29.260889,scored,fitted automatically; no clear star-size signal,5.14,0.0033,-0.1,19.96
@@ -363,13 +363,13 @@ KMT-2019-BLG-1538,268.604167,-28.613619,scored,fitted automatically; no clear st
 KMT-2019-BLG-1588,266.224875,-25.160511,scored,fitted automatically; no clear star-size signal,2.334,0.3819,0.5,20.0
 KMT-2019-BLG-1589,265.796167,-25.495589,scored,fitted automatically; no clear star-size signal,9.505,0.0034,2.0,20.0
 KMT-2019-BLG-1616,273.019667,-25.045311,couldnt_check,no light curve on the KMTNet site or the fit failed,,,,
-KMT-2019-BLG-1637,268.239417,-29.809639,scored,"weak or grazing star-size signal, not followed up",1.024,0.6778,97.8,18.38
+KMT-2019-BLG-1637,268.239417,-29.809639,ruled_out,star-size signal did not pass the careful fit and tests,1.024,0.6778,97.8,18.38
 KMT-2019-BLG-1721,262.252667,-28.952169,scored,fitted automatically; no clear star-size signal,2.286,0.575,0.2,20.0
 KMT-2019-BLG-1724,261.221042,-28.171911,scored,fitted automatically; no clear star-size signal,0.5,0.1,0.0,20.0
 KMT-2019-BLG-1735,269.272,-28.972281,scored,fitted automatically; no clear star-size signal,28.071,0.0017,-5.7,19.22
 KMT-2019-BLG-1770,260.872417,-28.9439,couldnt_check,no light curve on the KMTNet site or the fit failed,,,,
-KMT-2019-BLG-1791,272.606875,-29.751639,scored,"weak or grazing star-size signal, not followed up",3.041,0.187,28.9,18.61
-KMT-2019-BLG-1820,270.172708,-29.261889,scored,"weak or grazing star-size signal, not followed up",3.142,0.0699,452.7,16.17
+KMT-2019-BLG-1791,272.606875,-29.751639,ruled_out,star-size signal did not pass the careful fit and tests,3.041,0.187,28.9,18.61
+KMT-2019-BLG-1820,270.172708,-29.261889,known,already in a published paper,3.142,0.0699,452.7,16.17
 KMT-2019-BLG-1841,268.158958,-32.016111,scored,fitted automatically; no clear star-size signal,0.068,8.0103,2.5,14.86
 KMT-2019-BLG-1895,265.012125,-28.088419,scored,fitted automatically; no clear star-size signal,7.705,0.2764,6.8,20.0
 KMT-2019-BLG-1935,273.513958,-26.662139,scored,fitted automatically; no clear star-size signal,0.887,1.2505,0.0,17.7
@@ -380,14 +380,14 @@ KMT-2019-BLG-2049,268.37175,-30.293981,scored,fitted automatically; no clear sta
 KMT-2019-BLG-2073,267.471167,-29.588139,known,already in a published paper,0.146,2.2167,1.6,18.15
 KMT-2019-BLG-2113,266.955792,-24.229831,scored,fitted automatically; no clear star-size signal,0.019,0.1,0.0,20.0
 KMT-2019-BLG-2120,268.520708,-30.2418,scored,fitted automatically; no clear star-size signal,5.448,0.0884,5.9,16.62
-KMT-2019-BLG-2134,269.638833,-30.078719,scored,"weak or grazing star-size signal, not followed up",1.808,1.3197,29.4,16.35
+KMT-2019-BLG-2134,269.638833,-30.078719,ruled_out,star-size signal did not pass the careful fit and tests,1.808,1.3197,29.4,16.35
 KMT-2019-BLG-2203,264.41275,-33.458,scored,fitted automatically; no clear star-size signal,1.193,0.2926,0.2,20.0
 KMT-2019-BLG-2241,267.677125,-30.457611,scored,fitted automatically; no clear star-size signal,2.555,0.6354,2.0,17.92
 KMT-2019-BLG-2259,268.865125,-28.866619,scored,fitted automatically; no clear star-size signal,3.254,0.0083,51.8,19.77
 KMT-2019-BLG-2263,268.487958,-30.049361,scored,fitted automatically; no clear star-size signal,3.672,1.3996,3.5,14.36
 KMT-2019-BLG-2291,263.652292,-27.090081,scored,fitted automatically; no clear star-size signal,1.683,0.1093,0.7,17.93
 KMT-2019-BLG-2418,267.724042,-29.868219,scored,fitted automatically; no clear star-size signal,2.752,0.1142,-1.1,16.42
-KMT-2019-BLG-2435,271.490375,-28.459389,scored,"weak or grazing star-size signal, not followed up",7.902,0.3961,94.8,17.02
+KMT-2019-BLG-2435,271.490375,-28.459389,ruled_out,star-size signal did not pass the careful fit and tests,7.902,0.3961,94.8,17.02
 KMT-2019-BLG-2446,270.134708,-28.09375,scored,fitted automatically; no clear star-size signal,45.734,0.1512,1.7,17.12
 KMT-2019-BLG-2463,271.756,-29.106281,scored,fitted automatically; no clear star-size signal,2.549,0.0502,-0.0,16.02
 KMT-2019-BLG-2467,271.009125,-29.453889,scored,fitted automatically; no clear star-size signal,2.881,0.0999,0.5,18.61
@@ -470,14 +470,14 @@ KMT-2021-BLG-1060,269.384083,-30.116861,scored,fitted automatically; no clear st
 KMT-2021-BLG-1098,268.539583,-29.891219,scored,fitted automatically; no clear star-size signal,0.02,6.83,66.5,19.13
 KMT-2021-BLG-1111,268.081667,-29.025331,scored,fitted automatically; no clear star-size signal,0.142,4.141,47.6,18.68
 KMT-2021-BLG-1153,267.954917,-28.657831,scored,fitted automatically; no clear star-size signal,0.144,1.8609,4.1,20.0
-KMT-2021-BLG-1155,269.239833,-28.56525,scored,"weak or grazing star-size signal, not followed up",0.196,9.5402,690.1,18.12
+KMT-2021-BLG-1155,269.239833,-28.56525,ruled_out,star-size signal did not pass the careful fit and tests,0.196,9.5402,690.1,18.12
 KMT-2021-BLG-1158,267.992708,-29.088269,scored,fitted automatically; no clear star-size signal,3.908,0.0071,67.7,20.0
 KMT-2021-BLG-1173,264.942083,-29.484961,scored,fitted automatically; no clear star-size signal,4.232,0.1178,1.1,20.0
 KMT-2021-BLG-1187,265.811792,-27.075789,scored,fitted automatically; no clear star-size signal,0.034,0.1652,-0.0,20.0
 KMT-2021-BLG-1213,268.0465,-28.19845,scored,fitted automatically; no clear star-size signal,0.126,2.213,3.5,16.83
 KMT-2021-BLG-1253,267.617208,-29.279281,scored,fitted automatically; no clear star-size signal,11.955,0.0074,51.7,19.38
 KMT-2021-BLG-1261,265.72575,-27.145489,scored,fitted automatically; no clear star-size signal,0.219,1.2521,0.7,20.0
-KMT-2021-BLG-1269,267.632375,-28.139019,scored,"weak or grazing star-size signal, not followed up",1.242,0.7042,27.7,20.0
+KMT-2021-BLG-1269,267.632375,-28.139019,ruled_out,star-size signal did not pass the careful fit and tests,1.242,0.7042,27.7,20.0
 KMT-2021-BLG-1271,270.448625,-28.250781,scored,fitted automatically; no clear star-size signal,0.109,0.9385,0.6,18.82
 KMT-2021-BLG-1357,269.2885,-28.925889,scored,fitted automatically; no clear star-size signal,3.48,1.2729,0.1,15.95
 KMT-2021-BLG-1361,264.308792,-23.955211,scored,fitted automatically; no clear star-size signal,1.209,2.3464,1.4,15.84
@@ -553,7 +553,7 @@ KMT-2022-BLG-0800,266.800042,-26.583631,scored,fitted automatically; no clear st
 KMT-2022-BLG-0831,265.813542,-27.071581,scored,fitted automatically; no clear star-size signal,1.913,0.8462,1.0,20.0
 KMT-2022-BLG-0843,269.587792,-32.039581,scored,fitted automatically; no clear star-size signal,2.134,0.3487,3.5,19.36
 KMT-2022-BLG-0855,269.428917,-29.894831,scored,fitted automatically; no clear star-size signal,15.793,0.0089,21.2,16.19
-KMT-2022-BLG-0857,271.573917,-28.504719,scored,"weak or grazing star-size signal, not followed up",0.564,3.0675,31.1,19.5
+KMT-2022-BLG-0857,271.573917,-28.504719,ruled_out,star-size signal did not pass the careful fit and tests,0.564,3.0675,31.1,19.5
 KMT-2022-BLG-0864,269.584167,-27.7245,scored,fitted automatically; no clear star-size signal,3.971,0.008,229.9,18.96
 KMT-2022-BLG-0883,263.5225,-29.091681,scored,fitted automatically; no clear star-size signal,11.83,0.0032,0.2,20.0
 KMT-2022-BLG-0916,269.509792,-29.269689,scored,fitted automatically; no clear star-size signal,3.476,0.1326,-0.1,16.14
@@ -584,7 +584,7 @@ KMT-2022-BLG-2121,264.706708,-27.536211,scored,fitted automatically; no clear st
 KMT-2022-BLG-2135,272.7345,-28.120939,scored,fitted automatically; no clear star-size signal,3.341,0.1,0.0,15.12
 KMT-2022-BLG-2151,270.756917,-28.444111,scored,fitted automatically; no clear star-size signal,15.256,0.1429,10.2,14.54
 KMT-2022-BLG-2346,269.389375,-28.271969,scored,fitted automatically; no clear star-size signal,181.987,0.0011,3.3,20.0
-KMT-2022-BLG-2350,268.976167,-28.16895,scored,"weak or grazing star-size signal, not followed up",1.319,0.4386,85.6,17.61
+KMT-2022-BLG-2350,268.976167,-28.16895,ruled_out,star-size signal did not pass the careful fit and tests,1.319,0.4386,85.6,17.61
 KMT-2022-BLG-2357,269.468792,-29.539781,scored,fitted automatically; no clear star-size signal,8.955,1.0758,1.9,15.05
 KMT-2022-BLG-2378,269.79425,-26.918939,scored,fitted automatically; no clear star-size signal,2.963,0.3349,1.8,19.59
 KMT-2022-BLG-2381,269.550583,-27.761081,scored,fitted automatically; no clear star-size signal,0.135,0.0067,0.0,20.0
@@ -610,7 +610,7 @@ KMT-2023-BLG-0227,271.135208,-28.029389,scored,fitted automatically; no clear st
 KMT-2023-BLG-0278,269.4595,-28.276581,scored,fitted automatically; no clear star-size signal,1.226,0.4961,1.5,15.04
 KMT-2023-BLG-0300,266.86775,-33.321469,scored,fitted automatically; no clear star-size signal,1.451,0.6475,3.5,18.78
 KMT-2023-BLG-0303,265.419667,-26.495669,scored,fitted automatically; no clear star-size signal,9.028,0.2157,6.5,17.23
-KMT-2023-BLG-0328,270.021792,-27.802469,scored,"weak or grazing star-size signal, not followed up",0.513,1.9867,169.5,18.68
+KMT-2023-BLG-0328,270.021792,-27.802469,ruled_out,star-size signal did not pass the careful fit and tests,0.513,1.9867,169.5,18.68
 KMT-2023-BLG-0384,261.109708,-29.235189,scored,fitted automatically; no clear star-size signal,2.752,0.0539,0.0,19.68
 KMT-2023-BLG-0455,262.018958,-30.407939,scored,fitted automatically; no clear star-size signal,2.869,0.0699,0.0,20.0
 KMT-2023-BLG-0456,262.7765,-28.879511,scored,fitted automatically; no clear star-size signal,6.828,0.0214,-0.0,18.51
@@ -625,9 +625,9 @@ KMT-2023-BLG-0559,268.385583,-29.037531,scored,fitted automatically; no clear st
 KMT-2023-BLG-0563,267.9355,-28.5337,scored,fitted automatically; no clear star-size signal,0.288,8.0083,25.3,18.96
 KMT-2023-BLG-0584,263.051208,-27.26715,scored,fitted automatically; no clear star-size signal,42.347,0.0047,85.8,20.0
 KMT-2023-BLG-0592,267.961042,-29.442439,scored,fitted automatically; no clear star-size signal,5.301,0.1007,4.7,20.0
-KMT-2023-BLG-0675,268.889958,-29.688689,scored,"weak or grazing star-size signal, not followed up",3.237,1.0189,34.4,15.76
+KMT-2023-BLG-0675,268.889958,-29.688689,ruled_out,star-size signal did not pass the careful fit and tests,3.237,1.0189,34.4,15.76
 KMT-2023-BLG-0695,266.743583,-26.0599,scored,fitted automatically; no clear star-size signal,3.486,0.0148,139.2,20.0
-KMT-2023-BLG-0737,270.7675,-27.579969,scored,"weak or grazing star-size signal, not followed up",0.176,8.0943,262.4,19.78
+KMT-2023-BLG-0737,270.7675,-27.579969,ruled_out,star-size signal did not pass the careful fit and tests,0.176,8.0943,262.4,19.78
 KMT-2023-BLG-0757,265.498,-27.691989,scored,fitted automatically; no clear star-size signal,2.619,0.0893,0.6,20.0
 KMT-2023-BLG-0809,268.016708,-31.054139,scored,fitted automatically; no clear star-size signal,3.932,0.1231,1.3,15.94
 KMT-2023-BLG-0823,268.964333,-29.484611,scored,fitted automatically; no clear star-size signal,8.865,0.2588,-363.3,18.55
@@ -700,7 +700,7 @@ KMT-2024-BLG-0379,267.44075,-29.827639,scored,fitted automatically; no clear sta
 KMT-2024-BLG-0386,268.367708,-28.12195,scored,fitted automatically; no clear star-size signal,14.59,0.0027,196.4,20.0
 KMT-2024-BLG-0402,267.746875,-29.9205,scored,fitted automatically; no clear star-size signal,45.479,0.0066,58.4,17.81
 KMT-2024-BLG-0435,265.72175,-32.997111,scored,fitted automatically; no clear star-size signal,3.689,2.4653,1.4,17.09
-KMT-2024-BLG-0456,267.611583,-28.741061,scored,"weak or grazing star-size signal, not followed up",0.112,5.5889,98.6,20.0
+KMT-2024-BLG-0456,267.611583,-28.741061,ruled_out,star-size signal did not pass the careful fit and tests,0.112,5.5889,98.6,20.0
 KMT-2024-BLG-0459,268.15775,-30.164,scored,fitted automatically; no clear star-size signal,5.315,0.7341,3.6,16.8
 KMT-2024-BLG-0539,265.419042,-27.472039,scored,fitted automatically; no clear star-size signal,1.903,0.1012,0.1,20.0
 KMT-2024-BLG-0573,268.469417,-29.721939,scored,fitted automatically; no clear star-size signal,1.165,1.3176,11.9,16.13
@@ -714,7 +714,7 @@ KMT-2024-BLG-0792,268.399208,-29.865311,known,already in a published paper,0.904
 KMT-2024-BLG-0816,269.650625,-29.390639,known,already in a published paper,0.464,0.9689,2293.3,15.44
 KMT-2024-BLG-0838,261.366,-28.09685,scored,fitted automatically; no clear star-size signal,10.643,1.2418,1.6,17.35
 KMT-2024-BLG-0913,269.900958,-28.985861,scored,fitted automatically; no clear star-size signal,4.293,0.7584,3.2,15.25
-KMT-2024-BLG-0937,269.612167,-29.589781,scored,"weak or grazing star-size signal, not followed up",2.993,1.8048,186.9,16.26
+KMT-2024-BLG-0937,269.612167,-29.589781,ruled_out,star-size signal did not pass the careful fit and tests,2.993,1.8048,186.9,16.26
 KMT-2024-BLG-1013,267.136625,-33.059439,scored,fitted automatically; no clear star-size signal,0.404,2.1231,1.8,19.98
 KMT-2024-BLG-1025,268.189583,-30.9035,scored,fitted automatically; no clear star-size signal,1.011,1.4647,2.5,17.81
 KMT-2024-BLG-1039,270.256208,-28.993419,scored,fitted automatically; no clear star-size signal,2.412,0.255,3.7,19.58
@@ -740,11 +740,11 @@ KMT-2024-BLG-1527,268.811208,-29.367581,scored,fitted automatically; no clear st
 KMT-2024-BLG-1557,271.039667,-31.95025,scored,fitted automatically; no clear star-size signal,4.388,0.09,0.1,16.56
 KMT-2024-BLG-1561,268.965625,-29.696169,scored,fitted automatically; no clear star-size signal,2.041,0.1434,0.3,18.1
 KMT-2024-BLG-1572,264.893667,-29.407289,scored,fitted automatically; no clear star-size signal,47.793,0.0309,23.0,20.0
-KMT-2024-BLG-1611,267.3965,-28.664231,scored,"weak or grazing star-size signal, not followed up",2.718,0.111,28.5,20.0
+KMT-2024-BLG-1611,267.3965,-28.664231,ruled_out,star-size signal did not pass the careful fit and tests,2.718,0.111,28.5,20.0
 KMT-2024-BLG-1656,269.695792,-28.31875,scored,fitted automatically; no clear star-size signal,1.529,0.0017,-0.0,17.2
 KMT-2024-BLG-1663,266.874125,-33.350281,scored,fitted automatically; no clear star-size signal,0.019,0.1,0.0,19.9
 KMT-2024-BLG-1668,268.085833,-29.63,scored,fitted automatically; no clear star-size signal,4.545,0.0349,0.9,19.87
-KMT-2024-BLG-1690,263.388875,-29.066119,scored,"weak or grazing star-size signal, not followed up",7.188,0.0636,63.1,20.0
+KMT-2024-BLG-1690,263.388875,-29.066119,ruled_out,star-size signal did not pass the careful fit and tests,7.188,0.0636,63.1,20.0
 KMT-2024-BLG-1713,270.898833,-28.389719,scored,fitted automatically; no clear star-size signal,1.702,0.1616,4.5,17.97
 KMT-2024-BLG-1715,268.062417,-29.639889,scored,fitted automatically; no clear star-size signal,1.756,0.0718,-3.3,18.14
 KMT-2024-BLG-1724,264.75,-28.025711,scored,fitted automatically; no clear star-size signal,4.012,0.2432,0.8,20.0
@@ -752,7 +752,7 @@ KMT-2024-BLG-1730,265.659167,-33.390989,scored,fitted automatically; no clear st
 KMT-2024-BLG-1836,267.8405,-29.689861,scored,fitted automatically; no clear star-size signal,4.149,0.0777,0.6,19.77
 KMT-2024-BLG-1850,264.807125,-29.307119,scored,fitted automatically; no clear star-size signal,3.486,0.1305,0.0,20.0
 KMT-2024-BLG-1869,268.007,-33.805389,scored,fitted automatically; no clear star-size signal,1714.186,0.001,66.2,18.87
-KMT-2024-BLG-2190,269.497917,-28.896,scored,"weak or grazing star-size signal, not followed up",1.768,2.5779,44.6,15.93
+KMT-2024-BLG-2190,269.497917,-28.896,ruled_out,star-size signal did not pass the careful fit and tests,1.768,2.5779,44.6,15.93
 KMT-2024-BLG-2219,268.394,-28.959139,scored,fitted automatically; no clear star-size signal,2.973,1.0145,-104.2,17.12
 KMT-2024-BLG-2242,268.415,-29.560311,known,already in a published paper,4.338,0.703,165.0,16.68
 KMT-2024-BLG-2258,268.460458,-30.096219,scored,fitted automatically; no clear star-size signal,3.839,0.0113,-7.1,15.71
@@ -776,7 +776,7 @@ KMT-2024-BLG-2964,263.381875,-29.473219,scored,fitted automatically; no clear st
 KMT-2024-BLG-2988,263.730667,-27.56615,scored,fitted automatically; no clear star-size signal,1.74,0.0392,0.4,20.0
 KMT-2024-BLG-3018,266.303208,-34.102581,scored,fitted automatically; no clear star-size signal,0.629,1.2382,1.9,19.69
 KMT-2024-BLG-3063,266.394708,-25.64205,scored,fitted automatically; no clear star-size signal,2.346,0.1796,1.8,20.0
-KMT-2024-BLG-3066,266.402042,-25.577939,scored,"weak or grazing star-size signal, not followed up",3.397,0.0359,48.7,20.0
+KMT-2024-BLG-3066,266.402042,-25.577939,ruled_out,star-size signal did not pass the careful fit and tests,3.397,0.0359,48.7,20.0
 KMT-2024-BLG-3114,269.335708,-32.946861,scored,fitted automatically; no clear star-size signal,8.144,0.1523,0.0,20.0
 KMT-2024-BLG-3139,272.971375,-26.209919,scored,fitted automatically; no clear star-size signal,2150.798,1.3153,-67.3,16.58
 KMT-2024-BLG-3210,267.695792,-30.981019,scored,fitted automatically; no clear star-size signal,6.801,0.0205,6.6,20.0
@@ -792,8 +792,8 @@ KMT-2025-BLG-0104,267.744792,-28.043261,scored,fitted automatically; no clear st
 KMT-2025-BLG-0170,268.313708,-29.499581,scored,fitted automatically; no clear star-size signal,0.266,0.7782,0.9,18.46
 KMT-2025-BLG-0280,264.642958,-24.793381,scored,fitted automatically; no clear star-size signal,0.958,2.2588,1.1,16.08
 KMT-2025-BLG-0300,268.668042,-30.211131,scored,fitted automatically; no clear star-size signal,54.727,0.0068,16.8,18.24
-KMT-2025-BLG-0302,268.447375,-29.874581,scored,"weak or grazing star-size signal, not followed up",5.828,0.2421,49.8,18.53
-KMT-2025-BLG-0401,270.463667,-29.200061,scored,"weak or grazing star-size signal, not followed up",3.789,0.0459,35.9,15.24
+KMT-2025-BLG-0302,268.447375,-29.874581,ruled_out,star-size signal did not pass the careful fit and tests,5.828,0.2421,49.8,18.53
+KMT-2025-BLG-0401,270.463667,-29.200061,ruled_out,star-size signal did not pass the careful fit and tests,3.789,0.0459,35.9,15.24
 KMT-2025-BLG-0439,270.738708,-28.557889,scored,fitted automatically; no clear star-size signal,5.547,0.2705,0.4,19.56
 KMT-2025-BLG-0509,268.332,-28.419589,scored,fitted automatically; no clear star-size signal,0.17,0.4196,1.7,19.91
 KMT-2025-BLG-0524,268.437125,-27.982589,scored,fitted automatically; no clear star-size signal,0.046,0.123,-0.0,20.0
@@ -830,12 +830,12 @@ KMT-2025-BLG-1666,267.578208,-33.017031,scored,fitted automatically; no clear st
 KMT-2025-BLG-1697,266.11275,-33.18515,scored,fitted automatically; no clear star-size signal,0.224,0.3649,14.0,19.04
 KMT-2025-BLG-1745,268.781833,-29.531281,scored,fitted automatically; no clear star-size signal,1.787,0.4246,8.2,19.12
 KMT-2025-BLG-1750,270.998625,-30.47725,scored,fitted automatically; no clear star-size signal,4.323,0.8075,3.5,15.27
-KMT-2025-BLG-1760,267.653875,-23.410519,scored,"weak or grazing star-size signal, not followed up",0.186,8.4072,320.5,16.46
+KMT-2025-BLG-1760,267.653875,-23.410519,ruled_out,star-size signal did not pass the careful fit and tests,0.186,8.4072,320.5,16.46
 KMT-2025-BLG-1767,268.393,-28.16915,scored,fitted automatically; no clear star-size signal,44.605,0.0038,-2.0,20.0
 KMT-2025-BLG-1801,268.898042,-30.716831,scored,fitted automatically; no clear star-size signal,4.358,0.4038,0.9,16.35
 KMT-2025-BLG-1882,269.041458,-29.414781,scored,fitted automatically; no clear star-size signal,4.101,0.2136,8.8,20.0
 KMT-2025-BLG-1883,271.420792,-27.337169,scored,fitted automatically; no clear star-size signal,12.285,0.0011,31.3,18.19
-KMT-2025-BLG-1920,267.796375,-28.94995,scored,"weak or grazing star-size signal, not followed up",3.09,0.202,61.9,20.0
+KMT-2025-BLG-1920,267.796375,-28.94995,ruled_out,star-size signal did not pass the careful fit and tests,3.09,0.202,61.9,20.0
 KMT-2025-BLG-1937,260.982542,-27.555811,scored,fitted automatically; no clear star-size signal,0.018,0.1,0.0,17.7
 KMT-2025-BLG-2017,268.695917,-28.7934,scored,fitted automatically; no clear star-size signal,3.466,1.0095,8.8,16.47
 KMT-2025-BLG-2084,269.6485,-27.855419,scored,fitted automatically; no clear star-size signal,6.411,0.0044,16.5,20.0
@@ -852,7 +852,7 @@ KMT-2025-BLG-2416,271.048333,-29.433781,scored,fitted automatically; no clear st
 KMT-2025-BLG-2459,269.658792,-29.203361,scored,fitted automatically; no clear star-size signal,3.036,0.0393,-0.0,18.44
 KMT-2025-BLG-2502,267.492708,-21.590281,scored,fitted automatically; no clear star-size signal,5.228,0.0442,0.5,16.31
 KMT-2025-BLG-2510,268.560125,-28.0962,couldnt_check,no light curve on the KMTNet site or the fit failed,,,,
-KMT-2025-BLG-2530,267.567583,-34.209569,scored,"weak or grazing star-size signal, not followed up",0.2,8.0736,68.5,20.0
+KMT-2025-BLG-2530,267.567583,-34.209569,ruled_out,star-size signal did not pass the careful fit and tests,0.2,8.0736,68.5,20.0
 KMT-2025-BLG-2616,267.57825,-30.600939,scored,fitted automatically; no clear star-size signal,0.07,0.229,0.0,20.0
 KMT-2025-BLG-2670,269.00025,-28.3996,scored,fitted automatically; no clear star-size signal,1.478,0.3947,0.1,20.0
 KMT-2025-BLG-2687,268.473875,-30.072389,scored,fitted automatically; no clear star-size signal,3.001,0.0793,2.8,19.5
@@ -910,7 +910,7 @@ KMT-2016-BLG-0827,262.557792,-27.472,scored,fitted automatically; no clear star-
 KMT-2016-BLG-0845,264.0175,-34.02995,scored,fitted automatically; no clear star-size signal,5.313,0.2727,10.3,18.79
 KMT-2016-BLG-0870,265.337,-28.56305,scored,fitted automatically; no clear star-size signal,4.269,0.3065,1.2,20.0
 KMT-2016-BLG-0876,264.886542,-28.654461,scored,fitted automatically; no clear star-size signal,4.659,0.1005,0.2,19.57
-KMT-2016-BLG-0878,264.951625,-28.220411,scored,"weak or grazing star-size signal, not followed up",8.865,0.2818,328.1,17.93
+KMT-2016-BLG-0878,264.951625,-28.220411,ruled_out,star-size signal did not pass the careful fit and tests,8.865,0.2818,328.1,17.93
 KMT-2016-BLG-0893,264.390833,-28.116481,scored,fitted automatically; no clear star-size signal,4.422,1.8318,0.5,18.35
 KMT-2016-BLG-0910,263.957333,-29.57065,scored,fitted automatically; no clear star-size signal,1.694,0.0047,0.0,18.24
 KMT-2016-BLG-0954,264.875417,-26.027231,scored,fitted automatically; no clear star-size signal,4.641,0.0452,0.7,17.64
@@ -921,7 +921,7 @@ KMT-2016-BLG-1040,267.278625,-32.387261,scored,fitted automatically; no clear st
 KMT-2016-BLG-1047,266.957292,-32.707589,scored,fitted automatically; no clear star-size signal,4.44,1.2813,4.9,17.6
 KMT-2016-BLG-1077,266.346333,-33.491861,scored,fitted automatically; no clear star-size signal,10.251,0.2764,0.1,16.96
 KMT-2016-BLG-1082,265.844917,-33.7229,scored,fitted automatically; no clear star-size signal,30.722,0.1114,1.1,18.98
-KMT-2016-BLG-1089,265.597125,-33.759911,scored,"weak or grazing star-size signal, not followed up",2.109,2.8364,300.0,17.52
+KMT-2016-BLG-1089,265.597125,-33.759911,ruled_out,star-size signal did not pass the careful fit and tests,2.109,2.8364,300.0,17.52
 KMT-2016-BLG-1118,265.962917,-26.328119,scored,fitted automatically; no clear star-size signal,5.536,0.1,0.0,17.48
 KMT-2016-BLG-1122,265.6405,-26.486361,scored,fitted automatically; no clear star-size signal,5.043,1.1414,1.0,17.87
 KMT-2016-BLG-1129,266.990333,-25.756019,scored,fitted automatically; no clear star-size signal,3.524,0.659,2.8,20.0
@@ -933,20 +933,20 @@ KMT-2016-BLG-1478,271.686667,-28.902281,scored,fitted automatically; no clear st
 KMT-2016-BLG-1571,270.168708,-26.654061,scored,fitted automatically; no clear star-size signal,2.224,0.0283,-0.0,16.74
 KMT-2016-BLG-1751,268.36925,-32.151811,scored,fitted automatically; no clear star-size signal,9.324,0.0471,0.2,17.57
 KMT-2016-BLG-1778,269.023417,-28.970419,scored,fitted automatically; no clear star-size signal,7.213,0.0994,-66.8,16.98
-KMT-2016-BLG-1859,267.388875,-29.562031,scored,"weak or grazing star-size signal, not followed up",6.478,0.3701,29.4,20.0
-KMT-2016-BLG-1937,269.571583,-28.130419,scored,"weak or grazing star-size signal, not followed up",4.692,0.2442,42.1,17.38
+KMT-2016-BLG-1859,267.388875,-29.562031,ruled_out,star-size signal did not pass the careful fit and tests,6.478,0.3701,29.4,20.0
+KMT-2016-BLG-1937,269.571583,-28.130419,ruled_out,star-size signal did not pass the careful fit and tests,4.692,0.2442,42.1,17.38
 KMT-2016-BLG-1966,268.853125,-28.305111,scored,fitted automatically; no clear star-size signal,2.704,0.1163,0.1,17.75
 KMT-2016-BLG-2447,267.664917,-28.726419,scored,fitted automatically; no clear star-size signal,4.789,0.4933,0.4,20.0
 KMT-2016-BLG-2449,267.540458,-28.248931,scored,fitted automatically; no clear star-size signal,8.989,0.0389,1.4,20.0
 KMT-2016-BLG-2459,268.7455,-27.9987,scored,fitted automatically; no clear star-size signal,3032.718,5.8707,-1037.6,18.17
-KMT-2017-BLG-0161,267.737833,-28.3179,scored,"weak or grazing star-size signal, not followed up",2.837,1.051,34.2,18.65
-KMT-2017-BLG-0322,267.812458,-29.286531,scored,"weak or grazing star-size signal, not followed up",3.501,0.0984,179.8,18.31
+KMT-2017-BLG-0161,267.737833,-28.3179,ruled_out,star-size signal did not pass the careful fit and tests,2.837,1.051,34.2,18.65
+KMT-2017-BLG-0322,267.812458,-29.286531,ruled_out,star-size signal did not pass the careful fit and tests,3.501,0.0984,179.8,18.31
 KMT-2017-BLG-0661,262.712208,-28.300231,scored,fitted automatically; no clear star-size signal,3.377,0.5301,0.1,17.12
 KMT-2017-BLG-0719,264.953792,-28.687569,scored,fitted automatically; no clear star-size signal,3.097,1.8299,7.3,18.43
 KMT-2017-BLG-0730,264.867,-29.9072,scored,fitted automatically; no clear star-size signal,2.268,0.6702,0.8,20.0
 KMT-2017-BLG-0760,263.4045,-29.277039,scored,fitted automatically; no clear star-size signal,2.253,2.5683,-4.4,17.33
 KMT-2017-BLG-0775,263.426083,-26.369211,scored,fitted automatically; no clear star-size signal,6.865,1.0528,0.9,17.85
-KMT-2017-BLG-0895,266.665208,-33.746531,scored,"weak or grazing star-size signal, not followed up",2.455,1.759,207.1,18.3
+KMT-2017-BLG-0895,266.665208,-33.746531,ruled_out,star-size signal did not pass the careful fit and tests,2.455,1.759,207.1,18.3
 KMT-2017-BLG-0942,266.462042,-26.576919,scored,fitted automatically; no clear star-size signal,3.805,0.1098,0.4,18.2
 KMT-2017-BLG-0944,266.396833,-26.185961,scored,fitted automatically; no clear star-size signal,13.414,0.3462,1.5,17.9
 KMT-2017-BLG-0953,265.589917,-26.696381,scored,fitted automatically; no clear star-size signal,3.54,0.1009,0.7,18.81
@@ -960,9 +960,9 @@ KMT-2017-BLG-1208,273.79775,-26.246469,scored,fitted automatically; no clear sta
 KMT-2017-BLG-1594,269.134083,-29.015811,scored,fitted automatically; no clear star-size signal,4.055,1.83,8.8,15.06
 KMT-2017-BLG-1686,268.44275,-29.342689,scored,fitted automatically; no clear star-size signal,5.849,0.149,3.4,16.4
 KMT-2017-BLG-1723,267.546958,-29.710419,scored,fitted automatically; no clear star-size signal,2.994,1.0524,0.6,17.64
-KMT-2017-BLG-1867,267.994917,-30.309639,scored,"weak or grazing star-size signal, not followed up",1.243,4.9474,116.2,17.5
+KMT-2017-BLG-1867,267.994917,-30.309639,ruled_out,star-size signal did not pass the careful fit and tests,1.243,4.9474,116.2,17.5
 KMT-2017-BLG-2100,268.775833,-28.889419,scored,fitted automatically; no clear star-size signal,6.822,2.354,1.0,16.86
-KMT-2017-BLG-2148,267.435292,-28.827489,scored,"weak or grazing star-size signal, not followed up",6.562,0.0431,55.6,20.0
+KMT-2017-BLG-2148,267.435292,-28.827489,ruled_out,star-size signal did not pass the careful fit and tests,6.562,0.0431,55.6,20.0
 KMT-2017-BLG-2299,265.161542,-28.436961,scored,fitted automatically; no clear star-size signal,5.385,0.0442,1.4,19.02
 KMT-2017-BLG-2322,265.318333,-29.543581,scored,fitted automatically; no clear star-size signal,2.556,1.3281,1.4,20.0
 KMT-2017-BLG-2324,265.063083,-29.567669,scored,fitted automatically; no clear star-size signal,3.781,0.7207,1.9,20.0
@@ -972,14 +972,14 @@ KMT-2017-BLG-2516,266.864958,-26.544469,scored,fitted automatically; no clear st
 KMT-2017-BLG-2570,267.219958,-25.350311,scored,fitted automatically; no clear star-size signal,2.865,0.9735,0.6,20.0
 KMT-2017-BLG-2622,267.458792,-34.111519,scored,fitted automatically; no clear star-size signal,5.423,0.099,0.2,16.63
 KMT-2017-BLG-2741,263.304667,-35.011389,scored,fitted automatically; no clear star-size signal,1.439,2.2374,0.9,20.0
-KMT-2018-BLG-0010,263.2745,-28.387769,scored,"weak or grazing star-size signal, not followed up",5.826,0.0925,381.9,17.33
+KMT-2018-BLG-0010,263.2745,-28.387769,ruled_out,star-size signal did not pass the careful fit and tests,5.826,0.0925,381.9,17.33
 KMT-2018-BLG-0117,267.604208,-23.872281,scored,fitted automatically; no clear star-size signal,5.851,0.1294,-0.2,16.98
 KMT-2018-BLG-0150,261.764875,-30.3991,scored,fitted automatically; no clear star-size signal,3.652,0.0692,-0.0,17.37
 KMT-2018-BLG-0207,265.880292,-27.73015,scored,fitted automatically; no clear star-size signal,14099.947,0.2692,-847.9,18.62
 KMT-2018-BLG-0219,265.049333,-29.2309,scored,fitted automatically; no clear star-size signal,7.392,0.2111,5.2,20.0
 KMT-2018-BLG-0239,264.821375,-27.382931,scored,fitted automatically; no clear star-size signal,5.458,2.5816,0.8,17.17
 KMT-2018-BLG-0317,266.095083,-25.638539,scored,fitted automatically; no clear star-size signal,5.194,0.0559,0.3,17.7
-KMT-2018-BLG-0342,265.362792,-28.403389,scored,"weak or grazing star-size signal, not followed up",3.715,0.0524,127.0,19.27
+KMT-2018-BLG-0342,265.362792,-28.403389,ruled_out,star-size signal did not pass the careful fit and tests,3.715,0.0524,127.0,19.27
 KMT-2018-BLG-0367,262.715208,-27.580311,scored,fitted automatically; no clear star-size signal,3.211,2.2137,55.9,17.52
 KMT-2018-BLG-0459,267.198833,-32.331111,scored,fitted automatically; no clear star-size signal,6.478,0.3264,1.6,19.96
 KMT-2018-BLG-0482,266.535917,-33.507531,scored,fitted automatically; no clear star-size signal,6.128,0.0698,0.6,15.7
@@ -988,8 +988,8 @@ KMT-2018-BLG-0622,265.246083,-28.6753,scored,fitted automatically; no clear star
 KMT-2018-BLG-0783,269.237958,-30.119469,scored,fitted automatically; no clear star-size signal,6.236,1.0421,13.3,16.06
 KMT-2018-BLG-0840,268.52,-28.741661,scored,fitted automatically; no clear star-size signal,4.793,0.2881,16.3,17.43
 KMT-2018-BLG-0841,268.506,-28.629681,scored,fitted automatically; no clear star-size signal,12.196,0.0495,21.1,15.48
-KMT-2018-BLG-0846,268.360625,-28.936861,scored,"weak or grazing star-size signal, not followed up",9.609,0.4542,7244.7,16.67
-KMT-2018-BLG-0869,269.701375,-28.00125,scored,"weak or grazing star-size signal, not followed up",3.403,2.2991,47.9,15.63
+KMT-2018-BLG-0846,268.360625,-28.936861,ruled_out,star-size signal did not pass the careful fit and tests,9.609,0.4542,7244.7,16.67
+KMT-2018-BLG-0869,269.701375,-28.00125,ruled_out,star-size signal did not pass the careful fit and tests,3.403,2.2991,47.9,15.63
 KMT-2018-BLG-0881,269.094125,-28.006219,scored,fitted automatically; no clear star-size signal,5.832,0.3832,0.1,16.47
 KMT-2018-BLG-0915,269.582208,-29.780781,scored,fitted automatically; no clear star-size signal,10.197,0.072,-0.3,15.05
 KMT-2018-BLG-0954,268.720083,-29.600361,scored,fitted automatically; no clear star-size signal,7.009,0.6981,0.9,15.84
@@ -1010,7 +1010,7 @@ KMT-2018-BLG-2094,268.181625,-28.851331,scored,fitted automatically; no clear st
 KMT-2018-BLG-2158,269.613333,-29.917969,scored,fitted automatically; no clear star-size signal,14.815,0.1607,2.7,15.3
 KMT-2018-BLG-2228,267.601333,-29.675639,scored,fitted automatically; no clear star-size signal,6.519,0.0966,4.0,16.31
 KMT-2018-BLG-2259,269.583542,-27.134181,scored,fitted automatically; no clear star-size signal,4.715,0.0456,-0.0,17.88
-KMT-2018-BLG-2752,268.73025,-28.297481,scored,"weak or grazing star-size signal, not followed up",1.494,2.8389,32.7,17.98
+KMT-2018-BLG-2752,268.73025,-28.297481,ruled_out,star-size signal did not pass the careful fit and tests,1.494,2.8389,32.7,17.98
 KMT-2019-BLG-0035,267.38575,-29.514739,scored,fitted automatically; no clear star-size signal,1.924,0.5897,0.1,20.0
 KMT-2019-BLG-0057,267.496208,-26.023311,scored,fitted automatically; no clear star-size signal,1.752,0.1106,0.0,20.0
 KMT-2019-BLG-0170,267.993583,-30.152611,scored,fitted automatically; no clear star-size signal,7.87,0.1103,2.1,16.58
@@ -1024,12 +1024,12 @@ KMT-2019-BLG-0545,266.404583,-26.686831,scored,fitted automatically; no clear st
 KMT-2019-BLG-0582,261.357208,-29.223919,scored,fitted automatically; no clear star-size signal,4.64,0.4477,0.1,15.5
 KMT-2019-BLG-0638,270.878083,-27.078919,scored,fitted automatically; no clear star-size signal,12.718,0.0915,0.6,16.56
 KMT-2019-BLG-0647,265.101417,-27.4309,scored,fitted automatically; no clear star-size signal,3.946,1.2511,0.5,18.42
-KMT-2019-BLG-0703,266.547042,-25.478811,scored,"weak or grazing star-size signal, not followed up",2.315,0.1666,689.8,17.79
+KMT-2019-BLG-0703,266.547042,-25.478811,known,already in a published paper,2.315,0.1666,689.8,17.79
 KMT-2019-BLG-0725,268.155125,-28.852211,scored,fitted automatically; no clear star-size signal,8.617,0.0863,15.4,17.33
 KMT-2019-BLG-0788,269.973,-26.312531,scored,fitted automatically; no clear star-size signal,5.495,0.1004,0.1,19.11
 KMT-2019-BLG-0966,264.660042,-34.571089,scored,fitted automatically; no clear star-size signal,4.084,2.023,0.6,17.68
 KMT-2019-BLG-1241,270.547083,-27.497611,scored,fitted automatically; no clear star-size signal,7.404,0.2255,27.0,14.79
-KMT-2019-BLG-1373,267.863333,-29.238169,scored,"weak or grazing star-size signal, not followed up",16.458,0.0584,26.2,18.61
+KMT-2019-BLG-1373,267.863333,-29.238169,ruled_out,star-size signal did not pass the careful fit and tests,16.458,0.0584,26.2,18.61
 KMT-2019-BLG-1477,266.600125,-26.957911,scored,fitted automatically; no clear star-size signal,6.127,0.116,0.1,20.0
 KMT-2019-BLG-1694,268.493708,-28.299789,scored,fitted automatically; no clear star-size signal,4.33,1.0146,14.1,17.93
 KMT-2019-BLG-1773,263.564875,-26.833631,scored,fitted automatically; no clear star-size signal,2.843,2.0012,2.9,17.32
@@ -1072,7 +1072,7 @@ KMT-2020-BLG-0713,268.593708,-28.511211,scored,fitted automatically; no clear st
 KMT-2020-BLG-0715,265.974292,-26.942531,scored,fitted automatically; no clear star-size signal,2.253,0.3881,0.2,18.24
 KMT-2020-BLG-0765,265.03225,-28.19535,scored,fitted automatically; no clear star-size signal,2.938,2.1637,0.9,17.72
 KMT-2020-BLG-0893,264.978,-34.370461,scored,fitted automatically; no clear star-size signal,374.502,0.0129,-3.7,17.85
-KMT-2021-BLG-0053,267.75125,-29.140689,scored,"weak or grazing star-size signal, not followed up",4.001,0.0613,30.3,18.83
+KMT-2021-BLG-0053,267.75125,-29.140689,ruled_out,star-size signal did not pass the careful fit and tests,4.001,0.0613,30.3,18.83
 KMT-2021-BLG-0160,270.22325,-26.4873,scored,fitted automatically; no clear star-size signal,4.126,0.7819,0.7,18.3
 KMT-2021-BLG-0272,263.091458,-29.676069,scored,fitted automatically; no clear star-size signal,38.88,0.0129,96.9,18.0
 KMT-2021-BLG-0340,269.495542,-27.176011,scored,fitted automatically; no clear star-size signal,7.362,0.0981,4.1,17.72
@@ -1191,7 +1191,7 @@ KMT-2023-BLG-1002,265.05575,-25.846961,scored,fitted automatically; no clear sta
 KMT-2023-BLG-1030,266.742625,-23.763219,scored,fitted automatically; no clear star-size signal,3.751,0.3995,6.2,17.32
 KMT-2023-BLG-1036,267.718417,-28.308419,scored,fitted automatically; no clear star-size signal,3.167,2.4918,1.9,19.85
 KMT-2023-BLG-1306,265.079625,-28.51065,scored,fitted automatically; no clear star-size signal,2.394,0.0361,1.9,20.0
-KMT-2023-BLG-1336,267.963667,-31.138889,scored,"weak or grazing star-size signal, not followed up",7.173,0.0836,25.1,17.56
+KMT-2023-BLG-1336,267.963667,-31.138889,ruled_out,star-size signal did not pass the careful fit and tests,7.173,0.0836,25.1,17.56
 KMT-2023-BLG-1352,268.840833,-30.063811,scored,fitted automatically; no clear star-size signal,7.199,0.0981,3.6,15.66
 KMT-2023-BLG-1422,267.838917,-31.1115,scored,fitted automatically; no clear star-size signal,2.449,2.5437,1.8,17.84
 KMT-2023-BLG-1451,268.346167,-31.380889,scored,fitted automatically; no clear star-size signal,9.865,0.0571,6.8,16.97
@@ -1240,7 +1240,7 @@ KMT-2024-BLG-0909,269.326042,-27.318619,scored,fitted automatically; no clear st
 KMT-2024-BLG-1036,268.534375,-22.196481,scored,fitted automatically; no clear star-size signal,6.263,0.2297,0.6,16.03
 KMT-2024-BLG-1164,265.96675,-27.450581,scored,fitted automatically; no clear star-size signal,3658483.08,0.1901,-622.2,18.15
 KMT-2024-BLG-1220,265.81175,-27.583061,scored,fitted automatically; no clear star-size signal,5.534,2.6518,4.9,17.59
-KMT-2024-BLG-1237,269.463833,-30.445811,scored,"weak or grazing star-size signal, not followed up",5.772,0.2645,43.0,16.93
+KMT-2024-BLG-1237,269.463833,-30.445811,ruled_out,star-size signal did not pass the careful fit and tests,5.772,0.2645,43.0,16.93
 KMT-2024-BLG-1293,268.361375,-29.190969,scored,fitted automatically; no clear star-size signal,3.262,1.4652,0.5,17.39
 KMT-2024-BLG-1357,268.151167,-29.211469,scored,fitted automatically; no clear star-size signal,9.06,0.035,3.0,16.48
 KMT-2024-BLG-1382,269.149417,-33.355639,scored,fitted automatically; no clear star-size signal,397.822,0.0214,1.2,15.78
@@ -1261,16 +1261,16 @@ KMT-2024-BLG-2083,267.7405,-29.048611,scored,fitted automatically; no clear star
 KMT-2024-BLG-2095,267.062583,-25.436161,scored,fitted automatically; no clear star-size signal,4.687,0.2633,0.4,20.0
 KMT-2024-BLG-2252,269.298333,-34.083811,scored,fitted automatically; no clear star-size signal,4.951,0.2693,2.7,15.63
 KMT-2024-BLG-2362,268.889542,-28.576819,scored,fitted automatically; no clear star-size signal,1.898,3.915,1017.3,17.64
-KMT-2024-BLG-2445,270.483625,-27.455031,scored,"weak or grazing star-size signal, not followed up",2.602,3.126,201.0,16.3
+KMT-2024-BLG-2445,270.483625,-27.455031,ruled_out,star-size signal did not pass the careful fit and tests,2.602,3.126,201.0,16.3
 KMT-2024-BLG-2567,264.8775,-28.67595,scored,fitted automatically; no clear star-size signal,4.032,0.1226,0.3,19.51
-KMT-2024-BLG-2827,268.098458,-29.560561,scored,"weak or grazing star-size signal, not followed up",3.874,0.7231,67.4,17.35
+KMT-2024-BLG-2827,268.098458,-29.560561,ruled_out,star-size signal did not pass the careful fit and tests,3.874,0.7231,67.4,17.35
 KMT-2024-BLG-2944,264.734208,-28.5983,scored,fitted automatically; no clear star-size signal,4.238,0.4823,0.9,19.15
 KMT-2024-BLG-3025,266.413375,-25.837869,scored,fitted automatically; no clear star-size signal,6.134,0.558,0.1,18.21
 KMT-2024-BLG-3037,266.298875,-27.072211,scored,fitted automatically; no clear star-size signal,19.364,0.0099,-0.2,18.77
 KMT-2024-BLG-3230,268.868417,-31.485611,scored,fitted automatically; no clear star-size signal,7.01,0.2559,-39.8,15.77
 KMT-2025-BLG-0057,263.709083,-27.17925,scored,fitted automatically; no clear star-size signal,2.96,2.4087,4.1,16.7
 KMT-2025-BLG-0058,263.544,-27.3195,scored,fitted automatically; no clear star-size signal,4038.878,0.0013,6.2,18.3
-KMT-2025-BLG-0298,267.324708,-31.197239,scored,"weak or grazing star-size signal, not followed up",3.911,0.0693,75.2,19.61
+KMT-2025-BLG-0298,267.324708,-31.197239,ruled_out,star-size signal did not pass the careful fit and tests,3.911,0.0693,75.2,19.61
 KMT-2025-BLG-0334,269.418292,-30.2475,scored,fitted automatically; no clear star-size signal,13.088,0.1646,5.5,16.36
 KMT-2025-BLG-0394,267.827625,-28.164719,scored,fitted automatically; no clear star-size signal,23.273,0.0389,2.5,20.0
 KMT-2025-BLG-0430,268.004708,-28.107161,scored,fitted automatically; no clear star-size signal,11.351,0.0341,-0.8,19.96
@@ -1278,7 +1278,7 @@ KMT-2025-BLG-0561,269.599292,-33.634139,scored,fitted automatically; no clear st
 KMT-2025-BLG-0567,267.899667,-30.310969,scored,fitted automatically; no clear star-size signal,8.96,0.0065,0.0,17.28
 KMT-2025-BLG-0692,267.878375,-23.42565,scored,fitted automatically; no clear star-size signal,4.486,2.4034,0.2,16.87
 KMT-2025-BLG-0787,265.066167,-27.660539,scored,fitted automatically; no clear star-size signal,5.266,0.0595,1.9,18.37
-KMT-2025-BLG-0835,267.80025,-22.111181,scored,"weak or grazing star-size signal, not followed up",0.461,8.8421,262.0,17.36
+KMT-2025-BLG-0835,267.80025,-22.111181,ruled_out,star-size signal did not pass the careful fit and tests,0.461,8.8421,262.0,17.36
 KMT-2025-BLG-0847,268.799583,-29.770389,scored,fitted automatically; no clear star-size signal,12.931,0.3934,0.2,15.54
 KMT-2025-BLG-0849,267.707833,-30.123719,scored,fitted automatically; no clear star-size signal,6.907,0.2504,11.5,16.64
 KMT-2025-BLG-0870,268.776125,-30.871669,scored,fitted automatically; no clear star-size signal,6.572,0.0549,-0.0,16.18
@@ -1293,7 +1293,7 @@ KMT-2025-BLG-1322,269.172,-29.786811,kept,short event showing the size of the ba
 KMT-2025-BLG-1367,263.07675,-29.042781,scored,fitted automatically; no clear star-size signal,4.369,0.1214,0.3,17.8
 KMT-2025-BLG-1399,265.682042,-34.350811,scored,fitted automatically; no clear star-size signal,6.335,0.4695,0.2,16.94
 KMT-2025-BLG-1413,264.25675,-34.01755,scored,fitted automatically; no clear star-size signal,2.585,0.6205,2.8,19.67
-KMT-2025-BLG-1487,269.2995,-29.259031,scored,"weak or grazing star-size signal, not followed up",3.484,2.6452,99.9,16.02
+KMT-2025-BLG-1487,269.2995,-29.259031,ruled_out,star-size signal did not pass the careful fit and tests,3.484,2.6452,99.9,16.02
 KMT-2025-BLG-1618,267.61975,-28.501289,scored,fitted automatically; no clear star-size signal,5.455,0.4963,3.1,20.0
 KMT-2025-BLG-1741,269.402208,-31.487861,scored,fitted automatically; no clear star-size signal,4619781.782,0.4476,-1008.2,16.9
 KMT-2025-BLG-1889,268.351167,-31.039719,scored,fitted automatically; no clear star-size signal,3441.433,0.8588,-2531.8,15.43
