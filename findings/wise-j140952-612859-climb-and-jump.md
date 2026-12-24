@@ -13,8 +13,8 @@ known_host: true
 discoverer: "Derek Gathright (@derek), with Claude (Anthropic)"
 discovered_date: '2026-12-23'
 credit:
-  observed_by: NASA WISE, NEOWISE and SPHEREx missions; ESO VVV survey; Spitzer GLIMPSE
-  measured_by: IRSA NEOWISE catalogue photometry; own forced photometry on SPHEREx images
+  observed_by: NASA WISE, NEOWISE and SPHEREx missions; ESO VVV and VVVX surveys; Spitzer GLIMPSE and MIPSGAL
+  measured_by: IRSA NEOWISE catalogue photometry; own forced photometry on SPHEREx images; VIRAC2 photometry of VVV and VVVX
   found_by: Derek Gathright (@derek), with Claude (Anthropic)
 viewer: data-plot
 coords:
@@ -44,11 +44,14 @@ summary_rows:
   value: W2 7.62 mag, summer 2026
   dim: Still 32 times the 2014-2016 light
 - label: Near infrared
-  value: J 16.74 to 10.95 mag
-  dim: VVV 2010 to SPHEREx July 2025
+  value: J 16.98 to 10.95 mag
+  dim: VVV 2010-2015, neighbour removed, to SPHEREx July 2025
 - label: Dust test
   value: Not thinning dust
-  dim: Rise of 5.5, 5.3, 4.8, 4.2, 3.8 mag at J, H, K, W1, W2
+  dim: Rise of 5.7, 5.4, 4.8, 4.2, 3.8 mag at J, H, K, W1, W2
+- label: Before the climb
+  value: Cool dust and flicker
+  dim: 16.3 +/- 2.3 mJy at 24 um (Spitzer); more 2010-2019 flicker than 95% of 186 similar field stars
 - label: Position
   value: Within 0.5" of the young star
   dim: Nearest Gaia star is 2.7" away and is not the source
@@ -135,17 +138,22 @@ reproduce:
     label: 333 SPHEREx fluxes, 0.74 to 5.0 um
   - path: findings/code/wise-j140952-612859-climb-and-jump/spherex_bands.csv
     label: SPHEREx medians by band and date
+  - path: findings/code/wise-j140952-612859-climb-and-jump/ks_single_2010_2019.csv
+    label: 121 VIRAC2 points at 2.15 um, 2010 to 2019
+  - path: findings/code/wise-j140952-612859-climb-and-jump/light_before_outburst.csv
+    label: Light from 1.25 to 24 um before the climb
   data_inputs: IRSA NEOWISE-R single exposure table (neowiser_p1bs_psd) and SPHEREx level 2 images at the position above
 known_check:
   date: '2026-12-23'
   sources:
   - VSX
+  - SIMBAD (checked 24 December 2026)
   - 99 VizieR tables that cover the position
   - Published list of eruptive young stars (553 positions)
   - Gaia Science Alerts, TNS copy, Fink and ALeRCE (Rubin), ASAS-SN
   - Skydex, arXiv and Zenodo
   result: The star is catalogued as a young-star candidate (SPICY 21017). No report of its brightening was found.
-    SIMBAD did not answer. The full online table of 717 linear variables in arXiv 2504.21237 was not
+    SIMBAD lists it only as a young-star candidate from the SPICY catalogue. The full online table of 717 linear variables in arXiv 2504.21237 was not
     available to us and may list the early slow rise.
 reported_to: not yet
 ---
@@ -164,8 +172,8 @@ We compared 350,015 stars in 12 random Galactic-plane patches between the 2014 a
 
 ## Results
 
-W2 stayed near 11.4 until 2017, reached 9.43 in July 2024 and 6.68 in July 2025, then fell to 7.46 by February 2026 and 7.62 by summer 2026. The rise is 5.5, 5.3, 4.8, 4.2 and 3.8 mag at J, H, K, W1 and W2 (2010 or 2014-2016 to 2026), far flatter with wavelength than clearing dust would give. The 2026 spectrum dips between 2.5 and 3.1 um, where water vapour absorbs. The star has 122 red neighbours within 0.15 degrees, where 43 are expected.
+W2 stayed near 11.4 until 2017, reached 9.43 in July 2024 and 6.68 in July 2025, then fell to 7.46 by February 2026 and 7.62 by summer 2026. The rise is 5.7, 5.4, 4.8, 4.2 and 3.8 mag at J, H, K, W1 and W2 (2010-2016 to 2026), far flatter with wavelength than clearing dust would give. The 2026 spectrum dips between 2.5 and 3.1 um, where water vapour absorbs. The star has 122 red neighbours within 0.15 degrees, where 43 are expected. Before the climb it already shone at 24 um (16.3 +/- 2.3 mJy), so cool dust surrounded it, and it flickered by 0.10 mag at 2.15 um between 2010 and 2019 (typical similar star: 0.03). From July 2025 to summer 2026 it faded 0.94 +/- 0.02 mag at 4.6 um but only 0.33 +/- 0.19 at J.
 
 ## Discussion
 
-The infrared excess, the crowd of red neighbours and the slow start favour an accretion outburst, but no spectrum exists. A stellar merger, which can also brighten for years before a jump, is not ruled out, and the distance is unknown because the star is not in Gaia. The star saturated SPHEREx between 2.4 and 3.8 um in 2025, so no 3.4 um value is given for that date. One near-infrared spectrum at K near 9 would settle the type through its CO bands and hydrogen lines.
+The dust, flicker, crowd of red neighbours and slow start favour an accretion outburst. Some FU Orionis stars also climbed slowly for years before a sharp rise (arXiv 2602.07129, 2612.28744). We tested a stellar merger, the main rival. A giant star like the one behind OGLE-2002-BLG-360 would have to lie beyond 20 kpc to look this faint. Known mergers redden as they fade; this star became bluer, though that is not typical of accretion bursts either. The 2.15 um data show no close pair with a period of 0.4-3 days, but would miss changes below 0.15 mag. A merger of small stars is therefore unlikely, not excluded. The distance is unknown because the star is not in Gaia. It saturated SPHEREx between 2.4 and 3.8 um in 2025, so no 3.4 um value is given for that date. One near-infrared spectrum at K near 9 would settle the type through its CO bands and hydrogen lines.
