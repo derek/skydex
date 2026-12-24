@@ -1,0 +1,62 @@
+{
+ "pixels": 6177,
+ "lookalikes": 170,
+ "tested": 43,
+ "two K dwarfs, 6.5% of the light each": {
+  "star_max": 0.0089,
+  "lookalike_max_50_95_100": [
+   0.0068,
+   0.022,
+   0.0371
+  ],
+  "planted_min_median": [
+   0.069,
+   0.0751
+  ],
+  "planted_above_star": 1.0
+ },
+ "two K dwarfs, 6.5% each, spinning at 30 km/s": {
+  "star_max": 0.0123,
+  "lookalike_max_50_95_100": [
+   0.0063,
+   0.0228,
+   0.0482
+  ],
+  "planted_min_median": [
+   0.0674,
+   0.0848
+  ],
+  "planted_above_star": 1.0
+ },
+ "three M dwarfs, 2% of the light each": {
+  "star_max": 0.0156,
+  "lookalike_max_50_95_100": [
+   0.0055,
+   0.0184,
+   0.0319
+  ],
+  "planted_min_median": [
+   0.0273,
+   0.0422
+  ],
+  "planted_above_star": 1.0
+ },
+ "companion_mass_by_star_mass": {
+  "1.152": {
+   "speed": 1.284,
+   "wobble": 1.303
+  },
+  "1.214": {
+   "speed": 1.317,
+   "wobble": 1.337
+  },
+  "1.275": {
+   "speed": 1.349,
+   "wobble": 1.369
+  },
+  "1.32": {
+   "speed": 1.372,
+   "wobble": 1.393
+  }
+ }
+}
