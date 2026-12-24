@@ -1,0 +1,13 @@
+date,survey,band,mag,error,note
+1998-08-01,2MASS,J,14.01,0.029,"point source catalogue, 6 of 6 frames"
+1998-08-01,2MASS,H,13.875,0.036,"point source catalogue, 6 of 6 frames"
+1998-08-01,2MASS,Ks,13.882,0.049,"point source catalogue, 1 of 5 frames"
+2010-04-22,VISTA VVV DR4,J,18.7,0.132,blend with the neighbour 0.9 arcsec away: star alone is fainter
+2010-04-22,VISTA VVV DR4,H,18.422,0.261,"blend, as above"
+2010 to 2014,Pan-STARRS DR1,r,19.64,,mean
+2010 to 2014,Pan-STARRS DR1,i,19.64,,mean
+2014-09-01,VPHAS+,r,19.485,0.036,
+2014-09-01,VPHAS+,i,19.39,0.05,
+2014-09-01,VPHAS+,H-alpha,19.49,0.06,
+2014-09-11 to 2019-10-14,Gaia DR4,G,19.853,,"median of 44 visits, range 19.55 to 20.05"
+2019,SkyMapper DR4,g,19.52,,
