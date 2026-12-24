@@ -91,13 +91,13 @@ reproduce:
   repo: null
   data_inputs: "gaiadr4.vari_microlensing, gaia_source, commanded_scan_law and epoch photometry (ESA); OGLE-IV early-warning lists 2013 to 2019"
 credit:
-  observed_by: "Gaia (ESA, DPAC); OGLE-IV"
+  observed_by: "Gaia (ESA, DPAC); OGLE-IV Early Warning System event lists (Udalski et al. 2015, Acta Astron. 65, 1; https://ogle.astrouw.edu.pl/ogle4/ews/ews.html)"
   measured_by: "Gaia DR4 microlensing table (Wyrzykowski et al. 2026, arXiv 2612.04044); Derek Gathright with Claude (scan-direction test)"
   found_by: "The events are Gaia's. Derek Gathright (@derek), with Claude (Anthropic), found the link to close neighbours in a Star Hunter darklens hunt. That close pairs give brightness changes with scan angle was shown by Holl et al. (2023)"
 data:
   survey: "Gaia, OGLE, Pan-STARRS1"
   release: "Gaia DR4; OGLE-IV EWS 2013 to 2019; PS1 DR2"
-  usage_rules: "Public archival data"
+  usage_rules: "Public archival data. OGLE: only the published event lists were matched; no OGLE photometry is used"
 known_check:
   date: "2026-12-24"
   sources:
