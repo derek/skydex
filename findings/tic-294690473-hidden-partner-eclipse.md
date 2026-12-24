@@ -202,7 +202,7 @@ Two Sun-like stars about 1,200 light-years away travel together. The fainter one
 When a partner found by its pull also gets eclipsed, its size, mass and own light can all be measured. Such long orbits rarely line up. Here only one of the two crossings can be seen: the orbit is stretched, and the partner is hidden at its closest but passes clear of the star when it is in front.
 
 ## Methods
-We searched TESS light curves of 13,606 stars for single dips and fitted the pixels to find which star dims. The dip first turned up in the light of the brighter neighbour, TIC 294690475. We then refitted Gaia DR4's own position visits and visit spectra without the dip, and compared.
+We searched TESS light curves of 12,522 stars for single dips and fitted the pixels to find which star dims. The dip first turned up in the light of the brighter neighbour, TIC 294690475. We then refitted Gaia DR4's own position visits and visit spectra without the dip, and compared.
 
 ## Results
 | Test | Result |
