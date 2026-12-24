@@ -1,0 +1,6 @@
+band,wavelength_um,before,before_error,now_spherex,dust_law_relative_to_K,before_source,rise,rise_if_dust_alone_matched_K
+J,1.25,17.172,0.225,11.921,2.5,2MASS Feb 1999,5.251,10.921
+H,1.65,15.511,0.112,10.566,1.55,2MASS Feb 1999,4.945,6.771
+K,2.16,14.09,0.063,9.722,1.0,2MASS Feb 1999,4.368,4.368
+3.4 um,3.4,10.542,0.03,8.917,0.56,WISE 2010,1.626,2.446
+4.6 um,4.6,9.522,0.03,8.143,0.43,WISE 2010,1.378,1.878
