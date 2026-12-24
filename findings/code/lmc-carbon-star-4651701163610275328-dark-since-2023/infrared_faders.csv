@@ -1,0 +1,230 @@
+object,ra,dec,result,reason,w1_2014,w2_2014,w1_2024,w2_2024,fade1,fade2,readings_2024
+WISE J054453.04-703001.1,86.221,-70.5003,known,listed variable: Gaia DR3 4657156841538348544 SR|M,9.773,9.338,11.097,10.619,1.324,1.281,72
+WISE J100631.80-573619.1,151.6325,-57.6053,scored,"fainter in 2024 than in 2014, not looked at closely",12.9735,11.263,14.266,12.354,1.2925,1.091,57
+WISE J105021.22-542043.8,162.5884,-54.3455,scored,"fainter in 2024 than in 2014, not looked at closely",10.796,9.8185,12.306,11.855,1.51,2.0365,55
+WISE J102128.30-553531.2,155.3679,-55.592,scored,"fainter in 2024 than in 2014, not looked at closely",12.382,10.524,14.586,11.861,2.204,1.337,55
+WISE J104659.45-544952.7,161.7477,-54.8313,known,listed variable: NSV 18527 GCAS,7.5305,7.273,8.7585,8.5655,1.228,1.2925,54
+WISE J104000.58-573259.3,160.0024,-57.5498,known,listed variable: HD 303142 GCAS+LERI,7.716,7.428,9.251,9.315,1.535,1.887,53
+Gaia DR3 4651701163610275328,82.4895,-71.7195,kept,the pick: dark since 2022-23,11.3,11.361,14.262,13.281,2.962,1.92,49
+WISE J223841.16+581715.7,339.6715,58.2877,scored,"fainter in 2024 than in 2014, not looked at closely",9.3265,9.059,10.528,10.539,1.2015,1.48,49
+WISE J220806.19+623956.9,332.0258,62.6658,known,listed variable: ZTF J220806.17+623956.8 RS,9.482,8.961,10.984,10.958,1.502,1.997,49
+WISE J232253.21+620510.3,350.7217,62.0862,known,listed variable: V1446 Cas UXOR,9.691,9.239,10.9295,10.6115,1.2385,1.3725,46
+WISE J130045.38-622128.8,195.1891,-62.358,scored,"fainter in 2024 than in 2014, not looked at closely",11.9905,10.1295,13.952,11.653,1.9615,1.5235,45
+WISE J223757.72+574826.6,339.4905,57.8074,known,listed variable: ZTF J223757.73+574826.5 SR,10.708,9.7655,12.234,11.057,1.526,1.2915,44
+WISE J124223.64-643041.4,190.5985,-64.5115,known,listed variable: GDS_J1242236-643040 M,5.2755,4.646,6.8845,5.867,1.609,1.221,44
+WISE J053545.74-670324.5,83.9406,-67.0568,kept,"lead: hot star, fading since 2021",12.858,12.616,14.504,14.437,1.646,1.821,44
+WISE J230158.42+590225.1,345.4934,59.0403,scored,"fainter in 2024 than in 2014, not looked at closely",9.403,7.501,10.85,8.658,1.447,1.157,43
+WISE J221808.35+583235.9,334.5348,58.5433,known,listed variable: ZTF J221808.36+583235.9 GCAS,8.602,8.295,9.94,9.858,1.338,1.563,43
+WISE J094009.38-535948.1,145.0391,-53.9967,known,listed variable: Gaia DR3 5308885246410949632 RS,10.5505,10.236,12.098,12.073,1.5475,1.837,41
+WISE J130616.27-624331.1,196.5678,-62.7253,scored,"fainter in 2024 than in 2014, not looked at closely",10.6535,8.9065,12.211,9.996,1.5575,1.0895,39
+WISE J231432.71+583158.4,348.6363,58.5329,kept,lead: fell in 2020 and stayed low,12.433,11.864,13.79,13.634,1.357,1.77,39
+WISE J121253.09-641415.7,183.2212,-64.2377,scored,"fainter in 2024 than in 2014, not looked at closely",11.2355,10.261,12.798,11.387,1.5625,1.126,38
+WISE J091043.70-493718.8,137.6821,-49.6219,scored,"fainter in 2024 than in 2014, not looked at closely",10.893,9.897,13.126,11.822,2.233,1.925,38
+WISE J104323.35-600723.2,160.8473,-60.1231,known,listed variable: Gaia DR3 5254268552516209920 L,8.378,7.0825,9.751,8.499,1.373,1.4165,38
+WISE J205710.51+433156.6,314.2938,43.5324,scored,"fainter in 2024 than in 2014, not looked at closely",12.812,10.076,14.319,11.1355,1.507,1.0595,36
+WISE J101342.72-583623.0,153.428,-58.6064,known,listed variable: Gaia DR3 5258209919402154368 S,11.524,10.79,13.2365,12.3765,1.7125,1.5865,36
+WISE J220938.71+583402.6,332.4113,58.5674,scored,"fainter in 2024 than in 2014, not looked at closely",11.562,9.984,13.137,11.227,1.575,1.243,32
+WISE J011517.42+644837.4,18.8226,64.8104,kept,"lead: listed variable, fading since 2020",11.518,11.22,12.821,12.761,1.303,1.541,31
+WISE J110115.48-611740.2,165.3145,-61.2945,known,listed variable: Gaia DR3 5337945437498997376 SR|M,11.737,11.35,13.18,13.7155,1.443,2.3655,30
+WISE J210401.68+523455.2,316.007,52.582,scored,"fainter in 2024 than in 2014, not looked at closely",9.942,8.509,11.184,9.612,1.242,1.103,30
+WISE J142047.83-611545.4,215.1993,-61.2626,scored,"fainter in 2024 than in 2014, not looked at closely",9.935,8.667,11.242,9.681,1.307,1.014,29
+WISE J142500.65-605447.9,216.2527,-60.9133,scored,"fainter in 2024 than in 2014, not looked at closely",11.248,9.484,12.516,10.611,1.268,1.127,29
+WISE J210414.71+523245.2,316.0613,52.5459,scored,"fainter in 2024 than in 2014, not looked at closely",11.2945,10.486,12.5705,11.7265,1.276,1.2405,28
+WISE J211747.69+513856.8,319.4487,51.6491,scored,"fainter in 2024 than in 2014, not looked at closely",9.701,8.425,11.1865,9.759,1.4855,1.334,27
+WISE J145728.85-581731.6,224.3702,-58.2921,known,listed variable: Gaia DR3 5879948186887898624 L,6.1825,5.116,7.395,6.403,1.2125,1.287,27
+WISE J005422.54-721709.6,13.5939,-72.286,kept,"lead: listed as an emission-line star, fading since 2020",12.9335,12.6165,14.812,14.543,1.8785,1.9265,27
+WISE J200149.63+312425.6,300.4568,31.4071,scored,"fainter in 2024 than in 2014, not looked at closely",10.933,10.575,12.238,12.275,1.305,1.7,26
+WISE J124943.54-620801.0,192.4314,-62.1336,scored,"fainter in 2024 than in 2014, not looked at closely",11.6195,11.5145,13.143,12.989,1.5235,1.4745,25
+WISE J203205.28+424847.9,308.022,42.8133,scored,"fainter in 2024 than in 2014, not looked at closely",10.515,9.3655,11.797,10.455,1.282,1.0895,25
+WISE J184754.72-010704.8,281.978,-1.118,scored,"fainter in 2024 than in 2014, not looked at closely",9.6475,9.3385,10.88,10.902,1.2325,1.5635,25
+WISE J211229.66+513722.1,318.1236,51.6228,scored,"fainter in 2024 than in 2014, not looked at closely",11.708,11.306,13.249,12.899,1.541,1.593,25
+WISE J163049.01-475240.1,247.7042,-47.8778,scored,"fainter in 2024 than in 2014, not looked at closely",7.487,5.861,9.122,7.453,1.635,1.592,25
+WISE J184909.62-012402.9,282.2901,-1.4008,scored,"fainter in 2024 than in 2014, not looked at closely",7.179,6.286,8.5325,7.6385,1.3535,1.3525,24
+WISE J210028.80+525634.8,315.12,52.943,known,listed variable: Gaia DR3 2170596692386249856 SR|M,5.4355,5.308,6.771,6.212,1.3355,0.904,24
+WISE J210115.38+521727.2,315.3141,52.2909,scored,"fainter in 2024 than in 2014, not looked at closely",12.92,12.751,14.124,14.0515,1.204,1.3005,24
+WISE J163318.22-474335.0,248.3259,-47.7264,scored,"fainter in 2024 than in 2014, not looked at closely",11.482,9.208,13.421,10.328,1.939,1.12,23
+WISE J202624.94+400234.4,306.6039,40.0429,scored,"fainter in 2024 than in 2014, not looked at closely",11.0525,10.255,12.443,11.434,1.3905,1.179,23
+WISE J210116.49+521847.2,315.3187,52.3131,scored,"fainter in 2024 than in 2014, not looked at closely",12.798,12.588,14.051,13.776,1.253,1.188,23
+WISE J163622.82-465709.4,249.0951,-46.9526,scored,"fainter in 2024 than in 2014, not looked at closely",6.282,4.953,7.583,5.937,1.301,0.984,22
+WISE J202925.92+392919.3,307.358,39.4887,known,listed variable: Gaia DR3 2064290857328707456 L,9.762,9.342,10.9805,10.9205,1.2185,1.5785,22
+WISE J195904.39+272731.0,299.7683,27.4586,scored,"fainter in 2024 than in 2014, not looked at closely",11.7215,11.8715,13.464,13.6545,1.7425,1.783,22
+WISE J203045.43+373418.1,307.6893,37.5717,scored,"fainter in 2024 than in 2014, not looked at closely",12.948,11.7105,14.473,12.902,1.525,1.1915,22
+WISE J201154.36+400029.5,302.9765,40.0082,known,listed variable: Gaia DR3 2062398391672763392 BE|GCAS|SDOR|WR,7.25,7.0025,9.141,8.957,1.891,1.9545,21
+WISE J213803.98+502403.6,324.5166,50.401,known,listed variable: Gaia19emh YSO,9.905,9.1475,12.439,10.974,2.534,1.8265,21
+WISE J150333.98-564856.9,225.8916,-56.8158,scored,"fainter in 2024 than in 2014, not looked at closely",8.631,5.998,10.119,7.09,1.488,1.092,21
+WISE J201938.95+374220.9,304.9123,37.7058,known,listed variable: Gaia DR3 2061032587764242688 L,10.151,9.8045,11.355,11.22,1.204,1.4155,21
+WISE J003818.70+630605.4,9.5779,63.1015,known,listed variable: NADA-V141 YSO,8.826,7.611,10.4855,8.833,1.6595,1.222,20
+WISE J202505.26+381055.9,306.2719,38.1822,scored,"fainter in 2024 than in 2014, not looked at closely",11.107,10.5675,12.619,12.44,1.512,1.8725,20
+WISE J085221.79-472609.2,133.0908,-47.4359,scored,"fainter in 2024 than in 2014, not looked at closely",12.6095,10.526,14.283,12.2655,1.6735,1.7395,20
+WISE J201820.35+362152.2,304.5848,36.3645,known,listed variable: ZTF J201820.35+362152.2 SR,9.391,8.904,11.713,11.628,2.322,2.724,20
+WISE J195219.58+274839.6,298.0816,27.811,scored,"fainter in 2024 than in 2014, not looked at closely",11.407,11.104,13.072,13.1065,1.665,2.0025,20
+WISE J204347.23+451526.3,310.9468,45.2573,scored,"fainter in 2024 than in 2014, not looked at closely",5.71,3.467,7.2745,4.4835,1.5645,1.0165,20
+WISE J163317.38-490308.3,248.3224,-49.0523,scored,"fainter in 2024 than in 2014, not looked at closely",9.738,6.944,11.959,8.89,2.221,1.946,20
+WISE J201241.18+362259.2,303.1716,36.3831,known,listed variable: ZTF J201241.16+362258.9 SR,10.67,10.361,11.916,11.715,1.246,1.354,20
+WISE J184727.98-053531.6,281.8666,-5.5921,scored,"fainter in 2024 than in 2014, not looked at closely",11.21,11.2305,13.8135,13.5025,2.6035,2.272,20
+WISE J084416.20-452351.7,131.0675,-45.3977,known,listed variable: GDS_J0844162-452351 VAR,10.3055,9.771,11.563,11.201,1.2575,1.43,19
+WISE J192957.00+160851.7,292.4875,16.1477,scored,"fainter in 2024 than in 2014, not looked at closely",10.867,9.5025,12.8725,10.839,2.0055,1.3365,18
+WISE J162309.84-492217.4,245.791,-49.3715,scored,"fainter in 2024 than in 2014, not looked at closely",10.6655,10.307,12.45,13.1365,1.7845,2.8295,18
+WISE J084250.30-411411.8,130.7096,-41.2366,scored,"fainter in 2024 than in 2014, not looked at closely",12.1345,10.3775,13.672,11.467,1.5375,1.0895,18
+WISE J193916.18+251938.3,294.8174,25.3273,known,listed variable: ZTF J193916.16+251938.4 SR,12.153,11.85,13.6405,13.7395,1.4875,1.8895,18
+WISE J201146.94+350922.0,302.9456,35.1561,scored,"fainter in 2024 than in 2014, not looked at closely",12.847,12.7225,15.317,13.665,2.47,0.9425,18
+WISE J195202.86+272055.7,298.0119,27.3488,scored,"fainter in 2024 than in 2014, not looked at closely",10.833,10.564,12.051,12.081,1.218,1.517,18
+WISE J084747.50-451434.8,131.9479,-45.243,scored,"fainter in 2024 than in 2014, not looked at closely",12.34,11.151,13.9205,12.4135,1.5805,1.2625,18
+WISE J082928.20-411035.8,127.3675,-41.1766,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",12.923,11.722,14.231,12.811,1.308,1.089,17
+WISE J200811.02+325420.2,302.0459,32.9056,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.031,10.739,12.439,12.445,1.408,1.706,17
+WISE J160927.98-520400.5,242.3666,-52.0668,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",8.847,7.2785,10.239,8.29,1.392,1.0115,17
+WISE J090107.63-450028.1,135.2818,-45.0078,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",7.248,5.219,8.53,6.315,1.282,1.096,17
+WISE J154758.51-562349.6,236.9938,-56.3971,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.618,11.7115,14.693,13.093,3.075,1.3815,17
+WISE J193831.92+211604.4,294.633,21.2679,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.187,10.4045,12.843,11.95,1.656,1.5455,17
+WISE J154846.03-553616.6,237.1918,-55.6046,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",10.962,9.149,12.42,10.582,1.458,1.433,17
+WISE J184950.90-033640.3,282.4621,-3.6112,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",12.243,12.1385,14.832,13.151,2.589,1.0125,17
+WISE J193931.18+225007.8,294.8799,22.8355,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",10.8595,9.3245,12.063,10.3435,1.2035,1.019,16
+WISE J162314.04-492148.2,245.8085,-49.3634,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.89,11.599,13.753,13.4745,1.863,1.8755,16
+WISE J160322.39-533811.0,240.8433,-53.6364,known,listed variable: OGLE-GD-LPV-010562 M,5.751,4.942,8.0465,6.471,2.2955,1.529,16
+WISE J074515.74-325010.7,116.3156,-32.8363,known,listed variable: Gaia DR3 5594933259457810560 RS,8.688,8.43,10.028,9.979,1.34,1.549,16
+WISE J192600.91+180919.1,291.5038,18.1553,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",12.001,11.37,13.5785,12.5005,1.5775,1.1305,16
+WISE J193815.82+191927.8,294.5659,19.3244,known,listed variable: Gaia DR3 1825256234885056512 L,6.353,5.311,8.5735,7.0025,2.2205,1.6915,16
+WISE J162935.18-490313.7,247.3966,-49.0538,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.66,11.663,14.0215,12.642,2.3615,0.979,16
+WISE J182828.97-085926.2,277.1207,-8.9906,known,listed variable: Gaia DR3 4156176840900982400 L,6.595,5.758,8.046,6.677,1.451,0.919,15
+WISE J162716.44-501640.4,246.8185,-50.2779,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",12.078,12.233,14.867,13.156,2.789,0.923,15
+WISE J163845.00-445525.0,249.6875,-44.9236,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.635,11.878,14.884,13.409,3.249,1.531,15
+WISE J195203.12+265854.1,298.013,26.9817,known,listed variable: Gaia DR3 2027169313259076992 L,10.9745,10.457,12.309,12.358,1.3345,1.901,15
+WISE J192516.92+144629.6,291.3205,14.7749,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",9.105,7.8505,10.343,8.86,1.238,1.0095,15
+WISE J185151.86-012228.9,282.9661,-1.3747,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",12.015,12.099,14.186,14.395,2.171,2.296,15
+WISE J152125.15-590900.4,230.3548,-59.1501,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.634,11.847,13.448,12.864,1.814,1.017,15
+WISE J182108.45-143801.0,275.2852,-14.6336,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",6.218,4.791,7.861,5.843,1.643,1.052,15
+WISE J182339.74-135622.9,275.9156,-13.9397,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",6.859,5.5435,8.64,6.886,1.781,1.3425,15
+WISE J193912.94+224846.8,294.8039,22.813,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",12.923,11.559,14.425,12.771,1.502,1.212,15
+WISE J163742.84-470038.5,249.4285,-47.0107,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",8.301,7.1055,9.514,8.147,1.213,1.0415,15
+WISE J172031.90-341952.7,260.1329,-34.3313,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",9.637,6.699,11.0,7.8685,1.363,1.1695,15
+WISE J085951.36-442551.2,134.964,-44.4309,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",9.4725,7.6935,11.424,9.165,1.9515,1.4715,15
+WISE J154017.14-580349.7,235.0714,-58.0638,known,listed variable: NSV 20358 GCAS,7.951,7.5945,9.296,9.237,1.345,1.6425,15
+WISE J165354.84-433809.2,253.4785,-43.6359,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",9.3015,7.2375,10.5055,8.207,1.204,0.9695,14
+WISE J180733.12-180709.5,271.888,-18.1193,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",6.635,5.646,8.1785,6.6825,1.5435,1.0365,14
+WISE J185731.46+064908.8,284.3811,6.8191,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.671,9.561,13.802,10.769,2.131,1.208,14
+WISE J063121.74+034253.3,97.8406,3.7148,known,listed variable: Gaia DR3 3130391414817274112 YSO,11.086,10.1885,12.4575,11.757,1.3715,1.5685,14
+WISE J152300.79-565226.0,230.7533,-56.8739,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.715,11.7295,15.117,13.1245,3.402,1.395,14
+WISE J192854.65+182012.1,292.2277,18.3367,known,listed variable: Gaia DR3 4323238351298962432 L,10.4765,10.061,11.696,11.254,1.2195,1.193,14
+WISE J153906.77-540743.7,234.7782,-54.1288,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.9215,12.095,13.967,13.0425,2.0455,0.9475,14
+WISE J152618.34-573910.4,231.5764,-57.6529,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",12.2745,12.4545,13.762,13.754,1.4875,1.2995,13
+WISE J162757.29-484657.7,246.9887,-48.7827,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",10.601,10.468,11.862,12.049,1.261,1.581,13
+WISE J072629.81-152818.1,111.6242,-15.4717,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.804,10.782,13.285,11.879,1.481,1.097,13
+WISE J181453.78-150630.6,273.7241,-15.1085,known,listed variable: Gaia DR3 4146217739440558208 L,6.9665,6.4185,8.363,7.411,1.3965,0.9925,13
+WISE J190836.02+084600.8,287.1501,8.7669,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",12.301,10.27,16.081,12.317,3.78,2.047,13
+WISE J174927.48-285231.1,267.3645,-28.8753,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",9.529,7.285,11.995,8.989,2.466,1.704,13
+WISE J171057.91-414636.8,257.7413,-41.7769,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.451,11.618,14.346,13.414,2.895,1.796,13
+WISE J174904.51-280301.4,267.2688,-28.0504,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",9.3145,6.308,11.076,8.263,1.7615,1.955,13
+WISE J174658.42-290226.9,266.7434,-29.0408,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",6.5435,4.752,8.308,6.324,1.7645,1.572,13
+WISE J061625.63+222937.0,94.1068,22.4936,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.2165,9.818,12.882,10.84,1.6655,1.022,13
+WISE J164910.73-424424.0,252.2947,-42.74,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",12.142,11.938,13.437,14.029,1.295,2.091,13
+WISE J175510.30-212125.2,268.7929,-21.357,known,listed variable: OGLE-BLG-LPV-254279 M,6.539,5.7295,8.208,6.642,1.669,0.9125,13
+WISE J172752.70-335130.2,261.9696,-33.8584,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",9.498,6.865,11.181,8.163,1.683,1.298,13
+WISE J172540.15-374735.9,261.4173,-37.7933,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",8.0945,7.3055,9.4585,8.2715,1.364,0.966,12
+WISE J171822.94-325113.0,259.5956,-32.8536,known,listed variable: Gaia DR3 5979427253020758784 SR|M,6.4515,5.7,8.281,7.0905,1.8295,1.3905,12
+WISE J200515.22+303947.5,301.3134,30.6632,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.5915,11.5835,15.297,13.844,3.7055,2.2605,12
+WISE J174042.00-263623.0,265.175,-26.6064,known,listed variable: OGLE-BLG-LPV-246644 M,7.95,7.554,9.2715,8.566,1.3215,1.012,12
+WISE J180928.25-140645.0,272.3677,-14.1125,known,listed variable: OGLE-BLG-LPV-259033 M,6.0885,5.3785,7.5935,6.481,1.505,1.1025,12
+WISE J172831.44-281235.6,262.131,-28.2099,known,listed variable: OGLE-BLG-LPV-239171 M,5.2465,4.814,6.915,5.9825,1.6685,1.1685,12
+WISE J172029.64-374904.4,260.1235,-37.8179,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",6.495,5.53,7.7125,6.52,1.2175,0.99,12
+WISE J174758.90-225346.0,266.9954,-22.8961,known,listed variable: OGLE-BLG-LPV-042601 M,5.545,5.134,7.392,6.5155,1.847,1.3815,12
+WISE J175053.30-294920.3,267.7221,-29.8223,known,listed variable: Gaia DR3 4056447288045718144 RS,9.129,8.898,10.331,10.259,1.202,1.361,12
+WISE J174501.78-290055.8,266.2574,-29.0155,known,listed variable: V4781 Sgr M:,6.718,6.165,8.51,7.124,1.792,0.959,12
+WISE J172720.52-381325.0,261.8355,-38.2236,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.4475,11.346,12.991,13.0615,1.5435,1.7155,12
+WISE J210110.94+460920.9,315.2956,46.1558,known,listed variable: V1931 Cyg LERI,5.1025,4.8195,6.4905,6.1255,1.388,1.306,12
+WISE J035627.72+535338.0,59.1155,53.8939,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",9.066,7.621,11.5985,9.318,2.5325,1.697,12
+WISE J161920.38-485542.6,244.8349,-48.9285,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",12.016,12.012,14.056,13.2125,2.04,1.2005,12
+WISE J183705.57-054926.4,279.2732,-5.824,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",6.152,4.647,8.025,5.933,1.873,1.286,12
+WISE J185533.60-010942.8,283.89,-1.1619,known,listed variable: OGLE-GD-LPV-022774 M,5.513,4.362,6.9605,5.7205,1.4475,1.3585,12
+WISE J173544.66-302046.7,263.9361,-30.3463,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",5.467,4.111,7.006,5.75,1.539,1.639,12
+WISE J174030.60-313653.6,265.1275,-31.6149,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",7.421,4.582,8.7515,6.1655,1.3305,1.5835,12
+WISE J171052.99-434105.3,257.7208,-43.6848,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.11,9.323,13.4295,10.9795,2.3195,1.6565,12
+WISE J173522.58-323554.6,263.8441,-32.5985,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",6.896,5.891,8.5935,7.3705,1.6975,1.4795,12
+WISE J154502.21-530459.5,236.2592,-53.0832,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",12.181,12.0965,14.475,14.4715,2.294,2.375,12
+WISE J181401.32-172822.8,273.5055,-17.473,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",12.024,9.015,13.604,10.0675,1.58,1.0525,12
+WISE J173838.30-345353.2,264.6596,-34.8981,known,listed variable: OGLE-BLG-LPV-245216 M,6.5705,6.061,8.144,7.2425,1.5735,1.1815,12
+WISE J182753.59-135045.2,276.9733,-13.8459,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.221,11.459,14.497,12.6435,3.276,1.1845,12
+WISE J044543.78+420425.7,71.4324,42.0738,kept,"lead: level for ten years, then six times fainter since 2023, not in VSX",12.064,11.431,13.9675,13.1205,1.9035,1.6895,12
+WISE J181611.83-140831.2,274.0493,-14.142,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.4905,11.37,13.509,12.2795,2.0185,0.9095,12
+WISE J160538.28-512707.6,241.4095,-51.4521,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.635,11.858,14.573,12.817,2.938,0.959,12
+WISE J165327.79-434050.2,253.3658,-43.6806,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",7.456,5.8365,9.062,7.321,1.606,1.4845,11
+WISE J174439.22-290310.4,266.1634,-29.0529,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",6.864,6.173,8.11,7.276,1.246,1.103,11
+WISE J172932.45-295128.8,262.3852,-29.858,known,listed variable: OGLE-BLG-LPV-239544 M,6.415,5.4635,7.978,6.447,1.563,0.9835,11
+WISE J170913.78-301148.1,257.3074,-30.1967,known,listed variable: Terz V 3576 M,6.263,5.816,8.222,7.193,1.959,1.377,11
+WISE J184108.16-080915.1,280.284,-8.1542,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.749,11.882,14.19,12.933,2.441,1.051,11
+WISE J172105.86-362026.2,260.2744,-36.3406,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",6.739,5.459,8.025,6.402,1.286,0.943,11
+WISE J161652.63-472510.2,244.2193,-47.4195,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.993,12.23,14.953,14.749,2.96,2.519,11
+WISE J170843.13-382500.5,257.1797,-38.4168,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",9.925,8.924,11.373,9.953,1.448,1.029,11
+WISE J175340.73-285456.2,268.4197,-28.9156,known,listed variable: Gaia DR3 4056606781574824704 SR|M,6.498,6.2885,7.905,7.332,1.407,1.0435,11
+WISE J175416.87-302238.6,268.5703,-30.3774,known,listed variable: OGLE-BLG-LPV-110086 M,6.0855,4.97,7.367,5.88,1.2815,0.91,11
+WISE J161651.26-472541.9,244.2136,-47.4283,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",12.7685,12.899,14.183,14.374,1.4145,1.475,11
+WISE J183431.18-094016.3,278.6299,-9.6712,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.4625,10.884,14.315,14.037,2.8525,3.153,11
+WISE J170218.77-331730.1,255.5782,-33.2917,known,listed variable: ASASSN-16ks YSO,8.638,7.576,9.928,8.67,1.29,1.094,11
+WISE J163530.86-460440.4,248.8786,-46.0779,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.909,12.149,14.266,13.436,2.357,1.287,11
+WISE J173244.09-365226.8,263.1837,-36.8741,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.677,12.092,14.522,12.997,2.845,0.905,11
+WISE J164740.13-451925.0,251.9172,-45.3236,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",7.788,5.415,9.459,7.179,1.671,1.764,11
+WISE J150336.07-592907.4,225.9003,-59.4854,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",12.0065,12.2435,14.315,13.169,2.3085,0.9255,11
+WISE J174447.40-294855.8,266.1975,-29.8155,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",7.732,5.4215,9.987,7.585,2.255,2.1635,11
+WISE J173326.76-333816.4,263.3615,-33.6379,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",7.6595,6.3065,8.997,7.3275,1.3375,1.021,10
+WISE J155402.62-542716.2,238.5109,-54.4545,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.508,11.292,13.204,12.9545,1.696,1.6625,10
+WISE J160207.32-530729.3,240.5305,-53.1248,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.931,11.806,13.1515,12.837,1.2205,1.031,10
+WISE J153423.86-560644.6,233.5994,-56.1124,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.3775,10.0765,13.005,11.404,1.6275,1.3275,10
+WISE J165048.84-435640.6,252.7035,-43.9446,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.511,11.234,13.169,13.6435,1.658,2.4095,10
+WISE J173556.50-321851.8,263.9854,-32.3144,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",6.7785,5.3485,8.0795,6.3235,1.301,0.975,10
+WISE J172322.82-382213.4,260.8451,-38.3704,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.56,11.8745,13.2425,13.38,1.6825,1.5055,10
+WISE J182119.34-180919.1,275.3306,-18.1553,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.4575,11.366,13.808,14.515,2.3505,3.149,10
+WISE J162528.82-473953.6,246.3701,-47.6649,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",12.015,11.738,14.508,14.211,2.493,2.473,10
+WISE J063542.53+121123.3,98.9272,12.1898,kept,lead: slow fade since 2016,8.6195,8.287,10.299,10.014,1.6795,1.727,10
+WISE J152128.49-561814.0,230.3687,-56.3039,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",12.636,12.764,14.3925,13.735,1.7565,0.971,10
+WISE J181904.56-254128.7,274.769,-25.6913,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.51,11.597,13.073,14.267,1.563,2.67,10
+WISE J175204.44-271739.8,268.0185,-27.2944,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",6.662,5.1,8.3595,6.117,1.6975,1.017,10
+WISE J183552.61-095949.9,278.9692,-9.9972,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",12.0405,11.8905,14.713,14.219,2.6725,2.3285,9
+WISE J181805.21-153826.5,274.5217,-15.6407,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",10.721,10.679,12.645,12.248,1.924,1.569,9
+WISE J172721.31-381229.9,261.8388,-38.2083,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.9215,11.902,14.62,13.871,2.6985,1.969,9
+WISE J170920.02-402504.4,257.3334,-40.4179,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.6355,11.562,13.367,12.992,1.7315,1.43,9
+WISE J170846.66-391855.4,257.1944,-39.3154,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.453,11.3825,13.322,14.092,1.869,2.7095,9
+WISE J161652.49-472556.3,244.2187,-47.4323,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.011,11.1895,12.562,12.211,1.551,1.0215,9
+WISE J183622.46-060717.0,279.0936,-6.1214,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.565,11.381,12.874,13.301,1.309,1.92,9
+WISE J182958.56-090918.0,277.494,-9.155,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.134,11.0095,12.903,13.66,1.769,2.6505,9
+WISE J182816.08-121633.6,277.067,-12.276,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",10.532,10.5285,13.661,13.6135,3.129,3.085,8
+WISE J182739.43-150823.6,276.9143,-15.1399,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.383,11.552,14.153,13.002,2.77,1.45,8
+WISE J181601.06-172135.3,274.0044,-17.3598,known,listed variable: Gaia DR3 4097274108895919360 L,9.136,8.76,10.7465,10.6325,1.6105,1.8725,8
+WISE J181624.38-144820.2,274.1016,-14.8056,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.6015,11.8835,13.109,13.4015,1.5075,1.518,8
+WISE J173417.83-314900.8,263.5743,-31.8169,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",10.9525,10.8265,13.1675,12.8565,2.215,2.03,8
+WISE J152830.38-565223.5,232.1266,-56.8732,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.546,11.508,14.5705,12.884,3.0245,1.376,8
+WISE J174723.78-281946.9,266.8491,-28.3297,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",10.0385,7.2575,11.7375,8.763,1.699,1.5055,8
+WISE J191925.70+115421.2,289.8571,11.9059,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",10.8215,10.72,14.819,14.1955,3.9975,3.4755,8
+WISE J160453.95-522350.6,241.2248,-52.3974,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.96,11.746,13.468,12.764,1.508,1.018,8
+WISE J182645.07-183750.9,276.6878,-18.6308,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.9265,12.285,15.465,14.6545,3.5385,2.3695,8
+WISE J150954.79-601135.9,227.4783,-60.1933,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",10.883,10.8845,12.357,12.351,1.474,1.4665,7
+WISE J184225.06-060533.4,280.6044,-6.0926,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.522,11.497,12.983,12.646,1.461,1.149,7
+WISE J150936.22-582730.6,227.4009,-58.4585,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.4075,11.003,13.375,12.957,1.9675,1.954,7
+WISE J184006.48-101211.9,280.027,-10.2033,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.6455,11.8215,13.243,12.926,1.5975,1.1045,7
+WISE J184609.41-040423.2,281.5392,-4.0731,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",10.711,10.6685,12.019,11.61,1.308,0.9415,7
+WISE J154336.43-552037.0,235.9018,-55.3436,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.2385,11.3175,12.961,12.33,1.7225,1.0125,7
+WISE J170856.18-373614.8,257.2341,-37.6041,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",12.184,12.049,13.868,13.001,1.684,0.952,7
+WISE J165659.71-415626.5,254.2488,-41.9407,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",12.331,12.285,14.8205,14.269,2.4895,1.984,6
+WISE J183911.28-042056.4,279.797,-4.349,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",10.646,10.5545,12.7165,11.617,2.0705,1.0625,6
+WISE J173307.58-333050.0,263.2816,-33.5139,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",5.386,4.588,6.838,5.603,1.452,1.015,6
+WISE J091507.39-472742.8,138.7808,-47.4619,known,listed variable: Gaia DR3 5327240214326972928 L,12.271,11.357,13.559,12.996,1.288,1.639,6
+WISE J183005.11-145428.1,277.5213,-14.9078,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",12.574,12.819,14.8575,14.392,2.2835,1.573,6
+WISE J155357.58-542648.5,238.4899,-54.4468,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",12.45,11.9275,14.109,13.4115,1.659,1.484,6
+WISE J182225.70-230732.5,275.6071,-23.1257,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",12.043,11.996,15.3275,13.6605,3.2845,1.6645,6
+WISE J173129.02-355216.7,262.8709,-35.8713,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.1595,10.936,13.473,12.1275,2.3135,1.1915,6
+WISE J184330.50-050831.6,280.8771,-5.1421,known,listed variable: Gaia DR3 4253613809080599424 L,10.023,10.166,11.243,11.202,1.22,1.036,5
+WISE J160452.87-522416.2,241.2203,-52.4045,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",12.086,11.974,13.904,13.925,1.818,1.951,5
+WISE J110404.85-604903.7,166.0202,-60.8177,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",12.965,12.402,14.195,13.349,1.23,0.947,5
+WISE J172003.46-395143.6,260.0144,-39.8621,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",12.1725,12.1815,13.6055,14.457,1.433,2.2755,4
+WISE J105449.46-610316.9,163.7061,-61.0547,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.2885,9.6535,12.7675,11.021,1.479,1.3675,4
+WISE J174659.14-285441.4,266.7464,-28.9115,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",7.6675,6.4495,9.459,8.4395,1.7915,1.99,4
+WISE J184641.98-032613.6,281.6749,-3.4371,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",12.2175,12.092,13.473,14.068,1.2555,1.976,4
+WISE J154250.23-550240.9,235.7093,-55.0447,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.179,10.987,13.0985,13.8145,1.9195,2.8275,4
+WISE J162146.80-475325.8,245.445,-47.8905,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",12.1475,11.824,13.567,13.712,1.4195,1.888,4
+WISE J150903.19-580734.0,227.2633,-58.1261,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.908,11.621,14.566,13.1205,2.658,1.4995,4
+WISE J172940.06-355640.6,262.4169,-35.9446,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.754,11.792,13.0965,12.9085,1.3425,1.1165,4
+WISE J165208.64-463843.1,253.036,-46.6453,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",12.872,12.6305,15.3115,14.7255,2.4395,2.095,4
+WISE J184232.30-081259.4,280.6346,-8.2165,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.6775,11.823,12.8985,13.3005,1.221,1.4775,4
+WISE J222027.70+562135.6,335.1154,56.3599,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",12.531,11.635,14.108,13.166,1.577,1.531,3
+WISE J181124.07-172313.2,272.8503,-17.387,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.1005,10.904,13.153,12.729,2.0525,1.825,3
+WISE J183118.22-141044.4,277.8259,-14.179,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",12.409,12.348,15.126,14.78,2.717,2.432,3
+WISE J192001.97+085420.5,290.0082,8.9057,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.302,11.43,12.613,12.395,1.311,0.965,3
+WISE J182651.36-101100.2,276.714,-10.1834,scored,"fainter in 2024 than in 2014, not looked at closely (few readings, maybe a neighbour)",11.167,11.2895,12.908,12.231,1.741,0.9415,3
