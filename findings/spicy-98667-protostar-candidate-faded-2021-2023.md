@@ -27,7 +27,7 @@ images:
   blink_surveys: ["dss2"]
   scale_label: null
   figure: "findings/assets/spicy-98667-protostar-candidate-faded-2021-2023/summary.webp"
-  figure_caption: "Pictures at 4.6 um before and after, the brightness from 2004 to 2026, and the light by colour, with the band of frozen carbon dioxide."
+  figure_caption: "Brightness from 2004 to 2026; the source against 460 neighbours; the light by colour, with the band of frozen carbon dioxide; and the fade at 3.4 against 4.6 um, compared with two dust laws."
 coords:
   ra_deg: 287.1502
   dec_deg: 8.7670
@@ -166,7 +166,7 @@ We then measured WISE pictures ourselves: up to five per half-year visit were st
 - **Drop.** It fell to 11.45 by September 2022 and 11.94 in 2023 to 2024.
 - **Still faint.** SPHEREx gives 12.04, 11.96 and 12.14 over 4.1 to 5.0 um at three times from 2025 to 2026.
 - **Ice.** Almost no light is left at 4.27 um, where frozen carbon dioxide absorbs.
-- **Controls.** 460 neighbours stayed within 0.20 mag at 4.6 um, and empty SPHEREx spots measured close to zero.
+- **Controls.** 460 neighbours changed by at most 0.20 mag at 4.6 um from 2014 to 2024, and empty SPHEREx spots measured close to zero.
 
 ## Discussion
 **New dust in front: fits the colours.** The light above the final level faded 1.17 to 1.43 times as much at 3.4 um as at 4.6 um. Dust laws give 1.30 (Indebetouw+ 2005) to 1.50 (Wang and Chen 2019). Measured against the last year before the drop instead, the ratio is 1.45 to 1.85.
