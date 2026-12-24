@@ -1,0 +1,3 @@
+name,ra_2015,dec_2015,W1,W2,W1_W2,pmra_mas,pmdec_mas,motion_sigma,picture_fit_sn,z_DECaPS2,y_DECaPS2,J_VHS,Ks_VHS,looks_real,already_listed,likely_type,distance_pc_estimate,spherex_pattern_sn,blank_spots_max,z_PS1,y_PS1,J_UHS_our_measurement
+CWISE J090140.27-530850.8,135.417795,-53.147468,17.344,15.142,2.202,-316.5,148,10.3,22.9,20.83,19.69,17.224,17.654,yes,no in 162 VizieR tables beyond plain sky surveys; SIMBAD could not be checked,T6 (T5-T7),28 (23-42),13.1,5.1,,,
+CWISE J063558.83+214616.9,98.995128,21.771369,17.152,15.741,1.411,279.0,-530,10.8,11.9,,,,,yes,no in 219 VizieR tables beyond plain sky surveys (1 table did not answer); SIMBAD could not be checked,T4-T5,43 (36-58),10.9,3.1,22.7,20.17,17.26
