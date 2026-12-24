@@ -2,7 +2,7 @@
 id: gaia-dr3-203574272944403072-three-year-grey-dimming
 name: "Gaia DR3 203574272944403072"
 short_description: "A likely young star in Auriga lost most of its light from 0.5 to 5 microns for about three years and is now returning"
-claim: "Long, deep and nearly colourless dimming of the H-alpha emission star IPHAS J044543.79+420425.8 (ZTF17aaannrp). ZTF r shows about 12% of the usual light from July 2023 to January 2026, after a fade that began in late 2022. NEOWISE W1 fell from 12.01 to 13.97 and W2 from 11.34 to 13.12 by February 2024. SPHEREx shows 10 to 28% left between 0.8 and 5 um from August 2025 to March 2026, and a recovery to 44 to 80% in August and September 2026. A dip at 3 um, where water ice absorbs, is deeper while the star is faint. What covers the star is not identified, and no spectrum is known to us."
+claim: "Long, deep and nearly colourless dimming of the H-alpha emission star IPHAS J044543.79+420425.8 (ZTF17aaannrp). ZTF r shows about 12% of the usual light from July 2023 to January 2026, after a fade that began in late 2022. NEOWISE W1 fell from 12.01 to 13.97 and W2 from 11.34 to 13.12 by February 2024. SPHEREx shows 10 to 28% left between 0.8 and 5 um from August 2025 to March 2026, and a recovery to 44 to 80% in August and September 2026. The light that came back is reddened like starlight behind thin dust (A_V about 1.6) and shows at most a weak dip at 3 um, while the light left during the fade dips by about half there, as water ice would. On six sky survey photos from 1953 to 1996 the star was 1.6 to 2.4 times brighter than in 2010 to 2014. What covers the star is not identified, and no spectrum is known to us."
 claim_type: "new behaviour of a catalogued emission-line star (candidate)"
 status: candidate
 kind: variable-star-candidate
@@ -26,8 +26,8 @@ images:
   survey: auto
   blink_surveys: ["dss2"]
   scale_label: null
-  figure: null
-  figure_caption: null
+  figure: "findings/assets/gaia-dr3-203574272944403072-three-year-grey-dimming/returned-light.webp"
+  figure_caption: "Left: share of the usual light that came back by August and September 2026, against colour. Right: brightness near 3 um of the light left while hidden and of the light that came back."
 coords:
   ra_deg: 71.4324633
   dec_deg: 42.0738255
@@ -55,8 +55,14 @@ summary_rows:
     value: "10 to 28% left at 0.5 to 5 um, with no steady trend"
     dim: "ZTF and SPHEREx; ordinary thin dust would leave over 75% at 2.2 um"
   - label: dip at 3 um
-    value: "51% below its sides while faint, 14% while returning"
+    value: "51 to 56% below its sides while faint, about 14% while returning, -7 to 10% in the returned light alone"
     dim: "water ice absorbs here; a steady neighbour shows no dip"
+  - label: returning light
+    value: "17% at 0.64 um rising to 57% at 4.9 um; fits 54% of the light behind dust of A_V 1.6 +/- 0.2"
+    dim: "hidden level taken off; grey cover alone and thin dust alone both fail"
+  - label: before 2000
+    value: "1.6 to 2.4 times brighter than in 2010 to 2014, in six photos from 1953 to 1996"
+    dim: "Digitized Sky Survey, 416 to 564 comparison stars per photo"
   - label: return
     value: "28% in red light in August 2026, 44 to 80% in the infrared by September 2026"
     dim: "ZTF and SPHEREx"
@@ -106,6 +112,16 @@ reproduce:
       label: "ZTF photo by photo: star and neighbour, fitted together"
     - path: findings/code/gaia-dr3-203574272944403072-three-year-grey-dimming/spherex_by_image.csv
       label: "SPHEREx image by image: star, neighbours, five empty spots, light before the fade"
+    - path: findings/code/gaia-dr3-203574272944403072-three-year-grey-dimming/returned_light.py
+      label: "Separates the light that came back from the light left, and fits both"
+    - path: findings/code/gaia-dr3-203574272944403072-three-year-grey-dimming/old_plates.py
+      label: "Measures the star on six sky survey photos from 1953 to 1996"
+    - path: findings/code/gaia-dr3-203574272944403072-three-year-grey-dimming/old_plates.csv
+      label: "The six old measurements"
+    - path: findings/code/gaia-dr3-203574272944403072-three-year-grey-dimming/three_micron_stress_test.py
+      label: "Refits the SPHEREx images nine ways to test the 3 um dip"
+    - path: findings/code/gaia-dr3-203574272944403072-three-year-grey-dimming/three_micron_stress_test.csv
+      label: "The star in every SPHEREx image, fitted nine ways"
     - path: findings/code/gaia-dr3-203574272944403072-three-year-grey-dimming/infrared_faders.csv
       label: "The 61 stars at least 1.2 mag fainter at 3.4 um in 2024 than in 2014"
     - path: findings/code/gaia-dr3-203574272944403072-three-year-grey-dimming/ztf_photo_fit.py
@@ -127,10 +143,10 @@ reproduce:
     - path: findings/code/gaia-dr3-203574272944403072-three-year-grey-dimming/nb21.csv
       label: "Neighbours fitted in the SPHEREx images"
   repo: null
-  data_inputs: "ZTF single photos (IRSA); ZTF alerts (ALeRCE); NEOWISE yearly tables and SPHEREx images (public copies on Amazon); WISE and NEOWISE single exposures (IRSA); Gaia DR4 epoch photometry (ESA archive); Pan-STARRS, 2MASS, UKIDSS and IPHAS catalogues (VizieR)"
+  data_inputs: "ZTF single photos (IRSA); ZTF alerts (ALeRCE); NEOWISE yearly tables and SPHEREx images (public copies on Amazon); WISE and NEOWISE single exposures (IRSA); Gaia DR4 epoch photometry (ESA archive); Digitized Sky Survey scans (STScI); Pan-STARRS, 2MASS, UKIDSS and IPHAS catalogues (VizieR)"
 credit:
   observed_by: "ZTF, ESA Gaia, WISE/NEOWISE, SPHEREx"
-  measured_by: "Survey catalogues; ZTF and SPHEREx fits by the finders. We acknowledge ESA Gaia and DPAC"
+  measured_by: "Survey catalogues; ZTF and SPHEREx fits by the finders. We acknowledge ESA Gaia and DPAC. The Digitized Sky Surveys were produced at the Space Telescope Science Institute under U.S. Government grant NAG W-2166"
   found_by: "Derek Gathright (@derek), with Claude (Anthropic), in a Star Hunter vanishedstar hunt"
 data:
   survey: "ZTF, Gaia, NEOWISE, SPHEREx"
@@ -148,26 +164,28 @@ reported_to: "Star Hunter report 200; no astronomical authority yet"
 ---
 
 ## Plain-language summary
-This star in our own galaxy, in the direction of Auriga, is probably young and circled by a dusty disc. It used to dim briefly now and then. In late 2022 it began to fade much more deeply, and from mid 2023 to early 2026 only about an eighth of its red light was left. Infrared light, which passes through thin dust, was mostly lost too. Since mid 2026 it has been coming back. The best guess is that something thick, perhaps the raised edge of its disc, moved in front of it.
+This star in our own galaxy, in the direction of Auriga, is probably young and circled by a dusty disc. It used to dim briefly now and then. In late 2022 it began to fade much more deeply, and from mid 2023 to early 2026 only about an eighth of its red light was left. Infrared light, which passes through thin dust, was mostly lost too. Since mid 2026 it has been coming back. The best guess is that something thick, perhaps the raised edge of its disc, moved in front of it. Old sky photos show it was about twice as bright from 1953 to 1996 as it was in the 2010s, so it may have been getting dustier for decades.
 
 ## Introduction
 Many young stars dim when clumps of dust pass in front of them. Most of those dips last days or weeks, and red and infrared light fade less than blue light. Long fades of the same depth at every colour are much rarer.
 
 ## Methods
-We compared NEOWISE readings of 2014 and 2024 across the sky, and this star stood out as level for ten years and then about six times fainter. We fitted the star, its neighbour 2 arcsec away and all other Gaia stars together in over 100 ZTF photos, and in 330 SPHEREx images after subtracting three close neighbours. Five empty spots and 20 neighbours were fitted in the same way.
+We compared NEOWISE readings of 2014 and 2024 across the sky, and this star stood out as level for ten years and then about six times fainter. We fitted the star, its neighbour 2 arcsec away and all other Gaia stars together in over 100 ZTF photos, and in 330 SPHEREx images after subtracting three close neighbours. Five empty spots and 20 neighbours were fitted in the same way. The 3 um dip was measured again after changing the assumed light of the close neighbours by 40%, leaving them in, changing the background and moving the star's place by 1.5 arcsec. We also measured the star on six Digitized Sky Survey scans, against 416 to 564 Pan-STARRS stars per photo, with the light of close neighbours taken off.
 
 ## Results
 - **Fade.** ZTF r fell to about 60% by early 2023 and 12% by July 2023. It stayed there in 38 photos up to January 2026.
 - **All colours.** ZTF g, r and i keep 10 to 12%. SPHEREx keeps 16 to 28% from 0.8 to 5 um, except near 3 um.
-- **3 um dip.** It is 51% deep while faint and 14% while returning. A steady neighbour in the same images shows none.
-- **Return.** Red light reached 28% in August 2026. SPHEREx saw 44% at 0.8 um and 80% at 4.9 um in late August and September.
+- **3 um dip.** It is 51% deep while faint and 14% while returning. A steady neighbour in the same images shows none. The missing light is the same in both states, 0.47 and 0.42 mJy (errors 0.06 and 0.09), and stays between 0.39 and 0.60 mJy in all nine refits. The light that came back has a dip of -1% (95% range -7 to 10%).
+- **Return.** Red light reached 28% in August 2026. SPHEREx saw 44% at 0.8 um and 80% at 4.9 um in late August and September. With the hidden level taken off, 17% came back at 0.64 um, 48% at 2.2 um and 57% at 4.9 um. This fits 54% of the light seen behind ordinary thin dust with A_V 1.6 +/- 0.2 (chi2 9 for 13 degrees of freedom). The same share at every colour (144 for 14) and thin dust alone (164 for 14) do not fit.
+- **Older light.** In 1953, 1983, 1989, 1994 and 1996 the star was 0.5 to 0.9 mag brighter than expected from its 2010 to 2014 light, or 1.6 to 2.4 times once neighbours are taken off. Fewer than 1 in 100 comparison stars are off by as much.
 
 ## Discussion
-Thin interstellar-type dust would leave over 75% of the light at 2.2 um, not 22%. A drop in infall onto the star would not cut every colour by the same share. A screen that is opaque, or made of large grains, fits better. It must also cover the hot inner dust that makes the 3 to 5 um light. During the return blue light lags behind, so thinner dust may now be in front.
+Thin interstellar-type dust would leave over 75% of the light at 2.2 um, not 22%. A drop in infall onto the star would not cut every colour by the same share. A screen that is opaque, or made of large grains, fits better. It must also cover the hot inner dust that makes the 3 to 5 um light. The returning light is reddened, which points to dust moving away and not to a star switching its infall back on. The ice, if it is ice, belongs mostly to the light that stays when the star is hidden. That light may be scattered by icy dust farther out in the disc, so the dip is not good evidence that the screen itself is icy. A cool star behind the first would explain neither the 2 to 5 um excess nor so deep a dip, but it is not excluded.
 
-**Weak points.** There is no spectrum, so "young" rests on the H-alpha glow and infrared excess. SPHEREx reads about twice ZTF's share near 0.8 um, probably because of haze and faint stars in its large pixels. The faint-state 3 um dip rests on nine readings. "Before" infrared levels come from other telescopes, so an older 3 um dip could have been missed. Cluster membership is uncertain.
+**Weak points.** There is no spectrum, so "young" rests on the H-alpha glow and infrared excess. SPHEREx reads about twice ZTF's share near 0.8 um, probably because of haze and faint stars in its large pixels. The faint-state 3 um dip rests on six to nine readings, and the returning one on four or five taken on one day. A weak dip at 4.27 um, where carbon dioxide ice absorbs, is only about 2 sigma. The old photos used films whose colours differ from modern filters, and the date of the drop after 1996 is unknown. "Before" infrared levels come from other telescopes, so an older 3 um dip could have been missed. Cluster membership is uncertain.
 
 ## Open questions
-- Is the 3 um dip water ice, and does it belong to the screen?
+- Is the 3 um dip water ice, and where is it?
+- When between 1996 and the 2000s did the star lose its first half?
 - Has this happened before, and will it repeat?
 - Is there a companion?

@@ -1,0 +1,7 @@
+plate,year,band,expected_mag,measured_mag,brighter_by_mag,scatter_mag,star_times_usual,comparison_stars
+poss1_blue,1953.03,g,19.145,18.408,0.736,0.192,2.009,564
+poss1_red,1953.03,r,17.608,16.795,0.813,0.174,2.15,416
+quickv,1983.02,V,18.454,17.954,0.5,0.164,1.605,464
+poss2ukstu_red,1989.75,r,17.608,16.839,0.769,0.173,2.062,457
+poss2ukstu_blue,1994.03,g,19.145,18.487,0.657,0.2,1.865,563
+poss2ukstu_ir,1996.69,i,16.96,16.044,0.916,0.172,2.414,435
