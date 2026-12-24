@@ -2,7 +2,7 @@
 id: wise-j074501-253829-puppis-fuor-candidate
 name: "WISE J074501.11-253829.6"
 short_description: "A hidden star in Puppis that became over 100 times brighter around 2012 and still shines"
-claim: "FU Orionis-type outburst candidate: WISE J074501.11-253829.6 = Gaia DR3 5613994603508007680, a known variable of unknown type 1.2 arcsec from the cold clump HIGALBM241.6431-0.6556, rose by about 6 mag in Pan-STARRS z between October 2010 and October 2013 and has faded only slowly since; SPHEREx still finds it 4.4 mag brighter at K in 2025-26 than 2MASS did in 1999. The colours allow at most about 1 mag of that K-band rise to come from clearing dust. We found no report of the outburst; a near-infrared spectrum is needed."
+claim: "FU Orionis-type outburst candidate: WISE J074501.11-253829.6 = Gaia DR3 5613994603508007680, a known variable of unknown type 1.2 arcsec from the cold clump HIGALBM241.6431-0.6556, rose by about 6 mag in Pan-STARRS z between October 2010 and October 2013 and has faded only slowly since; SPHEREx still finds it 4.4 mag brighter at K in 2025-26 than 2MASS did in 1999. A nebula beside it lit up at the same time, and its SPHEREx spectrum matches the FU Orionis star Gaia18dvy behind extra dust. We found no report of the outburst; a sharper near-infrared spectrum is needed."
 claim_type: "new behaviour of a catalogued source (candidate)"
 status: candidate
 kind: eruptive-young-star-candidate
@@ -23,6 +23,8 @@ images:
       label: "Pan-STARRS z, April 2012"
     - src: "findings/assets/wise-j074501-253829-puppis-fuor-candidate/panstarrs-2013.webp"
       label: "Pan-STARRS z, October 2013"
+    - src: "findings/assets/wise-j074501-253829-puppis-fuor-candidate/decam-2017.webp"
+      label: "DECam z, January 2017"
   fov_arcsec: 60
   survey: auto
   blink_surveys: ["dss2", "ps1", "unwise"]
@@ -55,15 +57,18 @@ summary_rows:
   - label: dust test
     value: "rise of 5.25 (J), 4.94 (H), 4.37 (K) mag"
     dim: "clearing dust alone would need 10.9 at J; the colours allow 0.6 to 1.05 mag at K"
+  - label: nebula
+    value: "none in November 2011, clear from April 2012"
+    dim: "6.5 arcsec south of the star; at its 2017 brightness it would have stood out by 10 times the noise in 2011"
   - label: company
     value: "cold clump HIGALBM241.6431-0.6556, 1.2 arcsec away"
     dim: "listed at 5.6 kpc; Class I source in the GLIMPSE360 list of Winston et al. (2020)"
   - label: velocity
     value: "98 +- 5 (Gaia DR3), 76 +- 4 km/s (DR4)"
-    dim: "the clump moves at about 86 km/s on the same scale"
+    dim: "the clump moves at about 86 km/s; a circular orbit at 5.6 kpc gives 79 km/s"
   - label: spectrum
     value: "water vapour, CO, water ice and CO2 ice dips"
-    dim: "SPHEREx; an ordinary star 83 arcsec away shows none"
+    dim: "SPHEREx, 0.95 to 2.42 um: misfit 21 against Gaia18dvy behind dust, 198 against an M7 giant behind dust (30 degrees of freedom)"
   - label: control
     value: "13 neighbours, 2010 to 2024: typical change 0.04 mag"
     dim: "largest 0.37 mag, a red star 102 arcsec away"
@@ -108,6 +113,14 @@ reproduce:
       label: "Recomputes the quoted numbers from the tables"
     - path: findings/code/wise-j074501-253829-puppis-fuor-candidate/analyze.py
       label: "Fetches the brightness history again from Pan-STARRS, WISE and NEOWISE"
+    - path: findings/code/wise-j074501-253829-puppis-fuor-candidate/closer_look.py
+      label: "Recomputes the nebula, spectrum, motion and distance numbers"
+    - path: findings/code/wise-j074501-253829-puppis-fuor-candidate/cloud_light.csv
+      label: "Light of the nebula and the star, 2010 to 2017"
+    - path: findings/code/wise-j074501-253829-puppis-fuor-candidate/spectra_compared.csv
+      label: "Spectrum beside Gaia18dvy, a red giant and a red dwarf"
+    - path: findings/code/wise-j074501-253829-puppis-fuor-candidate/spectrum_match.csv
+      label: "Fit of every comparison spectrum, with and without warm dust"
     - path: findings/code/wise-j074501-253829-puppis-fuor-candidate/hunt3.py
       label: "Functions for downloads and SPHEREx fits"
     - path: findings/code/wise-j074501-253829-puppis-fuor-candidate/erupt.py
@@ -135,15 +148,15 @@ reproduce:
     - path: findings/code/wise-j074501-253829-puppis-fuor-candidate/patches.csv
       label: "The 450 patches searched"
   repo: null
-  data_inputs: "WISE and NEOWISE-R single exposures (IRSA, AWS), Pan-STARRS DR2 (MAST), Gaia DR4 (ESA), ZTF and SPHEREx public images (IRSA, AWS), 2MASS"
+  data_inputs: "WISE and NEOWISE-R single exposures (IRSA, AWS), Pan-STARRS DR2 (MAST), Gaia DR4 (ESA), ZTF and SPHEREx public images (IRSA, AWS), 2MASS, VPHAS+ (ESO), DECaPS (DECam), IRTF Spectral Library"
 credit:
-  observed_by: "Pan-STARRS1, WISE and NEOWISE, Gaia, ZTF, SPHEREx, 2MASS, Herschel (Hi-GAL), Spitzer (GLIMPSE360)"
+  observed_by: "Pan-STARRS1, WISE and NEOWISE, Gaia, ZTF, SPHEREx, 2MASS, Herschel (Hi-GAL), Spitzer (GLIMPSE360), VPHAS+, DECaPS"
   measured_by: "Survey catalogues; Derek Gathright with Claude (SPHEREx photometry)"
   found_by: "Derek Gathright (@derek), with Claude (Anthropic), in a Star Hunter eruptingstar hunt"
 data:
   survey: "WISE, NEOWISE-R, Pan-STARRS1, Gaia, ZTF, SPHEREx, 2MASS"
   release: "WISE 2010; NEOWISE 2014 to 2024; Pan-STARRS DR2; Gaia DR4; SPHEREx public images to October 2026"
-  usage_rules: "Public archival data. This work has made use of data from the ESA mission Gaia, processed by the Gaia DPAC."
+  usage_rules: "Public archival data. This work has made use of data from the ESA mission Gaia, processed by the Gaia DPAC. Based in part on data products from observations made with ESO Telescopes at the La Silla Paranal Observatory (VPHAS+)."
 known_check:
   date: "2026-12-24"
   sources:
@@ -177,7 +190,15 @@ We compared 2024 with 2010 WISE and NEOWISE data for 14,087,800 stars in 450 Mil
 | Early 2024 | | 8.89 | 8.16 |
 | 2025 to 2026 | | 8.92 | 8.14 |
 
-One z reading from October 2012 (13.13) is left out of the plot, because it disagrees with its own aperture value (17.5). It was still faint in i in January 2011. Clearing dust would have brightened J far more than K. The rises were 5.25 and 4.37 mag, so dust explains at most about 1 mag at K. The SPHEREx spectrum shows water vapour and CO, as FU Orionis stars do, and ice. A faint glow south of the star appears in the 2013 image and may be a reflection nebula.
+One z reading from October 2012 (13.13) is left out, because its own aperture value disagrees (17.5).
+
+**Dust.** Clearing dust would have brightened J far more than K. The rises were 5.25 and 4.37 mag, so dust explains at most about 1 mag at K.
+
+**Nebula.** A cloud south of the star is absent in November 2011 and clear from April 2012. In r it kept 2 to 3% of the star's light from 2012 to 2017. Dust clearing only along our line of sight would have left the cloud as bright before as after.
+
+**Spectrum.** From 0.95 to 2.42 um it matches the FU Orionis star Gaia18dvy behind 0.45 mag of extra dust at K. No plain K or M giant from the IRTF library fits. A giant wrapped in warm dust can fit.
+
+**Rhythm.** The listed periods (29.5 days in Gaia, 289 days in ASAS-SN) do not stand out in Gaia DR4 once the slow fade is removed.
 
 ## Discussion
-A pulsing red giant would also show water vapour and CO, and some catalogues treat the star as one. A single rise of 6 mag followed by 13 bright years, a cold clump at the same place and a matching velocity argue against it, but do not exclude it. The Gaia parallax is too uncertain to test the distance, and the two Gaia velocities disagree. At 5.6 kpc the light we see from 0.75 to 5 um adds up to about 130 solar luminosities, before any correction for dust. A near-infrared spectrum would settle the type.
+A pulsing giant remains the main alternative. To look as faint as the star did in 1999, a giant would have to lie at least about 25 kpc away or be hidden by heavy dust, but its Gaia DR4 velocity is the one expected at about 5.6 kpc, where the cold clump is. The Gaia DR4 parallax (0.04 +- 0.06 mas) agrees with a large distance but cannot fix it; the earlier DR3 velocity is 22 km/s higher. At 5.6 kpc the light from 0.75 to 5 um adds up to about 130 solar luminosities, before any correction for dust. FU Orionis stars differ: a second one, V582 Aurigae, does not match this spectrum. A sharper near-infrared spectrum would settle the type.
