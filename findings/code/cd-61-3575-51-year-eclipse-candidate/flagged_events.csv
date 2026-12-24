@@ -1,0 +1,50 @@
+name,spectral_type,direction,year,size_mag,nights,times_own_scatter,span_days,verdict
+PER002,M4.5,fade,1985.261,0.507,6,5.66,25.0,not verified: too few plates or one plate series
+KN Cas,M1,fade,1901.688,0.511,7,5.455,0.0,not verified: too few plates or one plate series
+PER031,M2,fade,1985.261,0.516,5,8.845,25.0,not verified: too few plates or one plate series
+PER125,M2,fade,1916.544,0.618,7,4.026,0.0,not verified: too few plates or one plate series
+PER127,K5,fade,1929.275,0.793,5,14.081,25.0,"known eclipsing binary AZ Cas, found blind"
+PER127,K5,fade,1947.961,0.764,21,13.559,50.0,"known eclipsing binary AZ Cas, found blind"
+PER127,K5,fade,1975.682,0.555,5,9.861,0.0,"known eclipsing binary AZ Cas, found blind"
+PER127,K5,fade,1985.128,0.692,13,12.284,100.0,"known eclipsing binary AZ Cas, found blind"
+HD 236871,M2,fade,1933.588,0.606,8,4.913,0.0,known variable; fade seen in 4 plate series
+PER145,M3.5,fade,1948.098,0.714,8,4.217,0.0,known variable; fade seen in 3 plate series
+KK Per,M2,fade,1982.386,0.512,5,4.941,0.0,not verified: too few plates or one plate series
+HD 13658,M1,fade,1985.466,0.54,6,7.347,0.0,not verified: too few plates or one plate series
+PER200,M2,fade,1977.086,0.544,5,4.588,75.0,not verified: too few plates or one plate series
+HD 48640,K2,fade,1949.201,0.71,5,9.711,0.0,not verified: too few plates or one plate series
+HD 51478,M3,fade,1946.616,1.159,5,4.113,25.0,known pulsating variable
+CD-30 5193,K4,fade,1949.913,0.518,5,5.346,0.0,not verified: too few plates or one plate series
+[A72c] 14,M1,fade,1938.8,0.639,5,4.883,0.0,not verified: too few plates or one plate series
+HD 76181,K1,fade,1935.791,1.283,6,4.142,0.0,not verified: too few plates or one plate series
+HD 87438,K3,fade,1912.156,0.712,5,6.018,0.0,not verified: too few plates or one plate series
+HD 92632,M2,fade,1934.006,0.682,7,6.682,0.0,not verified: too few plates or one plate series
+HD 94096,M2,fade,1928.322,0.957,6,4.216,0.0,not verified: too few plates or one plate series
+HD 306159,M2,fade,1928.051,0.517,5,4.881,0.0,not verified: too few plates or one plate series
+HD 98678,M5,fade,1925.541,2.612,19,4.164,100.0,known large-amplitude variable
+HD 98678,M5,fade,1938.614,2.569,13,4.096,0.0,known large-amplitude variable
+HD 104172,K4.5,fade,1937.423,0.599,6,6.652,25.0,not verified: too few plates or one plate series
+CD-61 3575,M2,fade,1932.078,0.951,8,8.163,550.0,two flat two-year fades 51 years apart; probable eclipsing binary
+CD-61 3575,M2,fade,1983.96,0.748,6,6.425,0.0,two flat two-year fades 51 years apart; probable eclipsing binary
+IRAS 12515-6241,M3,fade,1937.964,0.941,5,4.023,0.0,one slow eight-year fade in 1933-42; possible dust fade
+HD 121518,M4,fade,1917.223,0.693,5,4.379,0.0,not verified: too few plates or one plate series
+[A72c] 154,M0,fade,1933.729,0.581,14,10.111,100.0,"plate fault: one plate series only, red neighbours faded too"
+HD 163428,K5,fade,1925.661,0.812,6,9.36,0.0,two fades; star too bright for neighbour check; unverified
+HD 163428,K5,fade,1938.529,0.744,5,8.575,25.0,two fades; star too bright for neighbour check; unverified
+LS IV +07 6,K5,fade,1949.184,0.919,5,18.376,0.0,known eclipsing binary RZ Oph
+33 Sgr,K1,fade,1912.193,0.709,5,8.499,0.0,not verified: too few plates or one plate series
+HD 339034,K3,fade,1945.765,0.579,6,4.713,25.0,known variable; fade seen in 3 plate series
+VV Cep,M2,fade,1916.246,0.66,22,5.622,375.0,"known eclipsing binary VV Cep, found blind"
+VV Cep,M2,fade,1936.985,0.992,31,8.448,400.0,"known eclipsing binary VV Cep, found blind"
+PER485,M0,fade,1983.449,0.555,5,6.851,0.0,not verified: too few plates or one plate series
+BD +60 2613,M3,fade,1985.3,0.882,5,4.851,25.0,not verified: too few plates or one plate series
+IRC +60020,M3,brightening,1986.781,0.504,5,5.178,0.0,"comparison: same rule, brighter side"
+PER073,M5,brightening,1905.946,0.764,5,5.807,50.0,"comparison: same rule, brighter side"
+PER125,M2,brightening,1983.827,0.688,12,4.485,100.0,"comparison: same rule, brighter side"
+IRC-30115,M1,brightening,1935.991,0.656,9,4.305,50.0,"comparison: same rule, brighter side"
+[W61] R 79,M2,brightening,1945.425,0.866,7,7.797,25.0,"comparison: same rule, brighter side"
+HD 143183,M3,brightening,1936.547,0.674,5,5.175,0.0,"comparison: same rule, brighter side"
+HD 164562,K5,brightening,1936.27,0.687,7,7.892,350.0,"comparison: same rule, brighter side"
+HD 339034,K3,brightening,1949.735,0.519,6,4.228,125.0,"comparison: same rule, brighter side"
+[NBM54] 61,M2,brightening,1945.355,0.638,5,4.521,0.0,"comparison: same rule, brighter side"
+PER305,M5,brightening,1911.068,0.539,6,4.215,50.0,"comparison: same rule, brighter side"
