@@ -1,0 +1,26 @@
+object,ra,dec,result,reason,iron_sigma,weakest_line_sigma,false_place_sigma,green_snr
+Gaia DR3 1792962822457594880,326.34473,21.49872,kept,iron gas in 2021 and 2024,9.92467,4.72358,-1.08002,12.13957
+Gaia DR3 1027004062899569920,129.61551,49.59434,ruled_out,not all three iron lines present,7.32171,1.1898,1.68925,20.8619
+Gaia DR3 5275120137647704960,116.93075,-65.84373,ruled_out,not all three iron lines present,6.57025,2.09679,2.81724,24.0296
+Gaia DR3 4961237639824026880,27.7973,-39.24585,scored,iron-line search of the best SDSS-V spectrum,5.82691,2.4158,0.6458,50.93066
+Gaia DR3 2644029696174113280,350.90657,-0.77456,scored,iron-line search of the best SDSS-V spectrum,5.80726,1.92082,-0.34962,22.50398
+Gaia DR3 3668983169887353856,218.33649,4.84926,scored,iron-line search of the best SDSS-V spectrum,5.34476,1.79375,0.59704,22.88311
+Gaia DR3 2642011645661093760,358.42193,-0.49278,scored,iron-line search of the best SDSS-V spectrum,5.3426,1.09981,2.07448,36.31015
+Gaia DR3 2492691408193400576,30.43189,-3.03337,scored,iron-line search of the best SDSS-V spectrum,5.2772,0.20194,-0.54376,64.75805
+Gaia DR3 875347668166310784,116.26641,28.05445,scored,iron-line search of the best SDSS-V spectrum,5.27643,0.63581,1.13741,26.67276
+Gaia DR3 940622787289701376,102.33749,36.25531,scored,iron-line search of the best SDSS-V spectrum,5.24701,1.46208,2.28454,26.45792
+Gaia DR3 2545499366832638848,3.70339,0.34091,scored,iron-line search of the best SDSS-V spectrum,5.23343,2.0327,1.12166,21.89105
+Gaia DR3 2015730479614838784,350.66726,61.80779,scored,iron-line search of the best SDSS-V spectrum,4.69823,2.26564,1.29607,23.80855
+Gaia DR3 4400264883189120256,234.14549,-5.87771,scored,iron-line search of the best SDSS-V spectrum,4.4816,-0.13778,0.4706,27.32718
+Gaia DR3 5673721037184764416,149.83619,-17.1023,scored,iron-line search of the best SDSS-V spectrum,4.15179,0.78735,-0.4946,38.68642
+Gaia DR3 5863222828333508224,195.50148,-62.56249,scored,iron-line search of the best SDSS-V spectrum,4.04498,1.78968,2.13274,20.29038
+Gaia DR3 2855484611335538304,6.70133,25.97384,scored,iron-line search of the best SDSS-V spectrum,3.99327,0.89773,0.85365,27.97976
+Gaia DR3 718385060383750784,135.14828,36.54275,scored,iron-line search of the best SDSS-V spectrum,3.88013,0.99324,1.36868,36.22528
+Gaia DR3 2186529337429995904,307.2948,54.93184,scored,iron-line search of the best SDSS-V spectrum,3.77772,0.15074,0.76652,23.07487
+Gaia DR3 4013354399299869056,183.99171,29.29822,scored,iron-line search of the best SDSS-V spectrum,3.6845,0.99998,1.15949,22.52709
+Gaia DR3 1481364628764195072,216.76353,37.35283,scored,iron-line search of the best SDSS-V spectrum,3.6687,-0.59622,0.44216,35.58113
+Gaia DR3 3126624316184360576,99.82192,1.22498,scored,iron-line search of the best SDSS-V spectrum,3.62239,0.55787,0.9581,19.42945
+Gaia DR3 2801998662040515968,13.65447,22.0425,scored,iron-line search of the best SDSS-V spectrum,3.38712,1.14959,0.66749,27.54319
+Gaia DR3 3835188955314548352,150.56081,1.1405,scored,iron-line search of the best SDSS-V spectrum,3.29021,0.60859,0.60803,30.80997
+Gaia DR3 2840710336151025792,350.55233,24.10301,scored,iron-line search of the best SDSS-V spectrum,3.24743,0.70255,0.47927,27.03089
+Gaia DR3 5508021817379514880,104.90803,-50.09119,scored,iron-line search of the best SDSS-V spectrum,3.0885,1.45743,0.48464,24.92283
