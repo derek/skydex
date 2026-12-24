@@ -63,7 +63,7 @@ summary_rows:
     dim: "within 1.1 sigma; their stars also helped set the star-size scale"
   - label: not settled
     value: "alone or not"
-    dim: "a distant host star would be missed"
+    dim: "small host stars ruled out within 3 to 10 au, not farther out"
 viewer_data:
   plot:
     mode: timeseries
@@ -98,6 +98,12 @@ reproduce:
       label: "The lens curves used by the fits"
     - path: findings/code/kmtnet-short-lenses-crossing-giants/star_sizes.py
       label: "Star sizes, lens sizes and masses"
+    - path: findings/code/kmtnet-short-lenses-crossing-giants/host_search.py
+      label: "Searches for a host star around the three smallest lenses"
+    - path: findings/code/kmtnet-short-lenses-crossing-giants/host_noise.py
+      label: "Tests whether hints of a host star are noise"
+    - path: findings/code/kmtnet-short-lenses-crossing-giants/lens_masses.py
+      label: "Weighs the lenses with a Milky Way model"
     - path: findings/code/kmtnet-short-lenses-crossing-giants/screen_short.py
       label: "The first pass over all the events"
     - path: findings/code/kmtnet-short-lenses-crossing-giants/starts.csv
@@ -152,4 +158,4 @@ The low mass is for a lens at 4 kpc, the high one for a lens inside the bulge.
 All five curves are symmetric to 3 percent or better, which argues against flares.
 
 ## Discussion
-No lens is inside the gap; all five lie above it. In KMT-2021-BLG-2019 and KMT-2025-BLG-1134 the share of unlensed light is uncertain, and the first star is so red that its size is the least certain. KMT-2022-BLG-2042 looked like a sixth, but its signal vanished in the careful fit. About 30 weaker cases were not followed up. High-resolution images some years from now could look for host stars.
+No lens is inside the gap; all five lie above it. In KMT-2021-BLG-2019 and KMT-2025-BLG-1134 the share of unlensed light is uncertain, and the first star is so red that its size is the least certain. KMT-2022-BLG-2042 looked like a sixth, but its signal vanished in the careful fit. About 30 weaker cases were not followed up. For the three smallest, we also fitted a host star 30 to 300 times heavier than the lens. For a star of 0.1 to 0.7 Suns, nearly every direction is ruled out within about 5 to 10 au (3184) or 3 to 6 au (the others), as seen on the sky. Weak preferences for a wider host (delta chi2 34 to 57) look like camera or star variations. A Milky Way model puts the chance of a mass under 13 Jupiters at 48 to 90 percent for 3184, 68 to 97 for 2019 and 74 to 98 for 1134, depending on how common light objects are. High-resolution images some years from now could look for host stars.
