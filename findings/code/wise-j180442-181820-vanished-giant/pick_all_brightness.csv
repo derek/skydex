@@ -73,10 +73,10 @@ year,band,mag,normal_mag,kind,source,dimming_mag
 2019.22,W1,11.73,7.92,at least this faint (blended light of neighbours),NEOWISE,3.81
 2019.22,W2,11.32,7.95,at least this faint (blended light of neighbours),NEOWISE,3.37
 2019.3,Ks,13.756,8.32,detection,"VISTA VVVX pictures, this work",5.436
-2019.67,W1,10.7,7.92,detection,NEOWISE,2.78
-2019.67,W2,10.21,7.95,detection,NEOWISE,2.26
-2020.22,W1,8.63,7.92,detection,NEOWISE,0.71
-2020.22,W2,8.55,7.95,detection,NEOWISE,0.6
+2019.67,W1,11.19,7.92,detection (neighbours' light taken off),NEOWISE,3.27
+2019.67,W2,10.66,7.95,detection (neighbours' light taken off),NEOWISE,2.71
+2020.22,W1,8.69,7.92,detection (neighbours' light taken off),NEOWISE,0.77
+2020.22,W2,8.64,7.95,detection (neighbours' light taken off),NEOWISE,0.69
 2020.307,i (ZTF),17.886,16.81,detection,"ZTF DR, SNAD, 3 nights",1.076
 2020.323,i (ZTF),17.863,16.81,detection,"ZTF DR, SNAD, 5 nights",1.053
 2020.38,i (ZTF),17.981,16.81,detection,"ZTF DR, SNAD, 4 nights",1.171

@@ -2,7 +2,7 @@
 id: wise-j180442-181820-vanished-giant
 name: "WISE J180442.80-181820.8"
 short_description: "A red giant that lost over 99% of its light for years, equally in every infrared colour, then came back"
-claim: "Long, deep, colour-free dimming of a likely red giant: WISE J180442.80-181820.8 was at its normal brightness in 1998 to May 2012, 1.1 mag fainter in April 2013 and 5.0 mag fainter at 0.96 um in April 2014. In 2017 VISTA pictures put it 5.78, 5.78 and 5.76 mag below its 2MASS brightness in J, H and Ks, a factor of about 200 in each. It recovered from September 2019 to September 2020 and has stayed at its old brightness since."
+claim: "Long, deep, colour-free dimming of a likely red giant: WISE J180442.80-181820.8 was at its normal brightness in 1998 to April 2012, 1.1 mag fainter in April 2013 and 5.0 mag fainter at 0.96 um in April 2014. In 2017 VISTA pictures put it 5.78, 5.78 and 5.76 mag below its 2MASS brightness in J, H and Ks, a factor of about 200 in each. It recovered from September 2019 to September 2020 and has stayed at its old brightness since."
 claim_type: "new behaviour of a catalogued source (candidate)"
 status: candidate
 kind: long-deep-dimming-giant-candidate
@@ -41,11 +41,11 @@ summary_rows:
     value: "J 5.78, H 5.78, Ks 5.76 mag"
     dim: "205, 206 and 201 times fainter than 2MASS in 1999"
   - label: fade
-    value: "normal May 2012, 1.1 mag down April 2013, 5.0 mag down April 2014"
+    value: "normal April 2012, 1.1 mag down April 2013, 5.0 mag down April 2014"
     dim: "Pan-STARRS z and y"
   - label: return
-    value: "2.8 mag down September 2019, 0.7 in March 2020, 0.06 in September 2020"
-    dim: "NEOWISE 3.4 um; ZTF i follows the last part"
+    value: "3.3 mag down September 2019, 0.8 in March 2020, 0.06 in September 2020"
+    dim: "NEOWISE 3.4 um, light of close neighbours taken off; ZTF i follows the last part"
   - label: length
     value: "at least 1 mag down from April 2013 or earlier to at least September 2019"
     dim: "more than six years"
@@ -87,7 +87,7 @@ viewer_data:
       - label: "3.4 um (WISE, NEOWISE)"
         color: "#C2410C"
         style: points
-        points: [[2010.25, 0.06], [2019.67, 2.78], [2020.22, 0.71], [2020.67, 0.06], [2021.22, 0.04], [2021.67, -0.02], [2022.22, -0.06], [2022.67, 0.01], [2023.22, 0.00], [2023.67, 0.05], [2024.22, -0.01]]
+        points: [[2010.25, 0.06], [2019.67, 3.27], [2020.22, 0.77], [2020.67, 0.06], [2021.22, 0.04], [2021.67, -0.02], [2022.22, -0.06], [2022.67, 0.01], [2023.22, 0.00], [2023.67, 0.05], [2024.22, -0.01]]
       - label: "3.4 um, at least this faint (NEOWISE, blended)"
         color: "#9CA3AF"
         style: points
@@ -109,6 +109,8 @@ reproduce:
       label: "Eight steady neighbours in the same pictures"
     - path: findings/code/wise-j180442-181820-vanished-giant/pick_ztf_i.csv
       label: "ZTF i-band readings"
+    - path: findings/code/wise-j180442-181820-vanished-giant/neowise_exposures.csv
+      label: "NEOWISE single exposures at the star, 2014 to 2024"
     - path: findings/code/wise-j180442-181820-vanished-giant/pick_spherex.csv
       label: "SPHEREx measurements, 86 images"
     - path: findings/code/wise-j180442-181820-vanished-giant/vista_images.csv
@@ -151,18 +153,21 @@ The star turned up in a search for young stars that brightened between the 2014 
 ## Results
 | When | Fainter than normal by | Where |
 | --- | --- | --- |
-| 1998 to May 2012 | 0 | DENIS, 2MASS, WISE, Pan-STARRS |
+| 1998 to April 2012 | 0 | DENIS, 2MASS, WISE, Pan-STARRS |
 | April 2013 | 1.1 (y), 1.3 (z) | Pan-STARRS |
 | July 2013 | 2.3 (i) | Pan-STARRS |
 | April 2014 | 5.0 (y) | Pan-STARRS |
 | Mid 2016 | 4.9 (Ks) | VISTA |
 | Mid 2017 | 5.78 (J), 5.78 (H), 5.76 (Ks) | VISTA |
 | April 2019 | 5.4 (Ks) | VISTA |
-| September 2019 | 2.8 (3.4 um) | NEOWISE |
-| March 2020 | 0.7 (3.4 um) | NEOWISE |
+| September 2019 | 3.3 (3.4 um), 2.7 (4.6 um) | NEOWISE |
+| March 2020 | 0.8 (3.4 um), 0.7 (4.6 um) | NEOWISE |
+| April to August 2020 | 1.1 to 0.2 (i), with dips near 23 May and 23 July | ZTF |
 | Since September 2020 | 0 | NEOWISE, ZTF, SPHEREx |
 
-From 2014 to early 2019 NEOWISE saw only the blended light of neighbours near this place, so those points are limits. The faint VISTA source lies within about 0.2 arcsec of the star's position and has the star's own colours.
+From 2014 to early 2019 NEOWISE saw only the blended light of neighbours near this place, so those points are limits. The faint VISTA source lies within about 0.2 arcsec of the star's position and has the star's own colours. The September 2019 and March 2020 NEOWISE values have that steady neighbour light taken off.
+
+A straight line through the 2013 and 2014 readings, in magnitudes, starts near December 2012. The last normal reading is from 20 April 2012, and no picture we found fills the gap. So the event lasted about 7.8 years, with a slow fall and a faster return.
 
 ## Discussion
-Ordinary interstellar dust that dims Ks by 5.8 magnitudes would dim J by about 15, so the screen must be opaque or made of large grains. Pulsation does not change a giant 200 times at 2.15 um, and a star that wraps itself in new dust should redden and glow at 3 to 5 um. The light that was left could be starlight scattered around the screen or leaking past its edge. The giant label rests on colours alone (J-Ks 2.50, bright at 2 um, no warm dust), and Gaia has no entry at its place, so its distance is unknown. The repeat time, if any, is unknown too.
+Ordinary interstellar dust that dims Ks by 5.8 magnitudes would dim J by about 15, so the screen must be opaque or made of large grains. Pulsation does not change a giant 200 times at 2.15 um, and a star that wraps itself in new dust should redden and glow at 3 to 5 um. The light that was left could be starlight scattered around the screen or leaking past its edge. The giant label rests on colours alone (J-Ks 2.50, bright at 2 um, no warm dust), and Gaia has no entry at its place, so its distance is unknown. No repeat is seen: readings from 1980 to 2026 leave no room for one every 22 years or less. The two dips in 2020 could be structure in the screen or the star's own small changes.
