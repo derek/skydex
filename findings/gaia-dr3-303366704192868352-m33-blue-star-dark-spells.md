@@ -158,7 +158,8 @@ known_check:
     - "ALeRCE (ZTF alerts): no object within 15 arcsec"
     - "Web, arXiv, OpenAlex and Astronomer's Telegram searches for the star's name and for similar events in M33; NED; Gaia Science Alerts (27,078 alerts, none within 20 arcsec)"
     - "Recent M33 papers searched for this star: LBV candidates (arXiv 2603.10508), LBV distribution (2503.16349), evolved massive stars (2507.19249), Wolf-Rayet stars (2610.33163)"
-    - "Not checked: SIMBAD (offline on every try, 24 December 2026), live TNS, other alert brokers"
+    - "SIMBAD (IDIA mirror in South Africa, 24 December 2026): the star is not listed under its LGGS or Gaia DR3 name, and nothing is listed within 9 arcsec; none of the papers on the 7 objects within 20 arcsec has a title about such fades"
+    - "Not checked: live TNS (refused us), other alert brokers"
   result: "No earlier report of the dark spells found. The source is catalogued as a blue star (Massey et al. 2006, LGGS). Gaia DR4 flags it as variable, but its 64 visits from 2015 to 2019 show no dips. Hartman et al. 2006 list a variable (221029) 0.86 arcsec away, seen in g only; we did not fetch its light curve, and our CFHT measurements from the same years show no dark spell."
 reported_to: "Star Hunter; no astronomical authority yet"
 ---
