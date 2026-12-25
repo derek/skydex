@@ -103,6 +103,8 @@ reproduce:
       label: "SPHEREx measurements, 363 images"
     - path: findings/code/wise-j103207-580233-carina-climber/spectrum_binned_with_neighbours.csv
       label: "Spectrum of the star and its neighbours"
+    - path: findings/code/wise-j103207-580233-carina-climber/after_the_top_comparison.csv
+      label: "Change at 3.4 and 4.6 um after the top: this star, three young-star outbursts and one merger"
     - path: findings/code/wise-j103207-580233-carina-climber/neighbours_neowise.csv
       label: "Eight steady neighbours"
     - path: findings/code/wise-j103207-580233-carina-climber/brightened_142_stars.csv
@@ -120,13 +122,14 @@ data:
   release: "NEOWISE 2014 to 2024; VVVX 2018 to 2019; SPHEREx public images to July 2026"
   usage_rules: "Public archival data"
 known_check:
-  date: "2026-12-24"
+  date: "2026-12-25"
   sources:
     - "Skydex: every finding, by name and position"
     - "VizieR: 184 catalogue tables whose sky coverage (CDS MOC server) includes the star, each queried alone (B/assocdata/obscore did not answer)"
     - "VSX; VarWISE; the published list of eruptive young stars (JKAS 58, 209); Gaia alerts; TNS"
     - "Text of arXiv 2504.21237, 2406.18303, 2501.03929, 2610.19018, 2401.14464 and 2609.27039; web search"
-    - "Couldn't check: SIMBAD (did not answer); the full tables of arXiv 2504.21237 and 2609.27039"
+    - "SIMBAD, through the copy kept by the CfA name resolver (25 Dec 2026): young star candidate, one reference (the SPICY catalogue)"
+    - "Couldn't check: the live SIMBAD site and its mirror (did not answer); the full tables of arXiv 2504.21237 and 2609.27039"
   result: "Catalogued as a young star candidate (SPICY 7148), and at this position in a WISE variability list built on data before the climb (J/MNRAS/503/3975) and in a WISE anomaly list (J/A+A/606/A39). No published report of the brightening was found."
 reported_to: "Star Hunter report 165; no astronomical authority yet"
 ---
@@ -153,4 +156,4 @@ We compared the 2014 and 2024 NEOWISE exposures in random Milky Way patches: 462
 The SPHEREx value at 3.4 um rests on few usable images, because the star is bright enough there to trip the overflow flag. The star's position moved by no more than 0.2 arcsec as it brightened. The nearest Gaia star, 4.4 arcsec away, has K 14.05 and cannot supply the light. The spectrum dips at 3.0 um (water ice) and 4.27 um (CO2 ice); nearby stars do not show the dips.
 
 ## Discussion
-Clearing dust alone would brighten 2.15 um far more than 4.6 um, so it does not fit by itself, though dust may play a part. A plateau of about three years argues against a red giant. A stellar merger or another kind of slow outburst is not ruled out. The ice may lie in the surrounding cloud and not around the star. A spectrum near 2.2 um, showing either CO absorption or hydrogen and CO emission, would show whether gas is pouring onto the star.
+Clearing dust alone would brighten 2.15 um far more than 4.6 um, so it does not fit by itself, though dust may play a part. A plateau of about three years argues against a red giant. After reaching its top the star changed by only 0.10 mag at 4.6 um in 2.5 years. In the same NEOWISE data the young-star outburst Gaia18dvy, which has a similar slow climb and jump, changed by -0.15 mag in 2.5 years, while the merger V1309 Sco faded by 3.0 mag between 1.5 and 5.5 years after its outburst (after_the_top_comparison.csv). That favours a young-star outburst, but it rests on one merger, so a merger or another kind of slow outburst is not ruled out. The ice may lie in the surrounding cloud and not around the star. A spectrum near 2.2 um, showing either CO absorption or hydrogen and CO emission, would show whether gas is pouring onto the star.
