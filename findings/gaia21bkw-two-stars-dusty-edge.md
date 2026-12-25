@@ -2,7 +2,7 @@
 id: gaia21bkw-two-stars-dusty-edge
 name: "Gaia21bkw (NSV 15700)"
 short_description: "A young star in Perseus whose jumps in light look like two stars coming out in turn from behind a dusty edge"
-claim: "Candidate explanation for a known variable: the brightening of the young star Gaia21bkw = NSV 15700 = Gaia DR3 121404294367988608 in NGC 1333, so far read as accretion bursts, follows the pattern of two stars on a 377 +- 3 day eccentric orbit (e = 0.41 +- 0.04) emerging in turn from behind a moving opaque edge, like KH 15D. ZTF r shows four levels: 20.21 (both hidden), 19.00 (star A), 18.12 (star B) and 17.82 (both). The light of A plus the light of B, with the steady glow counted once, predicts 17.83 for the last level. Gaia G gives 16.84 predicted and 16.84 measured. A model fitted to ZTF nights before mid 2023 forecasts 136 later nights to 0.08 mag (median). With the timing fixed, it also fits NEOWISE from 2014 to 2024, SPHEREx in 2025 and 2026 and Gaia DR4 photometry from 2014 to 2019. No spectrum yet shows two stars. We found no earlier report of this explanation."
+claim: "Candidate explanation for a known variable: the brightening of the young star Gaia21bkw = NSV 15700 = Gaia DR3 121404294367988608 in NGC 1333, so far read as accretion bursts, follows the pattern of two stars on a 377 +- 3 day eccentric orbit (e = 0.41 +- 0.04) emerging in turn from behind a moving opaque edge, like KH 15D. ZTF r shows four levels: 20.21 (both hidden), 19.00 (star A), 18.12 (star B) and 17.82 (both). The light of A plus the light of B, with the steady glow counted once, predicts 17.83 for the last level. Gaia G gives 16.84 predicted and 16.84 measured. A model fitted to ZTF nights before mid 2023 forecasts 136 later nights to 0.08 mag (median). With the timing fixed, it also fits NEOWISE from 2014 to 2024, SPHEREx in 2025 and 2026 and Gaia DR4 photometry from 2014 to 2019. No spectrum yet shows two stars. A closer look on 25 December 2026 left it undecided: the published spectra fit accretion bursts better (the photospheric CO bands nearly vanish in the brighter state), while the fixed levels and the timing fit two stars better. We found no earlier report of this explanation."
 claim_type: "new explanation of a known variable (candidate)"
 status: candidate
 kind: circumbinary-disk-occultation-candidate
@@ -67,6 +67,18 @@ summary_rows:
   - label: published reading
     value: "accretion bursts"
     dim: "Giannini et al., arXiv 2601.10404"
+  - label: published spectra (closer look)
+    value: "CO bands deep when faint, nearly gone when bright"
+    dim: "favours bursts or hot dust: the added light is mostly a smooth glow, not a bare star"
+  - label: rise by wavelength, first step
+    value: "3.0 times at 0.64 um, 3.5 at 2.2 um, 8.5 at 4.6 um"
+    dim: "the added light is redder than the faint state"
+  - label: fixed-level control
+    value: "0.11 for this star; 0.19 to 0.36 for 15 others"
+    dim: "scatter left by four fixed levels, as a share of all scatter, Gaia G; the 16 stars of Giannini et al."
+  - label: position by state
+    value: "same to under 0.1 arcsec"
+    dim: "ZTF alert positions; the companion 2 arcsec away is not the second light"
   - label: what it needs
     value: "spectra spread over one 377 day orbit"
     dim: "two stars would show two sets of lines moving in opposite directions"
@@ -120,6 +132,16 @@ reproduce:
       label: "SPHEREx brightness in the WISE 4.6 um band"
     - path: findings/code/gaia21bkw-two-stars-dusty-edge/spherex_images.csv
       label: "SPHEREx measurements, 209 images"
+    - path: findings/code/gaia21bkw-two-stars-dusty-edge/erupt10_dig.py
+      label: "Closer look: position by state, rise by wavelength, fixed-level control"
+    - path: findings/code/gaia21bkw-two-stars-dusty-edge/ztf_alerts_all.csv
+      label: "ZTF alert photometry and positions, g and r, to December 2026"
+    - path: findings/code/gaia21bkw-two-stars-dusty-edge/dig_control_levels.csv
+      label: "Fixed-level control on 16 stars"
+    - path: findings/code/gaia21bkw-two-stars-dusty-edge/dig_rise_by_colour.csv
+      label: "Rise of each step by wavelength"
+    - path: findings/code/gaia21bkw-two-stars-dusty-edge/dig_position_by_state.csv
+      label: "ZTF position in each state"
     - path: findings/code/gaia21bkw-two-stars-dusty-edge/model_parameters.csv
       label: "The 11 fitted numbers and their errors"
     - path: findings/code/gaia21bkw-two-stars-dusty-edge/neighbours_neowise.csv
@@ -143,13 +165,14 @@ data:
   release: "ZTF public light curves to September 2025 and alerts to December 2026; Gaia DR4; NEOWISE 2014 to 2024; SPHEREx public images to August 2026"
   usage_rules: "Public archival data. We acknowledge ESA Gaia, DPAC and the Photometric Science Alerts Team (http://gsaweb.ast.cam.ac.uk/alerts)."
 known_check:
-  date: "2026-12-24"
+  date: "2026-12-25"
   sources:
     - "Skydex: every finding, by name and Gaia ID"
     - "VSX, the published list of eruptive young stars (JKAS 58, 209), Park et al. 2021 (J/ApJ/920/132) and other VizieR tables at the position"
     - "Text of papers on this star and on similar systems: arXiv 2601.10404, 2612.28677, 2601.16828, 2605.08470, 2606.18971, and papers on KH 15D and Bernhard systems; arXiv and web search"
-    - "Couldn't check: SIMBAD (did not answer); the WISE Transients Project table"
-  result: "The star and its brightening are known: classical T Tauri star NSV 15700 in VSX, Gaia alert of 19 March 2021, listed as a burst by Park et al. 2021 and explained as accretion bursts by Giannini et al. (arXiv 2601.10404). No report of repeating levels, a 377 day period or a circumbinary edge was found."
+    - "SIMBAD (South African mirror, 25 December 2026): 2MASS J03285694+3116222, young stellar object, M2.5; titles of all 49 linked papers read"
+    - "Couldn't check: the WISE Transients Project table"
+  result: "The star and its brightening are known: classical T Tauri star NSV 15700 in VSX, Gaia alert of 19 March 2021, listed as a burst by Park et al. 2021 and explained as accretion bursts by Giannini et al. (arXiv 2601.10404). No report of repeating levels, a 377 day period, a close pair or a circumbinary edge was found, in SIMBAD's 49 papers either."
 reported_to: "Star Hunter report 191; no astronomical authority yet"
 ---
 
@@ -181,12 +204,14 @@ The model has two stars on one Kepler orbit and a straight, soft, opaque edge th
 ![Light in each state, added up](findings/assets/gaia21bkw-two-stars-dusty-edge/sum-test.webp)
 
 ## Discussion
-**Bursts.** Accretion bursts need not return to the same levels, add up, or keep to an orbit. They are not ruled out: the stronger accretion lines of March 2023 are real, though a star that comes out of hiding also makes lines look stronger. Both could happen.
+**Bursts, after a closer look (25 December 2026).** Neither reading wins. For bursts: in the spectra of Giannini et al. the CO bands and the Na I lines of the photosphere are deep in the faint state (15 October 2021) and nearly gone in the brighter state (28 February 2023), so most of the added light is a smooth continuum and not a second bare photosphere. The steps are also larger in the infrared: 3.0 times at 0.64 um, 3.5 times at 2.2 um and 8.5 times at 4.6 um for the first step. For two stars: accretion bursts need not return to the same levels, add up, or keep to an orbit. Among the 16 stars of Giannini et al., this one is the most step-like in Gaia G (four fixed levels leave 0.11 of the scatter, against 0.19 to 0.36 for the others). It has stayed at the "both in view" level for 221 ZTF alert nights since mid 2024, with 0.09 mag of scatter and no drift. Between the two infrared spectra the J-band light rose 2.8 times and the hydrogen lines Pa-gamma and Pa-beta 3.4 +- 1.4 and 5.8 +- 1.7 times, about what uncovering alone would give. Two stars can still fit if each carries its own hot inner dust that emerges with it; public data cannot test that.
+
+**Radial velocity.** The one public measurement (APOGEE, January 2014, 15.3 km/s, one set of lines) matches the cluster. The model puts the brighter star only 2 to 5 km/s from the system's speed then, so it does not decide. Gaia DR3 gives RUWE 1.05.
 
 **One star.** One star behind patchy dust would not give two different bright levels whose light adds up.
 
 **Seasons.** The period is close to a year, so ground telescopes miss the same part of each cycle. The space telescopes, which look at other times of the year, see the same steps.
 
-**Limits.** The Gaia sum test rests on few readings. Scatter around the model, about 0.13 mag in ZTF, is larger than the errors, as expected for young stars. The edge need not be straight or steady, so the shape of the orbit depends on the model. The published companion about 2 arcsec away is too far out to be one of the two stars. A 1955 photographic plate may show the star brighter than in 2010, but the colour corrections are too uncertain to say.
+**Limits.** The Gaia sum test rests on few readings. Scatter around the model, about 0.13 mag in ZTF, is larger than the errors, as expected for young stars. The edge need not be straight or steady, so the shape of the orbit depends on the model. The published companion about 2 arcsec away is too far out to be one of the two stars, and the ZTF position is the same in every state to under 0.1 arcsec. We could not get the 2014 KMOS spectra of the star and that companion (archive offline). A 1955 photographic plate may show the star brighter than in 2010, but the colour corrections are too uncertain to say.
 
 **Test.** Spectra spread over one 377 day orbit should show two sets of lines moving in opposite directions. The model also says that both stars stay in view for now, with no more large steps until the edge returns.
