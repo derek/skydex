@@ -105,6 +105,12 @@ reproduce:
       label: "All 16 stars that brightened, with verdicts"
     - path: findings/code/wise-j064820-023608-ice-wrapped-climber/patches.csv
       label: "The 12 patches"
+    - path: findings/code/wise-j064820-023608-ice-wrapped-climber/closer_look.py
+      label: "Closer look, 25 Dec 2026: comparison with known outbursts and merger remnants"
+    - path: findings/code/wise-j064820-023608-ice-wrapped-climber/comparison_histories.csv
+      label: "NEOWISE histories of the star, four growth bursts and two merger remnants"
+    - path: findings/code/wise-j064820-023608-ice-wrapped-climber/light_before_climb.csv
+      label: "The star's brightness before the climb, 3.4 to 70 um"
   repo: null
   data_inputs: "NEOWISE-R single exposures (IRSA, AWS), AllWISE, Spitzer GLIMPSE360, SPHEREx public images (IRSA), CatWISE2020"
 credit:
@@ -116,12 +122,12 @@ data:
   release: "NEOWISE 2014 to 2024; SPHEREx public images to October 2026"
   usage_rules: "Public archival data"
 known_check:
-  date: "2026-12-24"
+  date: "2026-12-25"
   sources:
     - "Skydex: every finding, by name and position"
     - "VizieR: the 244 catalogue tables whose sky coverage (CDS MOC server) includes the star, each queried alone (243 answered; B/assocdata did not)"
     - "VSX; the published list of eruptive young stars; VarWISE; WISE-VAULT; SPICY (does not cover this longitude)"
-    - "SIMBAD (CfA copy): IRAS 06458-0233, far-infrared source, two references; it stopped answering before the references could be read"
+    - "SIMBAD (South African mirror, 25 Dec 2026): no object at the WISE position; the nearest is IRAS 06458-0233, a far-infrared source 24 arcsec away, whose two references are the IRAS Point Source Catalog and Clarke et al. 2023. Neither reports a brightening"
     - "Clarke et al. 2022 (arXiv 2211.02422); web search for reports of an outburst"
     - "Couldn't check: the unTimely mid-infrared variable catalogue (arXiv 2511.22071), not online yet"
   result: "Catalogued as an infrared source and as a protostellar clump (98.6 Msun, 62 Lsun) in G214.5-1.8. No published report of the brightening was found."
@@ -149,5 +155,10 @@ We compared 226,176 stars in 12 random Milky Way patches between the 2014 and 20
 
 The neighbours changed by less than 0.5 mag and match their catalogue brightness to 0.25 mag in SPHEREx. The spectrum climbs from about 4 mJy at 2.7 um to 129 mJy at 5 um, with a dip to 0.3 mJy at 3.0 um from water ice, and weaker dips from CO2 ice (4.27 um) and CO ice (4.67 um).
 
+Closer look, 25 Dec 2026. In 2010, before the climb, the source was already very red: 16.96, 12.86, 8.15 and 4.54 mag at 3.4, 4.6, 12 and 22 um in AllWISE, and it lies 5 arcsec from S1, one of only 15 Herschel 70 um sources in the cloud (0.69 Jy; Clarke et al. 2023). Measured the same way, the growth burst Gaia18dvy gained 2.53 mag at 4.6 um from 2014 to 2024 and this source 2.67 mag, both becoming about 0.3 mag bluer in W1-W2. The merger remnants V1309 Sco (2008) and V4332 Sgr (1994) faded by 0.24 and 0.12 mag over the same years.
+
 ## Discussion
+A merger of two stars is the main rival to a growth burst. It is now disfavoured but not ruled out: the source was a buried far-infrared protostar candidate before it brightened, the chance of an unrelated star lying within 6 arcsec of one of the cloud's 15 such sources is under 1 in 1,000, and a climb of at least 13 years followed by three level years resembles slow FU Orionis-type rises more than published merger outbursts, which mostly peak and fade within about three years. No Galactic merger was caught rising by NEOWISE, so that comparison rests on remnants and on the literature.
+
+
 The nearly equal rise in both colours argues against clearing dust, and the ices argue against an evolved red giant or a background galaxy. A change in the shape of the cocoon, letting more light out, is not ruled out. The distance is that of the cloud. A spectrum near 2.2 um, showing either CO absorption or hydrogen and CO emission, would show whether gas is pouring onto the star.
