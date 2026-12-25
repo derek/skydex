@@ -1,0 +1,1466 @@
+object,ra,dec,result,reason,radius_deg,stars,label,rise_mag,w1_2014,w1_2024,w2_first,w2_brightest,w2_last,patch,search
+WISE J142139.40-605232.4,215.414153,-60.875672,known,in the list of outbursting young stars,,,climbed,4.05,12.75,11.48,,,,10399,card
+WISE J142359.63-603838.4,215.998461,-60.644007,couldnt_check,too few half-years with readings,,,too few,3.86,12.12,11.59,,,,10399,card
+WISE J141511.79-614939.8,213.799107,-61.827716,ruled_out,flat history: neighbours mixed up,,,flat,3.54,12.07,11.96,,,,10399,card
+WISE J142222.22-611034.7,215.592595,-61.176297,scored,"climbed; already in an earlier hunt's table, no closer look here",,,climbed,1.0,11.55,10.52,,,,10399,card
+WISE J154057.68-543534.2,235.240326,-54.592845,known,Gaia22doh in VSX,,,too few,3.55,4.13,11.95,,,,10454,card
+WISE J153522.87-545144.0,233.845285,-54.862213,ruled_out,went up and down,,,up and down,2.42,8.7,7.45,,,,10454,card
+WISE J153929.76-553110.8,234.873991,-55.519667,scored,"climbed; already in an earlier hunt's table, no closer look here",,,climbed,1.95,11.73,9.6,,,,10454,card
+WISE J154111.91-544655.9,235.299632,-54.782192,known,Gaia22czf in VSX,,,climbed,1.66,11.16,9.48,,,,10454,card
+WISE J153938.51-550937.1,234.910476,-55.160313,scored,"climbed; already in an earlier hunt's table, no closer look here",,,climbed,1.48,10.44,8.95,,,,10454,card
+WISE J170915.57-461124.8,257.314889,-46.190216,scored,"climbed; already in an earlier hunt's table, no closer look here",,,climbed,1.25,10.04,8.7,,,,10593,card
+WISE J225427.12+604852.4,343.612998,60.814551,ruled_out,flat history: neighbours mixed up,,,flat,6.06,9.45,9.44,,,,3578,card
+WISE J225002.80+601843.7,342.511666,60.312136,couldnt_check,too few half-years with readings,,,too few,4.24,11.2,11.2,,,,3578,card
+WISE J225456.04+604946.5,343.733497,60.829591,couldnt_check,too few half-years with readings,,,too few,3.84,11.71,11.67,,,,3578,card
+WISE J225208.11+604008.3,343.033777,60.668982,known,Gaia20cek in VSX (hot star with a disc),,,climbed,1.26,8.8,7.5,,,,3578,card
+WISE J225839.48+602701.5,344.664518,60.45043,scored,"climbed; already in an earlier hunt's table, no closer look here",,,climbed,1.08,12.96,11.89,,,,3578,card
+WISE J194356.97+230220.7,295.987389,23.039094,scored,"climbed; already in an earlier hunt's table, no closer look here",,,climbed,1.63,13.44,11.77,,,,3588,card
+WISE J194303.49+224242.4,295.764542,22.711788,scored,"climbed; already in an earlier hunt's table, no closer look here",,,climbed,1.34,11.55,10.21,,,,3588,card
+WISE J194322.79+232848.8,295.844954,23.48022,scored,"climbed; already in an earlier hunt's table, no closer look here",,,climbed,1.0,10.44,9.43,,,,3588,card
+WISE J072258.83-155139.2,110.74512,-15.860892,scored,"climbed; already in an earlier hunt's table, no closer look here",,,climbed,2.01,12.13,10.12,,,,5384,card
+WISE J181652.93-183944.1,274.220536,-18.662247,scored,"climbed; already in an earlier hunt's table, no closer look here",,,climbed,1.76,14.09,12.25,,,,7273,card
+WISE J181447.28-194617.7,273.696996,-19.771586,ruled_out,went up and down,,,up and down,1.15,8.34,7.17,,,,7273,card
+WISE J181202.19-192822.2,273.00913,-19.472823,scored,"climbed; already in an earlier hunt's table, no closer look here",,,climbed,1.12,9.71,8.6,,,,7273,card
+WISE J181640.07-195156.6,274.166957,-19.865716,known,"V7995 Sgr in VSX, listed outburst",,,climbed,1.08,9.86,8.76,,,,7273,card
+WISE J193129.61+182705.5,292.87339,18.451536,couldnt_check,too few half-years with readings,,,too few,3.89,12.53,11.63,,,,7679,card
+WISE J192853.21+171456.8,292.221727,17.24911,known,in the list of outbursting young stars,,,climbed,2.19,13.18,10.99,,,,7679,card
+WISE J193054.74+182917.1,292.728073,18.488075,scored,"climbed; already in an earlier hunt's table, no closer look here",,,climbed,1.15,11.78,10.63,,,,7679,card
+WISE J182629.46-133644.1,276.622757,-13.612262,couldnt_check,history not read: the archive dropped the connection,,,,7.02,,,,,,7290,4.6 um
+WISE J182511.21-130037.3,276.296715,-13.010357,couldnt_check,too few half-years with readings,,,too few,6.77,,,6.3,6.05,6.44,7376,4.6 um
+WISE J185526.28+021446.0,283.859502,2.246113,scored,changed over ten years; no closer look,,,up and down,5.73,,,8.48,7.87,7.87,7601,4.6 um
+WISE J174428.16-292431.6,266.117329,-29.408768,couldnt_check,too few half-years with readings,,,too few,5.36,,,8.87,8.24,8.24,7206,4.6 um
+WISE J203107.35+434453.3,307.780639,43.748135,couldnt_check,history not read: the archive dropped the connection,,,,4.82,,,,,,3678,4.6 um
+WISE J161228.16-512640.6,243.117338,-51.444621,scored,changed over ten years; no closer look,,,up and down,4.5,,,9.47,8.78,9.48,10542,4.6 um
+WISE J141210.46-615035.1,213.043604,-61.843093,scored,changed over ten years; no closer look,,,up and down,4.08,,,10.89,9.43,9.43,10421,4.6 um
+WISE J055526.49+201009.2,88.860395,20.169225,scored,changed over ten years; no closer look,,,up and down,3.97,,,13.4,8.98,13.57,6037,4.6 um
+WISE J163934.93-473118.0,249.895546,-47.521671,ruled_out,flat over ten years,,,flat,3.77,,,9.92,9.74,9.83,10556,4.6 um
+WISE J170312.17-420244.1,255.800695,-42.045572,scored,changed over ten years; no closer look,,,up and down,3.53,,,11.55,10.07,10.07,10598,4.6 um
+WISE J185318.21+012538.4,283.32587,1.427321,scored,changed over ten years; no closer look,,,up and down,3.51,,,10.88,10.09,10.09,7579,4.6 um
+WISE J222555.26+601750.0,336.480249,60.297209,couldnt_check,history not read: the archive dropped the connection,,,,3.44,,,,,,3910,4.6 um
+WISE J114848.13-633850.3,177.200521,-63.647317,couldnt_check,too few half-years with readings,,,too few,3.34,,,10.24,10.24,10.24,9473,4.6 um
+WISE J181407.01-175648.5,273.529204,-17.946798,scored,changed over ten years; no closer look,,,up and down,3.34,,,10.81,10.26,10.26,7275,4.6 um
+WISE J231401.60+612750.3,348.506659,61.463972,couldnt_check,too few half-years with readings,,,too few,3.34,,,10.27,10.27,10.27,3579,4.6 um
+WISE J190602.70+064646.0,286.51125,6.779435,ruled_out,flat over ten years,,,flat,3.33,,,10.53,10.27,10.27,7648,4.6 um
+WISE J182604.12-121140.9,276.517181,-12.194688,scored,changed over ten years; no closer look,,,up and down,3.3,,,10.98,10.1,10.3,7377,4.6 um
+WISE J172051.02-354029.2,260.212597,-35.674777,scored,changed over ten years; no closer look,,,up and down,3.28,,,10.35,9.84,10.27,10614,4.6 um
+WISE J085446.76-460541.9,133.694819,-46.094967,couldnt_check,too few half-years with readings,,,too few,3.25,,,10.65,10.35,10.35,9470,4.6 um
+WISE J163345.57-465308.6,248.439872,-46.885722,scored,changed over ten years; no closer look,,,up and down,3.25,,,10.35,10.14,11.14,10553,4.6 um
+WISE J190838.53+081353.9,287.160548,8.231644,scored,brightened and stayed up; no closer look,,,climbed,3.24,,,12.29,9.87,10.36,7651,4.6 um
+WISE J185400.33+020105.5,283.501376,2.018201,couldnt_check,too few half-years with readings,,,too few,3.24,,,10.36,9.99,10.36,7601,4.6 um
+WISE J182214.24-132512.4,275.559318,-13.4201,scored,changed over ten years; no closer look,,,up and down,3.22,,,11.25,10.38,10.38,7376,4.6 um
+WISE J163003.81-482430.4,247.515886,-48.408458,scored,changed over ten years; no closer look,,,up and down,3.2,,,10.99,9.76,10.4,10552,4.6 um
+WISE J184704.72-013519.1,281.769656,-1.58865,scored,changed over ten years; no closer look,,,up and down,3.18,,,11.06,9.42,10.99,7567,4.6 um
+WISE J172356.96-351811.8,260.98735,-35.30328,scored,changed over ten years; no closer look,,,up and down,3.14,,,11.25,10.46,10.46,10614,4.6 um
+WISE J232331.84+585001.4,350.882684,58.833716,couldnt_check,history not read: the archive dropped the connection,,,,3.11,,,,,,3571,4.6 um
+WISE J175019.33-271916.3,267.580525,-27.321184,scored,changed over ten years; no closer look,,,up and down,3.07,,,10.61,10.07,10.58,7218,4.6 um
+WISE J181857.67-203047.6,274.740311,-20.513234,couldnt_check,history not read: the archive dropped the connection,,,,3.05,,,,,,7267,4.6 um
+WISE J203627.24+394313.8,309.113505,39.720502,ruled_out,flat over ten years,,,flat,3.03,,,10.88,10.54,10.75,3667,4.6 um
+WISE J190901.43+074609.9,287.255962,7.769413,scored,changed over ten years; no closer look,,,up and down,2.99,,,11.04,10.61,10.61,7651,4.6 um
+WISE J111915.67-581450.2,169.815295,-58.247272,couldnt_check,history not read: the archive dropped the connection,,,,2.96,,,,,,9485,4.6 um
+WISE J090049.42-435546.2,135.205922,-43.929487,scored,brightened and stayed up; no closer look,,,climbed,2.96,,,14.04,10.87,10.87,9471,4.6 um
+WISE J130554.46-623138.5,196.476929,-62.527366,scored,brightened and stayed up; no closer look,,,climbed,2.96,,,11.97,10.25,10.67,10415,4.6 um
+WISE J165200.16-445156.2,253.000676,-44.865606,couldnt_check,too few half-years with readings,,,too few,2.96,,,10.7,10.56,10.64,10594,4.6 um
+WISE J231339.45+612620.1,348.414387,61.438905,couldnt_check,too few half-years with readings,,,too few,2.9,,,11.0,11.0,11.06,3579,4.6 um
+WISE J231341.31+612634.3,348.422131,61.442857,couldnt_check,too few half-years with readings,,,too few,2.9,,,10.72,10.7,10.7,3579,4.6 um
+WISE J185040.23-023757.2,282.667628,-2.632548,couldnt_check,too few half-years with readings,,,too few,2.9,,,10.7,10.7,10.7,7565,4.6 um
+WISE J155247.42-534047.2,238.197581,-53.679776,scored,brightened and stayed up; no closer look,,,climbed,2.89,,,11.47,10.43,10.71,10453,4.6 um
+WISE J181719.71-155923.6,274.332124,-15.989885,couldnt_check,too few half-years with readings,,,too few,2.88,,,10.72,10.72,10.72,7278,4.6 um
+WISE J155604.05-535424.6,239.01686,-53.906829,scored,changed over ten years; no closer look,,,up and down,2.87,,,11.65,10.65,10.73,10453,4.6 um
+WISE J145554.37-593109.9,223.976537,-59.519413,scored,changed over ten years; no closer look,,,up and down,2.87,,,12.38,10.71,11.96,10444,4.6 um
+WISE J161344.27-511407.8,243.43444,-51.235487,scored,changed over ten years; no closer look,,,up and down,2.87,,,11.1,10.59,11.13,10542,4.6 um
+WISE J052428.45+350312.1,81.11856,35.053365,scored,changed over ten years; no closer look,,,up and down,2.83,,,12.64,9.83,12.45,324,4.6 um
+WISE J115840.13-614638.0,179.667194,-61.777231,couldnt_check,history not read: the archive dropped the connection,,,,2.81,,,,,,9477,4.6 um
+WISE J171042.71-400349.0,257.677965,-40.06361,scored,changed over ten years; no closer look,,,up and down,2.81,,,11.38,10.54,10.79,10608,4.6 um
+WISE J165304.80-435415.3,253.270001,-43.904246,scored,brightened and stayed up; no closer look,,,climbed,2.81,,,11.34,10.54,10.79,10594,4.6 um
+WISE J154755.96-542257.0,236.98316,-54.3825,couldnt_check,too few half-years with readings,,,too few,2.79,,,10.84,10.13,10.81,10453,4.6 um
+WISE J185850.09+034908.7,284.708707,3.819084,scored,changed over ten years; no closer look,,,up and down,2.75,,,11.25,10.51,11.51,7604,4.6 um
+WISE J090033.03-492750.6,135.137621,-49.46406,ruled_out,flat over ten years,,,flat,2.73,,,14.72,14.56,14.56,9459,4.6 um
+WISE J103701.05-605735.8,159.254367,-60.959951,couldnt_check,history not read: the archive dropped the connection,,,,2.73,,,,,,9333,4.6 um
+WISE J073203.42-171427.0,113.014264,-17.240824,couldnt_check,history not read: the archive dropped the connection,,,,2.72,,,,,,5377,4.6 um
+WISE J235136.92+625918.1,357.903823,62.988355,couldnt_check,too few half-years with readings,,,too few,2.71,,,10.89,10.89,10.89,3581,4.6 um
+WISE J185317.81+012711.5,283.324195,1.453187,couldnt_check,too few half-years with readings,,,too few,2.71,,,10.89,10.89,10.89,7579,4.6 um
+WISE J175838.80-223239.3,269.661655,-22.544245,ruled_out,flat over ten years,,,flat,2.71,,,10.89,10.78,10.97,7228,4.6 um
+WISE J064713.92+002640.6,101.808016,0.444601,scored,changed over ten years; no closer look,,,up and down,2.71,,,11.58,10.89,10.89,5530,4.6 um
+WISE J172442.10-344020.8,261.175427,-34.672452,couldnt_check,too few half-years with readings,,,too few,2.7,,,10.9,10.9,10.9,10615,4.6 um
+WISE J235141.55+614818.4,357.923129,61.805104,couldnt_check,too few half-years with readings,,,too few,2.7,,,9.54,9.54,10.9,3575,4.6 um
+WISE J115534.77-591854.6,178.894873,-59.315166,couldnt_check,history not read: the archive dropped the connection,,,,2.7,,,,,,9488,4.6 um
+WISE J122156.94-602721.7,185.487244,-60.456024,couldnt_check,history not read: the archive dropped the connection,,,,2.67,,,,,,10761,4.6 um
+WISE J231401.42+612803.7,348.505922,61.467693,couldnt_check,too few half-years with readings,,,too few,2.66,,,10.94,10.94,10.94,3579,4.6 um
+WISE J104717.01-572804.6,161.820885,-57.467949,couldnt_check,too few half-years with readings,,,too few,2.66,,,10.91,10.88,10.95,9505,4.6 um
+WISE J185400.98+002050.6,283.50409,0.3474,scored,changed over ten years; no closer look,,,up and down,2.65,,,11.18,10.95,10.95,7578,4.6 um
+WISE J003816.84+630612.2,9.570184,63.103391,ruled_out,flat over ten years,,,flat,2.63,,,10.97,10.97,11.21,765,4.6 um
+WISE J231952.17+595815.9,349.967395,59.971096,couldnt_check,history not read: the archive dropped the connection,,,,2.62,,,,,,3571,4.6 um
+WISE J172451.23-380424.0,261.213469,-38.073333,scored,changed over ten years; no closer look,,,up and down,2.61,,,11.21,10.48,10.82,10612,4.6 um
+WISE J230521.91+600652.4,346.341291,60.11455,scored,changed over ten years; no closer look,,,up and down,2.6,,,12.47,10.94,12.8,3576,4.6 um
+WISE J235205.66+615059.1,358.023585,61.849741,couldnt_check,too few half-years with readings,,,too few,2.6,,,10.51,10.51,11.01,3575,4.6 um
+WISE J131224.27-604153.4,198.101111,-60.698175,couldnt_check,too few half-years with readings,,,too few,2.59,,,11.01,11.01,11.01,10415,4.6 um
+WISE J084233.02-445411.6,130.637575,-44.903227,scored,brightened and stayed up; no closer look,,,climbed,2.59,,,14.12,11.49,12.58,9809,4.6 um
+WISE J222238.26+555353.4,335.659416,55.898154,scored,changed over ten years; no closer look,,,up and down,2.58,,,14.36,10.72,10.72,3563,4.6 um
+WISE J055131.22+272902.6,87.880099,27.484051,scored,changed over ten years; no closer look,,,up and down,2.58,,,10.91,10.71,11.07,6094,4.6 um
+WISE J131235.79-623512.1,198.149145,-62.586689,scored,changed over ten years; no closer look,,,up and down,2.56,,,11.04,10.57,11.06,10413,4.6 um
+WISE J171242.70-384053.9,258.177908,-38.681634,ruled_out,flat over ten years,,,flat,2.54,,,11.08,11.04,11.06,10610,4.6 um
+WISE J192135.94+135200.8,290.399747,13.866877,scored,changed over ten years; no closer look,,,up and down,2.53,,,12.19,11.02,12.16,7673,4.6 um
+WISE J183405.17-065433.3,278.521537,-6.909251,scored,changed over ten years; no closer look,,,up and down,2.52,,,11.52,11.04,11.47,7560,4.6 um
+WISE J191138.89+082534.6,287.912048,8.426273,couldnt_check,too few half-years with readings,,,too few,2.52,,,12.4,11.0,12.57,7651,4.6 um
+WISE J171118.28-433912.9,257.82616,-43.653584,scored,brightened and stayed up; no closer look,,,climbed,2.52,,,13.04,9.8,11.41,10596,4.6 um
+WISE J171834.75-360851.9,259.64481,-36.147738,couldnt_check,too few half-years with readings,,,too few,2.51,,,11.04,11.04,11.13,10614,4.6 um
+WISE J095119.98-525516.9,147.833237,-52.921371,couldnt_check,history not read: the archive dropped the connection,,,,2.51,,,,,,9600,4.6 um
+WISE J182922.64-101443.2,277.344323,-10.245323,ruled_out,flat over ten years,,,flat,2.48,,,11.1,11.04,11.18,7382,4.6 um
+WISE J165433.17-462337.6,253.638203,-46.393768,couldnt_check,history not read: the archive dropped the connection,,,,2.48,,,,,,10551,4.6 um
+WISE J102143.43-581753.1,155.430964,-58.298076,couldnt_check,too few half-years with readings,,,too few,2.46,,,11.14,11.14,11.14,9335,4.6 um
+WISE J124220.13-621501.6,190.583863,-62.250432,ruled_out,flat over ten years,,,flat,2.46,,,11.19,11.04,11.18,10756,4.6 um
+WISE J111002.93-622901.6,167.512194,-62.483788,couldnt_check,too few half-years with readings,,,too few,2.46,,,11.14,11.14,11.14,9480,4.6 um
+WISE J190212.53+012050.3,285.552211,1.347305,scored,changed over ten years; no closer look,,,up and down,2.43,,,11.53,11.16,11.36,7582,4.6 um
+WISE J213652.63+544731.1,324.219275,54.791982,couldnt_check,history not read: the archive dropped the connection,,,,2.42,,,,,,3862,4.6 um
+WISE J145619.47-581944.3,224.081128,-58.328965,scored,changed over ten years; no closer look,,,up and down,2.41,,,9.58,9.58,12.04,10444,4.6 um
+WISE J231348.88+612701.4,348.45365,61.450394,couldnt_check,too few half-years with readings,,,too few,2.41,,,11.19,11.19,11.19,3579,4.6 um
+WISE J184705.10-033526.6,281.771257,-3.590728,scored,changed over ten years; no closer look,,,up and down,2.41,,,11.46,10.63,11.21,7564,4.6 um
+WISE J184914.36-011631.5,282.309814,-1.275419,couldnt_check,too few half-years with readings,,,too few,2.41,,,11.38,11.19,11.19,7567,4.6 um
+WISE J142434.00-605930.5,216.141669,-60.991816,couldnt_check,too few half-years with readings,,,too few,2.41,,,11.48,11.41,11.69,10399,4.6 um
+WISE J162926.76-484641.7,247.361512,-48.778253,couldnt_check,too few half-years with readings,,,too few,2.4,,,11.22,11.2,11.2,10552,4.6 um
+WISE J134739.75-612136.7,206.915638,-61.360208,couldnt_check,too few half-years with readings,,,too few,2.39,,,11.17,11.17,11.17,10419,4.6 um
+WISE J121217.18-641526.8,183.071591,-64.257437,couldnt_check,history not read: the archive dropped the connection,,,,2.39,,,,,,10752,4.6 um
+WISE J203002.49+401853.3,307.510366,40.314805,scored,brightened and stayed up; no closer look,,,climbed,2.39,,,12.86,10.1,11.21,3672,4.6 um
+WISE J172938.20-323802.0,262.409151,-32.633885,scored,changed over ten years; no closer look,,,up and down,2.38,,,11.39,11.09,11.27,7202,4.6 um
+WISE J170713.43-401722.5,256.805942,-40.289571,scored,changed over ten years; no closer look,,,up and down,2.37,,,11.15,10.37,11.2,10599,4.6 um
+WISE J131732.36-624134.3,199.384827,-62.692854,couldnt_check,too few half-years with readings,,,too few,2.37,,,11.23,11.23,11.23,10413,4.6 um
+WISE J171450.61-390351.3,258.710863,-39.064258,scored,changed over ten years; no closer look,,,up and down,2.35,,,11.34,10.74,10.74,10608,4.6 um
+WISE J183247.54-082645.4,278.198082,-8.445953,scored,changed over ten years; no closer look,,,up and down,2.35,,,11.35,11.08,11.42,7383,4.6 um
+WISE J082928.16-404407.0,127.367342,-40.735275,scored,changed over ten years; no closer look,,,up and down,2.35,,,12.02,11.25,11.25,9819,4.6 um
+WISE J185629.84+021106.9,284.124345,2.185241,scored,changed over ten years; no closer look,,,up and down,2.34,,,10.7,10.7,11.75,7579,4.6 um
+WISE J160013.85-523810.6,240.057703,-52.63627,scored,changed over ten years; no closer look,,,up and down,2.34,,,11.81,11.23,11.75,10624,4.6 um
+WISE J115140.07-640608.4,177.916964,-64.102321,scored,changed over ten years; no closer look,,,up and down,2.34,,,10.94,10.94,11.99,9473,4.6 um
+WISE J193105.59+184638.1,292.773307,18.777237,kept,"strong lead, no closer look",,,climbed,2.33,,,12.09,9.64,10.39,7679,4.6 um
+WISE J185152.52+003517.9,282.968846,0.588307,scored,changed over ten years; no closer look,,,up and down,2.33,,,11.96,11.02,11.75,7578,4.6 um
+WISE J184837.85-024703.7,282.157693,-2.784352,scored,changed over ten years; no closer look,,,up and down,2.32,,,11.44,10.25,11.28,7565,4.6 um
+WISE J105644.38-594605.2,164.184909,-59.768106,couldnt_check,too few half-years with readings,,,too few,2.32,,,11.26,11.26,12.61,9482,4.6 um
+WISE J231732.42+623508.4,349.385097,62.585653,couldnt_check,too few half-years with readings,,,too few,2.32,,,11.28,11.28,11.28,3579,4.6 um
+WISE J142600.35-604237.6,216.501478,-60.710441,couldnt_check,too few half-years with readings,,,too few,2.32,,,11.56,11.25,11.25,10442,4.6 um
+WISE J140333.71-614302.4,210.890468,-61.717335,scored,changed over ten years; no closer look,,,up and down,2.31,,,11.7,11.24,11.24,10420,4.6 um
+WISE J145529.85-591447.3,223.874366,-59.246474,scored,changed over ten years; no closer look,,,up and down,2.31,,,12.2,11.26,11.78,10444,4.6 um
+WISE J173005.37-355536.1,262.522394,-35.926687,couldnt_check,too few half-years with readings,,,too few,2.3,,,11.54,11.26,11.48,10613,4.6 um
+WISE J082656.62-401915.1,126.735918,-40.320871,scored,changed over ten years; no closer look,,,up and down,2.3,,,11.85,11.3,11.3,9819,4.6 um
+WISE J185016.44-010831.9,282.568508,-1.142208,scored,changed over ten years; no closer look,,,up and down,2.3,,,11.46,11.17,11.3,7567,4.6 um
+WISE J181401.28-115040.2,273.505338,-11.84451,scored,brightened and stayed up; no closer look,,,climbed,2.29,,,11.5,9.37,9.37,7378,4.6 um
+WISE J133737.98-582144.1,204.408236,-58.36225,couldnt_check,history not read: the archive dropped the connection,,,,2.29,,,,,,10427,4.6 um
+WISE J101730.95-574733.5,154.378956,-57.792629,scored,brightened and stayed up; no closer look,,,climbed,2.28,,,12.66,11.22,11.22,9341,4.6 um
+WISE J111402.14-600914.7,168.508928,-60.154085,scored,changed over ten years; no closer look,,,up and down,2.27,,,13.05,10.01,10.39,9481,4.6 um
+WISE J112742.76-620854.7,171.928176,-62.148532,scored,brightened and stayed up; no closer look,,,climbed,2.27,,,12.52,10.94,11.72,9475,4.6 um
+WISE J235137.50+614819.2,357.906268,61.805342,couldnt_check,too few half-years with readings,,,too few,2.26,,,11.34,11.34,11.34,3575,4.6 um
+WISE J160110.20-531356.5,240.292505,-53.232373,couldnt_check,too few half-years with readings,,,too few,2.24,,,11.57,11.36,11.36,10624,4.6 um
+WISE J085611.22-423348.2,134.046731,-42.563376,couldnt_check,history not read: the archive dropped the connection,,,,2.23,,,,,,9813,4.6 um
+WISE J124039.89-612213.4,190.166225,-61.370399,couldnt_check,history not read: the archive dropped the connection,,,,2.23,,,,,,10758,4.6 um
+WISE J184756.24-022701.9,281.984348,-2.450536,couldnt_check,too few half-years with readings,,,too few,2.23,,,11.43,11.28,11.37,7565,4.6 um
+WISE J103602.06-573723.8,159.008581,-57.623281,scored,changed over ten years; no closer look,,,up and down,2.23,,,14.09,11.57,11.57,9506,4.6 um
+WISE J225719.29+584913.9,344.330387,58.820524,couldnt_check,too few half-years with readings,,,too few,2.22,,,11.38,11.38,11.57,3576,4.6 um
+WISE J122211.32-602535.4,185.54718,-60.426512,couldnt_check,history not read: the archive dropped the connection,,,,2.2,,,,,,10761,4.6 um
+WISE J162226.02-502307.3,245.608396,-50.385359,couldnt_check,too few half-years with readings,,,too few,2.19,,,11.55,11.39,11.45,10543,4.6 um
+WISE J190005.64+035947.6,285.023482,3.996545,ruled_out,flat over ten years,,,flat,2.19,,,11.6,11.36,11.45,7605,4.6 um
+WISE J125621.09-613507.6,194.087864,-61.585443,couldnt_check,history not read: the archive dropped the connection,,,,2.19,,,,,,10757,4.6 um
+WISE J124039.81-612204.2,190.165879,-61.367832,couldnt_check,history not read: the archive dropped the connection,,,,2.19,,,,,,10758,4.6 um
+WISE J140109.39-594816.6,210.289116,-59.804616,couldnt_check,too few half-years with readings,,,too few,2.18,,,11.72,11.42,11.42,10422,4.6 um
+WISE J115533.17-591856.3,178.888218,-59.315641,couldnt_check,history not read: the archive dropped the connection,,,,2.17,,,,,,9488,4.6 um
+WISE J103832.53-565230.3,159.635527,-56.875078,couldnt_check,history not read: the archive dropped the connection,,,,2.17,,,,,,9507,4.6 um
+WISE J123157.13-604421.2,187.988043,-60.739232,couldnt_check,history not read: the archive dropped the connection,,,,2.17,,,,,,10761,4.6 um
+WISE J164734.39-445546.4,251.893295,-44.929566,scored,changed over ten years; no closer look,,,up and down,2.17,,,11.56,10.71,10.71,10557,4.6 um
+WISE J130007.94-612409.7,195.033099,-61.402701,couldnt_check,history not read: the archive dropped the connection,,,,2.17,,,,,,10757,4.6 um
+WISE J191110.01+101136.7,287.791698,10.193518,scored,changed over ten years; no closer look,,,up and down,2.16,,,11.88,9.08,11.84,7654,4.6 um
+WISE J181455.46-175002.6,273.731093,-17.834062,ruled_out,flat over ten years,,,flat,2.16,,,11.36,11.31,11.44,7275,4.6 um
+WISE J142224.80-610646.6,215.603317,-61.112936,couldnt_check,too few half-years with readings,,,too few,2.15,,,11.08,11.08,11.59,10399,4.6 um
+WISE J130920.50-601216.7,197.335423,-60.20464,couldnt_check,history not read: the archive dropped the connection,,,,2.15,,,,,,10757,4.6 um
+WISE J192324.95+143720.5,290.853945,14.62236,scored,changed over ten years; no closer look,,,up and down,2.14,,,10.66,10.66,11.79,7673,4.6 um
+WISE J103535.28-573611.3,158.896988,-57.603127,couldnt_check,too few half-years with readings,,,too few,2.14,,,11.46,11.46,11.46,9506,4.6 um
+WISE J130007.69-612358.2,195.032028,-61.399498,couldnt_check,history not read: the archive dropped the connection,,,,2.14,,,,,,10757,4.6 um
+WISE J112838.16-624448.4,172.159014,-62.746784,couldnt_check,history not read: the archive dropped the connection,,,,2.14,,,,,,9474,4.6 um
+WISE J090403.21-503129.5,136.013373,-50.524873,scored,changed over ten years; no closer look,,,up and down,2.14,,,8.12,6.76,7.94,9457,4.6 um
+WISE J064056.21+093418.0,100.234188,9.571664,scored,brightened and stayed up; no closer look,,,climbed,2.14,,,11.88,10.87,10.87,5909,4.6 um
+WISE J153806.41-564245.7,234.5267,-56.712682,couldnt_check,history not read: the archive dropped the connection,,,,2.12,,,,,,10449,4.6 um
+WISE J130026.81-612053.7,195.111693,-61.348241,couldnt_check,history not read: the archive dropped the connection,,,,2.1,,,,,,10757,4.6 um
+WISE J103449.28-624652.9,158.705314,-62.781368,couldnt_check,history not read: the archive dropped the connection,,,,2.09,,,,,,9332,4.6 um
+WISE J191941.12+143220.4,289.921321,14.538998,couldnt_check,too few half-years with readings,,,too few,2.09,,,11.97,11.2,11.2,7673,4.6 um
+WISE J185245.75+015103.1,283.190625,1.850853,couldnt_check,too few half-years with readings,,,too few,2.08,,,12.17,11.52,11.52,7601,4.6 um
+WISE J164057.93-481703.9,250.241388,-48.284423,couldnt_check,too few half-years with readings,,,too few,2.08,,,11.67,11.52,11.52,10553,4.6 um
+WISE J191449.82+110644.5,288.707581,11.11235,couldnt_check,too few half-years with readings,,,too few,2.08,,,12.17,11.52,11.52,7655,4.6 um
+WISE J145112.56-594448.0,222.802344,-59.746678,scored,changed over ten years; no closer look,,,up and down,2.07,,,6.8,6.37,6.9,10441,4.6 um
+WISE J181628.80-165219.1,274.120005,-16.871961,couldnt_check,too few half-years with readings,,,too few,2.07,,,10.98,10.98,11.47,7278,4.6 um
+WISE J130946.53-601426.8,197.443892,-60.240789,couldnt_check,history not read: the archive dropped the connection,,,,2.06,,,,,,10757,4.6 um
+WISE J225801.94+584911.5,344.508081,58.81987,couldnt_check,too few half-years with readings,,,too few,2.06,,,11.41,11.39,11.53,3576,4.6 um
+WISE J184645.74-025703.7,281.690577,-2.951018,scored,changed over ten years; no closer look,,,up and down,2.06,,,11.43,11.21,11.66,7564,4.6 um
+WISE J235205.51+615125.4,358.022958,61.857043,couldnt_check,too few half-years with readings,,,too few,2.06,,,11.52,11.52,11.52,3575,4.6 um
+WISE J100451.98-584001.0,151.216581,-58.66695,couldnt_check,history not read: the archive dropped the connection,,,,2.05,,,,,,9340,4.6 um
+WISE J113621.72-625723.0,174.090485,-62.956376,couldnt_check,too few half-years with readings,,,too few,2.05,,,11.52,11.52,11.55,9475,4.6 um
+WISE J024446.67+605349.7,41.19446,60.897132,couldnt_check,too few half-years with readings,,,too few,2.05,,,11.79,11.55,11.55,825,4.6 um
+WISE J231340.29+612604.6,348.41787,61.434611,couldnt_check,too few half-years with readings,,,too few,2.05,,,11.77,11.4,11.57,3579,4.6 um
+WISE J103026.64-574849.8,157.611014,-57.813843,couldnt_check,too few half-years with readings,,,too few,2.04,,,11.56,11.56,11.56,9506,4.6 um
+WISE J205525.77+435943.6,313.857366,43.995458,couldnt_check,too few half-years with readings,,,too few,2.04,,,11.43,11.43,11.56,3842,4.6 um
+WISE J103710.45-590032.3,159.293521,-59.008984,couldnt_check,too few half-years with readings,,,too few,2.04,,,11.56,11.56,11.56,9504,4.6 um
+WISE J200109.16+282048.7,300.288148,28.346857,scored,changed over ten years; no closer look,,,up and down,2.04,,,12.67,11.41,11.56,3604,4.6 um
+WISE J235136.92+614819.7,357.903854,61.805484,couldnt_check,too few half-years with readings,,,too few,2.04,,,11.56,11.56,11.56,3575,4.6 um
+WISE J104337.22-593657.1,160.905083,-59.615867,ruled_out,flat over ten years,,,flat,2.04,,,11.59,11.4,11.5,9504,4.6 um
+WISE J003659.45+615108.1,9.247724,61.852262,kept,"strong lead, no closer look",,,climbed,2.04,,,11.16,9.01,9.91,764,4.6 um
+WISE J130008.08-612423.2,195.033679,-61.406435,couldnt_check,history not read: the archive dropped the connection,,,,2.04,,,,,,10757,4.6 um
+WISE J125918.65-611401.4,194.82769,-61.233719,couldnt_check,history not read: the archive dropped the connection,,,,2.04,,,,,,10757,4.6 um
+WISE J192756.22+160501.9,291.984264,16.083853,scored,changed over ten years; no closer look,,,up and down,2.03,,,12.16,11.23,12.08,7676,4.6 um
+WISE J225740.92+584627.6,344.420498,58.774343,couldnt_check,too few half-years with readings,,,too few,2.03,,,11.57,11.5,11.68,3576,4.6 um
+WISE J105358.41-610821.4,163.493355,-61.139291,couldnt_check,history not read: the archive dropped the connection,,,,2.03,,,,,,9311,4.6 um
+WISE J191639.75+124625.7,289.165605,12.773802,scored,changed over ten years; no closer look,,,up and down,2.03,,,11.59,11.58,11.92,7672,4.6 um
+WISE J224954.91+593808.1,342.478795,59.635586,couldnt_check,too few half-years with readings,,,too few,2.02,,,11.58,11.58,11.58,3578,4.6 um
+WISE J132700.69-630651.9,201.752874,-63.11443,scored,changed over ten years; no closer look,,,up and down,2.01,,,12.2,11.36,11.89,10418,4.6 um
+WISE J123424.73-615742.7,188.603026,-61.961865,scored,changed over ten years; no closer look,,,up and down,2.01,,,10.28,9.55,10.57,10755,4.6 um
+WISE J155541.90-524300.3,238.924599,-52.716742,couldnt_check,too few half-years with readings,,,too few,2.0,,,11.27,11.27,11.6,10624,4.6 um
+WISE J225021.70+614145.8,342.590397,61.696052,couldnt_check,history not read: the archive dropped the connection,,,,2.0,,,,,,3920,4.6 um
+WISE J225313.53+611419.5,343.306385,61.238749,couldnt_check,history not read: the archive dropped the connection,,,,1.99,,,,,,3920,4.6 um
+WISE J185748.66+030621.6,284.452754,3.106008,scored,changed over ten years; no closer look,,,up and down,1.99,,,12.12,11.32,11.74,7604,4.6 um
+WISE J182549.44-140254.8,276.456005,-14.048545,couldnt_check,history not read: the archive dropped the connection,,,,1.99,,,,,,7290,4.6 um
+WISE J124329.65-620647.2,190.873555,-62.113124,couldnt_check,too few half-years with readings,,,too few,1.99,,,11.62,11.62,11.62,10756,4.6 um
+WISE J185824.16+013151.7,284.600682,1.531028,scored,changed over ten years; no closer look,,,up and down,1.99,,,12.2,11.61,11.61,7579,4.6 um
+WISE J191851.43+133345.9,289.714285,13.562736,scored,changed over ten years; no closer look,,,up and down,1.99,,,11.89,11.02,12.29,7672,4.6 um
+WISE J231245.73+635433.7,348.190554,63.909359,couldnt_check,history not read: the archive dropped the connection,,,,1.98,,,,,,3921,4.6 um
+WISE J195248.23+262642.3,298.200948,26.445075,couldnt_check,too few half-years with readings,,,too few,1.98,,,11.29,11.29,11.62,3600,4.6 um
+WISE J223628.05+582237.5,339.11687,58.377091,couldnt_check,too few half-years with readings,,,too few,1.97,,,11.66,11.62,11.62,3567,4.6 um
+WISE J185946.94+010025.2,284.945592,1.007012,ruled_out,flat over ten years,,,flat,1.97,,,11.66,11.55,11.69,7579,4.6 um
+WISE J100431.46-583703.0,151.131094,-58.617511,couldnt_check,history not read: the archive dropped the connection,,,,1.97,,,,,,9340,4.6 um
+WISE J205431.82+415644.2,313.632593,41.945609,couldnt_check,history not read: the archive dropped the connection,,,,1.97,,,,,,3669,4.6 um
+WISE J103933.43-583316.0,159.889289,-58.554443,couldnt_check,too few half-years with readings,,,too few,1.97,,,11.63,11.63,11.63,9504,4.6 um
+WISE J234053.35+611824.7,355.222307,61.306871,scored,changed over ten years; no closer look,,,up and down,1.96,,,11.67,11.37,11.69,3574,4.6 um
+WISE J231338.67+612701.8,348.411107,61.450491,couldnt_check,too few half-years with readings,,,too few,1.96,,,11.64,11.64,11.64,3579,4.6 um
+WISE J192238.85+135319.1,290.661893,13.88865,scored,changed over ten years; no closer look,,,up and down,1.96,,,11.96,11.57,11.67,7673,4.6 um
+WISE J202213.31+390506.9,305.555442,39.085245,scored,brightened and stayed up; no closer look,,,climbed,1.95,,,13.66,11.39,12.06,3661,4.6 um
+WISE J231603.44+621829.3,349.014314,62.308132,couldnt_check,too few half-years with readings,,,too few,1.95,,,11.65,11.65,11.65,3579,4.6 um
+WISE J132735.21-591739.9,201.896693,-59.294406,couldnt_check,history not read: the archive dropped the connection,,,,1.95,,,,,,10427,4.6 um
+WISEA J000427.05+640206.5,1.112667,64.035217,kept,"sudden rise of about 60 times, slow fade; closer look done",,,up and down,1.95,,,13.36,8.88,13.72,766,4.6 um
+WISE J133407.43-640024.3,203.530948,-64.006739,couldnt_check,too few half-years with readings,,,too few,1.95,,,11.65,11.65,11.65,10418,4.6 um
+WISE J124245.63-650222.7,190.690144,-65.039642,couldnt_check,history not read: the archive dropped the connection,,,,1.95,,,,,,10412,4.6 um
+WISE J193024.56+182025.0,292.602324,18.340273,ruled_out,flat over ten years,,,flat,1.94,,,11.62,11.62,11.66,7679,4.6 um
+WISE J110125.99-590510.1,165.35828,-59.08614,couldnt_check,too few half-years with readings,,,too few,1.94,,,11.22,11.22,11.66,9483,4.6 um
+WISE J103446.68-575500.0,158.694505,-57.916669,couldnt_check,too few half-years with readings,,,too few,1.94,,,13.72,11.73,11.73,9506,4.6 um
+WISE J103407.57-603710.7,158.531543,-60.619637,couldnt_check,history not read: the archive dropped the connection,,,,1.94,,,,,,9333,4.6 um
+WISE J225334.63+611710.6,343.394288,61.286279,couldnt_check,history not read: the archive dropped the connection,,,,1.93,,,,,,3920,4.6 um
+WISE J130325.90-640620.5,195.857903,-64.105702,couldnt_check,too few half-years with readings,,,too few,1.93,,,11.57,11.57,11.67,10413,4.6 um
+WISE J061336.20+155642.5,93.400832,15.945148,couldnt_check,history not read: the archive dropped the connection,,,,1.92,,,,,,5943,4.6 um
+WISE J054235.46+305235.7,85.647735,30.876584,scored,brightened and stayed up; no closer look,,,climbed,1.92,,,12.63,10.8,10.8,6118,4.6 um
+WISE J131903.20-643612.3,199.763348,-64.603417,couldnt_check,history not read: the archive dropped the connection,,,,1.92,,,,,,10407,4.6 um
+WISE J155655.18-524237.5,239.229932,-52.710404,couldnt_check,too few half-years with readings,,,too few,1.92,,,11.68,11.68,11.68,10624,4.6 um
+WISE J132503.84-644247.5,201.266019,-64.713188,couldnt_check,too few half-years with readings,,,too few,1.91,,,11.48,11.48,11.68,10418,4.6 um
+WISE J125926.03-611940.1,194.858477,-61.327816,couldnt_check,history not read: the archive dropped the connection,,,,1.91,,,,,,10757,4.6 um
+WISE J231241.77+635956.9,348.174028,63.999138,couldnt_check,history not read: the archive dropped the connection,,,,1.91,,,,,,3921,4.6 um
+WISE J112011.69-615100.3,170.048696,-61.850084,couldnt_check,too few half-years with readings,,,too few,1.91,,,11.69,11.69,11.69,9480,4.6 um
+WISE J061033.44+164408.5,92.639352,16.735698,couldnt_check,history not read: the archive dropped the connection,,,,1.91,,,,,,5943,4.6 um
+WISE J234102.06+611759.5,355.258603,61.299872,couldnt_check,too few half-years with readings,,,too few,1.9,,,12.12,11.54,11.66,3574,4.6 um
+WISE J103417.43-574838.0,158.572634,-57.810551,couldnt_check,too few half-years with readings,,,too few,1.9,,,11.7,11.7,11.7,9506,4.6 um
+WISE J151207.95-591242.9,228.033134,-59.211915,couldnt_check,too few half-years with readings,,,too few,1.9,,,11.91,11.7,11.7,10439,4.6 um
+WISE J191221.07+100733.6,288.087787,10.126012,ruled_out,flat over ten years,,,flat,1.9,,,11.73,11.7,11.78,7654,4.6 um
+WISE J071023.56-103349.0,107.59815,-10.563621,scored,changed over ten years; no closer look,,,up and down,1.9,,,12.03,11.25,12.13,5411,4.6 um
+WISE J225249.23+611651.9,343.205134,61.281096,couldnt_check,history not read: the archive dropped the connection,,,,1.89,,,,,,3920,4.6 um
+WISE J171540.12-334451.4,258.917173,-33.747598,couldnt_check,history not read: the archive dropped the connection,,,,1.89,,,,,,10620,4.6 um
+WISE J213900.67+521041.9,324.752796,52.178315,kept,"strong lead, no closer look",,,climbed,1.88,,,13.69,11.67,12.07,3860,4.6 um
+WISE J133749.94-623909.1,204.458065,-62.65253,couldnt_check,too few half-years with readings,,,too few,1.88,,,12.03,11.72,11.82,10419,4.6 um
+WISE J181457.68-175003.3,273.740345,-17.834249,ruled_out,flat over ten years,,,flat,1.87,,,11.75,11.64,11.76,7275,4.6 um
+WISE J114847.68-634031.0,177.198657,-63.675275,couldnt_check,too few half-years with readings,,,too few,1.87,,,11.73,11.73,11.73,9473,4.6 um
+WISE J104147.56-580334.7,160.448176,-58.059639,couldnt_check,too few half-years with readings,,,too few,1.87,,,11.73,11.73,11.73,9504,4.6 um
+WISE J061542.85+134750.4,93.928543,13.797346,scored,changed over ten years; no closer look,,,up and down,1.86,,,11.68,11.5,11.74,5941,4.6 um
+WISE J183724.65-061237.9,279.352702,-6.210526,scored,changed over ten years; no closer look,,,up and down,1.86,,,11.83,11.59,12.38,7560,4.6 um
+WISE J130028.12-622313.1,195.117169,-62.386984,ruled_out,flat over ten years,,,flat,1.86,,,11.97,11.73,12.0,10415,4.6 um
+WISE J111116.91-630014.6,167.820438,-63.004057,couldnt_check,history not read: the archive dropped the connection,,,,1.86,,,,,,9309,4.6 um
+WISE J151925.58-572025.1,229.856575,-57.340312,couldnt_check,too few half-years with readings,,,too few,1.86,,,11.74,11.74,11.74,10450,4.6 um
+WISE J181744.07-120932.6,274.433629,-12.159064,couldnt_check,history not read: the archive dropped the connection,,,,1.85,,,,,,7378,4.6 um
+WISE J215435.28+512902.7,328.647016,51.484093,couldnt_check,history not read: the archive dropped the connection,,,,1.85,,,,,,3518,4.6 um
+WISE J214241.69+544518.9,325.673707,54.75524,couldnt_check,history not read: the archive dropped the connection,,,,1.84,,,,,,3862,4.6 um
+WISE J143929.36-600021.4,219.872329,-60.005938,scored,changed over ten years; no closer look,,,up and down,1.84,,,12.48,11.67,11.67,10442,4.6 um
+WISE J145032.73-593600.0,222.636385,-59.600003,couldnt_check,too few half-years with readings,,,too few,1.84,,,11.79,11.22,11.79,10441,4.6 um
+WISE J055006.28+222916.2,87.526164,22.48782,scored,changed over ten years; no closer look,,,up and down,1.84,,,10.53,10.44,10.44,6088,4.6 um
+WISE J204712.71+400924.7,311.802971,40.15685,scored,changed over ten years; no closer look,,,up and down,1.83,,,13.39,11.89,11.89,3668,4.6 um
+WISE J225430.58+605248.5,343.627431,60.88015,couldnt_check,too few half-years with readings,,,too few,1.83,,,11.77,11.77,11.77,3578,4.6 um
+WISE J225336.86+611711.4,343.403582,61.286491,couldnt_check,history not read: the archive dropped the connection,,,,1.83,,,,,,3920,4.6 um
+WISE J225310.92+611951.6,343.295511,61.330995,couldnt_check,history not read: the archive dropped the connection,,,,1.82,,,,,,3920,4.6 um
+WISE J043713.55+504628.3,69.306463,50.774522,scored,changed over ten years; no closer look,,,up and down,1.82,,,14.22,12.3,13.97,459,4.6 um
+WISE J190018.30+040235.6,285.076234,4.043217,ruled_out,flat over ten years,,,flat,1.81,,,11.99,11.73,11.84,7605,4.6 um
+WISE J105254.88-605314.3,163.228682,-60.887307,couldnt_check,too few half-years with readings,,,too few,1.81,,,11.79,11.79,11.79,9482,4.6 um
+WISE J231528.29+621711.8,348.867855,62.286602,couldnt_check,too few half-years with readings,,,too few,1.81,,,11.65,11.65,11.65,3579,4.6 um
+WISE J233044.47+601759.1,352.68531,60.299739,couldnt_check,too few half-years with readings,,,too few,1.81,,,11.74,11.74,11.74,3574,4.6 um
+WISE J222550.86+602511.2,336.461914,60.419777,couldnt_check,history not read: the archive dropped the connection,,,,1.81,,,,,,3910,4.6 um
+WISE J130738.89-612142.1,196.912051,-61.361708,scored,changed over ten years; no closer look,,,up and down,1.8,,,12.02,11.42,11.87,10415,4.6 um
+WISE J184826.92-082046.0,282.112157,-8.346115,couldnt_check,history not read: the archive dropped the connection,,,,1.8,,,,,,7552,4.6 um
+WISE J110812.84-585833.3,167.053488,-58.975928,couldnt_check,too few half-years with readings,,,too few,1.79,,,11.8,11.8,11.81,9483,4.6 um
+WISE J203121.11+402049.7,307.837955,40.347127,scored,changed over ten years; no closer look,,,up and down,1.79,,,12.52,11.81,11.81,3672,4.6 um
+WISE J214010.18+541602.8,325.042408,54.267447,scored,changed over ten years; no closer look,,,up and down,1.79,,,13.38,11.6,11.6,3862,4.6 um
+WISE J133746.64-582228.5,204.444337,-58.374584,couldnt_check,history not read: the archive dropped the connection,,,,1.78,,,,,,10427,4.6 um
+WISE J190516.18+063454.4,286.317406,6.581791,scored,changed over ten years; no closer look,,,up and down,1.78,,,11.64,11.64,11.95,7648,4.6 um
+WISE J234617.72+631940.4,356.573821,63.327901,scored,brightened and stayed up; no closer look,,,climbed,1.78,,,14.1,11.78,12.96,3581,4.6 um
+WISE J183406.29-051338.5,278.526188,-5.227375,couldnt_check,too few half-years with readings,,,too few,1.78,,,11.82,11.82,11.82,7560,4.6 um
+WISE J135200.81-613825.4,208.003385,-61.640395,couldnt_check,too few half-years with readings,,,too few,1.78,,,11.82,11.82,11.82,10419,4.6 um
+WISE J212424.51+533846.5,321.102143,53.646255,scored,changed over ten years; no closer look,,,up and down,1.77,,,13.99,12.22,12.22,3865,4.6 um
+WISE J103803.13-565147.3,159.513039,-56.863148,couldnt_check,history not read: the archive dropped the connection,,,,1.77,,,,,,9507,4.6 um
+WISE J190133.90+051602.0,285.391268,5.267221,scored,changed over ten years; no closer look,,,up and down,1.76,,,11.9,11.68,11.82,7605,4.6 um
+WISE J233043.78+601242.9,352.682399,60.211916,couldnt_check,too few half-years with readings,,,too few,1.76,,,11.74,11.74,11.84,3574,4.6 um
+WISE J132503.48-644232.3,201.264519,-64.708981,couldnt_check,too few half-years with readings,,,too few,1.76,,,11.7,11.7,11.84,10418,4.6 um
+WISE J103823.83-564900.3,159.599287,-56.816748,couldnt_check,history not read: the archive dropped the connection,,,,1.76,,,,,,9507,4.6 um
+WISE J154654.68-540745.4,236.727815,-54.129288,couldnt_check,too few half-years with readings,,,too few,1.75,,,11.55,11.55,11.84,10453,4.6 um
+WISE J192924.74+175016.3,292.353084,17.837859,ruled_out,flat over ten years,,,flat,1.75,,,12.01,11.73,12.03,7679,4.6 um
+WISE J192833.56+212605.0,292.139827,21.434721,scored,brightened and stayed up; no closer look,,,climbed,1.75,,,13.42,11.36,11.67,3584,4.6 um
+WISE J190253.10+054015.2,285.721245,5.670895,scored,changed over ten years; no closer look,,,up and down,1.75,,,12.14,11.66,11.94,7605,4.6 um
+WISE J233043.73+601228.1,352.682217,60.207801,couldnt_check,too few half-years with readings,,,too few,1.75,,,11.85,11.85,11.85,3574,4.6 um
+WISE J092606.99-523328.1,141.529115,-52.55781,scored,changed over ten years; no closer look,,,up and down,1.75,,,12.59,11.73,12.6,9436,4.6 um
+WISE J233032.80+601642.9,352.636658,60.278577,couldnt_check,too few half-years with readings,,,too few,1.75,,,11.85,11.85,11.85,3574,4.6 um
+WISE J120712.14-624214.5,181.800596,-62.704028,couldnt_check,too few half-years with readings,,,too few,1.75,,,11.85,11.85,11.85,10760,4.6 um
+WISE J160728.52-513040.6,241.868828,-51.511272,couldnt_check,too few half-years with readings,,,too few,1.75,,,11.84,11.84,11.95,10625,4.6 um
+WISE J164125.92-470848.4,250.358006,-47.146768,couldnt_check,too few half-years with readings,,,too few,1.75,,,11.7,11.7,13.12,10556,4.6 um
+WISE J125947.39-611617.9,194.94746,-61.27164,couldnt_check,history not read: the archive dropped the connection,,,,1.74,,,,,,10757,4.6 um
+WISE J115459.35-591215.3,178.747271,-59.204258,couldnt_check,history not read: the archive dropped the connection,,,,1.74,,,,,,9488,4.6 um
+WISE J130949.26-601422.9,197.455264,-60.239691,couldnt_check,history not read: the archive dropped the connection,,,,1.74,,,,,,10757,4.6 um
+WISE J025149.75+602128.4,42.957281,60.357891,scored,changed over ten years; no closer look,,,up and down,1.74,,,12.19,11.44,11.86,825,4.6 um
+WISE J233044.60+601815.3,352.68582,60.304245,couldnt_check,too few half-years with readings,,,too few,1.73,,,11.87,11.87,11.87,3574,4.6 um
+WISE J043619.42+481119.3,69.080919,48.188694,scored,changed over ten years; no closer look,,,up and down,1.73,,,10.82,10.82,11.29,457,4.6 um
+WISE J110206.49-581420.1,165.527026,-58.238917,scored,changed over ten years; no closer look,,,up and down,1.73,,,12.28,10.87,12.4,9483,4.6 um
+WISE J103724.36-592951.8,159.351496,-59.497729,scored,changed over ten years; no closer look,,,up and down,1.72,,,14.13,12.32,12.32,9333,4.6 um
+WISE J204620.75+401419.6,311.586469,40.23878,scored,changed over ten years; no closer look,,,up and down,1.72,,,12.41,11.99,11.99,3668,4.6 um
+WISE J103802.72-564604.0,159.511347,-56.767782,couldnt_check,history not read: the archive dropped the connection,,,,1.72,,,,,,9507,4.6 um
+WISE J100512.97-562527.3,151.304058,-56.424243,couldnt_check,too few half-years with readings,,,too few,1.71,,,11.89,11.89,11.89,9343,4.6 um
+WISE J233011.63+601927.6,352.548442,60.324333,couldnt_check,too few half-years with readings,,,too few,1.71,,,11.89,11.89,11.89,3574,4.6 um
+WISE J095421.64-552016.6,148.590182,-55.337936,couldnt_check,too few half-years with readings,,,too few,1.7,,,11.9,11.9,11.9,9429,4.6 um
+WISE J193957.93+224146.7,294.991385,22.696297,couldnt_check,too few half-years with readings,,,too few,1.7,,,11.67,11.67,11.9,3588,4.6 um
+WISE J095440.94-552251.1,148.670581,-55.38085,couldnt_check,too few half-years with readings,,,too few,1.7,,,11.9,11.9,11.9,9429,4.6 um
+WISE J063341.65+040301.3,98.423548,4.050361,scored,brightened and stayed up; no closer look,,,climbed,1.7,,,12.95,11.99,11.99,5560,4.6 um
+WISE J233010.85+601358.5,352.545204,60.23292,couldnt_check,too few half-years with readings,,,too few,1.7,,,11.9,11.9,11.9,3574,4.6 um
+WISE J192237.97+152404.8,290.658205,15.401324,scored,changed over ten years; no closer look,,,up and down,1.7,,,12.15,11.66,12.13,7675,4.6 um
+WISE J185900.09+040632.3,284.750358,4.108972,couldnt_check,too few half-years with readings,,,too few,1.7,,,11.96,11.86,11.97,7604,4.6 um
+WISE J131855.45-612225.9,199.731044,-61.373849,scored,changed over ten years; no closer look,,,up and down,1.69,,,13.56,11.59,11.59,10426,4.6 um
+WISE J021518.72+595426.7,33.828008,59.907421,scored,changed over ten years; no closer look,,,up and down,1.69,,,11.67,10.02,11.58,901,4.6 um
+WISE J235104.69+625636.2,357.769539,62.943393,scored,changed over ten years; no closer look,,,up and down,1.69,,,14.56,12.57,12.57,3581,4.6 um
+WISE J201709.90+415724.9,304.291241,41.956925,couldnt_check,history not read: the archive dropped the connection,,,,1.69,,,,,,3674,4.6 um
+WISE J155533.60-523600.1,238.889999,-52.600025,ruled_out,flat over ten years,,,flat,1.69,,,11.81,11.69,11.96,10624,4.6 um
+WISE J132721.76-650415.5,201.840666,-65.070974,couldnt_check,history not read: the archive dropped the connection,,,,1.69,,,,,,10416,4.6 um
+WISE J122634.15-630307.8,186.642311,-63.05217,couldnt_check,too few half-years with readings,,,too few,1.68,,,11.82,11.82,11.92,10753,4.6 um
+WISE J185827.17+040954.7,284.613205,4.165204,couldnt_check,too few half-years with readings,,,too few,1.68,,,11.92,11.92,11.92,7604,4.6 um
+WISE J132523.98-643922.3,201.349918,-64.656194,couldnt_check,too few half-years with readings,,,too few,1.67,,,11.69,11.69,11.94,10418,4.6 um
+WISE J215436.70+542516.3,328.652921,54.421195,scored,changed over ten years; no closer look,,,up and down,1.67,,,13.36,11.77,11.77,3861,4.6 um
+WISE J190218.11+061018.9,285.575442,6.171924,scored,changed over ten years; no closer look,,,up and down,1.67,,,11.88,11.77,12.3,7650,4.6 um
+WISE J222637.14+584742.0,336.654767,58.794987,scored,changed over ten years; no closer look,,,up and down,1.67,,,12.1,11.89,11.89,3908,4.6 um
+WISE J132329.98-643428.4,200.8749,-64.574546,couldnt_check,too few half-years with readings,,,too few,1.67,,,11.93,11.93,11.93,10418,4.6 um
+WISE J155911.91-522747.1,239.79963,-52.46307,ruled_out,flat over ten years,,,flat,1.66,,,12.05,11.88,11.94,10624,4.6 um
+WISE J145953.90-575110.0,224.974596,-57.852771,couldnt_check,too few half-years with readings,,,too few,1.66,,,11.94,11.94,11.94,10444,4.6 um
+WISE J115440.03-591524.6,178.666805,-59.256821,couldnt_check,history not read: the archive dropped the connection,,,,1.66,,,,,,9488,4.6 um
+WISE J104102.91-580333.9,160.26214,-58.059417,couldnt_check,too few half-years with readings,,,too few,1.65,,,11.95,11.95,11.95,9504,4.6 um
+WISE J133057.93-620927.5,202.741367,-62.157643,scored,changed over ten years; no closer look,,,up and down,1.65,,,11.99,10.22,12.1,10424,4.6 um
+WISE J121114.15-642312.9,182.808964,-64.386907,couldnt_check,history not read: the archive dropped the connection,,,,1.65,,,,,,10752,4.6 um
+WISE J204702.87+401140.7,311.761944,40.194638,couldnt_check,history not read: the archive dropped the connection,,,,1.65,,,,,,3668,4.6 um
+WISE J233026.14+575548.8,352.608926,57.93021,couldnt_check,history not read: the archive dropped the connection,,,,1.65,,,,,,3572,4.6 um
+WISE J231603.53+621812.3,349.014721,62.303418,couldnt_check,too few half-years with readings,,,too few,1.64,,,11.96,11.96,11.96,3579,4.6 um
+WISE J000910.29+590613.3,2.292891,59.103686,couldnt_check,history not read: the archive dropped the connection,,,,1.64,,,,,,751,4.6 um
+WISE J123635.10-613016.5,189.146243,-61.504587,couldnt_check,too few half-years with readings,,,too few,1.64,,,11.96,11.96,11.96,10755,4.6 um
+WISE J132922.21-591617.0,202.342555,-59.271399,couldnt_check,history not read: the archive dropped the connection,,,,1.64,,,,,,10427,4.6 um
+WISE J103417.17-575409.1,158.571524,-57.90252,couldnt_check,too few half-years with readings,,,too few,1.64,,,11.96,11.96,11.96,9506,4.6 um
+WISE J132435.41-644017.9,201.147539,-64.67164,couldnt_check,too few half-years with readings,,,too few,1.63,,,11.97,11.97,11.97,10418,4.6 um
+WISE J234051.01+611831.2,355.212546,61.308661,couldnt_check,too few half-years with readings,,,too few,1.63,,,12.32,11.24,12.27,3574,4.6 um
+WISE J104650.91-593544.1,161.712145,-59.595595,ruled_out,flat over ten years,,,flat,1.63,,,11.89,11.75,11.99,9504,4.6 um
+WISE J194803.35+260535.9,297.013969,26.093303,scored,changed over ten years; no closer look,,,up and down,1.63,,,11.93,11.37,11.97,3600,4.6 um
+WISE J123652.64-630358.0,189.219336,-63.06611,scored,changed over ten years; no closer look,,,up and down,1.63,,,12.18,11.33,11.97,10753,4.6 um
+WISE J115502.80-591813.9,178.761666,-59.303866,couldnt_check,history not read: the archive dropped the connection,,,,1.63,,,,,,9488,4.6 um
+WISE J225311.03+612001.6,343.295948,61.333776,couldnt_check,history not read: the archive dropped the connection,,,,1.63,,,,,,3920,4.6 um
+WISE J213127.13+533452.3,322.863058,53.581201,scored,changed over ten years; no closer look,,,up and down,1.62,,,12.69,10.69,11.85,3859,4.6 um
+WISE J181118.09-214255.5,272.825361,-21.715411,scored,brightened and stayed up; no closer look,,,climbed,1.62,,,9.66,8.02,8.02,7272,4.6 um
+WISE J091036.04-483920.8,137.65016,-48.655775,scored,changed over ten years; no closer look,,,up and down,1.62,,,10.07,7.49,9.74,9462,4.6 um
+WISE J231345.99+612518.3,348.441607,61.421749,couldnt_check,too few half-years with readings,,,too few,1.62,,,11.98,11.98,11.98,3579,4.6 um
+WISE J204715.84+401017.9,311.816017,40.171642,scored,changed over ten years; no closer look,,,up and down,1.61,,,12.61,12.1,12.1,3668,4.6 um
+WISE J103907.58-604932.4,159.78158,-60.825665,couldnt_check,history not read: the archive dropped the connection,,,,1.6,,,,,,9333,4.6 um
+WISE J140426.37-593845.0,211.109862,-59.645828,couldnt_check,history not read: the archive dropped the connection,,,,1.6,,,,,,10423,4.6 um
+WISE J143428.04-593610.9,218.616814,-59.603024,scored,changed over ten years; no closer look,,,up and down,1.6,,,12.08,11.66,12.0,10442,4.6 um
+WISE J204711.73+400913.1,311.798874,40.153642,couldnt_check,history not read: the archive dropped the connection,,,,1.6,,,,,,3668,4.6 um
+WISE J095452.32-552015.1,148.717988,-55.337522,couldnt_check,too few half-years with readings,,,too few,1.6,,,11.99,11.99,11.99,9429,4.6 um
+WISE J132921.77-591601.5,202.340694,-59.267089,couldnt_check,history not read: the archive dropped the connection,,,,1.6,,,,,,10427,4.6 um
+WISE J120214.45-631032.2,180.560195,-63.175616,scored,changed over ten years; no closer look,,,up and down,1.59,,,12.2,11.83,12.41,10760,4.6 um
+WISE J222556.72+601528.5,336.486346,60.257925,couldnt_check,history not read: the archive dropped the connection,,,,1.59,,,,,,3910,4.6 um
+WISE J192323.56+142505.5,290.848155,14.418193,scored,brightened and stayed up; no closer look,,,climbed,1.59,,,11.01,9.05,9.56,7673,4.6 um
+WISE J132716.26-592107.2,201.817757,-59.352012,couldnt_check,history not read: the archive dropped the connection,,,,1.59,,,,,,10427,4.6 um
+WISE J100406.38-583943.6,151.02658,-58.662102,couldnt_check,history not read: the archive dropped the connection,,,,1.59,,,,,,9340,4.6 um
+WISE J091031.84-494212.5,137.632663,-49.703463,couldnt_check,too few half-years with readings,,,too few,1.59,,,11.83,11.81,12.01,9460,4.6 um
+WISE J142210.05-604455.9,215.541866,-60.748861,scored,changed over ten years; no closer look,,,up and down,1.58,,,12.11,11.77,12.02,10399,4.6 um
+WISE J221042.29+551258.4,332.676212,55.216235,scored,changed over ten years; no closer look,,,up and down,1.58,,,13.61,12.14,12.14,3562,4.6 um
+WISE J000914.63+591150.9,2.310942,59.19747,couldnt_check,history not read: the archive dropped the connection,,,,1.58,,,,,,751,4.6 um
+WISE J200708.96+273316.8,301.787336,27.554675,couldnt_check,history not read: the archive dropped the connection,,,,1.58,,,,,,3262,4.6 um
+WISE J230949.30+630526.7,347.455412,63.090757,couldnt_check,history not read: the archive dropped the connection,,,,1.58,,,,,,3921,4.6 um
+WISE J103824.42-564858.6,159.601762,-56.816266,couldnt_check,history not read: the archive dropped the connection,,,,1.58,,,,,,9507,4.6 um
+WISE J191159.15+094210.6,287.996472,9.702941,scored,changed over ten years; no closer look,,,up and down,1.58,,,12.33,11.91,12.35,7654,4.6 um
+WISE J192853.45+172947.6,292.222708,17.496543,scored,changed over ten years; no closer look,,,up and down,1.57,,,12.26,11.93,12.03,7679,4.6 um
+WISE J135036.56-612844.1,207.652318,-61.478921,scored,changed over ten years; no closer look,,,up and down,1.57,,,11.91,10.29,11.75,10419,4.6 um
+WISE J103843.37-602737.2,159.680694,-60.460332,couldnt_check,history not read: the archive dropped the connection,,,,1.57,,,,,,9333,4.6 um
+WISE J103742.04-564904.8,159.425148,-56.818005,couldnt_check,history not read: the archive dropped the connection,,,,1.57,,,,,,9507,4.6 um
+WISE J192440.87+155445.5,291.170276,15.912651,scored,changed over ten years; no closer look,,,up and down,1.56,,,12.46,11.05,11.05,7678,4.6 um
+WISE J235135.14+614444.9,357.8964,61.745817,couldnt_check,too few half-years with readings,,,too few,1.56,,,10.73,10.73,12.04,3575,4.6 um
+WISE J194452.74+261504.3,296.219757,26.251194,couldnt_check,history not read: the archive dropped the connection,,,,1.56,,,,,,3591,4.6 um
+WISE J194000.93+214641.7,295.00387,21.778251,scored,changed over ten years; no closer look,,,up and down,1.56,,,13.36,12.0,12.53,3585,4.6 um
+WISE J030336.80+602055.0,45.903335,60.348605,scored,changed over ten years; no closer look,,,up and down,1.56,,,11.03,10.98,10.98,822,4.6 um
+WISE J000038.07+602138.2,0.158626,60.360606,couldnt_check,history not read: the archive dropped the connection,,,,1.56,,,,,,751,4.6 um
+WISE J193051.16+142543.1,292.713172,14.428642,couldnt_check,history not read: the archive dropped the connection,,,,1.56,,,,,,7670,4.6 um
+WISE J130859.79-601533.1,197.24911,-60.259204,couldnt_check,history not read: the archive dropped the connection,,,,1.55,,,,,,10757,4.6 um
+WISE J225055.78+593022.7,342.732413,59.506298,scored,changed over ten years; no closer look,,,up and down,1.55,,,12.38,11.38,12.32,3578,4.6 um
+WISE J224338.13+594517.3,340.908893,59.754816,couldnt_check,too few half-years with readings,,,too few,1.55,,,12.05,12.05,12.05,3567,4.6 um
+WISE J043744.96+490751.2,69.437343,49.130898,scored,changed over ten years; no closer look,,,up and down,1.55,,,10.83,10.2,10.2,457,4.6 um
+WISE J183412.76-050725.5,278.553164,-5.123761,ruled_out,flat over ten years,,,flat,1.55,,,12.12,12.01,12.05,7560,4.6 um
+WISE J132932.65-592139.7,202.386055,-59.361038,couldnt_check,history not read: the archive dropped the connection,,,,1.55,,,,,,10427,4.6 um
+WISE J172941.61-360720.4,262.423387,-36.122332,scored,changed over ten years; no closer look,,,up and down,1.54,,,11.72,9.6,11.77,10613,4.6 um
+WISE J203733.25+424033.6,309.388545,42.676009,scored,changed over ten years; no closer look,,,up and down,1.54,,,9.3,9.12,9.18,3676,4.6 um
+WISE J233010.76+601121.1,352.544846,60.189203,couldnt_check,too few half-years with readings,,,too few,1.54,,,12.09,12.09,12.09,3574,4.6 um
+WISE J213645.03+544149.2,324.18762,54.696992,couldnt_check,history not read: the archive dropped the connection,,,,1.54,,,,,,3862,4.6 um
+WISE J102541.06-583437.9,156.421096,-58.577204,couldnt_check,too few half-years with readings,,,too few,1.54,,,12.06,12.06,12.06,9335,4.6 um
+WISE J184626.02-034550.9,281.608419,-3.764149,scored,brightened and stayed up; no closer look,,,climbed,1.53,,,12.6,11.0,11.07,7564,4.6 um
+WISE J105913.27-612130.4,164.805291,-61.358452,scored,brightened and stayed up; no closer look,,,climbed,1.53,,,10.79,9.22,9.22,9482,4.6 um
+WISE J184736.00-022521.9,281.89999,-2.422747,scored,brightened and stayed up; no closer look,,,climbed,1.53,,,11.22,9.45,9.69,7565,4.6 um
+WISE J215452.41+512539.3,328.718367,51.427584,couldnt_check,history not read: the archive dropped the connection,,,,1.53,,,,,,3519,4.6 um
+WISE J095440.73-551711.7,148.66972,-55.286588,couldnt_check,too few half-years with readings,,,too few,1.52,,,12.08,12.08,12.08,9429,4.6 um
+WISE J124104.69-611858.9,190.269538,-61.316362,couldnt_check,history not read: the archive dropped the connection,,,,1.52,,,,,,10758,4.6 um
+WISE J010755.00+653944.2,16.979159,65.662288,scored,changed over ten years; no closer look,,,up and down,1.52,,,14.17,12.1,13.51,932,4.6 um
+WISE J090826.55-492924.5,137.110636,-49.490128,scored,changed over ten years; no closer look,,,up and down,1.52,,,10.8,10.04,10.67,9460,4.6 um
+WISE J135828.84-585006.6,209.620183,-58.835176,couldnt_check,history not read: the archive dropped the connection,,,,1.52,,,,,,10428,4.6 um
+WISE J185428.74+032749.0,283.619744,3.463599,scored,changed over ten years; no closer look,,,up and down,1.52,,,12.09,11.97,12.49,7604,4.6 um
+WISE J141920.52-612245.3,214.83551,-61.379238,scored,changed over ten years; no closer look,,,up and down,1.51,,,12.64,11.1,12.1,10399,4.6 um
+WISE J104921.19-563602.3,162.338278,-56.600643,couldnt_check,history not read: the archive dropped the connection,,,,1.51,,,,,,9508,4.6 um
+WISE J233026.17+575537.4,352.609034,57.927059,couldnt_check,history not read: the archive dropped the connection,,,,1.51,,,,,,3572,4.6 um
+WISE J231853.50+624019.4,349.722908,62.672057,scored,changed over ten years; no closer look,,,up and down,1.51,,,13.88,11.69,11.69,3579,4.6 um
+WISE J133744.16-582212.3,204.434013,-58.370092,couldnt_check,history not read: the archive dropped the connection,,,,1.51,,,,,,10427,4.6 um
+WISE J142305.31-611711.1,215.772123,-61.28642,couldnt_check,too few half-years with readings,,,too few,1.51,,,12.11,11.87,11.87,10399,4.6 um
+WISE J162301.67-500018.3,245.756973,-50.00509,scored,changed over ten years; no closer look,,,up and down,1.51,,,9.51,9.43,9.51,10543,4.6 um
+WISE J105141.33-603825.4,162.922214,-60.640391,couldnt_check,too few half-years with readings,,,too few,1.51,,,12.09,12.09,12.09,9482,4.6 um
+WISE J222608.79+571707.8,336.536626,57.285502,couldnt_check,too few half-years with readings,,,too few,1.51,,,12.09,12.09,12.09,3566,4.6 um
+WISE J102549.94-583430.8,156.458094,-58.575211,couldnt_check,too few half-years with readings,,,too few,1.5,,,12.1,12.1,12.1,9335,4.6 um
+WISE J141232.09-614731.6,213.133702,-61.792098,scored,changed over ten years; no closer look,,,up and down,1.5,,,11.64,11.64,12.05,10421,4.6 um
+WISE J101815.94-564805.0,154.566411,-56.801393,couldnt_check,too few half-years with readings,,,too few,1.5,,,12.1,12.1,12.1,9512,4.6 um
+WISE J232957.75+575446.6,352.490645,57.912937,couldnt_check,history not read: the archive dropped the connection,,,,1.5,,,,,,3572,4.6 um
+WISE J145752.51-591818.0,224.468804,-59.305011,scored,changed over ten years; no closer look,,,up and down,1.5,,,12.5,12.02,12.23,10444,4.6 um
+WISE J000154.99+602100.3,0.479118,60.350091,couldnt_check,history not read: the archive dropped the connection,,,,1.5,,,,,,762,4.6 um
+WISE J110412.90-601812.3,166.053745,-60.303421,scored,changed over ten years; no closer look,,,up and down,1.49,,,12.52,12.09,12.62,9482,4.6 um
+WISE J233011.56+601944.1,352.548166,60.328919,couldnt_check,too few half-years with readings,,,too few,1.49,,,12.11,12.11,12.11,3574,4.6 um
+WISE J165545.90-462504.8,253.941264,-46.418006,couldnt_check,history not read: the archive dropped the connection,,,,1.49,,,,,,10551,4.6 um
+WISE J133854.99-594211.1,204.729135,-59.703072,couldnt_check,history not read: the archive dropped the connection,,,,1.49,,,,,,10425,4.6 um
+WISE J100408.77-583937.3,151.03655,-58.66035,couldnt_check,history not read: the archive dropped the connection,,,,1.48,,,,,,9340,4.6 um
+WISE J203859.48+422343.6,309.747852,42.395448,couldnt_check,history not read: the archive dropped the connection,,,,1.48,,,,,,3676,4.6 um
+WISE J080946.94-381932.8,122.445563,-38.325789,scored,changed over ten years; no closer look,,,up and down,1.48,,,13.23,12.49,12.49,9842,4.6 um
+WISE J143845.40-601108.6,219.68915,-60.185716,couldnt_check,too few half-years with readings,,,too few,1.48,,,12.27,12.09,12.12,10442,4.6 um
+WISE J121000.54-625315.4,182.502267,-62.88761,scored,changed over ten years; no closer look,,,up and down,1.48,,,12.74,12.03,12.12,10754,4.6 um
+WISE J205056.20+445215.5,312.734184,44.870966,couldnt_check,too few half-years with readings,,,too few,1.48,,,11.62,11.62,12.12,3842,4.6 um
+WISE J190758.98+073216.4,286.99574,7.537889,scored,changed over ten years; no closer look,,,up and down,1.48,,,12.29,11.98,12.12,7651,4.6 um
+WISE J091336.22-494303.0,138.400907,-49.71749,ruled_out,flat over ten years,,,flat,1.48,,,12.28,12.04,12.33,9460,4.6 um
+WISE J141714.22-595704.7,214.30924,-59.951307,scored,changed over ten years; no closer look,,,up and down,1.48,,,12.84,9.33,9.33,10421,4.6 um
+WISE J192032.34+140831.2,290.13474,14.14199,couldnt_check,too few half-years with readings,,,too few,1.48,,,11.45,11.45,12.12,7673,4.6 um
+WISE J165233.14-432124.3,253.138071,-43.356741,scored,changed over ten years; no closer look,,,up and down,1.48,,,11.65,10.09,11.38,10595,4.6 um
+WISE J095502.64-552011.0,148.761008,-55.336391,couldnt_check,too few half-years with readings,,,too few,1.47,,,12.13,12.13,12.13,9429,4.6 um
+WISE J120008.20-634104.4,180.034175,-63.684546,scored,changed over ten years; no closer look,,,up and down,1.47,,,13.26,11.32,13.01,10754,4.6 um
+WISE J190854.11+075325.8,287.225442,7.890486,scored,changed over ten years; no closer look,,,up and down,1.47,,,12.27,12.02,12.36,7651,4.6 um
+WISE J194501.59+251716.7,296.256626,25.287986,scored,changed over ten years; no closer look,,,up and down,1.47,,,12.08,10.61,11.32,3589,4.6 um
+WISE J201822.63+344559.6,304.59429,34.766562,scored,changed over ten years; no closer look,,,up and down,1.47,,,9.57,9.49,9.49,3651,4.6 um
+WISE J070919.11-102645.8,107.329621,-10.446042,kept,"strong lead, no closer look",,,climbed,1.47,,,12.65,10.76,11.7,5411,4.6 um
+WISE J195527.63+263141.7,298.865111,26.528244,scored,changed over ten years; no closer look,,,up and down,1.47,,,13.22,11.58,13.0,3600,4.6 um
+WISE J230141.30+594904.2,345.422072,59.817831,couldnt_check,too few half-years with readings,,,too few,1.47,,,12.31,12.13,12.13,3576,4.6 um
+WISE J133820.71-622623.3,204.586285,-62.439802,couldnt_check,too few half-years with readings,,,too few,1.46,,,12.34,12.05,12.05,10419,4.6 um
+WISE J204643.36+401809.3,311.680677,40.302594,scored,changed over ten years; no closer look,,,up and down,1.46,,,11.32,11.32,11.62,3668,4.6 um
+WISE J103417.08-575433.3,158.571176,-57.909258,couldnt_check,too few half-years with readings,,,too few,1.46,,,12.13,12.13,12.13,9506,4.6 um
+WISE J130559.48-622756.2,196.497831,-62.465614,scored,brightened and stayed up; no closer look,,,climbed,1.46,,,11.57,10.15,10.15,10415,4.6 um
+WISE J224933.56+601751.1,342.389851,60.297522,couldnt_check,too few half-years with readings,,,too few,1.46,,,12.14,12.07,12.14,3578,4.6 um
+WISE J115657.12-642512.0,179.238014,-64.420011,scored,changed over ten years; no closer look,,,up and down,1.46,,,8.9,6.55,8.87,9473,4.6 um
+WISE J165233.57-442827.1,253.139888,-44.474182,scored,changed over ten years; no closer look,,,up and down,1.45,,,10.53,9.07,10.28,10594,4.6 um
+WISE J090133.18-485524.6,135.388252,-48.923495,couldnt_check,history not read: the archive dropped the connection,,,,1.45,,,,,,9459,4.6 um
+WISE J161156.00-520212.2,242.983328,-52.036718,scored,changed over ten years; no closer look,,,up and down,1.45,,,12.28,12.05,12.38,10539,4.6 um
+WISE J233004.77+575844.6,352.519862,57.979058,couldnt_check,history not read: the archive dropped the connection,,,,1.45,,,,,,3572,4.6 um
+WISE J050107.94+415150.2,75.283095,41.863948,scored,brightened and stayed up; no closer look,,,climbed,1.44,,,11.82,10.18,11.06,358,4.6 um
+WISE J232232.99+601049.8,350.637473,60.180492,couldnt_check,history not read: the archive dropped the connection,,,,1.44,,,,,,3571,4.6 um
+WISE J204621.23+401338.1,311.588466,40.227247,scored,changed over ten years; no closer look,,,up and down,1.44,,,12.93,11.67,11.67,3668,4.6 um
+WISE J060924.15+205100.8,92.350609,20.850229,scored,changed over ten years; no closer look,,,up and down,1.44,,,13.83,12.14,12.82,5995,4.6 um
+WISE J191400.07+095915.0,288.500291,9.987511,scored,changed over ten years; no closer look,,,up and down,1.44,,,12.1,12.1,12.4,7654,4.6 um
+WISE J203622.96+394037.2,309.09567,39.676991,kept,"strong lead, no closer look",,,climbed,1.44,,,12.77,11.2,12.15,3667,4.6 um
+WISE J195901.07+290128.1,299.754471,29.024473,kept,"strong lead, no closer look",,,climbed,1.44,,,13.11,11.44,11.57,3606,4.6 um
+WISE J195325.61+303937.7,298.35672,30.660466,couldnt_check,history not read: the archive dropped the connection,,,,1.44,,,,,,3612,4.6 um
+WISE J142035.43-610329.7,215.147622,-61.058245,scored,changed over ten years; no closer look,,,up and down,1.43,,,12.44,12.02,12.5,10399,4.6 um
+WISE J125447.18-650056.2,193.696591,-65.015614,couldnt_check,history not read: the archive dropped the connection,,,,1.43,,,,,,10412,4.6 um
+WISE J131027.97-620848.0,197.616531,-62.146654,scored,changed over ten years; no closer look,,,up and down,1.43,,,11.99,11.82,12.48,10415,4.6 um
+WISE J085326.39-430438.0,133.359947,-43.077226,couldnt_check,history not read: the archive dropped the connection,,,,1.43,,,,,,9813,4.6 um
+WISE J142247.84-612744.6,215.699351,-61.462402,couldnt_check,too few half-years with readings,,,too few,1.43,,,13.83,12.17,12.17,10399,4.6 um
+WISE J181839.26-133002.1,274.663564,-13.50057,scored,brightened and stayed up; no closer look,,,climbed,1.43,,,11.18,9.74,9.98,7376,4.6 um
+WISE J231714.06+605039.5,349.308589,60.844301,couldnt_check,too few half-years with readings,,,too few,1.43,,,12.17,12.17,12.17,3577,4.6 um
+WISE J120727.64-652632.0,181.86517,-65.442227,couldnt_check,history not read: the archive dropped the connection,,,,1.43,,,,,,10752,4.6 um
+WISE J231215.96+635308.0,348.066493,63.885548,couldnt_check,history not read: the archive dropped the connection,,,,1.43,,,,,,3921,4.6 um
+WISE J064830.37-023257.3,102.12656,-2.549252,scored,changed over ten years; no closer look,,,up and down,1.43,,,11.48,10.66,12.41,5517,4.6 um
+WISE J122829.28-630120.1,187.122013,-63.022262,scored,brightened and stayed up; no closer look,,,climbed,1.42,,,12.09,10.24,10.87,10753,4.6 um
+WISE J190013.04+032103.3,285.054345,3.350924,scored,changed over ten years; no closer look,,,up and down,1.42,,,11.0,9.53,10.89,7604,4.6 um
+WISE J112659.51-612508.4,171.747956,-61.418998,couldnt_check,too few half-years with readings,,,too few,1.42,,,12.18,12.18,12.18,9475,4.6 um
+WISE J130539.76-643205.4,196.415647,-64.534836,couldnt_check,too few half-years with readings,,,too few,1.41,,,12.12,12.12,12.18,10413,4.6 um
+WISE J204645.90+400338.1,311.691254,40.060575,scored,changed over ten years; no closer look,,,up and down,1.41,,,12.09,12.09,12.12,3668,4.6 um
+WISE J194640.84+255447.7,296.670153,25.913244,couldnt_check,history not read: the archive dropped the connection,,,,1.41,,,,,,3591,4.6 um
+WISE J103439.58-575130.3,158.664915,-57.85842,couldnt_check,too few half-years with readings,,,too few,1.41,,,12.22,12.22,12.22,9506,4.6 um
+WISE J202701.59+404506.0,306.756625,40.751655,couldnt_check,too few half-years with readings,,,too few,1.4,,,12.48,12.09,12.2,3672,4.6 um
+WISE J140439.23-594359.4,211.163473,-59.73316,couldnt_check,history not read: the archive dropped the connection,,,,1.4,,,,,,10423,4.6 um
+WISE J173323.20-340134.3,263.346673,-34.026188,scored,changed over ten years; no closer look,,,up and down,1.4,,,8.77,7.48,7.55,7200,4.6 um
+WISE J202405.82+422453.2,306.024267,42.414785,scored,changed over ten years; no closer look,,,up and down,1.4,,,12.14,10.65,11.47,3675,4.6 um
+WISE J193029.41+193341.2,292.622523,19.561442,scored,changed over ten years; no closer look,,,up and down,1.4,,,12.54,12.15,12.48,3242,4.6 um
+WISE J133744.10-582441.6,204.433763,-58.411545,couldnt_check,history not read: the archive dropped the connection,,,,1.4,,,,,,10427,4.6 um
+WISE J225715.59+584912.3,344.314978,58.820096,couldnt_check,too few half-years with readings,,,too few,1.39,,,12.07,12.07,12.21,3576,4.6 um
+WISE J155147.49-514942.3,237.947889,-51.828426,couldnt_check,history not read: the archive dropped the connection,,,,1.39,,,,,,10626,4.6 um
+WISE J105047.97-595901.9,162.699864,-59.983848,couldnt_check,too few half-years with readings,,,too few,1.39,,,12.21,12.21,12.21,9482,4.6 um
+WISE J213856.63+482322.9,324.735943,48.389707,couldnt_check,history not read: the archive dropped the connection,,,,1.39,,,,,,3515,4.6 um
+WISE J072226.73-054026.6,110.611389,-5.674049,couldnt_check,history not read: the archive dropped the connection,,,,1.39,,,,,,5432,4.6 um
+WISE J101404.25-583305.8,153.5177,-58.551621,scored,changed over ten years; no closer look,,,up and down,1.39,,,12.69,11.23,12.76,9340,4.6 um
+WISE J100404.99-583940.2,151.020783,-58.661156,couldnt_check,history not read: the archive dropped the connection,,,,1.38,,,,,,9340,4.6 um
+WISE J032950.61+581501.6,52.460886,58.250437,scored,changed over ten years; no closer look,,,up and down,1.38,,,10.75,9.14,11.75,799,4.6 um
+WISE J150015.62-593252.0,225.065081,-59.54779,scored,changed over ten years; no closer look,,,up and down,1.38,,,12.43,12.0,12.34,10444,4.6 um
+WISE J165727.64-450109.2,254.365151,-45.019232,scored,changed over ten years; no closer look,,,up and down,1.38,,,11.92,11.58,12.18,10594,4.6 um
+WISE J233455.57+610018.0,353.731559,61.005004,couldnt_check,too few half-years with readings,,,too few,1.37,,,12.23,12.23,12.23,3574,4.6 um
+WISE J072226.43-054024.6,110.610115,-5.673509,couldnt_check,history not read: the archive dropped the connection,,,,1.37,,,,,,5432,4.6 um
+WISE J091651.30-480229.6,139.213753,-48.041567,ruled_out,flat over ten years,,,flat,1.37,,,12.02,12.02,12.25,9461,4.6 um
+WISE J085223.00-414803.6,133.095828,-41.800996,couldnt_check,history not read: the archive dropped the connection,,,,1.37,,,,,,9813,4.6 um
+WISE J095423.19-552018.0,148.596607,-55.338345,couldnt_check,too few half-years with readings,,,too few,1.37,,,12.23,12.23,12.23,9429,4.6 um
+WISE J214803.03+522648.5,327.012642,52.446812,scored,changed over ten years; no closer look,,,up and down,1.37,,,11.85,9.9,11.72,3860,4.6 um
+WISE J132121.59-603358.8,200.339952,-60.566332,couldnt_check,history not read: the archive dropped the connection,,,,1.36,,,,,,10426,4.6 um
+WISE J185658.30-003019.3,284.242911,-0.505368,couldnt_check,history not read: the archive dropped the connection,,,,1.36,,,,,,7576,4.6 um
+WISE J132528.41-643918.0,201.368394,-64.655005,couldnt_check,too few half-years with readings,,,too few,1.36,,,12.24,12.24,12.24,10418,4.6 um
+WISE J114202.12-623739.8,175.508832,-62.627713,couldnt_check,too few half-years with readings,,,too few,1.36,,,12.54,12.24,12.24,9473,4.6 um
+WISE J135834.15-585223.0,209.642311,-58.873047,couldnt_check,history not read: the archive dropped the connection,,,,1.36,,,,,,10428,4.6 um
+WISE J130524.02-613011.2,196.350065,-61.503114,couldnt_check,too few half-years with readings,,,too few,1.35,,,12.24,12.24,12.24,10415,4.6 um
+WISE J152054.06-553510.4,230.225257,-55.586226,scored,brightened and stayed up; no closer look,,,climbed,1.35,,,11.87,10.19,10.65,10456,4.6 um
+WISE J181917.80-204048.3,274.824179,-20.680095,scored,changed over ten years; no closer look,,,up and down,1.35,,,9.15,8.75,8.75,7267,4.6 um
+WISE J193005.55+165537.2,292.523144,16.927007,scored,changed over ten years; no closer look,,,up and down,1.35,,,12.08,11.23,11.23,7676,4.6 um
+WISE J172325.66-344806.2,260.856904,-34.801714,scored,changed over ten years; no closer look,,,up and down,1.35,,,11.28,9.87,10.44,10615,4.6 um
+WISE J152457.06-573049.3,231.237757,-57.513694,ruled_out,flat over ten years,,,flat,1.35,,,12.35,12.25,12.34,10450,4.6 um
+WISE J045738.82+451220.1,74.411755,45.20557,scored,changed over ten years; no closer look,,,up and down,1.34,,,12.57,11.77,12.96,366,4.6 um
+WISE J143619.78-590838.8,219.082413,-59.144109,scored,changed over ten years; no closer look,,,up and down,1.34,,,12.99,12.18,12.18,10443,4.6 um
+WISE J200803.68+341021.2,302.015331,34.172548,scored,brightened and stayed up; no closer look,,,climbed,1.34,,,11.56,10.22,10.22,3656,4.6 um
+WISE J224314.77+594201.3,340.811525,59.700375,couldnt_check,too few half-years with readings,,,too few,1.34,,,12.26,12.26,12.26,3567,4.6 um
+WISE J065942.78-025242.0,104.928252,-2.878345,scored,changed over ten years; no closer look,,,up and down,1.34,,,13.46,11.28,12.82,5522,4.6 um
+WISE J231346.35+612456.3,348.44313,61.415625,couldnt_check,too few half-years with readings,,,too few,1.33,,,12.27,12.27,12.27,3579,4.6 um
+WISE J052452.64+343039.3,81.219322,34.510914,scored,changed over ten years; no closer look,,,up and down,1.33,,,11.2,10.8,10.8,324,4.6 um
+WISE J115435.79-623438.6,178.649142,-62.577391,couldnt_check,too few half-years with readings,,,too few,1.33,,,12.27,12.27,12.27,9476,4.6 um
+WISE J225718.50+615953.2,344.32709,61.998114,scored,brightened and stayed up; no closer look,,,climbed,1.33,,,12.64,10.97,11.59,3920,4.6 um
+WISE J203141.35+401755.9,307.922279,40.298852,ruled_out,flat over ten years,,,flat,1.32,,,12.43,12.22,12.41,3673,4.6 um
+WISE J141614.03-572410.3,214.058446,-57.402862,couldnt_check,history not read: the archive dropped the connection,,,,1.32,,,,,,10466,4.6 um
+WISE J225741.01+585228.6,344.420887,58.874609,couldnt_check,too few half-years with readings,,,too few,1.32,,,12.28,12.13,12.28,3576,4.6 um
+WISE J140900.52-612542.2,212.252163,-61.428396,scored,changed over ten years; no closer look,,,up and down,1.32,,,11.92,10.61,11.43,10420,4.6 um
+WISE J190103.76+011250.7,285.265679,1.214087,couldnt_check,too few half-years with readings,,,too few,1.31,,,12.08,11.72,12.28,7579,4.6 um
+WISE J144943.17-591958.1,222.429872,-59.332819,scored,changed over ten years; no closer look,,,up and down,1.31,,,11.91,10.46,10.8,10441,4.6 um
+WISE J140439.92-594422.9,211.166346,-59.739686,couldnt_check,history not read: the archive dropped the connection,,,,1.31,,,,,,10423,4.6 um
+WISE J194928.63+261836.6,297.369291,26.310156,scored,brightened and stayed up; no closer look,,,climbed,1.31,,,13.4,11.81,12.21,3600,4.6 um
+WISE J110914.09-634151.7,167.308706,-63.697689,couldnt_check,history not read: the archive dropped the connection,,,,1.31,,,,,,9309,4.6 um
+WISE J220014.33+572152.4,330.059706,57.364557,couldnt_check,history not read: the archive dropped the connection,,,,1.31,,,,,,3906,4.6 um
+WISE J205543.22+440743.1,313.930085,44.128627,scored,changed over ten years; no closer look,,,up and down,1.31,,,12.11,10.73,11.92,3842,4.6 um
+WISE J054416.85+325704.9,86.070224,32.951351,couldnt_check,history not read: the archive dropped the connection,,,,1.3,,,,,,6125,4.6 um
+WISE J110926.65-634027.0,167.361024,-63.674168,couldnt_check,history not read: the archive dropped the connection,,,,1.3,,,,,,9309,4.6 um
+WISE J115524.80-592038.9,178.853315,-59.344137,couldnt_check,history not read: the archive dropped the connection,,,,1.3,,,,,,9488,4.6 um
+WISE J091907.53-481611.3,139.781363,-48.269804,scored,changed over ten years; no closer look,,,up and down,1.3,,,11.43,10.09,11.27,9461,4.6 um
+WISE J155239.21-531005.7,238.163395,-53.168258,couldnt_check,too few half-years with readings,,,too few,1.3,,,12.26,12.2,12.24,10624,4.6 um
+WISE J213547.57+535338.8,323.948207,53.894109,couldnt_check,history not read: the archive dropped the connection,,,,1.3,,,,,,3862,4.6 um
+WISE J112634.62-612208.6,171.644249,-61.369047,couldnt_check,too few half-years with readings,,,too few,1.3,,,12.29,12.29,12.3,9475,4.6 um
+WISE J090815.92-493045.1,137.066329,-49.512527,scored,changed over ten years; no closer look,,,up and down,1.29,,,13.5,11.31,13.11,9460,4.6 um
+WISE J131532.50-612123.2,198.88542,-61.356437,scored,changed over ten years; no closer look,,,up and down,1.29,,,11.65,10.39,10.39,10426,4.6 um
+WISE J181802.17-113200.5,274.509058,-11.533483,scored,changed over ten years; no closer look,,,up and down,1.29,,,10.71,10.04,10.08,7378,4.6 um
+WISE J195200.05+261114.1,298.000214,26.187257,scored,brightened and stayed up; no closer look,,,climbed,1.29,,,12.01,10.35,11.34,3600,4.6 um
+WISE J213544.69+513540.8,323.936217,51.594656,scored,changed over ten years; no closer look,,,up and down,1.28,,,13.49,12.2,12.2,3857,4.6 um
+WISE J110427.00-630036.4,166.112492,-63.010102,couldnt_check,history not read: the archive dropped the connection,,,,1.28,,,,,,9309,4.6 um
+WISE J190200.28+054055.6,285.501163,5.682115,scored,changed over ten years; no closer look,,,up and down,1.28,,,11.83,11.83,12.33,7605,4.6 um
+WISE J131002.09-601819.2,197.50871,-60.305339,scored,changed over ten years; no closer look,,,up and down,1.28,,,13.71,12.1,12.1,10757,4.6 um
+WISE J213809.13+551451.2,324.53803,55.247566,scored,changed over ten years; no closer look,,,up and down,1.28,,,9.98,9.98,10.67,3862,4.6 um
+WISE J231227.67+603034.5,348.115303,60.509593,scored,changed over ten years; no closer look,,,up and down,1.28,,,14.24,12.7,12.7,3577,4.6 um
+WISE J185936.10+005447.3,284.900402,0.913152,ruled_out,flat over ten years,,,flat,1.28,,,12.35,12.31,12.35,7579,4.6 um
+WISE J103606.56-595735.5,159.027344,-59.959874,couldnt_check,history not read: the archive dropped the connection,,,,1.28,,,,,,9333,4.6 um
+WISE J061049.32+203218.5,92.70548,20.538477,scored,changed over ten years; no closer look,,,up and down,1.27,,,13.09,11.39,12.52,5995,4.6 um
+WISE J190017.85+030141.2,285.074392,3.028119,ruled_out,flat over ten years,,,flat,1.26,,,12.33,12.29,12.34,7582,4.6 um
+WISE J060750.62+202025.7,91.960936,20.340478,scored,brightened and stayed up; no closer look,,,climbed,1.26,,,12.98,11.39,12.24,5995,4.6 um
+WISE J070429.25-101435.1,106.121886,-10.243095,scored,changed over ten years; no closer look,,,up and down,1.26,,,13.84,12.37,13.34,5411,4.6 um
+WISE J214145.92+530014.9,325.441341,53.004148,scored,changed over ten years; no closer look,,,up and down,1.26,,,13.35,12.16,12.16,3860,4.6 um
+WISE J133742.80-582205.1,204.428331,-58.368074,couldnt_check,history not read: the archive dropped the connection,,,,1.25,,,,,,10427,4.6 um
+WISE J152208.54-564552.1,230.535598,-56.76446,couldnt_check,too few half-years with readings,,,too few,1.25,,,12.34,12.34,12.34,10450,4.6 um
+WISE J064936.64-041115.8,102.40268,-4.187734,couldnt_check,history not read: the archive dropped the connection,,,,1.25,,,,,,5510,4.6 um
+WISE J183215.34-080116.0,278.063922,-8.021103,scored,changed over ten years; no closer look,,,up and down,1.25,,,9.0,9.0,9.62,7383,4.6 um
+WISE J233043.44+601208.4,352.681002,60.202334,couldnt_check,too few half-years with readings,,,too few,1.25,,,12.35,12.35,12.35,3574,4.6 um
+WISE J201945.80+343143.0,304.940845,34.528615,couldnt_check,too few half-years with readings,,,too few,1.25,,,12.59,12.35,12.47,3654,4.6 um
+WISE J232421.07+621317.7,351.087784,62.221595,couldnt_check,history not read: the archive dropped the connection,,,,1.25,,,,,,3582,4.6 um
+WISE J145112.90-603445.2,222.80374,-60.579223,couldnt_check,too few half-years with readings,,,too few,1.25,,,12.28,12.13,12.76,10441,4.6 um
+WISE J224720.27+611605.4,341.834463,61.268159,couldnt_check,history not read: the archive dropped the connection,,,,1.25,,,,,,3920,4.6 um
+WISE J133734.09-582350.6,204.392062,-58.397398,couldnt_check,history not read: the archive dropped the connection,,,,1.24,,,,,,10427,4.6 um
+WISE J214718.75+560937.8,326.828108,56.160505,couldnt_check,history not read: the archive dropped the connection,,,,1.24,,,,,,3863,4.6 um
+WISE J181309.10-115426.1,273.287935,-11.907263,couldnt_check,history not read: the archive dropped the connection,,,,1.24,,,,,,7378,4.6 um
+WISE J110930.29-634207.5,167.37622,-63.70207,couldnt_check,history not read: the archive dropped the connection,,,,1.24,,,,,,9309,4.6 um
+WISE J071227.13-074821.0,108.113049,-7.805833,scored,changed over ten years; no closer look,,,up and down,1.24,,,12.31,11.9,11.9,5421,4.6 um
+WISE J194931.91+291330.6,297.382969,29.225179,scored,changed over ten years; no closer look,,,up and down,1.23,,,12.25,12.07,12.07,3603,4.6 um
+WISE J131652.85-624838.4,199.220207,-62.810654,scored,changed over ten years; no closer look,,,up and down,1.23,,,11.36,10.64,11.1,10413,4.6 um
+WISE J124008.96-611949.0,190.037347,-61.33027,couldnt_check,history not read: the archive dropped the connection,,,,1.23,,,,,,10758,4.6 um
+WISE J221606.38+561425.8,334.026567,56.240488,scored,changed over ten years; no closer look,,,up and down,1.23,,,11.02,10.12,11.87,3563,4.6 um
+WISE J131411.62-610207.8,198.548432,-61.035495,couldnt_check,history not read: the archive dropped the connection,,,,1.23,,,,,,10426,4.6 um
+WISE J204649.35+400731.9,311.705638,40.125535,scored,changed over ten years; no closer look,,,up and down,1.23,,,12.68,12.1,12.32,3668,4.6 um
+WISE J221022.31+582333.6,332.592975,58.392654,scored,changed over ten years; no closer look,,,up and down,1.23,,,12.78,11.35,13.5,3907,4.6 um
+WISE J111927.04-615047.8,169.862664,-61.846601,couldnt_check,too few half-years with readings,,,too few,1.23,,,12.32,12.32,13.03,9480,4.6 um
+WISE J210448.73+473927.1,316.203051,47.65753,scored,changed over ten years; no closer look,,,up and down,1.22,,,12.72,11.46,11.46,3846,4.6 um
+WISE J074114.18-252157.2,115.309092,-25.365887,scored,changed over ten years; no closer look,,,up and down,1.22,,,11.92,11.06,11.53,9972,4.6 um
+WISE J101733.14-564803.4,154.388073,-56.800955,couldnt_check,too few half-years with readings,,,too few,1.22,,,12.38,12.38,12.38,9512,4.6 um
+WISE J204740.48+403052.5,311.918655,40.514582,couldnt_check,history not read: the archive dropped the connection,,,,1.22,,,,,,3668,4.6 um
+WISE J104420.07-580653.0,161.083609,-58.11472,couldnt_check,too few half-years with readings,,,too few,1.22,,,12.38,12.38,12.38,9505,4.6 um
+WISE J180527.48-223818.5,271.364506,-22.638473,scored,changed over ten years; no closer look,,,up and down,1.21,,,9.83,8.83,9.4,7229,4.6 um
+WISE J082411.20-420110.6,126.046681,-42.01961,couldnt_check,history not read: the archive dropped the connection,,,,1.21,,,,,,9818,4.6 um
+WISE J075626.14-234909.4,119.108919,-23.819287,scored,changed over ten years; no closer look,,,up and down,1.21,,,12.8,12.15,12.2,10122,4.6 um
+WISE J152044.41-565422.2,230.185041,-56.906177,scored,brightened and stayed up; no closer look,,,climbed,1.21,,,11.8,10.16,10.68,10450,4.6 um
+WISE J105002.90-595848.5,162.512103,-59.980151,couldnt_check,too few half-years with readings,,,too few,1.21,,,12.4,12.4,12.4,9482,4.6 um
+WISE J205833.97+435436.0,314.641548,43.910009,scored,changed over ten years; no closer look,,,up and down,1.2,,,12.47,11.13,11.64,3840,4.6 um
+WISE J031200.68+610949.3,48.002853,61.16369,scored,brightened and stayed up; no closer look,,,climbed,1.2,,,13.7,12.43,12.6,822,4.6 um
+WISE J175449.88-261746.9,268.707817,-26.296367,scored,changed over ten years; no closer look,,,up and down,1.2,,,9.85,8.28,8.67,7218,4.6 um
+WISE J085900.49-425932.4,134.752062,-42.99234,scored,changed over ten years; no closer look,,,up and down,1.2,,,12.3,11.76,13.08,9471,4.6 um
+WISE J131939.50-604929.8,199.914595,-60.824942,couldnt_check,history not read: the archive dropped the connection,,,,1.2,,,,,,10426,4.6 um
+WISE J000319.71+591902.2,0.83212,59.317279,scored,changed over ten years; no closer look,,,up and down,1.2,,,12.03,11.56,11.56,751,4.6 um
+WISE J190806.03+083501.1,287.02513,8.583637,ruled_out,flat over ten years,,,flat,1.2,,,12.49,12.35,12.43,7651,4.6 um
+WISE J190549.04+060123.2,286.454329,6.023103,couldnt_check,too few half-years with readings,,,too few,1.2,,,12.15,11.68,12.41,7648,4.6 um
+WISE J224954.27+594216.3,342.476122,59.704536,couldnt_check,too few half-years with readings,,,too few,1.19,,,12.79,12.41,12.41,3578,4.6 um
+WISE J133746.56-582549.5,204.443982,-58.430421,couldnt_check,history not read: the archive dropped the connection,,,,1.19,,,,,,10427,4.6 um
+WISE J102834.88-573730.4,157.14534,-57.625102,scored,changed over ten years; no closer look,,,up and down,1.19,,,13.1,12.15,12.86,9506,4.6 um
+WISE J114840.28-633832.6,177.16784,-63.642389,couldnt_check,too few half-years with readings,,,too few,1.19,,,12.41,12.41,12.41,9473,4.6 um
+WISE J213612.18+511424.5,324.050767,51.240144,couldnt_check,too few half-years with readings,,,too few,1.19,,,12.43,12.41,12.41,3857,4.6 um
+WISE J201205.29+324030.9,303.022022,32.67524,scored,changed over ten years; no closer look,,,up and down,1.19,,,12.37,12.09,12.41,3650,4.6 um
+WISE J085344.00-442829.1,133.433353,-44.474744,scored,brightened and stayed up; no closer look,,,climbed,1.19,,,13.52,12.41,12.48,9470,4.6 um
+WISE J194140.51+232355.9,295.418811,23.398859,scored,brightened and stayed up; no closer look,,,climbed,1.18,,,13.07,11.67,12.16,3588,4.6 um
+WISE J133736.80-582411.3,204.40332,-58.403141,couldnt_check,history not read: the archive dropped the connection,,,,1.18,,,,,,10427,4.6 um
+WISE J061213.29+191439.3,93.055366,19.244257,scored,changed over ten years; no closer look,,,up and down,1.18,,,12.98,12.2,12.2,5992,4.6 um
+WISE J051045.30+362744.7,77.688744,36.462424,scored,changed over ten years; no closer look,,,up and down,1.18,,,12.92,11.78,12.26,329,4.6 um
+WISE J000154.07+604224.7,0.475293,60.706859,couldnt_check,history not read: the archive dropped the connection,,,,1.18,,,,,,762,4.6 um
+WISE J115113.60-634429.7,177.806681,-63.741575,scored,changed over ten years; no closer look,,,up and down,1.17,,,13.06,12.42,13.04,9473,4.6 um
+WISE J124847.44-652828.3,192.197657,-65.474517,couldnt_check,history not read: the archive dropped the connection,,,,1.17,,,,,,10412,4.6 um
+WISE J142228.32-604728.9,215.618009,-60.791365,scored,changed over ten years; no closer look,,,up and down,1.17,,,11.67,10.44,10.44,10399,4.6 um
+WISE J213000.89+544726.2,322.503696,54.790606,scored,brightened and stayed up; no closer look,,,climbed,1.17,,,11.77,10.42,10.71,3868,4.6 um
+WISE J224021.25+601051.9,340.08853,60.181087,couldnt_check,history not read: the archive dropped the connection,,,,1.17,,,,,,3909,4.6 um
+WISE J191059.56+081700.2,287.748184,8.283381,scored,changed over ten years; no closer look,,,up and down,1.17,,,12.85,12.43,12.64,7651,4.6 um
+WISE J151319.45-584750.8,228.331024,-58.797437,scored,brightened and stayed up; no closer look,,,climbed,1.16,,,12.03,9.6,10.82,10439,4.6 um
+WISE J135816.92-612133.0,209.570512,-61.35916,scored,changed over ten years; no closer look,,,up and down,1.16,,,10.81,9.84,9.84,10422,4.6 um
+WISE J204625.15+465103.0,311.604803,46.85083,scored,changed over ten years; no closer look,,,up and down,1.16,,,11.57,10.17,11.12,3848,4.6 um
+WISE J171913.04-374434.7,259.80434,-37.742963,scored,changed over ten years; no closer look,,,up and down,1.16,,,10.98,9.48,11.19,10609,4.6 um
+WISE J111103.86-612046.7,167.766066,-61.346307,scored,changed over ten years; no closer look,,,up and down,1.16,,,12.73,12.31,12.42,9480,4.6 um
+WISE J191103.49+102122.3,287.764554,10.356204,ruled_out,flat over ten years,,,flat,1.16,,,12.58,12.38,12.55,7654,4.6 um
+WISE J141927.62-614807.6,214.865085,-61.802105,scored,changed over ten years; no closer look,,,up and down,1.16,,,11.94,10.78,11.77,10399,4.6 um
+WISE J200757.84+332324.0,301.990981,33.389996,scored,changed over ten years; no closer look,,,up and down,1.16,,,12.2,10.96,10.96,3650,4.6 um
+WISE J191649.59+142350.2,289.206605,14.397285,couldnt_check,history not read: the archive dropped the connection,,,,1.15,,,,,,7674,4.6 um
+WISE J100403.26-572453.5,151.013586,-57.414862,couldnt_check,history not read: the archive dropped the connection,,,,1.15,,,,,,9342,4.6 um
+WISE J105558.28-602503.1,163.992831,-60.417523,couldnt_check,too few half-years with readings,,,too few,1.15,,,12.45,12.45,12.45,9482,4.6 um
+WISE J094657.05-544449.4,146.737696,-54.747064,scored,changed over ten years; no closer look,,,up and down,1.15,,,11.98,11.88,12.05,9428,4.6 um
+WISE J103126.62-564212.3,157.8609,-56.703425,couldnt_check,too few half-years with readings,,,too few,1.15,,,12.52,12.44,12.46,9506,4.6 um
+WISE J114736.59-630317.9,176.902449,-63.05497,couldnt_check,too few half-years with readings,,,too few,1.15,,,12.45,12.45,12.45,9473,4.6 um
+WISE J201346.89+313507.2,303.445373,31.585325,scored,changed over ten years; no closer look,,,up and down,1.14,,,12.3,11.9,11.9,3648,4.6 um
+WISE J235206.16+615244.4,358.025679,61.878992,couldnt_check,too few half-years with readings,,,too few,1.14,,,12.26,12.26,12.46,3575,4.6 um
+WISE J103602.03-573650.5,159.008456,-57.614017,scored,changed over ten years; no closer look,,,up and down,1.14,,,13.34,11.97,12.12,9506,4.6 um
+WISE J060857.12+213601.0,92.238015,21.600285,scored,changed over ten years; no closer look,,,up and down,1.14,,,12.88,11.59,12.28,6081,4.6 um
+WISE J235203.76+614331.6,358.015687,61.725436,couldnt_check,too few half-years with readings,,,too few,1.14,,,11.15,11.15,12.46,3575,4.6 um
+WISE J114817.51-633726.1,177.072938,-63.623928,couldnt_check,too few half-years with readings,,,too few,1.14,,,12.46,12.46,12.46,9473,4.6 um
+WISE J125745.56-613907.9,194.439826,-61.652207,scored,changed over ten years; no closer look,,,up and down,1.14,,,10.94,9.55,10.44,10757,4.6 um
+WISE J120859.26-605432.6,182.246936,-60.909053,scored,changed over ten years; no closer look,,,up and down,1.14,,,13.42,12.36,12.36,10762,4.6 um
+WISE J202505.47+344631.6,306.27278,34.775433,scored,changed over ten years; no closer look,,,up and down,1.14,,,12.27,11.61,11.93,3652,4.6 um
+WISE J185524.60+073831.1,283.852498,7.641978,scored,changed over ten years; no closer look,,,up and down,1.14,,,11.56,10.08,11.46,7656,4.6 um
+WISE J110107.34-610348.2,165.280578,-61.063399,scored,changed over ten years; no closer look,,,up and down,1.14,,,12.13,11.08,11.08,9482,4.6 um
+WISE J223558.18+582144.7,338.992398,58.362422,scored,changed over ten years; no closer look,,,up and down,1.14,,,14.36,12.06,12.28,3567,4.6 um
+WISE J102551.26-583317.0,156.463574,-58.554717,couldnt_check,too few half-years with readings,,,too few,1.13,,,12.46,12.46,12.46,9335,4.6 um
+WISE J133721.16-582351.1,204.338172,-58.397527,couldnt_check,history not read: the archive dropped the connection,,,,1.13,,,,,,10427,4.6 um
+WISE J085626.19-432847.3,134.109129,-43.479817,scored,changed over ten years; no closer look,,,up and down,1.13,,,11.42,11.13,11.13,9471,4.6 um
+WISE J084735.43-432123.8,131.897631,-43.356606,scored,changed over ten years; no closer look,,,up and down,1.13,,,13.46,12.25,13.38,9812,4.6 um
+WISE J131939.82-604945.0,199.915907,-60.82916,couldnt_check,history not read: the archive dropped the connection,,,,1.13,,,,,,10426,4.6 um
+WISE J002615.66+645514.8,6.565246,64.92079,scored,brightened and stayed up; no closer look,,,climbed,1.13,,,11.47,10.22,10.29,936,4.6 um
+WISE J105431.01-614634.7,163.629201,-61.776297,couldnt_check,history not read: the archive dropped the connection,,,,1.12,,,,,,9311,4.6 um
+WISE J053849.33+360633.0,84.705552,36.109156,scored,changed over ten years; no closer look,,,up and down,1.12,,,12.65,11.95,11.95,336,4.6 um
+WISE J144230.90-604235.5,220.628758,-60.709848,couldnt_check,history not read: the archive dropped the connection,,,,1.11,,,,,,10440,4.6 um
+WISE J202511.87+392838.0,306.299473,39.477217,scored,changed over ten years; no closer look,,,up and down,1.11,,,13.08,12.49,12.49,3672,4.6 um
+WISE J104358.77-580353.2,160.994878,-58.064769,couldnt_check,too few half-years with readings,,,too few,1.11,,,12.5,12.5,12.5,9505,4.6 um
+WISE J131914.11-604717.4,199.808791,-60.788174,couldnt_check,history not read: the archive dropped the connection,,,,1.11,,,,,,10426,4.6 um
+WISE J182224.72-101513.3,275.603005,-10.253707,scored,brightened and stayed up; no closer look,,,climbed,1.11,,,10.66,9.42,9.72,7379,4.6 um
+WISE J070424.38-102825.7,106.10157,-10.47381,ruled_out,flat over ten years,,,flat,1.11,,,12.54,12.43,12.47,5411,4.6 um
+WISE J210016.90+465154.4,315.070399,46.865108,scored,brightened and stayed up; no closer look,,,climbed,1.11,,,12.71,11.5,11.74,3843,4.6 um
+WISE J155045.05-545920.4,237.687689,-54.988987,scored,changed over ten years; no closer look,,,up and down,1.1,,,11.36,10.34,10.36,10453,4.6 um
+WISE J125958.74-611946.4,194.994749,-61.329545,couldnt_check,history not read: the archive dropped the connection,,,,1.1,,,,,,10757,4.6 um
+WISE J183658.33-064649.8,279.243053,-6.780489,scored,changed over ten years; no closer look,,,up and down,1.1,,,9.67,8.91,9.39,7554,4.6 um
+WISE J101201.47-572707.6,153.006143,-57.452101,scored,changed over ten years; no closer look,,,up and down,1.09,,,13.33,12.14,12.74,9341,4.6 um
+WISE J181852.40-164401.2,274.718351,-16.733667,scored,changed over ten years; no closer look,,,up and down,1.09,,,10.76,9.72,11.02,7278,4.6 um
+WISE J202406.11+391543.1,306.025454,39.261963,scored,changed over ten years; no closer look,,,up and down,1.09,,,13.14,12.37,12.41,3661,4.6 um
+WISE J203002.49+404958.4,307.510365,40.832889,scored,changed over ten years; no closer look,,,up and down,1.09,,,13.08,12.06,12.06,3673,4.6 um
+WISE J192423.87+143956.9,291.099456,14.66581,scored,brightened and stayed up; no closer look,,,climbed,1.09,,,11.82,10.73,10.73,7673,4.6 um
+WISE J094827.89-560128.4,147.116201,-56.024551,scored,changed over ten years; no closer look,,,up and down,1.08,,,11.85,10.71,11.3,9428,4.6 um
+WISE J205739.90+463628.5,314.416237,46.607912,scored,changed over ten years; no closer look,,,up and down,1.08,,,13.89,12.16,13.62,3843,4.6 um
+WISE J204128.13+393310.0,310.367224,39.552785,couldnt_check,history not read: the archive dropped the connection,,,,1.08,,,,,,3665,4.6 um
+WISE J121434.29-624308.5,183.642892,-62.719018,scored,changed over ten years; no closer look,,,up and down,1.07,,,11.23,10.12,10.66,10754,4.6 um
+WISE J061821.19+162036.9,94.588295,16.343597,scored,brightened and stayed up; no closer look,,,climbed,1.07,,,12.06,11.25,11.46,5986,4.6 um
+WISE J154731.83-532448.0,236.882609,-53.413328,couldnt_check,history not read: the archive dropped the connection,,,,1.07,,,,,,10455,4.6 um
+WISE J070210.44-115135.7,105.54348,-11.859928,couldnt_check,history not read: the archive dropped the connection,,,,1.07,,,,,,5410,4.6 um
+WISE J040341.86+524417.0,60.924431,52.738063,scored,brightened and stayed up; no closer look,,,climbed,1.07,,,11.74,10.7,10.97,447,4.6 um
+WISE J102741.58-574719.5,156.923257,-57.788749,scored,changed over ten years; no closer look,,,up and down,1.07,,,11.66,10.34,12.12,9506,4.6 um
+WISE J081655.77-362110.6,124.232365,-36.352944,scored,changed over ten years; no closer look,,,up and down,1.06,,,13.88,12.64,13.89,9843,4.6 um
+WISE J121141.89-641943.8,182.924557,-64.328844,couldnt_check,history not read: the archive dropped the connection,,,,1.06,,,,,,10752,4.6 um
+WISE J170420.52-411213.5,256.085496,-41.203748,scored,changed over ten years; no closer look,,,up and down,1.06,,,10.13,9.09,10.93,10599,4.6 um
+WISE J172929.63-343717.5,262.373476,-34.62154,scored,changed over ten years; no closer look,,,up and down,1.06,,,9.42,9.14,9.14,10615,4.6 um
+WISE J200212.27+354027.8,300.551138,35.674382,couldnt_check,history not read: the archive dropped the connection,,,,1.06,,,,,,3658,4.6 um
+WISE J190900.40+073041.9,287.25168,7.511644,scored,changed over ten years; no closer look,,,up and down,1.06,,,10.93,8.84,10.67,7651,4.6 um
+WISE J193652.61+205936.5,294.219229,20.993472,scored,changed over ten years; no closer look,,,up and down,1.06,,,12.98,11.75,12.85,3243,4.6 um
+WISE J152807.35-564850.3,232.030626,-56.813968,scored,changed over ten years; no closer look,,,up and down,1.06,,,11.93,9.99,10.81,10450,4.6 um
+WISE J085908.49-472245.8,134.785362,-47.379401,couldnt_check,too few half-years with readings,,,too few,1.06,,,12.77,12.06,12.54,9468,4.6 um
+WISE J183610.52-074405.9,279.043834,-7.734975,scored,changed over ten years; no closer look,,,up and down,1.06,,,9.14,8.06,8.77,7383,4.6 um
+WISE J111832.61-605906.1,169.635891,-60.985021,scored,changed over ten years; no closer look,,,up and down,1.06,,,12.99,11.81,12.33,9481,4.6 um
+WISE J110120.38-605600.0,165.334926,-60.933333,scored,changed over ten years; no closer look,,,up and down,1.06,,,12.7,12.13,12.8,9482,4.6 um
+WISE J142730.67-605253.6,216.877788,-60.881555,scored,changed over ten years; no closer look,,,up and down,1.06,,,10.26,9.21,9.9,10442,4.6 um
+WISE J194658.35+235247.9,296.743132,23.879973,scored,changed over ten years; no closer look,,,up and down,1.05,,,12.34,12.34,12.54,3589,4.6 um
+WISE J145901.48-594240.8,224.756158,-59.711331,scored,brightened and stayed up; no closer look,,,climbed,1.05,,,11.48,10.18,10.68,10444,4.6 um
+WISE J195342.58+234046.9,298.427409,23.679688,couldnt_check,history not read: the archive dropped the connection,,,,1.05,,,,,,3247,4.6 um
+WISE J103444.43-624636.0,158.685146,-62.776671,couldnt_check,history not read: the archive dropped the connection,,,,1.05,,,,,,9332,4.6 um
+WISE J203035.71+394138.5,307.648802,39.694022,scored,changed over ten years; no closer look,,,up and down,1.05,,,11.61,10.9,10.9,3666,4.6 um
+WISE J202542.96+383449.8,306.429001,38.580497,scored,changed over ten years; no closer look,,,up and down,1.04,,,12.22,8.75,11.84,3661,4.6 um
+WISE J105715.13-600638.7,164.313042,-60.110743,scored,changed over ten years; no closer look,,,up and down,1.04,,,12.23,11.97,12.1,9482,4.6 um
+WISE J154008.81-540018.0,235.036726,-54.005004,scored,changed over ten years; no closer look,,,up and down,1.04,,,10.81,8.91,9.66,10454,4.6 um
+WISE J093214.54-515252.8,143.060568,-51.881341,scored,brightened and stayed up; no closer look,,,climbed,1.04,,,13.25,11.66,12.53,9437,4.6 um
+WISE J204639.98+400137.9,311.666577,40.027204,couldnt_check,history not read: the archive dropped the connection,,,,1.04,,,,,,3668,4.6 um
+WISE J142605.03-602622.8,216.520949,-60.439659,scored,brightened and stayed up; no closer look,,,climbed,1.04,,,11.83,10.6,11.11,10442,4.6 um
+WISE J052306.31+423447.1,80.776301,42.579755,couldnt_check,history not read: the archive dropped the connection,,,,1.03,,,,,,346,4.6 um
+WISE J225343.41+623145.3,343.430855,62.529254,couldnt_check,history not read: the archive dropped the connection,,,,1.03,,,,,,3920,4.6 um
+WISE J181618.36-113505.6,274.076486,-11.584897,couldnt_check,history not read: the archive dropped the connection,,,,1.03,,,,,,7378,4.6 um
+WISE J185318.95+011002.1,283.328965,1.167239,scored,changed over ten years; no closer look,,,up and down,1.02,,,9.8,9.8,9.88,7579,4.6 um
+WISE J102527.67-584319.4,156.365303,-58.722042,couldnt_check,too few half-years with readings,,,too few,1.02,,,12.58,12.58,12.58,9335,4.6 um
+WISE J083325.89-425256.2,128.357855,-42.882271,couldnt_check,history not read: the archive dropped the connection,,,,1.02,,,,,,9811,4.6 um
+WISE J065953.92-035539.3,104.974682,-3.927575,scored,changed over ten years; no closer look,,,up and down,1.02,,,11.83,10.55,10.96,5511,4.6 um
+WISE J124539.67-633816.0,191.415273,-63.63779,scored,brightened and stayed up; no closer look,,,climbed,1.02,,,12.91,11.81,11.81,10414,4.6 um
+WISE J093041.70-543955.6,142.673769,-54.665455,couldnt_check,history not read: the archive dropped the connection,,,,1.01,,,,,,9427,4.6 um
+WISE J040757.81+533258.0,61.990883,53.549453,couldnt_check,history not read: the archive dropped the connection,,,,1.01,,,,,,490,4.6 um
+WISE J231911.75+595417.1,349.798959,59.90476,couldnt_check,history not read: the archive dropped the connection,,,,1.0,,,,,,3571,4.6 um
+HEALPix order 5 patch 3503,321.2069,46.57185,scored,searched at 4.6 um,0.9,63987.0,,,,,,,,3503,patch
+HEALPix order 5 patch 6037,88.59375,19.47122,scored,searched at 4.6 um,0.9,30987.0,,,,,,,,6037,patch
+HEALPix order 5 patch 7225,268.59375,-24.62432,scored,searched at 4.6 um,0.9,98223.0,,,,,,,,7225,patch
+HEALPix order 5 patch 363,71.12903,43.40686,scored,searched at 4.6 um,0.9,32037.0,,,,,,,,363,patch
+HEALPix order 5 patch 9485,169.77273,-57.39952,scored,searched at 4.6 um,0.9,69044.0,,,,,,,,9485,patch
+HEALPix order 5 patch 901,33.75,60.43444,scored,searched at 4.6 um,0.9,45915.0,,,,,,,,901,patch
+HEALPix order 5 patch 7276,275.625,-18.20996,scored,searched at 4.6 um,0.9,101046.0,,,,,,,,7276,patch
+HEALPix order 5 patch 5951,90.0,18.20996,scored,searched at 4.6 um,0.9,28918.0,,,,,,,,5951,patch
+HEALPix order 5 patch 6117,88.59375,30.0,scored,searched at 4.6 um,0.9,33407.0,,,,,,,,6117,patch
+HEALPix order 5 patch 3852,315.0,49.70239,scored,searched at 4.6 um,0.9,81619.0,,,,,,,,3852,patch
+HEALPix order 5 patch 7290,277.03125,-14.47751,scored,searched at 4.6 um,0.9,108426.0,,,,,,,,7290,patch
+HEALPix order 5 patch 912,35.52632,61.94384,scored,searched at 4.6 um,0.9,50319.0,,,,,,,,912,patch
+HEALPix order 5 patch 10586,260.15625,-41.81031,scored,searched at 4.6 um,0.9,92963.0,,,,,,,,10586,patch
+HEALPix order 5 patch 334,77.34375,38.68219,scored,searched at 4.6 um,0.9,37728.0,,,,,,,,334,patch
+HEALPix order 5 patch 10147,118.125,-20.74238,scored,searched at 4.6 um,0.9,33486.0,,,,,,,,10147,patch
+HEALPix order 5 patch 7652,289.6875,8.38554,scored,searched at 4.6 um,0.9,92531.0,,,,,,,,7652,patch
+HEALPix order 5 patch 3613,299.53125,32.79717,scored,searched at 4.6 um,0.9,93894.0,,,,,,,,3613,patch
+HEALPix order 5 patch 8017,288.28125,16.95776,scored,searched at 4.6 um,0.9,87510.0,,,,,,,,8017,patch
+HEALPix order 5 patch 5908,98.4375,8.38554,scored,searched at 4.6 um,0.9,32059.0,,,,,,,,5908,patch
+HEALPix order 5 patch 9973,116.71875,-24.62432,scored,searched at 4.6 um,0.9,42008.0,,,,,,,,9973,patch
+HEALPix order 5 patch 10554,245.89286,-48.14121,scored,searched at 4.6 um,0.9,99017.0,,,,,,,,10554,patch
+HEALPix order 5 patch 10756,191.84211,-61.94384,scored,searched at 4.6 um,0.9,104636.0,,,,,,,,10756,patch
+HEALPix order 5 patch 822,47.25,60.43444,scored,searched at 4.6 um,0.9,39714.0,,,,,,,,822,patch
+HEALPix order 5 patch 7376,275.625,-13.24801,scored,searched at 4.6 um,0.9,99187.0,,,,,,,,7376,patch
+HEALPix order 5 patch 10595,254.03226,-43.40686,scored,searched at 4.6 um,0.9,93610.0,,,,,,,,10595,patch
+HEALPix order 5 patch 10448,233.57143,-58.91978,scored,searched at 4.6 um,0.9,101439.0,,,,,,,,10448,patch
+HEALPix order 5 patch 7607,284.0625,5.97916,scored,searched at 4.6 um,0.9,95762.0,,,,,,,,7607,patch
+HEALPix order 5 patch 7564,281.25,-3.58332,scored,searched at 4.6 um,0.9,90326.0,,,,,,,,7564,patch
+HEALPix order 5 patch 911,23.82353,64.94808,scored,searched at 4.6 um,0.9,47819.0,,,,,,,,911,patch
+HEALPix order 5 patch 5534,105.46875,2.38802,scored,searched at 4.6 um,0.9,30128.0,,,,,,,,5534,patch
+HEALPix order 5 patch 7654,288.28125,9.59407,scored,searched at 4.6 um,0.9,95509.0,,,,,,,,7654,patch
+HEALPix order 5 patch 3654,305.15625,35.68533,scored,searched at 4.6 um,0.9,91974.0,,,,,,,,3654,patch
+HEALPix order 5 patch 3574,353.25,60.43444,scored,searched at 4.6 um,0.9,62939.0,,,,,,,,3574,patch
+HEALPix order 5 patch 9332,158.68421,-61.94384,scored,searched at 4.6 um,0.9,86395.0,,,,,,,,9332,patch
+HEALPix order 5 patch 6124,84.375,31.38817,scored,searched at 4.6 um,0.9,31240.0,,,,,,,,6124,patch
+HEALPix order 5 patch 762,2.25,60.43444,scored,searched at 4.6 um,0.9,51873.0,,,,,,,,762,patch
+HEALPix order 5 patch 5543,98.4375,1.19375,scored,searched at 4.6 um,0.9,29277.0,,,,,,,,5543,patch
+HEALPix order 5 patch 3579,348.15789,61.94384,scored,searched at 4.6 um,0.9,63548.0,,,,,,,,3579,patch
+HEALPix order 5 patch 3907,332.14286,58.91978,scored,searched at 4.6 um,0.9,66160.0,,,,,,,,3907,patch
+HEALPix order 5 patch 9854,122.34375,-32.79717,scored,searched at 4.6 um,0.9,51236.0,,,,,,,,9854,patch
+HEALPix order 5 patch 10758,191.25,-60.43444,scored,searched at 4.6 um,0.9,96779.0,,,,,,,,10758,patch
+HEALPix order 5 patch 3849,313.39286,48.14121,scored,searched at 4.6 um,0.9,86604.0,,,,,,,,3849,patch
+HEALPix order 5 patch 5207,109.6875,-18.20996,scored,searched at 4.6 um,0.9,38511.0,,,,,,,,5207,patch
+HEALPix order 5 patch 7377,277.03125,-12.0247,scored,searched at 4.6 um,0.9,105435.0,,,,,,,,7377,patch
+HEALPix order 5 patch 7566,279.84375,-2.38802,scored,searched at 4.6 um,0.9,98382.0,,,,,,,,7566,patch
+HEALPix order 5 patch 3905,333.40909,57.39952,scored,searched at 4.6 um,0.9,69514.0,,,,,,,,3905,patch
+HEALPix order 5 patch 3869,325.22727,57.39952,scored,searched at 4.6 um,0.9,73560.0,,,,,,,,3869,patch
+HEALPix order 5 patch 5905,97.03125,7.18076,scored,searched at 4.6 um,0.9,30609.0,,,,,,,,5905,patch
+HEALPix order 5 patch 3576,345.0,58.91978,scored,searched at 4.6 um,0.9,69905.0,,,,,,,,3576,patch
+HEALPix order 5 patch 3668,312.1875,40.22818,scored,searched at 4.6 um,0.9,79200.0,,,,,,,,3668,patch
+HEALPix order 5 patch 815,36.42857,58.91978,scored,searched at 4.6 um,0.9,41634.0,,,,,,,,815,patch
+HEALPix order 5 patch 9847,126.5625,-34.22887,scored,searched at 4.6 um,0.9,43836.0,,,,,,,,9847,patch
+HEALPix order 5 patch 5986,94.21875,16.95776,scored,searched at 4.6 um,0.9,30100.0,,,,,,,,5986,patch
+HEALPix order 5 patch 3581,357.5,63.44828,scored,searched at 4.6 um,0.9,57306.0,,,,,,,,3581,patch
+HEALPix order 5 patch 766,2.5,63.44828,scored,searched at 4.6 um,0.9,56088.0,,,,,,,,766,patch
+HEALPix order 5 patch 6086,91.40625,24.62432,scored,searched at 4.6 um,0.9,31580.0,,,,,,,,6086,patch
+HEALPix order 5 patch 10122,119.53125,-24.62432,scored,searched at 4.6 um,0.9,36892.0,,,,,,,,10122,patch
+HEALPix order 5 patch 7562,277.03125,-4.78019,scored,searched at 4.6 um,0.9,100452.0,,,,,,,,7562,patch
+HEALPix order 5 patch 5918,94.21875,12.0247,scored,searched at 4.6 um,0.9,29944.0,,,,,,,,5918,patch
+HEALPix order 5 patch 9937,119.53125,-32.79717,scored,searched at 4.6 um,0.9,47137.0,,,,,,,,9937,patch
+HEALPix order 5 patch 9477,177.75,-60.43444,scored,searched at 4.6 um,0.9,94653.0,,,,,,,,9477,patch
+HEALPix order 5 patch 5564,101.25,5.97916,scored,searched at 4.6 um,0.9,30821.0,,,,,,,,5564,patch
+HEALPix order 5 patch 5960,98.4375,13.24801,scored,searched at 4.6 um,0.9,28344.0,,,,,,,,5960,patch
+HEALPix order 5 patch 3648,303.75,31.38817,scored,searched at 4.6 um,0.9,82900.0,,,,,,,,3648,patch
+HEALPix order 5 patch 10412,193.23529,-64.94808,scored,searched at 4.6 um,0.9,101959.0,,,,,,,,10412,patch
+HEALPix order 5 patch 3868,322.82609,55.87335,scored,searched at 4.6 um,0.9,75244.0,,,,,,,,3868,patch
+HEALPix order 5 patch 6081,91.40625,22.02431,scored,searched at 4.6 um,0.9,32134.0,,,,,,,,6081,patch
+HEALPix order 5 patch 9610,143.03571,-48.14121,scored,searched at 4.6 um,0.9,57056.0,,,,,,,,9610,patch
+HEALPix order 5 patch 9460,138.33333,-49.70239,scored,searched at 4.6 um,0.9,79938.0,,,,,,,,9460,patch
+HEALPix order 5 patch 9508,162.3913,-55.87335,scored,searched at 4.6 um,0.9,74142.0,,,,,,,,9508,patch
+HEALPix order 5 patch 3247,298.125,23.31796,scored,searched at 4.6 um,0.9,96496.0,,,,,,,,3247,patch
+HEALPix order 5 patch 7224,267.1875,-25.94448,scored,searched at 4.6 um,0.9,98889.0,,,,,,,,7224,patch
+HEALPix order 5 patch 10555,246.72414,-46.57185,scored,searched at 4.6 um,0.9,100870.0,,,,,,,,10555,patch
+HEALPix order 5 patch 3559,342.3913,55.87335,scored,searched at 4.6 um,0.9,53000.0,,,,,,,,3559,patch
+HEALPix order 5 patch 3601,299.53125,27.27961,scored,searched at 4.6 um,0.9,100157.0,,,,,,,,3601,patch
+HEALPix order 5 patch 9333,159.75,-60.43444,scored,searched at 4.6 um,0.9,91114.0,,,,,,,,9333,patch
+HEALPix order 5 patch 7589,279.84375,0.0,scored,searched at 4.6 um,0.9,94456.0,,,,,,,,7589,patch
+HEALPix order 5 patch 9846,125.15625,-35.68533,scored,searched at 4.6 um,0.9,55516.0,,,,,,,,9846,patch
+HEALPix order 5 patch 10416,203.82353,-64.94808,scored,searched at 4.6 um,0.9,96025.0,,,,,,,,10416,patch
+HEALPix order 5 patch 7383,278.4375,-8.38554,scored,searched at 4.6 um,0.9,93364.0,,,,,,,,7383,patch
+HEALPix order 5 patch 361,71.71875,41.81031,scored,searched at 4.6 um,0.9,31528.0,,,,,,,,361,patch
+HEALPix order 5 patch 7379,275.625,-10.80692,scored,searched at 4.6 um,0.9,104712.0,,,,,,,,7379,patch
+HEALPix order 5 patch 482,64.03846,51.25581,scored,"card patch (seed 579208233), also searched at 4.6 um",0.9,35630.0,,,,,,,,482,patch
+HEALPix order 5 patch 5432,109.6875,-5.97916,scored,searched at 4.6 um,0.9,28372.0,,,,,,,,5432,patch
+HEALPix order 5 patch 10443,220.71429,-58.91978,scored,searched at 4.6 um,0.9,96715.0,,,,,,,,10443,patch
+HEALPix order 5 patch 9484,169.28571,-58.91978,scored,searched at 4.6 um,0.9,86006.0,,,,,,,,9484,patch
+HEALPix order 5 patch 9948,118.125,-28.63099,scored,searched at 4.6 um,0.9,44106.0,,,,,,,,9948,patch
+HEALPix order 5 patch 10418,202.5,-63.44828,scored,searched at 4.6 um,0.9,97826.0,,,,,,,,10418,patch
+HEALPix order 5 patch 489,65.625,54.34091,scored,searched at 4.6 um,0.9,31829.0,,,,,,,,489,patch
+HEALPix order 5 patch 757,15.75,60.43444,scored,searched at 4.6 um,0.9,42269.0,,,,,,,,757,patch
+HEALPix order 5 patch 9842,122.34375,-38.68219,scored,searched at 4.6 um,0.9,57142.0,,,,,,,,9842,patch
+HEALPix order 5 patch 5940,92.8125,13.24801,scored,searched at 4.6 um,0.9,29669.0,,,,,,,,5940,patch
+HEALPix order 5 patch 10460,232.2,-52.80185,scored,searched at 4.6 um,0.9,89829.0,,,,,,,,10460,patch
+HEALPix order 5 patch 9461,139.82143,-48.14121,scored,searched at 4.6 um,0.9,69095.0,,,,,,,,9461,patch
+HEALPix order 5 patch 10417,207.5,-63.44828,scored,searched at 4.6 um,0.9,97217.0,,,,,,,,10417,patch
+HEALPix order 5 patch 3656,300.9375,34.22887,scored,searched at 4.6 um,0.9,94592.0,,,,,,,,3656,patch
+HEALPix order 5 patch 5510,102.65625,-4.78019,scored,searched at 4.6 um,0.9,33206.0,,,,,,,,5510,patch
+HEALPix order 5 patch 10754,182.5,-63.44828,scored,searched at 4.6 um,0.9,105186.0,,,,,,,,10754,patch
+HEALPix order 5 patch 3664,309.375,37.1689,scored,searched at 4.6 um,0.9,82416.0,,,,,,,,3664,patch
+HEALPix order 5 patch 7231,270.0,-20.74238,scored,searched at 4.6 um,0.9,104543.0,,,,,,,,7231,patch
+HEALPix order 5 patch 7667,292.5,13.24801,scored,searched at 4.6 um,0.9,89199.0,,,,,,,,7667,patch
+HEALPix order 5 patch 3670,310.78125,41.81031,scored,searched at 4.6 um,0.9,79937.0,,,,,,,,3670,patch
+HEALPix order 5 patch 3671,312.09677,43.40686,scored,searched at 4.6 um,0.9,98650.0,,,,,,,,3671,patch
+HEALPix order 5 patch 3262,302.34375,27.27961,scored,searched at 4.6 um,0.9,72525.0,,,,,,,,3262,patch
+HEALPix order 5 patch 10114,122.34375,-27.27961,scored,searched at 4.6 um,0.9,36329.0,,,,,,,,10114,patch
+HEALPix order 5 patch 10397,217.5,-63.44828,scored,searched at 4.6 um,0.9,94595.0,,,,,,,,10397,patch
+HEALPix order 5 patch 5913,94.21875,9.59407,scored,searched at 4.6 um,0.9,27919.0,,,,,,,,5913,patch
+HEALPix order 5 patch 9457,136.73077,-51.25581,scored,searched at 4.6 um,0.9,75560.0,,,,,,,,9457,patch
+HEALPix order 5 patch 356,75.9375,40.22818,scored,searched at 4.6 um,0.9,33930.0,,,,,,,,356,patch
+HEALPix order 5 patch 761,6.75,60.43444,scored,searched at 4.6 um,0.9,46006.0,,,,,,,,761,patch
+HEALPix order 5 patch 10557,250.5,-44.99388,scored,searched at 4.6 um,0.9,94012.0,,,,,,,,10557,patch
+HEALPix order 5 patch 353,74.53125,38.68219,scored,searched at 4.6 um,0.9,32665.0,,,,,,,,353,patch
+HEALPix order 5 patch 9433,140.625,-54.34091,scored,searched at 4.6 um,0.9,75021.0,,,,,,,,9433,patch
+HEALPix order 5 patch 5952,101.25,10.80692,scored,searched at 4.6 um,0.9,26628.0,,,,,,,,5952,patch
+HEALPix order 5 patch 7365,274.21875,-14.47751,scored,searched at 4.6 um,0.9,94619.0,,,,,,,,7365,patch
+HEALPix order 5 patch 9435,138.6,-52.80185,scored,searched at 4.6 um,0.9,75680.0,,,,,,,,9435,patch
+HEALPix order 5 patch 10428,207.85714,-58.91978,scored,searched at 4.6 um,0.9,88129.0,,,,,,,,10428,patch
+HEALPix order 5 patch 6126,82.96875,32.79717,scored,searched at 4.6 um,0.9,30603.0,,,,,,,,6126,patch
+HEALPix order 5 patch 763,2.36842,61.94384,scored,searched at 4.6 um,0.9,54212.0,,,,,,,,763,patch
+HEALPix order 5 patch 331,75.9375,37.1689,scored,searched at 4.6 um,0.9,31081.0,,,,,,,,331,patch
+HEALPix order 5 patch 798,51.13636,57.39952,scored,searched at 4.6 um,0.9,36152.0,,,,,,,,798,patch
+HEALPix order 5 patch 9438,140.19231,-51.25581,scored,searched at 4.6 um,0.9,77758.0,,,,,,,,9438,patch
+HEALPix order 5 patch 7389,277.03125,-7.18076,scored,searched at 4.6 um,0.9,106381.0,,,,,,,,7389,patch
+HEALPix order 5 patch 9478,173.25,-60.43444,scored,searched at 4.6 um,0.9,98214.0,,,,,,,,9478,patch
+HEALPix order 5 patch 3659,300.9375,37.1689,scored,searched at 4.6 um,0.9,82703.0,,,,,,,,3659,patch
+HEALPix order 5 patch 3240,295.3125,18.20996,scored,searched at 4.6 um,0.9,88482.0,,,,,,,,3240,patch
+HEALPix order 5 patch 10616,255.9375,-37.1689,scored,searched at 4.6 um,0.9,95749.0,,,,,,,,10616,patch
+HEALPix order 5 patch 323,78.75,34.22887,scored,searched at 4.6 um,0.9,37980.0,,,,,,,,323,patch
+HEALPix order 5 patch 9816,126.29032,-43.40686,scored,searched at 4.6 um,0.9,56872.0,,,,,,,,9816,patch
+HEALPix order 5 patch 10587,261.5625,-40.22818,scored,searched at 4.6 um,0.9,94381.0,,,,,,,,10587,patch
+HEALPix order 5 patch 3567,340.71429,58.91978,scored,searched at 4.6 um,0.9,72165.0,,,,,,,,3567,patch
+HEALPix order 5 patch 10558,247.5,-44.99388,scored,searched at 4.6 um,0.9,99558.0,,,,,,,,10558,patch
+HEALPix order 5 patch 459,68.33333,49.70239,scored,searched at 4.6 um,0.9,33626.0,,,,,,,,459,patch
+HEALPix order 5 patch 9481,168.75,-60.43444,scored,searched at 4.6 um,0.9,95900.0,,,,,,,,9481,patch
+HEALPix order 5 patch 7220,272.8125,-25.94448,scored,searched at 4.6 um,0.9,96282.0,,,,,,,,7220,patch
+HEALPix order 5 patch 10594,253.5,-44.99388,scored,searched at 4.6 um,0.9,91617.0,,,,,,,,10594,patch
+HEALPix order 5 patch 5563,98.4375,5.97916,scored,searched at 4.6 um,0.9,33196.0,,,,,,,,5563,patch
+HEALPix order 5 patch 793,50.625,54.34091,scored,searched at 4.6 um,0.9,34228.0,,,,,,,,793,patch
+HEALPix order 5 patch 813,38.86364,57.39952,scored,searched at 4.6 um,0.9,37722.0,,,,,,,,813,patch
+HEALPix order 5 patch 5413,111.09375,-9.59407,scored,searched at 4.6 um,0.9,31018.0,,,,,,,,5413,patch
+HEALPix order 5 patch 5379,112.5,-15.71386,scored,searched at 4.6 um,0.9,40601.0,,,,,,,,5379,patch
+HEALPix order 5 patch 5421,108.28125,-7.18076,scored,searched at 4.6 um,0.9,33078.0,,,,,,,,5421,patch
+HEALPix order 5 patch 10456,228.91304,-55.87335,scored,searched at 4.6 um,0.9,97547.0,,,,,,,,10456,patch
+HEALPix order 5 patch 3586,291.09375,22.02431,scored,searched at 4.6 um,0.9,85950.0,,,,,,,,3586,patch
+HEALPix order 5 patch 3563,334.56522,55.87335,scored,searched at 4.6 um,0.9,66508.0,,,,,,,,3563,patch
+HEALPix order 5 patch 10155,115.3125,-18.20996,scored,searched at 4.6 um,0.9,35763.0,,,,,,,,10155,patch
+HEALPix order 5 patch 7672,289.6875,13.24801,scored,searched at 4.6 um,0.9,93563.0,,,,,,,,7672,patch
+HEALPix order 5 patch 3243,295.3125,20.74238,scored,"card patch (seed 579208233), also searched at 4.6 um",0.9,98049.0,,,,,,,,3243,patch
+HEALPix order 5 patch 824,40.71429,58.91978,scored,searched at 4.6 um,0.9,43303.0,,,,,,,,824,patch
+HEALPix order 5 patch 3561,335.625,54.34091,scored,searched at 4.6 um,0.9,56926.0,,,,,,,,3561,patch
+HEALPix order 5 patch 5382,113.90625,-14.47751,scored,searched at 4.6 um,0.9,35509.0,,,,,,,,5382,patch
+HEALPix order 5 patch 10611,258.75,-37.1689,scored,searched at 4.6 um,0.9,94097.0,,,,,,,,10611,patch
+HEALPix order 5 patch 7673,291.09375,14.47751,scored,searched at 4.6 um,0.9,89454.0,,,,,,,,7673,patch
+HEALPix order 5 patch 5417,105.46875,-9.59407,scored,searched at 4.6 um,0.9,38191.0,,,,,,,,5417,patch
+HEALPix order 5 patch 344,81.5625,40.22818,scored,searched at 4.6 um,0.9,30518.0,,,,,,,,344,patch
+HEALPix order 5 patch 5916,95.625,10.80692,scored,searched at 4.6 um,0.9,31103.0,,,,,,,,5916,patch
+HEALPix order 5 patch 791,56.73913,55.87335,scored,searched at 4.6 um,0.9,34976.0,,,,,,,,791,patch
+HEALPix order 5 patch 7203,264.375,-31.38817,scored,searched at 4.6 um,0.9,102393.0,,,,,,,,7203,patch
+HEALPix order 5 patch 3649,305.15625,32.79717,scored,searched at 4.6 um,0.9,81113.0,,,,,,,,3649,patch
+HEALPix order 5 patch 9819,126.5625,-40.22818,scored,searched at 4.6 um,0.9,59224.0,,,,,,,,9819,patch
+HEALPix order 5 patch 5385,111.09375,-14.47751,scored,searched at 4.6 um,0.9,36747.0,,,,,,,,5385,patch
+HEALPix order 5 patch 7604,284.0625,3.58332,scored,searched at 4.6 um,0.9,93964.0,,,,,,,,7604,patch
+HEALPix order 5 patch 6088,87.1875,23.31796,scored,searched at 4.6 um,0.9,29851.0,,,,,,,,6088,patch
+HEALPix order 5 patch 10399,215.52632,-61.94384,scored,"card patch (seed 579208233), also searched at 4.6 um",0.9,97306.0,,,,,,,,10399,patch
+HEALPix order 5 patch 7670,293.90625,14.47751,scored,searched at 4.6 um,0.9,83763.0,,,,,,,,7670,patch
+HEALPix order 5 patch 7295,281.25,-10.80692,scored,searched at 4.6 um,0.9,92313.0,,,,,,,,7295,patch
+HEALPix order 5 patch 3580,352.89474,61.94384,scored,searched at 4.6 um,0.9,64063.0,,,,,,,,3580,patch
+HEALPix order 5 patch 10596,256.93548,-43.40686,scored,searched at 4.6 um,0.9,94245.0,,,,,,,,10596,patch
+HEALPix order 5 patch 9436,142.2,-52.80185,scored,searched at 4.6 um,0.9,82194.0,,,,,,,,9436,patch
+HEALPix order 5 patch 3842,313.5,44.99388,scored,searched at 4.6 um,0.9,91557.0,,,,,,,,3842,patch
+HEALPix order 5 patch 346,80.15625,41.81031,scored,searched at 4.6 um,0.9,30969.0,,,,,,,,346,patch
+HEALPix order 5 patch 5420,106.875,-8.38554,scored,searched at 4.6 um,0.9,37057.0,,,,,,,,5420,patch
+HEALPix order 5 patch 3906,329.31818,57.39952,scored,searched at 4.6 um,0.9,69402.0,,,,,,,,3906,patch
+HEALPix order 5 patch 9982,111.09375,-22.02431,scored,searched at 4.6 um,0.9,42572.0,,,,,,,,9982,patch
+HEALPix order 5 patch 3518,327.11538,51.25581,scored,searched at 4.6 um,0.9,65993.0,,,,,,,,3518,patch
+HEALPix order 5 patch 9812,132.09677,-43.40686,scored,searched at 4.6 um,0.9,63264.0,,,,,,,,9812,patch
+HEALPix order 5 patch 10450,231.13636,-57.39952,scored,searched at 4.6 um,0.9,95302.0,,,,,,,,10450,patch
+HEALPix order 5 patch 9849,122.34375,-35.68533,scored,searched at 4.6 um,0.9,54254.0,,,,,,,,9849,patch
+HEALPix order 5 patch 5942,91.40625,14.47751,scored,searched at 4.6 um,0.9,27461.0,,,,,,,,5942,patch
+HEALPix order 5 patch 10553,249.10714,-48.14121,scored,searched at 4.6 um,0.9,91396.0,,,,,,,,10553,patch
+HEALPix order 5 patch 9817,127.96875,-41.81031,scored,searched at 4.6 um,0.9,59598.0,,,,,,,,9817,patch
+HEALPix order 5 patch 5541,99.84375,0.0,scored,searched at 4.6 um,0.9,31677.0,,,,,,,,5541,patch
+HEALPix order 5 patch 7613,282.65625,7.18076,scored,searched at 4.6 um,0.9,87184.0,,,,,,,,7613,patch
+HEALPix order 5 patch 3921,347.5,63.44828,scored,searched at 4.6 um,0.9,62449.0,,,,,,,,3921,patch
+HEALPix order 5 patch 7361,271.40625,-16.95776,scored,searched at 4.6 um,0.9,103711.0,,,,,,,,7361,patch
+HEALPix order 5 patch 456,66.72414,46.57185,scored,searched at 4.6 um,0.9,32112.0,,,,,,,,456,patch
+HEALPix order 5 patch 3848,311.89655,46.57185,scored,searched at 4.6 um,0.9,91232.0,,,,,,,,3848,patch
+HEALPix order 5 patch 7206,265.78125,-30.0,scored,searched at 4.6 um,0.9,106317.0,,,,,,,,7206,patch
+HEALPix order 5 patch 7275,272.8125,-18.20996,scored,searched at 4.6 um,0.9,91474.0,,,,,,,,7275,patch
+HEALPix order 5 patch 8021,291.09375,19.47122,scored,searched at 4.6 um,0.9,93739.0,,,,,,,,8021,patch
+HEALPix order 5 patch 445,60.57692,51.25581,scored,searched at 4.6 um,0.9,35205.0,,,,,,,,445,patch
+HEALPix order 5 patch 7582,285.46875,2.38802,scored,searched at 4.6 um,0.9,92977.0,,,,,,,,7582,patch
+HEALPix order 5 patch 6092,90.0,25.94448,scored,searched at 4.6 um,0.9,31483.0,,,,,,,,6092,patch
+HEALPix order 5 patch 7200,264.375,-34.22887,scored,searched at 4.6 um,0.9,98385.0,,,,,,,,7200,patch
+HEALPix order 5 patch 481,67.5,51.25581,scored,searched at 4.6 um,0.9,32582.0,,,,,,,,481,patch
+HEALPix order 5 patch 7380,278.4375,-10.80692,scored,searched at 4.6 um,0.9,100479.0,,,,,,,,7380,patch
+HEALPix order 5 patch 10605,254.53125,-38.68219,scored,searched at 4.6 um,0.9,92699.0,,,,,,,,10605,patch
+HEALPix order 5 patch 3860,325.8,52.80185,scored,searched at 4.6 um,0.9,77186.0,,,,,,,,3860,patch
+HEALPix order 5 patch 9431,145.8,-52.80185,scored,searched at 4.6 um,0.9,83258.0,,,,,,,,9431,patch
+HEALPix order 5 patch 6127,84.375,34.22887,scored,searched at 4.6 um,0.9,32115.0,,,,,,,,6127,patch
+HEALPix order 5 patch 3604,300.9375,28.63099,scored,searched at 4.6 um,0.9,91005.0,,,,,,,,3604,patch
+HEALPix order 5 patch 3582,352.5,63.44828,scored,searched at 4.6 um,0.9,62360.0,,,,,,,,3582,patch
+HEALPix order 5 patch 3551,357.85714,58.91978,scored,searched at 4.6 um,0.9,47509.0,,,,,,,,3551,patch
+HEALPix order 5 patch 9811,129.19355,-43.40686,scored,searched at 4.6 um,0.9,62171.0,,,,,,,,9811,patch
+HEALPix order 5 patch 10615,261.5625,-34.22887,scored,searched at 4.6 um,0.9,93242.0,,,,,,,,10615,patch
+HEALPix order 5 patch 931,13.23529,64.94808,scored,searched at 4.6 um,0.9,53683.0,,,,,,,,931,patch
+HEALPix order 5 patch 7600,281.25,1.19375,scored,searched at 4.6 um,0.9,95236.0,,,,,,,,7600,patch
+HEALPix order 5 patch 10422,209.25,-60.43444,scored,searched at 4.6 um,0.9,95830.0,,,,,,,,10422,patch
+HEALPix order 5 patch 790,54.375,54.34091,scored,searched at 4.6 um,0.9,34986.0,,,,,,,,790,patch
+HEALPix order 5 patch 914,32.5,63.44828,scored,searched at 4.6 um,0.9,42660.0,,,,,,,,914,patch
+HEALPix order 5 patch 6093,91.40625,27.27961,scored,searched at 4.6 um,0.9,28316.0,,,,,,,,6093,patch
+HEALPix order 5 patch 10458,226.875,-54.34091,scored,searched at 4.6 um,0.9,90950.0,,,,,,,,10458,patch
+HEALPix order 5 patch 6113,85.78125,27.27961,scored,searched at 4.6 um,0.9,29254.0,,,,,,,,6113,patch
+HEALPix order 5 patch 5985,97.03125,16.95776,scored,searched at 4.6 um,0.9,28421.0,,,,,,,,5985,patch
+HEALPix order 5 patch 366,73.5,44.99388,scored,searched at 4.6 um,0.9,37318.0,,,,,,,,366,patch
+HEALPix order 5 patch 5377,113.90625,-16.95776,scored,searched at 4.6 um,0.9,37601.0,,,,,,,,5377,patch
+HEALPix order 5 patch 5911,98.4375,10.80692,scored,searched at 4.6 um,0.9,31279.0,,,,,,,,5911,patch
+HEALPix order 5 patch 5954,99.84375,12.0247,scored,searched at 4.6 um,0.9,27841.0,,,,,,,,5954,patch
+HEALPix order 5 patch 7278,274.21875,-16.95776,scored,searched at 4.6 um,0.9,87568.0,,,,,,,,7278,patch
+HEALPix order 5 patch 446,57.11538,51.25581,scored,searched at 4.6 um,0.9,31940.0,,,,,,,,446,patch
+HEALPix order 5 patch 3241,296.71875,19.47122,scored,searched at 4.6 um,0.9,82399.0,,,,,,,,3241,patch
+HEALPix order 5 patch 9821,130.78125,-38.68219,scored,searched at 4.6 um,0.9,44204.0,,,,,,,,9821,patch
+HEALPix order 5 patch 7202,262.96875,-32.79717,scored,searched at 4.6 um,0.9,98194.0,,,,,,,,7202,patch
+HEALPix order 5 patch 10438,227.25,-60.43444,scored,searched at 4.6 um,0.9,94872.0,,,,,,,,10438,patch
+HEALPix order 5 patch 9476,177.63158,-61.94384,scored,searched at 4.6 um,0.9,104945.0,,,,,,,,9476,patch
+HEALPix order 5 patch 7660,286.875,10.80692,scored,searched at 4.6 um,0.9,96646.0,,,,,,,,7660,patch
+HEALPix order 5 patch 5519,101.25,-1.19375,scored,searched at 4.6 um,0.9,33256.0,,,,,,,,5519,patch
+HEALPix order 5 patch 10455,235.8,-52.80185,scored,searched at 4.6 um,0.9,97135.0,,,,,,,,10455,patch
+HEALPix order 5 patch 7675,289.6875,15.71386,scored,searched at 4.6 um,0.9,95972.0,,,,,,,,7675,patch
+HEALPix order 5 patch 10617,257.34375,-35.68533,scored,searched at 4.6 um,0.9,95285.0,,,,,,,,10617,patch
+HEALPix order 5 patch 751,2.14286,58.91978,scored,searched at 4.6 um,0.9,47114.0,,,,,,,,751,patch
+HEALPix order 5 patch 9818,125.15625,-41.81031,scored,searched at 4.6 um,0.9,56506.0,,,,,,,,9818,patch
+HEALPix order 5 patch 5409,108.28125,-12.0247,scored,searched at 4.6 um,0.9,35767.0,,,,,,,,5409,patch
+HEALPix order 5 patch 10424,201.31579,-61.94384,scored,searched at 4.6 um,0.9,97581.0,,,,,,,,10424,patch
+HEALPix order 5 patch 3499,317.90323,43.40686,scored,searched at 4.6 um,0.9,64959.0,,,,,,,,3499,patch
+HEALPix order 5 patch 3663,303.75,40.22818,scored,searched at 4.6 um,0.9,81687.0,,,,,,,,3663,patch
+HEALPix order 5 patch 3562,331.875,54.34091,scored,searched at 4.6 um,0.9,65578.0,,,,,,,,3562,patch
+HEALPix order 5 patch 3600,298.125,25.94448,scored,searched at 4.6 um,0.9,97904.0,,,,,,,,3600,patch
+HEALPix order 5 patch 825,42.75,60.43444,scored,searched at 4.6 um,0.9,52188.0,,,,,,,,825,patch
+HEALPix order 5 patch 10146,116.71875,-22.02431,scored,searched at 4.6 um,0.9,38163.0,,,,,,,,10146,patch
+HEALPix order 5 patch 3583,357.35294,64.94808,scored,searched at 4.6 um,0.9,52112.0,,,,,,,,3583,patch
+HEALPix order 5 patch 9640,137.90323,-43.40686,scored,searched at 4.6 um,0.9,44910.0,,,,,,,,9640,patch
+HEALPix order 5 patch 488,63.0,52.80185,scored,searched at 4.6 um,0.9,34987.0,,,,,,,,488,patch
+HEALPix order 5 patch 3608,295.3125,28.63099,scored,searched at 4.6 um,0.9,96670.0,,,,,,,,3608,patch
+HEALPix order 5 patch 367,76.03448,46.57185,scored,searched at 4.6 um,0.9,34952.0,,,,,,,,367,patch
+HEALPix order 5 patch 7215,264.375,-25.94448,scored,searched at 4.6 um,0.9,98443.0,,,,,,,,7215,patch
+HEALPix order 5 patch 9600,149.4,-52.80185,scored,searched at 4.6 um,0.9,74031.0,,,,,,,,9600,patch
+HEALPix order 5 patch 9515,153.0,-52.80185,scored,searched at 4.6 um,0.9,65852.0,,,,,,,,9515,patch
+HEALPix order 5 patch 9335,156.42857,-58.91978,scored,searched at 4.6 um,0.9,100240.0,,,,,,,,9335,patch
+HEALPix order 5 patch 10367,240.65217,-55.87335,scored,searched at 4.6 um,0.9,97129.0,,,,,,,,10367,patch
+HEALPix order 5 patch 10542,244.03846,-51.25581,scored,searched at 4.6 um,0.9,93461.0,,,,,,,,10542,patch
+HEALPix order 5 patch 9506,157.5,-57.39952,scored,searched at 4.6 um,0.9,94482.0,,,,,,,,9506,patch
+HEALPix order 5 patch 5963,98.4375,15.71386,scored,searched at 4.6 um,0.9,26646.0,,,,,,,,5963,patch
+HEALPix order 5 patch 930,12.5,63.44828,scored,searched at 4.6 um,0.9,52439.0,,,,,,,,930,patch
+HEALPix order 5 patch 3242,293.90625,19.47122,scored,searched at 4.6 um,0.9,95887.0,,,,,,,,3242,patch
+HEALPix order 5 patch 5528,104.0625,-1.19375,scored,searched at 4.6 um,0.9,35954.0,,,,,,,,5528,patch
+HEALPix order 5 patch 10425,204.75,-60.43444,scored,searched at 4.6 um,0.9,95683.0,,,,,,,,10425,patch
+HEALPix order 5 patch 9855,123.75,-31.38817,scored,searched at 4.6 um,0.9,44601.0,,,,,,,,9855,patch
+HEALPix order 5 patch 7226,265.78125,-24.62432,scored,searched at 4.6 um,0.9,97496.0,,,,,,,,7226,patch
+HEALPix order 5 patch 5529,105.46875,0.0,scored,searched at 4.6 um,0.9,33141.0,,,,,,,,5529,patch
+HEALPix order 5 patch 7209,262.96875,-30.0,scored,searched at 4.6 um,0.9,102014.0,,,,,,,,7209,patch
+HEALPix order 5 patch 3904,330.65217,55.87335,scored,searched at 4.6 um,0.9,72375.0,,,,,,,,3904,patch
+HEALPix order 5 patch 9809,130.5,-44.99388,scored,searched at 4.6 um,0.9,64861.0,,,,,,,,9809,patch
+HEALPix order 5 patch 3667,309.375,40.22818,scored,searched at 4.6 um,0.9,85882.0,,,,,,,,3667,patch
+HEALPix order 5 patch 3569,349.77273,57.39952,scored,searched at 4.6 um,0.9,49217.0,,,,,,,,3569,patch
+HEALPix order 5 patch 10435,225.0,-61.94384,scored,searched at 4.6 um,0.9,92383.0,,,,,,,,10435,patch
+HEALPix order 5 patch 9848,120.9375,-37.1689,scored,searched at 4.6 um,0.9,49140.0,,,,,,,,9848,patch
+HEALPix order 5 patch 7201,265.78125,-32.79717,scored,searched at 4.6 um,0.9,100582.0,,,,,,,,7201,patch
+HEALPix order 5 patch 832,60.65217,55.87335,scored,searched at 4.6 um,0.9,34270.0,,,,,,,,832,patch
+HEALPix order 5 patch 908,26.05263,61.94384,scored,searched at 4.6 um,0.9,54715.0,,,,,,,,908,patch
+HEALPix order 5 patch 7266,274.21875,-22.02431,scored,searched at 4.6 um,0.9,100089.0,,,,,,,,7266,patch
+HEALPix order 5 patch 10446,222.95455,-57.39952,scored,searched at 4.6 um,0.9,96376.0,,,,,,,,10446,patch
+HEALPix order 5 patch 5411,106.875,-10.80692,scored,searched at 4.6 um,0.9,39035.0,,,,,,,,5411,patch
+HEALPix order 5 patch 454,72.32143,48.14121,scored,searched at 4.6 um,0.9,35073.0,,,,,,,,454,patch
+HEALPix order 5 patch 929,17.5,63.44828,scored,searched at 4.6 um,0.9,49368.0,,,,,,,,929,patch
+HEALPix order 5 patch 907,21.31579,61.94384,scored,searched at 4.6 um,0.9,49316.0,,,,,,,,907,patch
+HEALPix order 5 patch 10752,182.64706,-64.94808,scored,searched at 4.6 um,0.9,103194.0,,,,,,,,10752,patch
+HEALPix order 5 patch 7288,278.4375,-15.71386,scored,searched at 4.6 um,0.9,97194.0,,,,,,,,7288,patch
+HEALPix order 5 patch 5995,92.8125,20.74238,scored,searched at 4.6 um,0.9,32431.0,,,,,,,,5995,patch
+HEALPix order 5 patch 10762,182.25,-60.43444,scored,searched at 4.6 um,0.9,94912.0,,,,,,,,10762,patch
+HEALPix order 5 patch 7214,262.96875,-27.27961,scored,searched at 4.6 um,0.9,97676.0,,,,,,,,7214,patch
+HEALPix order 5 patch 9342,149.31818,-57.39952,scored,searched at 4.6 um,0.9,89863.0,,,,,,,,9342,patch
+HEALPix order 5 patch 9840,123.75,-40.22818,scored,searched at 4.6 um,0.9,51643.0,,,,,,,,9840,patch
+HEALPix order 5 patch 3666,307.96875,38.68219,scored,searched at 4.6 um,0.9,85091.0,,,,,,,,3666,patch
+HEALPix order 5 patch 5530,102.65625,0.0,scored,searched at 4.6 um,0.9,35645.0,,,,,,,,5530,patch
+HEALPix order 5 patch 7219,270.0,-25.94448,scored,searched at 4.6 um,0.9,101650.0,,,,,,,,7219,patch
+HEALPix order 5 patch 3502,319.5,44.99388,scored,searched at 4.6 um,0.9,63952.0,,,,,,,,3502,patch
+HEALPix order 5 patch 3853,316.73077,51.25581,scored,searched at 4.6 um,0.9,77321.0,,,,,,,,3853,patch
+HEALPix order 5 patch 3856,321.66667,49.70239,scored,searched at 4.6 um,0.9,75844.0,,,,,,,,3856,patch
+HEALPix order 5 patch 5907,95.625,8.38554,scored,searched at 4.6 um,0.9,29307.0,,,,,,,,5907,patch
+HEALPix order 5 patch 3590,293.90625,24.62432,scored,searched at 4.6 um,0.9,96062.0,,,,,,,,3590,patch
+HEALPix order 5 patch 7578,282.65625,0.0,scored,searched at 4.6 um,0.9,92864.0,,,,,,,,7578,patch
+HEALPix order 5 patch 480,65.0,49.70239,scored,searched at 4.6 um,0.9,34294.0,,,,,,,,480,patch
+HEALPix order 5 patch 7576,284.0625,-1.19375,scored,searched at 4.6 um,0.9,94071.0,,,,,,,,7576,patch
+HEALPix order 5 patch 10559,248.22581,-43.40686,scored,searched at 4.6 um,0.9,98935.0,,,,,,,,10559,patch
+HEALPix order 5 patch 9465,133.39286,-48.14121,scored,searched at 4.6 um,0.9,71127.0,,,,,,,,9465,patch
+HEALPix order 5 patch 10112,123.75,-28.63099,scored,searched at 4.6 um,0.9,37941.0,,,,,,,,10112,patch
+HEALPix order 5 patch 448,68.22581,43.40686,scored,searched at 4.6 um,0.9,28680.0,,,,,,,,448,patch
+HEALPix order 5 patch 9983,112.5,-20.74238,scored,searched at 4.6 um,0.9,43675.0,,,,,,,,9983,patch
+HEALPix order 5 patch 9822,127.96875,-38.68219,scored,searched at 4.6 um,0.9,54450.0,,,,,,,,9822,patch
+HEALPix order 5 patch 7385,274.21875,-9.59407,scored,searched at 4.6 um,0.9,93208.0,,,,,,,,7385,patch
+HEALPix order 5 patch 490,61.875,54.34091,scored,searched at 4.6 um,0.9,34289.0,,,,,,,,490,patch
+HEALPix order 5 patch 826,38.25,60.43444,scored,searched at 4.6 um,0.9,50123.0,,,,,,,,826,patch
+HEALPix order 5 patch 3910,335.25,60.43444,scored,searched at 4.6 um,0.9,67357.0,,,,,,,,3910,patch
+HEALPix order 5 patch 7656,284.0625,8.38554,scored,searched at 4.6 um,0.9,90347.0,,,,,,,,7656,patch
+HEALPix order 5 patch 909,27.5,63.44828,scored,searched at 4.6 um,0.9,47102.0,,,,,,,,909,patch
+HEALPix order 5 patch 9488,177.85714,-58.91978,scored,searched at 4.6 um,0.9,81035.0,,,,,,,,9488,patch
+HEALPix order 5 patch 7577,285.46875,0.0,scored,searched at 4.6 um,0.9,90903.0,,,,,,,,7577,patch
+HEALPix order 5 patch 788,55.8,52.80185,scored,searched at 4.6 um,0.9,32455.0,,,,,,,,788,patch
+HEALPix order 5 patch 3669,313.59375,41.81031,scored,searched at 4.6 um,0.9,83475.0,,,,,,,,3669,patch
+HEALPix order 5 patch 7229,271.40625,-22.02431,scored,searched at 4.6 um,0.9,97246.0,,,,,,,,7229,patch
+HEALPix order 5 patch 5558,102.65625,4.78019,scored,searched at 4.6 um,0.9,29772.0,,,,,,,,5558,patch
+HEALPix order 5 patch 10444,225.0,-58.91978,scored,searched at 4.6 um,0.9,100607.0,,,,,,,,10444,patch
+HEALPix order 5 patch 9437,143.65385,-51.25581,scored,searched at 4.6 um,0.9,75111.0,,,,,,,,9437,patch
+HEALPix order 5 patch 3673,307.96875,41.81031,scored,searched at 4.6 um,0.9,87612.0,,,,,,,,3673,patch
+HEALPix order 5 patch 5917,97.03125,12.0247,scored,searched at 4.6 um,0.9,30760.0,,,,,,,,5917,patch
+HEALPix order 5 patch 3258,299.53125,24.62432,scored,searched at 4.6 um,0.9,85498.0,,,,,,,,3258,patch
+HEALPix order 5 patch 10626,237.11538,-51.25581,scored,searched at 4.6 um,0.9,99100.0,,,,,,,,10626,patch
+HEALPix order 5 patch 767,2.64706,64.94808,scored,searched at 4.6 um,0.9,52442.0,,,,,,,,767,patch
+HEALPix order 5 patch 3606,299.53125,30.0,scored,searched at 4.6 um,0.9,101714.0,,,,,,,,3606,patch
+HEALPix order 5 patch 3650,302.34375,32.79717,scored,searched at 4.6 um,0.9,94224.0,,,,,,,,3650,patch
+HEALPix order 5 patch 932,18.52941,64.94808,scored,searched at 4.6 um,0.9,53071.0,,,,,,,,932,patch
+HEALPix order 5 patch 10411,187.94118,-64.94808,scored,searched at 4.6 um,0.9,104036.0,,,,,,,,10411,patch
+HEALPix order 5 patch 5384,109.6875,-15.71386,scored,"card patch (seed 579208233), also searched at 4.6 um",0.9,38160.0,,,,,,,,5384,patch
+HEALPix order 5 patch 10628,241.66667,-49.70239,scored,searched at 4.6 um,0.9,94676.0,,,,,,,,10628,patch
+HEALPix order 5 patch 3676,309.19355,43.40686,scored,searched at 4.6 um,0.9,81919.0,,,,,,,,3676,patch
+HEALPix order 5 patch 7674,288.28125,14.47751,scored,searched at 4.6 um,0.9,93809.0,,,,,,,,7674,patch
+HEALPix order 5 patch 799,53.57143,58.91978,scored,searched at 4.6 um,0.9,35647.0,,,,,,,,799,patch
+HEALPix order 5 patch 9486,165.68182,-57.39952,scored,searched at 4.6 um,0.9,76834.0,,,,,,,,9486,patch
+HEALPix order 5 patch 3658,299.53125,35.68533,scored,searched at 4.6 um,0.9,83696.0,,,,,,,,3658,patch
+HEALPix order 5 patch 10538,241.875,-54.34091,scored,searched at 4.6 um,0.9,97729.0,,,,,,,,10538,patch
+HEALPix order 5 patch 3570,345.68182,57.39952,scored,searched at 4.6 um,0.9,59705.0,,,,,,,,3570,patch
+HEALPix order 5 patch 10541,247.5,-51.25581,scored,searched at 4.6 um,0.9,97352.0,,,,,,,,10541,patch
+HEALPix order 5 patch 10465,218.86364,-57.39952,scored,searched at 4.6 um,0.9,92147.0,,,,,,,,10465,patch
+HEALPix order 5 patch 5565,102.65625,7.18076,scored,searched at 4.6 um,0.9,27957.0,,,,,,,,5565,patch
+HEALPix order 5 patch 9343,150.65217,-55.87335,scored,searched at 4.6 um,0.9,91252.0,,,,,,,,9343,patch
+HEALPix order 5 patch 5410,105.46875,-12.0247,scored,searched at 4.6 um,0.9,37428.0,,,,,,,,5410,patch
+HEALPix order 5 patch 9462,136.60714,-48.14121,scored,searched at 4.6 um,0.9,73589.0,,,,,,,,9462,patch
+HEALPix order 5 patch 5992,92.8125,18.20996,scored,searched at 4.6 um,0.9,30976.0,,,,,,,,5992,patch
+HEALPix order 5 patch 7657,285.46875,9.59407,scored,searched at 4.6 um,0.9,95490.0,,,,,,,,7657,patch
+HEALPix order 5 patch 5566,99.84375,7.18076,scored,searched at 4.6 um,0.9,31443.0,,,,,,,,5566,patch
+HEALPix order 5 patch 3573,357.75,60.43444,scored,searched at 4.6 um,0.9,56112.0,,,,,,,,3573,patch
+HEALPix order 5 patch 10447,225.0,-55.87335,scored,searched at 4.6 um,0.9,94174.0,,,,,,,,10447,patch
+HEALPix order 5 patch 10437,231.75,-60.43444,scored,searched at 4.6 um,0.9,97186.0,,,,,,,,10437,patch
+HEALPix order 5 patch 9334,155.25,-60.43444,scored,searched at 4.6 um,0.9,93056.0,,,,,,,,9334,patch
+HEALPix order 5 patch 5553,102.65625,2.38802,scored,searched at 4.6 um,0.9,32331.0,,,,,,,,5553,patch
+HEALPix order 5 patch 6138,85.78125,35.68533,scored,searched at 4.6 um,0.9,30259.0,,,,,,,,6138,patch
+HEALPix order 5 patch 3909,339.75,60.43444,scored,searched at 4.6 um,0.9,70385.0,,,,,,,,3909,patch
+HEALPix order 5 patch 7653,291.09375,9.59407,scored,searched at 4.6 um,0.9,86452.0,,,,,,,,7653,patch
+HEALPix order 5 patch 10629,242.67857,-48.14121,scored,searched at 4.6 um,0.9,92199.0,,,,,,,,10629,patch
+HEALPix order 5 patch 10452,236.73913,-55.87335,scored,searched at 4.6 um,0.9,100714.0,,,,,,,,10452,patch
+HEALPix order 5 patch 3578,344.25,60.43444,scored,"card patch (seed 579208233), also searched at 4.6 um",0.9,68337.0,,,,,,,,3578,patch
+HEALPix order 5 patch 7679,292.5,18.20996,scored,"card patch (seed 579208233), also searched at 4.6 um",0.9,92992.0,,,,,,,,7679,patch
+HEALPix order 5 patch 7294,279.84375,-12.0247,scored,searched at 4.6 um,0.9,95731.0,,,,,,,,7294,patch
+HEALPix order 5 patch 338,82.96875,38.68219,scored,searched at 4.6 um,0.9,30156.0,,,,,,,,338,patch
+HEALPix order 5 patch 9634,139.5,-44.99388,scored,searched at 4.6 um,0.9,49549.0,,,,,,,,9634,patch
+HEALPix order 5 patch 10439,229.28571,-58.91978,scored,searched at 4.6 um,0.9,94209.0,,,,,,,,10439,patch
+HEALPix order 5 patch 5520,106.875,-3.58332,scored,searched at 4.6 um,0.9,31782.0,,,,,,,,5520,patch
+HEALPix order 5 patch 797,55.22727,57.39952,scored,searched at 4.6 um,0.9,35206.0,,,,,,,,797,patch
+HEALPix order 5 patch 3577,348.75,60.43444,scored,searched at 4.6 um,0.9,64846.0,,,,,,,,3577,patch
+HEALPix order 5 patch 9601,150.57692,-51.25581,scored,searched at 4.6 um,0.9,58094.0,,,,,,,,9601,patch
+HEALPix order 5 patch 483,66.6,52.80185,scored,searched at 4.6 um,0.9,33311.0,,,,,,,,483,patch
+HEALPix order 5 patch 9463,138.10345,-46.57185,scored,searched at 4.6 um,0.9,62348.0,,,,,,,,9463,patch
+HEALPix order 5 patch 9608,145.0,-49.70239,scored,searched at 4.6 um,0.9,61931.0,,,,,,,,9608,patch
+HEALPix order 5 patch 5531,104.0625,1.19375,scored,searched at 4.6 um,0.9,32072.0,,,,,,,,5531,patch
+HEALPix order 5 patch 9974,113.90625,-24.62432,scored,searched at 4.6 um,0.9,40258.0,,,,,,,,9974,patch
+HEALPix order 5 patch 7663,286.875,13.24801,scored,searched at 4.6 um,0.9,90941.0,,,,,,,,7663,patch
+HEALPix order 5 patch 6136,87.1875,34.22887,scored,searched at 4.6 um,0.9,29785.0,,,,,,,,6136,patch
+HEALPix order 5 patch 10625,240.57692,-51.25581,scored,searched at 4.6 um,0.9,95706.0,,,,,,,,10625,patch
+HEALPix order 5 patch 3672,306.5625,40.22818,scored,searched at 4.6 um,0.9,84723.0,,,,,,,,3672,patch
+HEALPix order 5 patch 3655,306.5625,37.1689,scored,searched at 4.6 um,0.9,86490.0,,,,,,,,3655,patch
+HEALPix order 5 patch 10609,260.15625,-38.68219,scored,searched at 4.6 um,0.9,91769.0,,,,,,,,10609,patch
+HEALPix order 5 patch 7579,284.0625,1.19375,scored,searched at 4.6 um,0.9,88078.0,,,,,,,,7579,patch
+HEALPix order 5 patch 3844,318.10345,46.57185,scored,searched at 4.6 um,0.9,78453.0,,,,,,,,3844,patch
+HEALPix order 5 patch 10464,216.42857,-58.91978,scored,searched at 4.6 um,0.9,95920.0,,,,,,,,10464,patch
+HEALPix order 5 patch 5552,101.25,1.19375,scored,searched at 4.6 um,0.9,35274.0,,,,,,,,5552,patch
+HEALPix order 5 patch 7655,289.6875,10.80692,scored,searched at 4.6 um,0.9,93287.0,,,,,,,,7655,patch
+HEALPix order 5 patch 905,24.75,60.43444,scored,searched at 4.6 um,0.9,48042.0,,,,,,,,905,patch
+HEALPix order 5 patch 5391,112.5,-10.80692,scored,searched at 4.6 um,0.9,30847.0,,,,,,,,5391,patch
+HEALPix order 5 patch 3653,307.96875,35.68533,scored,searched at 4.6 um,0.9,77573.0,,,,,,,,3653,patch
+HEALPix order 5 patch 5422,105.46875,-7.18076,scored,searched at 4.6 um,0.9,38324.0,,,,,,,,5422,patch
+HEALPix order 5 patch 5213,108.28125,-16.95776,scored,searched at 4.6 um,0.9,36306.0,,,,,,,,5213,patch
+HEALPix order 5 patch 814,34.77273,57.39952,scored,searched at 4.6 um,0.9,37987.0,,,,,,,,814,patch
+HEALPix order 5 patch 457,69.10714,48.14121,scored,searched at 4.6 um,0.9,33567.0,,,,,,,,457,patch
+HEALPix order 5 patch 10599,255.9375,-40.22818,scored,searched at 4.6 um,0.9,90737.0,,,,,,,,10599,patch
+HEALPix order 5 patch 6083,90.0,23.31796,scored,searched at 4.6 um,0.9,31966.0,,,,,,,,6083,patch
+HEALPix order 5 patch 451,69.82759,46.57185,scored,searched at 4.6 um,0.9,32974.0,,,,,,,,451,patch
+HEALPix order 5 patch 9852,123.75,-34.22887,scored,searched at 4.6 um,0.9,56449.0,,,,,,,,9852,patch
+HEALPix order 5 patch 3584,292.5,20.74238,scored,searched at 4.6 um,0.9,95819.0,,,,,,,,3584,patch
+HEALPix order 5 patch 3587,292.5,23.31796,scored,searched at 4.6 um,0.9,89946.0,,,,,,,,3587,patch
+HEALPix order 5 patch 7364,272.8125,-15.71386,scored,searched at 4.6 um,0.9,98457.0,,,,,,,,7364,patch
+HEALPix order 5 patch 10621,260.15625,-32.79717,scored,searched at 4.6 um,0.9,97690.0,,,,,,,,10621,patch
+HEALPix order 5 patch 5567,101.25,8.38554,scored,searched at 4.6 um,0.9,28612.0,,,,,,,,5567,patch
+HEALPix order 5 patch 7207,267.1875,-28.63099,scored,searched at 4.6 um,0.9,105034.0,,,,,,,,7207,patch
+HEALPix order 5 patch 9482,164.25,-60.43444,scored,searched at 4.6 um,0.9,90585.0,,,,,,,,9482,patch
+HEALPix order 5 patch 10600,251.12903,-43.40686,scored,searched at 4.6 um,0.9,96092.0,,,,,,,,10600,patch
+HEALPix order 5 patch 9947,115.3125,-28.63099,scored,searched at 4.6 um,0.9,42139.0,,,,,,,,9947,patch
+HEALPix order 5 patch 10620,258.75,-34.22887,scored,searched at 4.6 um,0.9,97043.0,,,,,,,,10620,patch
+HEALPix order 5 patch 5998,94.21875,22.02431,scored,searched at 4.6 um,0.9,32102.0,,,,,,,,5998,patch
+HEALPix order 5 patch 7228,270.0,-23.31796,scored,searched at 4.6 um,0.9,99123.0,,,,,,,,7228,patch
+HEALPix order 5 patch 3908,336.42857,58.91978,scored,searched at 4.6 um,0.9,69328.0,,,,,,,,3908,patch
+HEALPix order 5 patch 3858,320.19231,51.25581,scored,searched at 4.6 um,0.9,83131.0,,,,,,,,3858,patch
+HEALPix order 5 patch 3612,298.125,31.38817,scored,searched at 4.6 um,0.9,100242.0,,,,,,,,3612,patch
+HEALPix order 5 patch 329,77.34375,35.68533,scored,searched at 4.6 um,0.9,32075.0,,,,,,,,329,patch
+HEALPix order 5 patch 5419,104.0625,-8.38554,scored,searched at 4.6 um,0.9,36636.0,,,,,,,,5419,patch
+HEALPix order 5 patch 10612,261.5625,-37.1689,scored,searched at 4.6 um,0.9,93698.0,,,,,,,,10612,patch
+HEALPix order 5 patch 7563,278.4375,-3.58332,scored,searched at 4.6 um,0.9,95191.0,,,,,,,,7563,patch
+HEALPix order 5 patch 910,22.5,63.44828,scored,searched at 4.6 um,0.9,57780.0,,,,,,,,910,patch
+HEALPix order 5 patch 332,78.75,37.1689,scored,searched at 4.6 um,0.9,38412.0,,,,,,,,332,patch
+HEALPix order 5 patch 10445,227.04545,-57.39952,scored,searched at 4.6 um,0.9,99096.0,,,,,,,,10445,patch
+HEALPix order 5 patch 10537,245.625,-54.34091,scored,searched at 4.6 um,0.9,95991.0,,,,,,,,10537,patch
+HEALPix order 5 patch 7666,291.09375,12.0247,scored,searched at 4.6 um,0.9,91759.0,,,,,,,,7666,patch
+HEALPix order 5 patch 10610,257.34375,-38.68219,scored,searched at 4.6 um,0.9,93072.0,,,,,,,,10610,patch
+HEALPix order 5 patch 325,82.96875,35.68533,scored,searched at 4.6 um,0.9,32943.0,,,,,,,,325,patch
+HEALPix order 5 patch 5561,99.84375,4.78019,scored,searched at 4.6 um,0.9,33343.0,,,,,,,,5561,patch
+HEALPix order 5 patch 5423,106.875,-5.97916,scored,searched at 4.6 um,0.9,34474.0,,,,,,,,5423,patch
+HEALPix order 5 patch 10552,248.33333,-49.70239,scored,searched at 4.6 um,0.9,94079.0,,,,,,,,10552,patch
+HEALPix order 5 patch 9951,118.125,-25.94448,scored,searched at 4.6 um,0.9,44367.0,,,,,,,,9951,patch
+HEALPix order 5 patch 7227,267.1875,-23.31796,scored,searched at 4.6 um,0.9,97530.0,,,,,,,,7227,patch
+HEALPix order 5 patch 7588,278.4375,-1.19375,scored,searched at 4.6 um,0.9,88016.0,,,,,,,,7588,patch
+HEALPix order 5 patch 9810,127.5,-44.99388,scored,searched at 4.6 um,0.9,56982.0,,,,,,,,9810,patch
+HEALPix order 5 patch 3660,303.75,37.1689,scored,searched at 4.6 um,0.9,94632.0,,,,,,,,3660,patch
+HEALPix order 5 patch 3862,324.375,54.34091,scored,searched at 4.6 um,0.9,79800.0,,,,,,,,3862,patch
+HEALPix order 5 patch 10413,197.5,-63.44828,scored,searched at 4.6 um,0.9,94688.0,,,,,,,,10413,patch
+HEALPix order 5 patch 6121,82.96875,30.0,scored,searched at 4.6 um,0.9,28923.0,,,,,,,,6121,patch
+HEALPix order 5 patch 5505,102.65625,-7.18076,scored,searched at 4.6 um,0.9,32061.0,,,,,,,,5505,patch
+HEALPix order 5 patch 7216,270.0,-28.63099,scored,searched at 4.6 um,0.9,104326.0,,,,,,,,7216,patch
+HEALPix order 5 patch 819,45.0,58.91978,scored,searched at 4.6 um,0.9,42589.0,,,,,,,,819,patch
+HEALPix order 5 patch 6087,92.8125,25.94448,scored,searched at 4.6 um,0.9,27030.0,,,,,,,,6087,patch
+HEALPix order 5 patch 7317,268.59375,-19.47122,scored,searched at 4.6 um,0.9,104154.0,,,,,,,,7317,patch
+HEALPix order 5 patch 10593,256.5,-44.99388,scored,"card patch (seed 579208233), also searched at 4.6 um",0.9,93927.0,,,,,,,,10593,patch
+HEALPix order 5 patch 3589,296.71875,24.62432,scored,searched at 4.6 um,0.9,103049.0,,,,,,,,3589,patch
+HEALPix order 5 patch 327,81.5625,37.1689,scored,searched at 4.6 um,0.9,31521.0,,,,,,,,327,patch
+HEALPix order 5 patch 3911,338.68421,61.94384,scored,searched at 4.6 um,0.9,64857.0,,,,,,,,3911,patch
+HEALPix order 5 patch 9939,118.125,-31.38817,scored,searched at 4.6 um,0.9,44839.0,,,,,,,,9939,patch
+HEALPix order 5 patch 9820,129.375,-40.22818,scored,searched at 4.6 um,0.9,52438.0,,,,,,,,9820,patch
+HEALPix order 5 patch 9945,116.71875,-30.0,scored,searched at 4.6 um,0.9,44642.0,,,,,,,,9945,patch
+HEALPix order 5 patch 816,45.0,55.87335,scored,searched at 4.6 um,0.9,37425.0,,,,,,,,816,patch
+HEALPix order 5 patch 8020,289.6875,18.20996,scored,searched at 4.6 um,0.9,91794.0,,,,,,,,8020,patch
+HEALPix order 5 patch 452,72.93103,46.57185,scored,searched at 4.6 um,0.9,36164.0,,,,,,,,452,patch
+HEALPix order 5 patch 6123,81.5625,31.38817,scored,searched at 4.6 um,0.9,28295.0,,,,,,,,6123,patch
+HEALPix order 5 patch 7205,268.59375,-30.0,scored,searched at 4.6 um,0.9,102495.0,,,,,,,,7205,patch
+HEALPix order 5 patch 820,49.28571,58.91978,scored,searched at 4.6 um,0.9,38512.0,,,,,,,,820,patch
+HEALPix order 5 patch 7553,282.65625,-7.18076,scored,searched at 4.6 um,0.9,88121.0,,,,,,,,7553,patch
+HEALPix order 5 patch 335,78.75,40.22818,scored,searched at 4.6 um,0.9,37747.0,,,,,,,,335,patch
+HEALPix order 5 patch 9341,153.40909,-57.39952,scored,searched at 4.6 um,0.9,91919.0,,,,,,,,9341,patch
+HEALPix order 5 patch 3571,349.28571,58.91978,scored,searched at 4.6 um,0.9,56938.0,,,,,,,,3571,patch
+HEALPix order 5 patch 3517,330.57692,51.25581,scored,searched at 4.6 um,0.9,62501.0,,,,,,,,3517,patch
+HEALPix order 5 patch 3847,318.33333,49.70239,scored,searched at 4.6 um,0.9,81850.0,,,,,,,,3847,patch
+HEALPix order 5 patch 7580,286.875,1.19375,scored,searched at 4.6 um,0.9,87880.0,,,,,,,,7580,patch
+HEALPix order 5 patch 900,32.14286,58.91978,scored,searched at 4.6 um,0.9,40570.0,,,,,,,,900,patch
+HEALPix order 5 patch 3843,315.0,46.57185,scored,searched at 4.6 um,0.9,88244.0,,,,,,,,3843,patch
+HEALPix order 5 patch 6091,87.1875,25.94448,scored,searched at 4.6 um,0.9,31797.0,,,,,,,,6091,patch
+HEALPix order 5 patch 10597,257.34375,-41.81031,scored,searched at 4.6 um,0.9,91394.0,,,,,,,,10597,patch
+HEALPix order 5 patch 5408,106.875,-13.24801,scored,searched at 4.6 um,0.9,36036.0,,,,,,,,5408,patch
+HEALPix order 5 patch 9505,161.59091,-57.39952,scored,searched at 4.6 um,0.9,87593.0,,,,,,,,9505,patch
+HEALPix order 5 patch 10407,198.52941,-64.94808,scored,searched at 4.6 um,0.9,97740.0,,,,,,,,10407,patch
+HEALPix order 5 patch 7212,264.375,-28.63099,scored,searched at 4.6 um,0.9,106334.0,,,,,,,,7212,patch
+HEALPix order 5 patch 10640,243.62069,-46.57185,scored,searched at 4.6 um,0.9,91314.0,,,,,,,,10640,patch
+HEALPix order 5 patch 10120,120.9375,-25.94448,scored,searched at 4.6 um,0.9,35745.0,,,,,,,,10120,patch
+HEALPix order 5 patch 834,59.31818,57.39952,scored,searched at 4.6 um,0.9,33385.0,,,,,,,,834,patch
+HEALPix order 5 patch 7664,292.5,10.80692,scored,searched at 4.6 um,0.9,79455.0,,,,,,,,7664,patch
+HEALPix order 5 patch 7178,265.78125,-35.68533,scored,searched at 4.6 um,0.9,96155.0,,,,,,,,7178,patch
+HEALPix order 5 patch 5556,104.0625,3.58332,scored,searched at 4.6 um,0.9,29021.0,,,,,,,,5556,patch
+HEALPix order 5 patch 7676,292.5,15.71386,scored,searched at 4.6 um,0.9,96352.0,,,,,,,,7676,patch
+HEALPix order 5 patch 5508,104.0625,-5.97916,scored,searched at 4.6 um,0.9,37165.0,,,,,,,,5508,patch
+HEALPix order 5 patch 759,11.84211,61.94384,scored,searched at 4.6 um,0.9,48566.0,,,,,,,,759,patch
+HEALPix order 5 patch 9513,155.625,-54.34091,scored,searched at 4.6 um,0.9,69885.0,,,,,,,,9513,patch
+HEALPix order 5 patch 7378,274.21875,-12.0247,scored,searched at 4.6 um,0.9,92857.0,,,,,,,,7378,patch
+HEALPix order 5 patch 10414,192.5,-63.44828,scored,searched at 4.6 um,0.9,108120.0,,,,,,,,10414,patch
+HEALPix order 5 patch 6125,85.78125,32.79717,scored,searched at 4.6 um,0.9,30499.0,,,,,,,,6125,patch
+HEALPix order 5 patch 326,80.15625,35.68533,scored,searched at 4.6 um,0.9,33820.0,,,,,,,,326,patch
+HEALPix order 5 patch 9814,130.78125,-41.81031,scored,searched at 4.6 um,0.9,57261.0,,,,,,,,9814,patch
+HEALPix order 5 patch 9980,112.5,-23.31796,scored,searched at 4.6 um,0.9,40647.0,,,,,,,,9980,patch
+HEALPix order 5 patch 365,76.5,44.99388,scored,searched at 4.6 um,0.9,36189.0,,,,,,,,365,patch
+HEALPix order 5 patch 10755,187.10526,-61.94384,scored,searched at 4.6 um,0.9,103809.0,,,,,,,,10755,patch
+HEALPix order 5 patch 9975,115.3125,-23.31796,scored,searched at 4.6 um,0.9,40351.0,,,,,,,,9975,patch
+HEALPix order 5 patch 3845,319.82143,48.14121,scored,searched at 4.6 um,0.9,76364.0,,,,,,,,3845,patch
+HEALPix order 5 patch 9427,142.82609,-55.87335,scored,searched at 4.6 um,0.9,80252.0,,,,,,,,9427,patch
+HEALPix order 5 patch 789,58.125,54.34091,scored,searched at 4.6 um,0.9,35479.0,,,,,,,,789,patch
+HEALPix order 5 patch 460,71.66667,49.70239,scored,searched at 4.6 um,0.9,33542.0,,,,,,,,460,patch
+HEALPix order 5 patch 7662,285.46875,12.0247,scored,searched at 4.6 um,0.9,89529.0,,,,,,,,7662,patch
+HEALPix order 5 patch 9480,168.15789,-61.94384,scored,searched at 4.6 um,0.9,98430.0,,,,,,,,9480,patch
+HEALPix order 5 patch 368,79.83871,43.40686,scored,searched at 4.6 um,0.9,30463.0,,,,,,,,368,patch
+HEALPix order 5 patch 10441,222.75,-60.43444,scored,searched at 4.6 um,0.9,100227.0,,,,,,,,10441,patch
+HEALPix order 5 patch 6082,88.59375,22.02431,scored,searched at 4.6 um,0.9,32656.0,,,,,,,,6082,patch
+HEALPix order 5 patch 9514,151.875,-54.34091,scored,searched at 4.6 um,0.9,79175.0,,,,,,,,9514,patch
+HEALPix order 5 patch 10426,200.25,-60.43444,scored,searched at 4.6 um,0.9,93148.0,,,,,,,,10426,patch
+HEALPix order 5 patch 9428,146.73913,-55.87335,scored,searched at 4.6 um,0.9,88389.0,,,,,,,,9428,patch
+HEALPix order 5 patch 7382,277.03125,-9.59407,scored,searched at 4.6 um,0.9,108371.0,,,,,,,,7382,patch
+HEALPix order 5 patch 3665,310.78125,38.68219,scored,searched at 4.6 um,0.9,75682.0,,,,,,,,3665,patch
+HEALPix order 5 patch 9949,119.53125,-27.27961,scored,searched at 4.6 um,0.9,41358.0,,,,,,,,9949,patch
+HEALPix order 5 patch 10761,186.75,-60.43444,scored,searched at 4.6 um,0.9,95244.0,,,,,,,,10761,patch
+HEALPix order 5 patch 3864,318.6,52.80185,scored,searched at 4.6 um,0.9,77341.0,,,,,,,,3864,patch
+HEALPix order 5 patch 9439,141.66667,-49.70239,scored,searched at 4.6 um,0.9,68082.0,,,,,,,,9439,patch
+HEALPix order 5 patch 10543,245.0,-49.70239,scored,searched at 4.6 um,0.9,95134.0,,,,,,,,10543,patch
+HEALPix order 5 patch 10366,239.31818,-57.39952,scored,searched at 4.6 um,0.9,94791.0,,,,,,,,10366,patch
+HEALPix order 5 patch 6094,88.59375,27.27961,scored,searched at 4.6 um,0.9,35950.0,,,,,,,,6094,patch
+HEALPix order 5 patch 6116,87.1875,28.63099,scored,searched at 4.6 um,0.9,32824.0,,,,,,,,6116,patch
+HEALPix order 5 patch 765,7.5,63.44828,scored,searched at 4.6 um,0.9,55079.0,,,,,,,,765,patch
+HEALPix order 5 patch 7605,285.46875,4.78019,scored,searched at 4.6 um,0.9,93251.0,,,,,,,,7605,patch
+HEALPix order 5 patch 7204,267.1875,-31.38817,scored,searched at 4.6 um,0.9,103831.0,,,,,,,,7204,patch
+HEALPix order 5 patch 6119,87.1875,31.38817,scored,searched at 4.6 um,0.9,31810.0,,,,,,,,6119,patch
+HEALPix order 5 patch 787,52.2,52.80185,scored,searched at 4.6 um,0.9,31133.0,,,,,,,,787,patch
+HEALPix order 5 patch 5386,108.28125,-14.47751,scored,searched at 4.6 um,0.9,36280.0,,,,,,,,5386,patch
+HEALPix order 5 patch 7603,281.25,3.58332,scored,searched at 4.6 um,0.9,89205.0,,,,,,,,7603,patch
+HEALPix order 5 patch 796,52.82609,55.87335,scored,searched at 4.6 um,0.9,36638.0,,,,,,,,796,patch
+HEALPix order 5 patch 364,74.03226,43.40686,scored,searched at 4.6 um,0.9,36980.0,,,,,,,,364,patch
+HEALPix order 5 patch 7560,278.4375,-5.97916,scored,searched at 4.6 um,0.9,95683.0,,,,,,,,7560,patch
+HEALPix order 5 patch 9941,122.34375,-30.0,scored,searched at 4.6 um,0.9,44031.0,,,,,,,,9941,patch
+HEALPix order 5 patch 5919,95.625,13.24801,scored,searched at 4.6 um,0.9,31148.0,,,,,,,,5919,patch
+HEALPix order 5 patch 827,40.26316,61.94384,scored,searched at 4.6 um,0.9,47989.0,,,,,,,,827,patch
+HEALPix order 5 patch 10427,203.57143,-58.91978,scored,searched at 4.6 um,0.9,83833.0,,,,,,,,10427,patch
+HEALPix order 5 patch 9467,131.89655,-46.57185,scored,searched at 4.6 um,0.9,68817.0,,,,,,,,9467,patch
+HEALPix order 5 patch 336,84.375,37.1689,scored,searched at 4.6 um,0.9,29921.0,,,,,,,,336,patch
+HEALPix order 5 patch 10423,212.14286,-58.91978,scored,searched at 4.6 um,0.9,92424.0,,,,,,,,10423,patch
+HEALPix order 5 patch 9340,152.14286,-58.91978,scored,searched at 4.6 um,0.9,96622.0,,,,,,,,9340,patch
+HEALPix order 5 patch 458,65.89286,48.14121,scored,searched at 4.6 um,0.9,33262.0,,,,,,,,458,patch
+HEALPix order 5 patch 928,16.57895,61.94384,scored,searched at 4.6 um,0.9,49138.0,,,,,,,,928,patch
+HEALPix order 5 patch 5511,104.0625,-3.58332,scored,searched at 4.6 um,0.9,37870.0,,,,,,,,5511,patch
+HEALPix order 5 patch 7583,286.875,3.58332,scored,searched at 4.6 um,0.9,94264.0,,,,,,,,7583,patch
+HEALPix order 5 patch 5387,109.6875,-13.24801,scored,searched at 4.6 um,0.9,37042.0,,,,,,,,5387,patch
+HEALPix order 5 patch 10614,260.15625,-35.68533,scored,searched at 4.6 um,0.9,92068.0,,,,,,,,10614,patch
+HEALPix order 5 patch 7279,275.625,-15.71386,scored,searched at 4.6 um,0.9,98176.0,,,,,,,,7279,patch
+HEALPix order 5 patch 9850,119.53125,-35.68533,scored,searched at 4.6 um,0.9,46080.0,,,,,,,,9850,patch
+HEALPix order 5 patch 7570,285.46875,-2.38802,scored,searched at 4.6 um,0.9,88071.0,,,,,,,,7570,patch
+HEALPix order 5 patch 3602,296.71875,27.27961,scored,searched at 4.6 um,0.9,106378.0,,,,,,,,3602,patch
+HEALPix order 5 patch 3575,357.63158,61.94384,scored,searched at 4.6 um,0.9,61382.0,,,,,,,,3575,patch
+HEALPix order 5 patch 10539,243.0,-52.80185,scored,searched at 4.6 um,0.9,96947.0,,,,,,,,10539,patch
+HEALPix order 5 patch 5390,111.09375,-12.0247,scored,searched at 4.6 um,0.9,34484.0,,,,,,,,5390,patch
+HEALPix order 5 patch 5412,109.6875,-10.80692,scored,searched at 4.6 um,0.9,34042.0,,,,,,,,5412,patch
+HEALPix order 5 patch 9311,163.42105,-61.94384,scored,searched at 4.6 um,0.9,91416.0,,,,,,,,9311,patch
+HEALPix order 5 patch 7179,267.1875,-34.22887,scored,searched at 4.6 um,0.9,97539.0,,,,,,,,7179,patch
+HEALPix order 5 patch 3840,315.0,43.40686,scored,searched at 4.6 um,0.9,80441.0,,,,,,,,3840,patch
+HEALPix order 5 patch 7272,272.8125,-20.74238,scored,searched at 4.6 um,0.9,94135.0,,,,,,,,7272,patch
+HEALPix order 5 patch 7554,279.84375,-7.18076,scored,searched at 4.6 um,0.9,94218.0,,,,,,,,7554,patch
+HEALPix order 5 patch 9844,126.5625,-37.1689,scored,searched at 4.6 um,0.9,51009.0,,,,,,,,9844,patch
+HEALPix order 5 patch 3597,293.90625,27.27961,scored,searched at 4.6 um,0.9,86612.0,,,,,,,,3597,patch
+HEALPix order 5 patch 7208,261.5625,-31.38817,scored,searched at 4.6 um,0.9,98686.0,,,,,,,,7208,patch
+HEALPix order 5 patch 7649,288.28125,7.18076,scored,searched at 4.6 um,0.9,95938.0,,,,,,,,7649,patch
+HEALPix order 5 patch 7650,285.46875,7.18076,scored,searched at 4.6 um,0.9,96967.0,,,,,,,,7650,patch
+HEALPix order 5 patch 6080,90.0,20.74238,scored,searched at 4.6 um,0.9,31254.0,,,,,,,,6080,patch
+HEALPix order 5 patch 9512,154.56522,-55.87335,scored,searched at 4.6 um,0.9,86869.0,,,,,,,,9512,patch
+HEALPix order 5 patch 10760,182.36842,-61.94384,scored,searched at 4.6 um,0.9,106896.0,,,,,,,,10760,patch
+HEALPix order 5 patch 902,29.25,60.43444,scored,searched at 4.6 um,0.9,46690.0,,,,,,,,902,patch
+HEALPix order 5 patch 3920,343.42105,61.94384,scored,searched at 4.6 um,0.9,65200.0,,,,,,,,3920,patch
+HEALPix order 5 patch 7367,272.8125,-13.24801,scored,searched at 4.6 um,0.9,95232.0,,,,,,,,7367,patch
+HEALPix order 5 patch 10154,113.90625,-19.47122,scored,searched at 4.6 um,0.9,41088.0,,,,,,,,10154,patch
+HEALPix order 5 patch 3259,300.9375,25.94448,scored,searched at 4.6 um,0.9,81712.0,,,,,,,,3259,patch
+HEALPix order 5 patch 359,76.93548,43.40686,scored,searched at 4.6 um,0.9,38380.0,,,,,,,,359,patch
+HEALPix order 5 patch 7218,268.59375,-27.27961,scored,searched at 4.6 um,0.9,99013.0,,,,,,,,7218,patch
+HEALPix order 5 patch 10449,235.22727,-57.39952,scored,searched at 4.6 um,0.9,101656.0,,,,,,,,10449,patch
+HEALPix order 5 patch 5414,108.28125,-9.59407,scored,searched at 4.6 um,0.9,36186.0,,,,,,,,5414,patch
+HEALPix order 5 patch 10627,238.33333,-49.70239,scored,searched at 4.6 um,0.9,97317.0,,,,,,,,10627,patch
+HEALPix order 5 patch 9303,172.05882,-64.94808,scored,searched at 4.6 um,0.9,88147.0,,,,,,,,9303,patch
+HEALPix order 5 patch 7213,265.78125,-27.27961,scored,searched at 4.6 um,0.9,104279.0,,,,,,,,7213,patch
+HEALPix order 5 patch 936,7.94118,64.94808,scored,searched at 4.6 um,0.9,51249.0,,,,,,,,936,patch
+HEALPix order 5 patch 9471,135.0,-43.40686,scored,searched at 4.6 um,0.9,53248.0,,,,,,,,9471,patch
+HEALPix order 5 patch 5941,94.21875,14.47751,scored,searched at 4.6 um,0.9,31613.0,,,,,,,,5941,patch
+HEALPix order 5 patch 6095,90.0,28.63099,scored,searched at 4.6 um,0.9,29970.0,,,,,,,,6095,patch
+HEALPix order 5 patch 3564,338.47826,55.87335,scored,searched at 4.6 um,0.9,57461.0,,,,,,,,3564,patch
+HEALPix order 5 patch 3607,300.9375,31.38817,scored,searched at 4.6 um,0.9,95346.0,,,,,,,,3607,patch
+HEALPix order 5 patch 357,77.34375,41.81031,scored,searched at 4.6 um,0.9,38204.0,,,,,,,,357,patch
+HEALPix order 5 patch 7555,281.25,-5.97916,scored,searched at 4.6 um,0.9,90130.0,,,,,,,,7555,patch
+HEALPix order 5 patch 9632,141.2069,-46.57185,scored,searched at 4.6 um,0.9,54262.0,,,,,,,,9632,patch
+HEALPix order 5 patch 5205,111.09375,-19.47122,scored,searched at 4.6 um,0.9,42721.0,,,,,,,,5205,patch
+HEALPix order 5 patch 7388,275.625,-8.38554,scored,searched at 4.6 um,0.9,101923.0,,,,,,,,7388,patch
+HEALPix order 5 patch 10144,118.125,-23.31796,scored,searched at 4.6 um,0.9,37041.0,,,,,,,,10144,patch
+HEALPix order 5 patch 10451,232.82609,-55.87335,scored,searched at 4.6 um,0.9,95945.0,,,,,,,,10451,patch
+HEALPix order 5 patch 9972,115.3125,-25.94448,scored,searched at 4.6 um,0.9,41875.0,,,,,,,,9972,patch
+HEALPix order 5 patch 7561,279.84375,-4.78019,scored,searched at 4.6 um,0.9,96757.0,,,,,,,,7561,patch
+HEALPix order 5 patch 5523,106.875,-1.19375,scored,searched at 4.6 um,0.9,29776.0,,,,,,,,5523,patch
+HEALPix order 5 patch 10591,264.375,-37.1689,scored,searched at 4.6 um,0.9,98059.0,,,,,,,,10591,patch
+HEALPix order 5 patch 5415,109.6875,-8.38554,scored,searched at 4.6 um,0.9,31708.0,,,,,,,,5415,patch
+HEALPix order 5 patch 7677,293.90625,16.95776,scored,searched at 4.6 um,0.9,90111.0,,,,,,,,7677,patch
+HEALPix order 5 patch 415,63.62069,46.57185,scored,searched at 4.6 um,0.9,29092.0,,,,,,,,415,patch
+HEALPix order 5 patch 903,30.78947,61.94384,scored,searched at 4.6 um,0.9,45833.0,,,,,,,,903,patch
+HEALPix order 5 patch 3841,316.5,44.99388,scored,searched at 4.6 um,0.9,78135.0,,,,,,,,3841,patch
+HEALPix order 5 patch 6084,92.8125,23.31796,scored,searched at 4.6 um,0.9,29771.0,,,,,,,,6084,patch
+HEALPix order 5 patch 6112,84.375,25.94448,scored,searched at 4.6 um,0.9,26211.0,,,,,,,,6112,patch
+HEALPix order 5 patch 10551,252.93103,-46.57185,scored,searched at 4.6 um,0.9,91233.0,,,,,,,,10551,patch
+HEALPix order 5 patch 3678,307.5,44.99388,scored,searched at 4.6 um,0.9,80695.0,,,,,,,,3678,patch
+HEALPix order 5 patch 10784,182.14286,-58.91978,scored,searched at 4.6 um,0.9,75979.0,,,,,,,,10784,patch
+HEALPix order 5 patch 7222,271.40625,-24.62432,scored,searched at 4.6 um,0.9,99818.0,,,,,,,,7222,patch
+HEALPix order 5 patch 5555,101.25,3.58332,scored,searched at 4.6 um,0.9,33127.0,,,,,,,,5555,patch
+HEALPix order 5 patch 828,45.0,61.94384,scored,searched at 4.6 um,0.9,38706.0,,,,,,,,828,patch
+HEALPix order 5 patch 3244,298.125,20.74238,scored,searched at 4.6 um,0.9,86084.0,,,,,,,,3244,patch
+HEALPix order 5 patch 6118,85.78125,30.0,scored,searched at 4.6 um,0.9,31112.0,,,,,,,,6118,patch
+HEALPix order 5 patch 7277,277.03125,-16.95776,scored,searched at 4.6 um,0.9,108000.0,,,,,,,,7277,patch
+HEALPix order 5 patch 3863,326.73913,55.87335,scored,searched at 4.6 um,0.9,80365.0,,,,,,,,3863,patch
+HEALPix order 5 patch 5376,112.5,-18.20996,scored,searched at 4.6 um,0.9,44206.0,,,,,,,,5376,patch
+HEALPix order 5 patch 5987,95.625,18.20996,scored,searched at 4.6 um,0.9,29743.0,,,,,,,,5987,patch
+HEALPix order 5 patch 7223,272.8125,-23.31796,scored,searched at 4.6 um,0.9,96795.0,,,,,,,,7223,patch
+HEALPix order 5 patch 10152,115.3125,-20.74238,scored,searched at 4.6 um,0.9,39650.0,,,,,,,,10152,patch
+HEALPix order 5 patch 10613,262.96875,-35.68533,scored,searched at 4.6 um,0.9,95704.0,,,,,,,,10613,patch
+HEALPix order 5 patch 10442,218.25,-60.43444,scored,searched at 4.6 um,0.9,96081.0,,,,,,,,10442,patch
+HEALPix order 5 patch 5434,108.28125,-4.78019,scored,searched at 4.6 um,0.9,30020.0,,,,,,,,5434,patch
+HEALPix order 5 patch 7565,282.65625,-2.38802,scored,searched at 4.6 um,0.9,90808.0,,,,,,,,7565,patch
+HEALPix order 5 patch 9472,177.35294,-64.94808,scored,searched at 4.6 um,0.9,99815.0,,,,,,,,9472,patch
+HEALPix order 5 patch 9813,133.59375,-41.81031,scored,searched at 4.6 um,0.9,51248.0,,,,,,,,9813,patch
+HEALPix order 5 patch 3519,329.4,52.80185,scored,searched at 4.6 um,0.9,73208.0,,,,,,,,3519,patch
+HEALPix order 5 patch 10415,196.57895,-61.94384,scored,searched at 4.6 um,0.9,101781.0,,,,,,,,10415,patch
+HEALPix order 5 patch 3514,323.03571,48.14121,scored,searched at 4.6 um,0.9,63146.0,,,,,,,,3514,patch
+HEALPix order 5 patch 10608,258.75,-40.22818,scored,searched at 4.6 um,0.9,93808.0,,,,,,,,10608,patch
+HEALPix order 5 patch 3662,302.34375,38.68219,scored,searched at 4.6 um,0.9,83853.0,,,,,,,,3662,patch
+HEALPix order 5 patch 10550,252.32143,-48.14121,scored,searched at 4.6 um,0.9,93909.0,,,,,,,,10550,patch
+HEALPix order 5 patch 9950,116.71875,-27.27961,scored,searched at 4.6 um,0.9,43550.0,,,,,,,,9950,patch
+HEALPix order 5 patch 10453,238.125,-54.34091,scored,searched at 4.6 um,0.9,94904.0,,,,,,,,10453,patch
+HEALPix order 5 patch 10421,213.75,-60.43444,scored,searched at 4.6 um,0.9,94756.0,,,,,,,,10421,patch
+HEALPix order 5 patch 9851,120.9375,-34.22887,scored,searched at 4.6 um,0.9,51059.0,,,,,,,,9851,patch
+HEALPix order 5 patch 899,27.85714,58.91978,scored,searched at 4.6 um,0.9,43430.0,,,,,,,,899,patch
+HEALPix order 5 patch 904,23.57143,58.91978,scored,searched at 4.6 um,0.9,37065.0,,,,,,,,904,patch
+HEALPix order 5 patch 758,11.25,60.43444,scored,searched at 4.6 um,0.9,44160.0,,,,,,,,758,patch
+HEALPix order 5 patch 9309,167.5,-63.44828,scored,searched at 4.6 um,0.9,96961.0,,,,,,,,9309,patch
+HEALPix order 5 patch 9981,113.90625,-22.02431,scored,searched at 4.6 um,0.9,40830.0,,,,,,,,9981,patch
+HEALPix order 5 patch 7291,278.4375,-13.24801,scored,searched at 4.6 um,0.9,100000.0,,,,,,,,7291,patch
+HEALPix order 5 patch 7626,288.28125,4.78019,scored,searched at 4.6 um,0.9,88502.0,,,,,,,,7626,patch
+HEALPix order 5 patch 7558,282.65625,-4.78019,scored,searched at 4.6 um,0.9,93028.0,,,,,,,,7558,patch
+HEALPix order 5 patch 9468,135.0,-46.57185,scored,searched at 4.6 um,0.9,66508.0,,,,,,,,9468,patch
+HEALPix order 5 patch 10601,251.71875,-41.81031,scored,searched at 4.6 um,0.9,94668.0,,,,,,,,10601,patch
+HEALPix order 5 patch 3566,337.5,57.39952,scored,searched at 4.6 um,0.9,65562.0,,,,,,,,3566,patch
+HEALPix order 5 patch 9470,133.5,-44.99388,scored,searched at 4.6 um,0.9,63509.0,,,,,,,,9470,patch
+HEALPix order 5 patch 9841,125.15625,-38.68219,scored,"card patch (seed 579208233), also searched at 4.6 um",0.9,54457.0,,,,,,,,9841,patch
+HEALPix order 5 patch 7274,271.40625,-19.47122,scored,searched at 4.6 um,0.9,99790.0,,,,,,,,7274,patch
+HEALPix order 5 patch 3661,305.15625,38.68219,scored,searched at 4.6 um,0.9,91848.0,,,,,,,,3661,patch
+HEALPix order 5 patch 5994,91.40625,19.47122,scored,searched at 4.6 um,0.9,30591.0,,,,,,,,5994,patch
+HEALPix order 5 patch 10398,212.5,-63.44828,scored,searched at 4.6 um,0.9,97840.0,,,,,,,,10398,patch
+HEALPix order 5 patch 3565,341.59091,57.39952,scored,searched at 4.6 um,0.9,66483.0,,,,,,,,3565,patch
+HEALPix order 5 patch 7601,282.65625,2.38802,scored,searched at 4.6 um,0.9,93366.0,,,,,,,,7601,patch
+HEALPix order 5 patch 9507,158.47826,-55.87335,scored,searched at 4.6 um,0.9,82150.0,,,,,,,,9507,patch
+HEALPix order 5 patch 5509,105.46875,-4.78019,scored,searched at 4.6 um,0.9,38868.0,,,,,,,,5509,patch
+HEALPix order 5 patch 10556,249.82759,-46.57185,scored,searched at 4.6 um,0.9,91096.0,,,,,,,,10556,patch
+HEALPix order 5 patch 7230,268.59375,-22.02431,scored,searched at 4.6 um,0.9,98751.0,,,,,,,,7230,patch
+HEALPix order 5 patch 10457,230.625,-54.34091,scored,searched at 4.6 um,0.9,94380.0,,,,,,,,10457,patch
+HEALPix order 5 patch 10757,195.75,-60.43444,scored,searched at 4.6 um,0.9,97946.0,,,,,,,,10757,patch
+HEALPix order 5 patch 9969,113.90625,-27.27961,scored,searched at 4.6 um,0.9,40344.0,,,,,,,,9969,patch
+HEALPix order 5 patch 321,80.15625,32.79717,scored,searched at 4.6 um,0.9,33166.0,,,,,,,,321,patch
+HEALPix order 5 patch 5560,98.4375,3.58332,scored,searched at 4.6 um,0.9,32403.0,,,,,,,,5560,patch
+HEALPix order 5 patch 7217,271.40625,-27.27961,scored,searched at 4.6 um,0.9,101485.0,,,,,,,,7217,patch
+HEALPix order 5 patch 3603,298.125,28.63099,scored,searched at 4.6 um,0.9,100693.0,,,,,,,,3603,patch
+HEALPix order 5 patch 9473,177.5,-63.44828,scored,searched at 4.6 um,0.9,104247.0,,,,,,,,9473,patch
+HEALPix order 5 patch 10540,246.6,-52.80185,scored,searched at 4.6 um,0.9,97587.0,,,,,,,,10540,patch
+HEALPix order 5 patch 9845,127.96875,-35.68533,scored,searched at 4.6 um,0.9,42632.0,,,,,,,,9845,patch
+HEALPix order 5 patch 355,73.125,40.22818,scored,searched at 4.6 um,0.9,31686.0,,,,,,,,355,patch
+HEALPix order 5 patch 5943,92.8125,15.71386,scored,searched at 4.6 um,0.9,30982.0,,,,,,,,5943,patch
+HEALPix order 5 patch 5984,95.625,15.71386,scored,searched at 4.6 um,0.9,31075.0,,,,,,,,5984,patch
+HEALPix order 5 patch 9459,135.0,-49.70239,scored,searched at 4.6 um,0.9,74995.0,,,,,,,,9459,patch
+HEALPix order 5 patch 764,7.10526,61.94384,scored,searched at 4.6 um,0.9,52281.0,,,,,,,,764,patch
+HEALPix order 5 patch 9853,125.15625,-32.79717,scored,searched at 4.6 um,0.9,48973.0,,,,,,,,9853,patch
+HEALPix order 5 patch 3572,353.57143,58.91978,scored,"card patch (seed 579208233), also searched at 4.6 um",0.9,51359.0,,,,,,,,3572,patch
+HEALPix order 5 patch 437,62.67857,48.14121,scored,searched at 4.6 um,0.9,30405.0,,,,,,,,437,patch
+HEALPix order 5 patch 9602,147.11538,-51.25581,scored,searched at 4.6 um,0.9,67174.0,,,,,,,,9602,patch
+HEALPix order 5 patch 3675,306.29032,43.40686,scored,searched at 4.6 um,0.9,87884.0,,,,,,,,3675,patch
+HEALPix order 5 patch 906,20.25,60.43444,scored,searched at 4.6 um,0.9,44954.0,,,,,,,,906,patch
+HEALPix order 5 patch 10466,214.77273,-57.39952,scored,searched at 4.6 um,0.9,84849.0,,,,,,,,10466,patch
+HEALPix order 5 patch 3591,295.3125,25.94448,scored,searched at 4.6 um,0.9,97362.0,,,,,,,,3591,patch
+HEALPix order 5 patch 913,37.5,63.44828,scored,searched at 4.6 um,0.9,43409.0,,,,,,,,913,patch
+HEALPix order 5 patch 5517,102.65625,-2.38802,scored,searched at 4.6 um,0.9,34132.0,,,,,,,,5517,patch
+HEALPix order 5 patch 3246,296.71875,22.02431,scored,searched at 4.6 um,0.9,95000.0,,,,,,,,3246,patch
+HEALPix order 5 patch 7381,279.84375,-9.59407,scored,searched at 4.6 um,0.9,99096.0,,,,,,,,7381,patch
+HEALPix order 5 patch 9815,132.1875,-40.22818,scored,searched at 4.6 um,0.9,46984.0,,,,,,,,9815,patch
+HEALPix order 5 patch 5962,97.03125,14.47751,scored,searched at 4.6 um,0.9,29221.0,,,,,,,,5962,patch
+HEALPix order 5 patch 9474,172.5,-63.44828,scored,searched at 4.6 um,0.9,93473.0,,,,,,,,9474,patch
+HEALPix order 5 patch 6114,82.96875,27.27961,scored,searched at 4.6 um,0.9,25839.0,,,,,,,,6114,patch
+HEALPix order 5 patch 9425,145.22727,-57.39952,scored,searched at 4.6 um,0.9,78778.0,,,,,,,,9425,patch
+HEALPix order 5 patch 7559,284.0625,-3.58332,scored,searched at 4.6 um,0.9,90124.0,,,,,,,,7559,patch
+HEALPix order 5 patch 6090,85.78125,24.62432,scored,searched at 4.6 um,0.9,27163.0,,,,,,,,6090,patch
+HEALPix order 5 patch 10590,262.96875,-38.68219,scored,searched at 4.6 um,0.9,94367.0,,,,,,,,10590,patch
+HEALPix order 5 patch 7678,291.09375,16.95776,scored,searched at 4.6 um,0.9,95407.0,,,,,,,,7678,patch
+HEALPix order 5 patch 9843,123.75,-37.1689,scored,searched at 4.6 um,0.9,58580.0,,,,,,,,9843,patch
+HEALPix order 5 patch 7360,270.0,-18.20996,scored,searched at 4.6 um,0.9,107436.0,,,,,,,,7360,patch
+HEALPix order 5 patch 3585,293.90625,22.02431,scored,searched at 4.6 um,0.9,98379.0,,,,,,,,3585,patch
+HEALPix order 5 patch 5388,112.5,-13.24801,scored,searched at 4.6 um,0.9,37175.0,,,,,,,,5388,patch
+HEALPix order 5 patch 7366,271.40625,-14.47751,scored,searched at 4.6 um,0.9,98603.0,,,,,,,,7366,patch
+HEALPix order 5 patch 817,47.04545,57.39952,scored,searched at 4.6 um,0.9,39090.0,,,,,,,,817,patch
+HEALPix order 5 patch 9483,165.0,-58.91978,scored,searched at 4.6 um,0.9,91591.0,,,,,,,,9483,patch
+HEALPix order 5 patch 5910,97.03125,9.59407,scored,searched at 4.6 um,0.9,30952.0,,,,,,,,5910,patch
+HEALPix order 5 patch 3515,325.0,49.70239,scored,searched at 4.6 um,0.9,70066.0,,,,,,,,3515,patch
+HEALPix order 5 patch 10592,256.03448,-46.57185,scored,searched at 4.6 um,0.9,92314.0,,,,,,,,10592,patch
+HEALPix order 5 patch 5996,95.625,20.74238,scored,searched at 4.6 um,0.9,27690.0,,,,,,,,5996,patch
+HEALPix order 5 patch 9469,136.5,-44.99388,scored,searched at 4.6 um,0.9,56542.0,,,,,,,,9469,patch
+HEALPix order 5 patch 5378,111.09375,-16.95776,scored,searched at 4.6 um,0.9,40503.0,,,,,,,,5378,patch
+HEALPix order 5 patch 3924,352.05882,64.94808,scored,searched at 4.6 um,0.9,55903.0,,,,,,,,3924,patch
+HEALPix order 5 patch 6089,88.59375,24.62432,scored,searched at 4.6 um,0.9,34202.0,,,,,,,,6089,patch
+HEALPix order 5 patch 7651,286.875,8.38554,scored,searched at 4.6 um,0.9,95751.0,,,,,,,,7651,patch
+HEALPix order 5 patch 7552,281.25,-8.38554,scored,searched at 4.6 um,0.9,94981.0,,,,,,,,7552,patch
+HEALPix order 5 patch 9430,144.375,-54.34091,scored,searched at 4.6 um,0.9,89732.0,,,,,,,,9430,patch
+HEALPix order 5 patch 10575,259.83871,-43.40686,scored,searched at 4.6 um,0.9,92546.0,,,,,,,,10575,patch
+HEALPix order 5 patch 9479,173.57143,-58.91978,scored,searched at 4.6 um,0.9,83166.0,,,,,,,,9479,patch
+HEALPix order 5 patch 324,81.5625,34.22887,scored,searched at 4.6 um,0.9,34071.0,,,,,,,,324,patch
+HEALPix order 5 patch 3609,296.71875,30.0,scored,searched at 4.6 um,0.9,97017.0,,,,,,,,3609,patch
+HEALPix order 5 patch 3861,328.125,54.34091,scored,searched at 4.6 um,0.9,81288.0,,,,,,,,3861,patch
+HEALPix order 5 patch 9823,129.375,-37.1689,scored,searched at 4.6 um,0.9,46287.0,,,,,,,,9823,patch
+HEALPix order 5 patch 9940,120.9375,-31.38817,scored,searched at 4.6 um,0.9,47528.0,,,,,,,,9940,patch
+HEALPix order 5 patch 3857,323.65385,51.25581,scored,searched at 4.6 um,0.9,82867.0,,,,,,,,3857,patch
+HEALPix order 5 patch 3263,303.75,28.63099,scored,searched at 4.6 um,0.9,68245.0,,,,,,,,3263,patch
+HEALPix order 5 patch 10604,253.125,-40.22818,scored,searched at 4.6 um,0.9,92203.0,,,,,,,,10604,patch
+HEALPix order 5 patch 3865,320.625,54.34091,scored,searched at 4.6 um,0.9,76368.0,,,,,,,,3865,patch
+HEALPix order 5 patch 795,48.91304,55.87335,scored,searched at 4.6 um,0.9,35163.0,,,,,,,,795,patch
+HEALPix order 5 patch 5522,105.46875,-2.38802,scored,searched at 4.6 um,0.9,35998.0,,,,,,,,5522,patch
+HEALPix order 5 patch 358,74.53125,41.81031,scored,searched at 4.6 um,0.9,36389.0,,,,,,,,358,patch
+HEALPix order 5 patch 5554,99.84375,2.38802,scored,searched at 4.6 um,0.9,33532.0,,,,,,,,5554,patch
+HEALPix order 5 patch 9943,120.9375,-28.63099,scored,searched at 4.6 um,0.9,42254.0,,,,,,,,9943,patch
+HEALPix order 5 patch 3674,305.15625,41.81031,scored,searched at 4.6 um,0.9,82383.0,,,,,,,,3674,patch
+HEALPix order 5 patch 7627,289.6875,5.97916,scored,searched at 4.6 um,0.9,84147.0,,,,,,,,7627,patch
+HEALPix order 5 patch 5993,94.21875,19.47122,scored,searched at 4.6 um,0.9,30071.0,,,,,,,,5993,patch
+HEALPix order 5 patch 5516,101.25,-3.58332,scored,searched at 4.6 um,0.9,31325.0,,,,,,,,5516,patch
+HEALPix order 5 patch 5909,99.84375,9.59407,scored,searched at 4.6 um,0.9,31430.0,,,,,,,,5909,patch
+HEALPix order 5 patch 3560,333.0,52.80185,scored,searched at 4.6 um,0.9,58252.0,,,,,,,,3560,patch
+HEALPix order 5 patch 447,59.4,52.80185,scored,searched at 4.6 um,0.9,35863.0,,,,,,,,447,patch
+HEALPix order 5 patch 449,70.5,44.99388,scored,searched at 4.6 um,0.9,32239.0,,,,,,,,449,patch
+HEALPix order 5 patch 7661,288.28125,12.0247,scored,searched at 4.6 um,0.9,95195.0,,,,,,,,7661,patch
+HEALPix order 5 patch 3657,302.34375,35.68533,scored,searched at 4.6 um,0.9,92520.0,,,,,,,,3657,patch
+HEALPix order 5 patch 3652,306.5625,34.22887,scored,searched at 4.6 um,0.9,78271.0,,,,,,,,3652,patch
+HEALPix order 5 patch 9429,148.125,-54.34091,scored,searched at 4.6 um,0.9,86052.0,,,,,,,,9429,patch
+HEALPix order 5 patch 7267,275.625,-20.74238,scored,searched at 4.6 um,0.9,102243.0,,,,,,,,7267,patch
+HEALPix order 5 patch 10395,209.11765,-64.94808,scored,searched at 4.6 um,0.9,92019.0,,,,,,,,10395,patch
+HEALPix order 5 patch 10547,251.66667,-49.70239,scored,searched at 4.6 um,0.9,92656.0,,,,,,,,10547,patch
+HEALPix order 5 patch 818,42.95455,57.39952,scored,searched at 4.6 um,0.9,41180.0,,,,,,,,818,patch
+HEALPix order 5 patch 920,29.11765,64.94808,scored,searched at 4.6 um,0.9,42752.0,,,,,,,,920,patch
+HEALPix order 5 patch 7606,282.65625,4.78019,scored,searched at 4.6 um,0.9,93755.0,,,,,,,,7606,patch
+HEALPix order 5 patch 7648,286.875,5.97916,scored,searched at 4.6 um,0.9,93236.0,,,,,,,,7648,patch
+HEALPix order 5 patch 10753,187.5,-63.44828,scored,searched at 4.6 um,0.9,110370.0,,,,,,,,10753,patch
+HEALPix order 5 patch 10598,254.53125,-41.81031,scored,searched at 4.6 um,0.9,91178.0,,,,,,,,10598,patch
+HEALPix order 5 patch 450,67.5,44.99388,scored,searched at 4.6 um,0.9,30681.0,,,,,,,,450,patch
+HEALPix order 5 patch 10440,220.26316,-61.94384,scored,searched at 4.6 um,0.9,97784.0,,,,,,,,10440,patch
+HEALPix order 5 patch 7273,274.21875,-19.47122,scored,"card patch (seed 579208233), also searched at 4.6 um",0.9,95732.0,,,,,,,,7273,patch
+HEALPix order 5 patch 6115,84.375,28.63099,scored,searched at 4.6 um,0.9,28426.0,,,,,,,,6115,patch
+HEALPix order 5 patch 439,61.66667,49.70239,scored,searched at 4.6 um,0.9,33175.0,,,,,,,,439,patch
+HEALPix order 5 patch 10153,116.71875,-19.47122,scored,searched at 4.6 um,0.9,33979.0,,,,,,,,10153,patch
+HEALPix order 5 patch 5562,97.03125,4.78019,scored,searched at 4.6 um,0.9,32165.0,,,,,,,,5562,patch
+HEALPix order 5 patch 10624,239.4,-52.80185,scored,searched at 4.6 um,0.9,99278.0,,,,,,,,10624,patch
+HEALPix order 5 patch 821,51.75,60.43444,scored,searched at 4.6 um,0.9,35285.0,,,,,,,,821,patch
+HEALPix order 5 patch 3588,295.3125,23.31796,scored,"card patch (seed 579208233), also searched at 4.6 um",0.9,96062.0,,,,,,,,3588,patch
+HEALPix order 5 patch 333,80.15625,38.68219,scored,searched at 4.6 um,0.9,33718.0,,,,,,,,333,patch
+HEALPix order 5 patch 9942,119.53125,-30.0,scored,searched at 4.6 um,0.9,44969.0,,,,,,,,9942,patch
+HEALPix order 5 patch 7567,281.25,-1.19375,scored,searched at 4.6 um,0.9,90623.0,,,,,,,,7567,patch
+HEALPix order 5 patch 3859,322.2,52.80185,scored,searched at 4.6 um,0.9,83484.0,,,,,,,,3859,patch
+HEALPix order 5 patch 794,46.875,54.34091,scored,searched at 4.6 um,0.9,34077.0,,,,,,,,794,patch
+HEALPix order 5 patch 3605,302.34375,30.0,scored,searched at 4.6 um,0.9,87044.0,,,,,,,,3605,patch
+HEALPix order 5 patch 9504,160.71429,-58.91978,scored,searched at 4.6 um,0.9,79132.0,,,,,,,,9504,patch
+HEALPix order 5 patch 10419,206.05263,-61.94384,scored,searched at 4.6 um,0.9,92697.0,,,,,,,,10419,patch
+HEALPix order 5 patch 3846,316.60714,48.14121,scored,searched at 4.6 um,0.9,85147.0,,,,,,,,3846,patch
+HEALPix order 5 patch 444,58.33333,49.70239,scored,searched at 4.6 um,0.9,29627.0,,,,,,,,444,patch
+HEALPix order 5 patch 5949,91.40625,16.95776,scored,searched at 4.6 um,0.9,28494.0,,,,,,,,5949,patch
+HEALPix order 5 patch 9475,172.89474,-61.94384,scored,searched at 4.6 um,0.9,101827.0,,,,,,,,9475,patch
+HEALPix order 5 patch 10454,234.375,-54.34091,scored,"card patch (seed 579208233), also searched at 4.6 um",0.9,95540.0,,,,,,,,10454,patch
+HEALPix order 5 patch 3677,310.5,44.99388,scored,searched at 4.6 um,0.9,100032.0,,,,,,,,3677,patch
+HEALPix order 5 patch 3651,303.75,34.22887,scored,searched at 4.6 um,0.9,92480.0,,,,,,,,3651,patch
+HEALPix order 5 patch 10420,210.78947,-61.94384,scored,searched at 4.6 um,0.9,89614.0,,,,,,,,10420,patch
