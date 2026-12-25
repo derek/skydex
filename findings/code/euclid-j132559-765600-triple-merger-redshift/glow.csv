@@ -1,0 +1,57 @@
+place,filter,east_arcsec,north_arcsec,times_sky_noise
+between north and middle,VIS,-2.0,5.3,153.8
+north tail,VIS,-6.5,14.5,81.3
+north tip,VIS,-4.5,17.5,28.4
+east of the north galaxy,VIS,3.5,8.0,23.9
+between middle and south,VIS,0.8,-3.8,252.0
+"south fan, inner",VIS,1.0,-13.5,37.9
+"south fan, outer",VIS,3.0,-22.0,15.8
+west side,VIS,-9.0,-3.0,7.6
+between north and middle,NIR_Y,-2.0,5.3,84.0
+north tail,NIR_Y,-6.5,14.5,41.7
+north tip,NIR_Y,-4.5,17.5,15.9
+east of the north galaxy,NIR_Y,3.5,8.0,15.7
+between middle and south,NIR_Y,0.8,-3.8,149.0
+"south fan, inner",NIR_Y,1.0,-13.5,20.6
+"south fan, outer",NIR_Y,3.0,-22.0,7.6
+west side,NIR_Y,-9.0,-3.0,4.6
+between north and middle,NIR_J,-2.0,5.3,123.5
+north tail,NIR_J,-6.5,14.5,59.0
+north tip,NIR_J,-4.5,17.5,24.1
+east of the north galaxy,NIR_J,3.5,8.0,29.5
+between middle and south,NIR_J,0.8,-3.8,225.0
+"south fan, inner",NIR_J,1.0,-13.5,28.9
+"south fan, outer",NIR_J,3.0,-22.0,9.5
+west side,NIR_J,-9.0,-3.0,7.3
+between north and middle,NIR_H,-2.0,5.3,116.1
+north tail,NIR_H,-6.5,14.5,52.7
+north tip,NIR_H,-4.5,17.5,24.6
+east of the north galaxy,NIR_H,3.5,8.0,32.1
+between middle and south,NIR_H,0.8,-3.8,221.0
+"south fan, inner",NIR_H,1.0,-13.5,25.2
+"south fan, outer",NIR_H,3.0,-22.0,10.2
+west side,NIR_H,-9.0,-3.0,6.6
+between north and middle,Legacy DR9 g,-2.0,5.3,40.8
+north tail,Legacy DR9 g,-6.5,14.5,24.2
+north tip,Legacy DR9 g,-4.5,17.5,6.8
+east of the north galaxy,Legacy DR9 g,3.5,8.0,6.3
+between middle and south,Legacy DR9 g,0.8,-3.8,94.2
+"south fan, inner",Legacy DR9 g,1.0,-13.5,10.4
+"south fan, outer",Legacy DR9 g,3.0,-22.0,8.8
+west side,Legacy DR9 g,-9.0,-3.0,2.0
+between north and middle,Legacy DR9 r,-2.0,5.3,43.8
+north tail,Legacy DR9 r,-6.5,14.5,23.7
+north tip,Legacy DR9 r,-4.5,17.5,8.4
+east of the north galaxy,Legacy DR9 r,3.5,8.0,8.4
+between middle and south,Legacy DR9 r,0.8,-3.8,101.8
+"south fan, inner",Legacy DR9 r,1.0,-13.5,12.7
+"south fan, outer",Legacy DR9 r,3.0,-22.0,5.7
+west side,Legacy DR9 r,-9.0,-3.0,2.9
+between north and middle,Legacy DR9 z,-2.0,5.3,17.9
+north tail,Legacy DR9 z,-6.5,14.5,10.9
+north tip,Legacy DR9 z,-4.5,17.5,2.9
+east of the north galaxy,Legacy DR9 z,3.5,8.0,1.9
+between middle and south,Legacy DR9 z,0.8,-3.8,36.2
+"south fan, inner",Legacy DR9 z,1.0,-13.5,2.2
+"south fan, outer",Legacy DR9 z,3.0,-22.0,0.8
+west side,Legacy DR9 z,-9.0,-3.0,1.0

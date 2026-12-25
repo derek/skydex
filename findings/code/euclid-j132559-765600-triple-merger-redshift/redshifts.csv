@@ -1,0 +1,7 @@
+galaxy,source,redshift,kind
+north,Euclid DR1 photo-z,0.09,colours
+middle,Euclid DR1 photo-z,0.07,colours
+south,Euclid DR1 photo-z,0.18,colours
+middle,NED and GLADE+,0.109054,colours
+middle,this work,0.0439,lines and starlight
+south,this work (not firm),0.045,starlight
