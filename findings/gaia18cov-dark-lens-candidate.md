@@ -1,10 +1,9 @@
 ---
-id: gaia-dr4-two-dark-lens-candidates
+id: gaia18cov-dark-lens-candidate
 name: "Gaia DR4 2929944672635931264 (Gaia18cov)"
-batch_count: 2
-short_description: "Two lenses weighed with Gaia that are too heavy to be ordinary stars yet are not seen: likely dead stars"
-claim: "Joint fits to brightness and Gaia DR4 visit-by-visit positions weigh the lenses of two known microlensing events at 1.23 (68%: 0.81 to 1.54) and 0.58 (0.46 to 0.71) solar masses. A main-sequence star of that mass at the fitted distance would outshine all the light Gaia sees at the spot in 96% and 88% of solutions, and fits in the light that was not magnified in 0.2% and 0.4%. The lenses are therefore candidate white dwarfs (or, for the first, a neutron star). Unconfirmed; close pairs of fainter stars are not excluded."
-claim_type: "candidates: dark lenses in known microlensing events"
+short_description: "A lens weighed with Gaia at about 1.2 Suns that is too heavy to be an ordinary star yet is not seen: perhaps a dead star"
+claim: "A joint fit to brightness and Gaia DR4 visit-by-visit positions weighs the lens of the known microlensing event Gaia18cov at 1.23 solar masses (68%: 0.81 to 1.54). A main-sequence star of that mass at the fitted distance would outshine all the light Gaia sees at the spot in 96% of solutions. When the lens is made to glow like a main-sequence star in the fit itself, the fit is worse by 18.9 in chi-square (9.8 for two equal stars). The lens is therefore a candidate white dwarf or neutron star. Unconfirmed; a close pair of fainter stars is not excluded."
+claim_type: "candidate: dark lens in a known microlensing event"
 kind: dark-lens-candidates
 uat:
   - "Gravitational microlensing"
@@ -15,7 +14,7 @@ discoverer: "Derek Gathright (@derek), with Claude (Anthropic)"
 discovered_date: "2026-12-24"
 viewer: data-plot
 images:
-  cutout: "findings/assets/gaia-dr4-two-dark-lens-candidates/cutout.webp"
+  cutout: "findings/assets/gaia18cov-dark-lens-candidate/cutout.webp"
   cutout_label: "Pan-STARRS colour (N up, E left)"
   fov_arcsec: 40
   survey: auto
@@ -30,23 +29,27 @@ coords:
 identifiers:
   - "Gaia DR4 2929944672635931264"
   - "Gaia18cov"
-  - "Gaia DR4 5864320239699873280"
+  - "AT 2018gfm"
+  - "GaiaDR4-ULENS-0815"
 summary_rows:
-  - label: lens weights
-    value: "1.23 (0.81 to 1.54) and 0.58 (0.46 to 0.71) Suns"
-    dim: "medians, 68% ranges; Gaia18cov first"
-  - label: lens distances
-    value: "1.3 (1.0 to 1.6) and 0.54 (0.39 to 0.72) kpc"
-    dim: "from the fits and Gaia's source parallaxes"
-  - label: expected light if ordinary stars
-    value: "23 and 3.2 times all the light seen"
-    dim: "medians; dust from Gaia field stars included"
+  - label: lens weight
+    value: "1.23 (0.81 to 1.54) Suns"
+    dim: "median, 68% range; two solutions, near 0.79 and 1.35"
+  - label: lens distance
+    value: "1.3 (1.0 to 1.6) kpc"
+    dim: "from the fit and Gaia's source parallax"
+  - label: expected light if an ordinary star
+    value: "23 times all the light seen"
+    dim: "median; dust from Gaia field stars included"
+  - label: fit with a glowing lens
+    value: "chi-square worse by 18.9; twin stars 9.8"
+    dim: "same test on the published black-hole lens: 117.9 and 92.8"
   - label: position signal
-    value: "chi-square gain 53.8 and 55.4"
-    dim: "best of 1,500 shuffles each: 16.1 and 21.6"
-  - label: direction of motion, brightness against position
-    value: "differ by 6 and 8 degrees"
-    dim: "25 of 29 comparable lenses agree within 30 degrees; 7.3 expected by luck"
+    value: "chi-square gain 53.8"
+    dim: "best of 1,500 shuffles: 16.1"
+  - label: colour
+    value: "source rose by 1.00 (blue) and 1.00 (red) times its normal light"
+    dim: "Gaia BP and RP, errors 0.08 and 0.04; a lens lifts all colours alike"
   - label: control
     value: "4511290951726598656, 5.7 Suns"
     dim: "the published black-hole lens, found again by the same steps"
@@ -77,75 +80,86 @@ viewer_data:
         style: line
         points: [[2014.634, 1.0], [2014.899, 1.0], [2015.165, 1.0], [2015.43, 1.0], [2015.695, 1.0], [2015.961, 1.0], [2016.226, 1.0], [2016.491, 1.0], [2016.757, 1.001], [2017.022, 1.001], [2017.287, 1.002], [2017.553, 1.004], [2017.818, 1.008], [2018.084, 1.034], [2018.111, 1.039], [2018.132, 1.045], [2018.154, 1.051], [2018.175, 1.057], [2018.196, 1.064], [2018.218, 1.071], [2018.239, 1.079], [2018.26, 1.088], [2018.282, 1.097], [2018.303, 1.106], [2018.324, 1.116], [2018.346, 1.126], [2018.367, 1.137], [2018.388, 1.148], [2018.41, 1.16], [2018.431, 1.173], [2018.452, 1.187], [2018.474, 1.203], [2018.495, 1.22], [2018.516, 1.24], [2018.538, 1.262], [2018.559, 1.288], [2018.58, 1.319], [2018.602, 1.354], [2018.623, 1.397], [2018.645, 1.447], [2018.666, 1.506], [2018.687, 1.577], [2018.709, 1.659], [2018.73, 1.753], [2018.751, 1.854], [2018.773, 1.954], [2018.794, 2.035], [2018.815, 2.077], [2018.837, 2.062], [2018.858, 1.99], [2018.879, 1.878], [2018.901, 1.751], [2018.922, 1.626], [2018.943, 1.515], [2018.965, 1.421], [2018.986, 1.343], [2019.007, 1.28], [2019.029, 1.23], [2019.05, 1.19], [2019.071, 1.158], [2019.093, 1.132], [2019.114, 1.112], [2019.135, 1.095], [2019.157, 1.082], [2019.178, 1.071], [2019.2, 1.062], [2019.221, 1.054], [2019.242, 1.048], [2019.264, 1.043], [2019.285, 1.039], [2019.306, 1.035], [2019.328, 1.032], [2019.349, 1.03], [2019.37, 1.028], [2019.425, 1.023], [2019.612, 1.014], [2019.798, 1.008], [2019.985, 1.004], [2020.172, 1.002], [2020.358, 1.001], [2020.545, 1.001], [2020.732, 1.001], [2020.918, 1.0], [2021.105, 1.0], [2021.292, 1.0], [2021.478, 1.0]]
 reproduce:
-  command: "cd findings/code/gaia-dr4-two-dark-lens-candidates && python3 one_star.py 2929944672635931264 && python3 shine.py 2929944672635931264 0.34 && python3 one_star.py 5864320239699873280 && python3 shine.py 5864320239699873280 0.44"
+  command: "cd findings/code/gaia18cov-dark-lens-candidate && python3 one_star.py 2929944672635931264 && python3 shine.py 2929944672635931264 0.34 && python3 glow.py 2929944672635931264 0.34"
   files:
-    - path: findings/code/gaia-dr4-two-dark-lens-candidates/one_star.py
+    - path: findings/code/gaia18cov-dark-lens-candidate/one_star.py
       label: "Downloads the Gaia data for one star, weighs the lens, runs the tests and prints both directions"
-    - path: findings/code/gaia-dr4-two-dark-lens-candidates/shine.py
+    - path: findings/code/gaia18cov-dark-lens-candidate/shine.py
       label: "Asks whether an ordinary star of that weight would be seen"
-    - path: findings/code/gaia-dr4-two-dark-lens-candidates/weigh.py
+    - path: findings/code/gaia18cov-dark-lens-candidate/glow.py
+      label: "Fits a lens that glows like an ordinary star and compares it with a dark one"
+    - path: findings/code/gaia18cov-dark-lens-candidate/ordinary_star_test.csv
+      label: "Result of that test for three lenses"
+    - path: findings/code/gaia18cov-dark-lens-candidate/weigh.py
       label: "The joint fit to brightness and positions"
-    - path: findings/code/gaia-dr4-two-dark-lens-candidates/run.py
+    - path: findings/code/gaia18cov-dark-lens-candidate/run.py
       label: "Sets up and runs one fit"
-    - path: findings/code/gaia-dr4-two-dark-lens-candidates/vet.py
+    - path: findings/code/gaia18cov-dark-lens-candidate/vet.py
       label: "False-alarm tests and mass ranges"
-    - path: findings/code/gaia-dr4-two-dark-lens-candidates/angles.py
+    - path: findings/code/gaia18cov-dark-lens-candidate/angles.py
       label: "Direction from brightness alone and from positions alone"
-    - path: findings/code/gaia-dr4-two-dark-lens-candidates/extra.py
+    - path: findings/code/gaia18cov-dark-lens-candidate/extra.py
       label: "Reads the ZTF and VISTA light curves"
-    - path: findings/code/gaia-dr4-two-dark-lens-candidates/2929944672635931264_ztf.json
+    - path: findings/code/gaia18cov-dark-lens-candidate/2929944672635931264_ztf.json
       label: "ZTF light curves of Gaia18cov (SNAD)"
-    - path: findings/code/gaia-dr4-two-dark-lens-candidates/5864320239699873280_vista.csv
-      label: "VISTA light curve of the second star (VIRAC2)"
-    - path: findings/code/gaia-dr4-two-dark-lens-candidates/would_it_shine.csv
+    - path: findings/code/gaia18cov-dark-lens-candidate/5864320239699873280_vista.csv
+      label: "VISTA light curve of the comparison lens 5864320239699873280 (VIRAC2)"
+    - path: findings/code/gaia18cov-dark-lens-candidate/would_it_shine.csv
       label: "Expected light over light seen for seven lenses"
-    - path: findings/code/gaia-dr4-two-dark-lens-candidates/false_alarm_tests.csv
+    - path: findings/code/gaia18cov-dark-lens-candidate/false_alarm_tests.csv
       label: "69 lenses put through every test"
-    - path: findings/code/gaia-dr4-two-dark-lens-candidates/direction_check.csv
+    - path: findings/code/gaia18cov-dark-lens-candidate/direction_check.csv
       label: "72 lenses with both directions"
-    - path: findings/code/gaia-dr4-two-dark-lens-candidates/all_lenses_weighed.csv
+    - path: findings/code/gaia18cov-dark-lens-candidate/all_lenses_weighed.csv
       label: "All 637 events fitted"
   repo: null
   data_inputs: "Gaia DR4 vari_microlensing, gaia_source, epoch photometry and epoch astrometry (ESA); ZTF light curves (SNAD); VIRAC2 light curves (ESO)"
 credit:
   observed_by: "Gaia (ESA, DPAC); ZTF; VISTA (ESO, VVV and VVVX surveys)"
   measured_by: "Gaia DR4 epoch data; Derek Gathright with Claude (joint fits and tests)"
-  found_by: "Both events are in Gaia's DR4 microlensing list, and the first was a Gaia alert. Derek Gathright (@derek), with Claude (Anthropic), weighed the lenses in a Star Hunter darklens hunt"
+  found_by: "The event was a Gaia alert and is in Gaia's DR4 microlensing list. Derek Gathright (@derek), with Claude (Anthropic), weighed the lens in a Star Hunter darklens hunt"
 data:
   survey: "Gaia, ZTF, VISTA"
   release: "Gaia DR4; ZTF via SNAD; VIRAC2"
   usage_rules: "Gaia: ESA/Gaia/DPAC, CC BY-NC 3.0 IGO. ZTF: Bellm et al. 2019, Masci et al. 2019; SNAD: Malanchev et al. 2023. KMTNet light curves (Kim et al. 2016, JKAS 49, 37) enter some of the comparison fits. This research has made use of publicly available data (https://kmtnet.kasi.re.kr/ulens/) from the KMTNet system operated by the Korea Astronomy and Space Science Institute (KASI) at three host sites of CTIO in Chile, SAAO in South Africa, and SSO in Australia. Data transfer from the host site to KASI was supported by the Korea Research Environment Open NETwork (KREONET)."
 known_check:
-  date: "2026-12-24"
+  date: "2026-12-25"
   sources:
-    - "Skydex: every file searched for both Gaia numbers and for Gaia18cov, no hit"
-    - "Wicker et al. 2026 (arXiv 2611.24561): lists Gaia18cov, with weights of 0.32 to 0.83 Suns that rest on Galaxy models and not on Gaia positions"
-    - "arXiv 2612.06217 (black-hole lenses in Gaia DR4): neither star is among the 28 weighed"
-    - "arXiv 2612.04044 (Gaia's own list paper): neither star is named in the text. Its online table of weights could not be opened and may hold rough values for both"
-    - "Zenodo: 19 microlensing records from December 2026 searched for both numbers, no hit"
-    - "Web searches for both numbers and the alert name: nothing on a dark lens"
-    - "ZTF alerts: Gaia18cov is ZTF19aacvtoh, 170 alerts from 2019 to 2026, every one fainter than a reference picture taken during the event, so no second brightening"
-    - "Couldn't check: SIMBAD, VizieR at Strasbourg"
-  result: "Both events are known. No published statement that either lens is dark was found."
+    - "arXiv 2612.04044 (Gaia's own list paper): the event is GaiaDR4-ULENS-0815, but it is not in the online table of 192 lens weights, nor in the table of dark-lens candidates"
+    - "Gaia DR4 vari_microlensing: that paper's formula with the published parameters gives 0.75 (0.52 to 1.18) Suns"
+    - "Wicker et al. 2026 (arXiv 2611.24561): weights of 0.32 to 0.83 Suns that rest on Galaxy models and not on Gaia positions"
+    - "arXiv 2612.06217 (black-hole lenses in Gaia DR4): not among the 28 weighed"
+    - "SIMBAD (South African mirror): AT 2018gfm, one reference, ATel 15158: a Gemini spectrum of an A or F star (or a reddened B star), noted as 'Be star?'"
+    - "Skydex: every file searched for the Gaia number and the alert name, no hit"
+    - "Zenodo: 19 microlensing records from December 2026 searched, no hit"
+    - "ZTF alerts: ZTF19aacvtoh, 170 alerts from 2019 to 2026, every one fainter than a reference picture taken during the event, so no second brightening"
+    - "Couldn't check: VizieR at Strasbourg"
+  result: "The event is known. No published weight from Gaia's positions, and no statement that the lens is dark, was found."
 reported_to: "Star Hunter; no astronomical authority yet"
 ---
 
 ## Plain-language summary
-An unseen object passed in front of each of two far stars, and its gravity made the star brighter and nudged its position, which gives the object's weight. An ordinary star that heavy should be easy to see there, but it is not, so each object may be a dead star.
+An unseen object passed in front of a far star, and its gravity made the star brighter and nudged its position, which gives the object's weight. An ordinary star that heavy should be easy to see there, but it is not, so the object may be a dead star.
 
 ## Introduction
-Lone white dwarfs and neutron stars are hard to weigh. [Gaia's fourth release](https://arxiv.org/abs/2612.04044) gives both the brightness and the tiny position shift of a lensed star, which together yield the lens mass. [Kaczmarek et al.](https://arxiv.org/abs/2612.06217) used this to look for black holes.
+Lone white dwarfs and neutron stars are hard to weigh. [Gaia's fourth release](https://arxiv.org/abs/2612.04044) gives both the brightness and the tiny position shift of a lensed star, which together yield the lens mass. That paper weighs 192 lenses, but not this one. [Kaczmarek et al.](https://arxiv.org/abs/2612.06217) looked for black holes.
 
 ## Methods
-We fitted one lens model, with the Earth's motion, to brightness and position for 637 Gaia events. The strongest 69 faced tests for luck, neighbour's light, scan-angle errors and dependence on single visits. We then put a main-sequence star of the fitted mass at the fitted distance, dimmed by the dust Gaia measures for field stars there, and compared its light with what Gaia sees.
+We fitted one lens model, with the Earth's motion, to brightness and position for 637 Gaia events. The strongest 69 faced tests for luck, neighbour's light, scan-angle errors and dependence on single visits. We then asked whether a main-sequence star of the fitted mass and distance would be seen, dimmed by the dust Gaia measures there. Last, we refitted the data with a lens that glows like such a star and pulls the measured position towards itself.
 
 ## Results
-| Star | Peak | tE (days) | Mass (Suns) | Distance (kpc) | Expected G | Seen G |
-| --- | --- | --- | --- | --- | --- | --- |
-| Gaia18cov | Oct 2018 | 86 | 1.23 (0.81 to 1.54) | 1.3 | 15.1 | 18.5 |
-| 5864320239699873280 | Sep 2016 | 71 | 0.58 (0.46 to 0.71) | 0.54 | 17.1 | 18.4 |
+| Quantity | Gaia18cov |
+| --- | --- |
+| Peak | October 2018 |
+| Crossing time tE | 86 days |
+| Lens mass | 1.23 (0.81 to 1.54) Suns |
+| Lens distance | 1.3 kpc |
+| Expected G if an ordinary star | 15.1 |
+| Seen G, star and lens together | 18.5 |
 
-Seen G is the light of the lensed star and the lens together. ZTF and VISTA data follow the same lens curves. The published black-hole lens passes the same steps at 5.7 Suns, while four other lenses of 0.5 to 1.1 Suns could be ordinary stars.
+ZTF follows the same lens curve. A glowing lens fits worse by 18.9 in chi-square, or by 12.2 if it is two magnitudes dimmer than normal.
 
 ## Discussion
-Gaia18cov has two solutions, near 0.79 and 1.35 Suns. Two equal ordinary stars could hide in the unmagnified light in 7% and 13% of solutions, or in 44% and 85% if the lens gave nearly all the light, which the brightness fits disfavour. Metal-poor stars are fainter and would weaken the case. The direction check is partly built in, because Gaia used the brightness direction when it measured the lens size we first selected on. For one lens with an independent mass, Gaia19bld, our method came out about a third low. Sharp images in the coming years could show whether anything glows beside each star.
+There are two solutions, near 0.79 and 1.35 Suns. Two equal ordinary stars are the best alternative, worse by 9.8. The Gemini spectrum was noted as a possible Be star, a kind that can brighten by itself, but the equal rise in blue and red, the single smooth peak and the position shift all fit a lens. For one lens with an independent mass, Gaia19bld, our method came out about a third low.
+
+A second lens, 5864320239699873280, first looked dark too. Gaia's paper already lists it at 0.40 (0.31 to 0.53) Suns, against our 0.58 (0.46 to 0.71), and an ordinary star explains it almost as well, so it is not claimed here. Sharp images could show whether anything glows beside Gaia18cov.
