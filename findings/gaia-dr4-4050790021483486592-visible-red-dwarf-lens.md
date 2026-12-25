@@ -46,8 +46,11 @@ summary_rows:
     value: "delta chi2 90"
     dim: "31 (KMTNet alone) once conditions and curved drifts are removed"
   - label: fakes in real noise that copy it
-    value: "4 of 358"
-    dim: "no Earth motion injected; 226 of 358 with the red dwarf injected"
+    value: "9 of 704"
+    dim: "clean fakes with no Earth motion injected (1.3%); 42 stars were tested"
+  - label: ordinary events that copy it
+    value: "0 of 129"
+    dim: "same lead and a fit as good as the free one, for this star"
   - label: mass from brightness
     value: "0.31 solar masses"
     dim: "Ks 13.46 and the parallax; the event itself allows 0.2 to 1.0"
@@ -100,6 +103,12 @@ reproduce:
       label: "29 of the 42 visible stars tested as lenses"
     - path: findings/code/gaia-dr4-4050790021483486592-visible-red-dwarf-lens/control_events.csv
       label: "130 ordinary events fitted the same way"
+    - path: findings/code/gaia-dr4-4050790021483486592-visible-red-dwarf-lens/luck_test_per_star.csv
+      label: "Second look: how often each of 29 tested stars gets the same lead by luck"
+    - path: findings/code/gaia-dr4-4050790021483486592-visible-red-dwarf-lens/luck_test_fakes_red_dwarf.csv
+      label: "Second look: 1,145 fakes with no Earth motion, fitted with the red dwarf"
+    - path: findings/code/gaia-dr4-4050790021483486592-visible-red-dwarf-lens/nearby_stars_on_flares.csv
+      label: "Second look: the same test on other nearby stars that sit on an event"
   repo: null
   data_inputs: "KMTNet pySIS light curves; Gaia DR4 epoch photometry and epoch astrometry"
 links:
@@ -121,7 +130,9 @@ known_check:
     - "VSX, TESS candidate and eclipsing-binary lists, Gaia variable and orbit tables: not listed"
     - "Web, arXiv and Zenodo searches for both event names: no paper found"
     - "MAST, ESA Hubble and Webb, Keck NIRC2, Gemini and ESO archives: no high-resolution image of this position"
-    - "Couldn't check: SIMBAD, NOIRLab archive, unpublished work by the survey teams"
+    - "Gaia DR4 microlensing paper (arXiv 2612.04044): the star is not among its 1,360 candidates"
+    - "CADC (CFHT, DECam to April 2017, Rubin DP2), Las Cumbres and UKIRT archives: no image that separates the two stars, none useful during the event"
+    - "Couldn't check: SIMBAD (mirror unreachable), NOIRLab archive for 2018 DECam frames, unpublished work by the survey teams"
   result: "The event and the star are both catalogued. No published link between them was found."
 reported_to: "Star Hunter; no astronomical authority yet"
 ---
@@ -149,6 +160,8 @@ With the red dwarf as the lens, chi2 is 558.7 for 560 points, against 648.4 with
 ## Discussion
 The evidence is not final. On KMTNet data alone the red dwarf leads a lens with no Earth motion by delta chi2 100. Removing seeing, sky and airmass leaves 106, a straight drift 67 and a curved drift 31, and the signal stays in place. Most of it comes from Chile.
 
-Ordinary noise can copy it. With no Earth motion injected, 4 of 358 fakes reach the same lead (1.1%); with the red dwarf injected, 226 do (63%). We tested 42 stars, so if every one were as easy to fool, a lucky match would turn up about 1 time in 3. The curve alone would accept other stars too, because the source motion is free, and an unseen companion could be the lens. We have not used OGLE photometry, which needs its team's permission to publish; it is an obvious independent check.
+Ordinary noise can copy it, and a second look on 25 December 2026 made this doubt larger, not smaller. The lead is not specific to this star: on a strongly lopsided curve any of the 29 stars we refitted gets a similar lead, because the source motion is free. Fitted to 129 ordinary events, the red dwarf reaches the lead on 4 but never with a fit as good as the free one. With no Earth motion injected into the noise of other stars whose own event was short (under 12 days) or more than 150 days from the injected peak, 9 of 704 fakes reach the lead (1.3%, 95% range 0.6 to 2.4%). We tested 42 stars, so the chance of one lucky match somewhere in the search is about 1 in 3 (range 1 in 4 to 1 in 2). Fakes built on stars whose own event lies 40 to 150 days from the injected peak reach the lead far more often (69 of 563), probably because the wings of their own event are left in; we set them aside but list them.
 
-One sharp image would settle it. The far star should now be 197 +/- 9 mas from the red dwarf, at position angle 256 +/- 2 degrees (west-southwest), moving away at about 22 mas per year and 4 to 5 magnitudes fainter in I. We found no such image in the Hubble, Webb, Keck, Gemini or ESO archives. The field is best placed from April to September.
+Other explanations stay open. Replacing Earth's year by a period of 40 to 180 days fits clearly worse (chi2 580 to 587 against 494.8 on KMTNet), so a fast orbit of the source is out, and Earth's true phase fits best among shifted phases. But any slow steady drift with a period above a year fits as well, and so does a second faint source star peaking 121 days later (504.2). An unseen lens would need a parallax near 1.26, a brown dwarf or very small star. Position alone is no evidence: well-measured nearby stars lie within 1.2 arcsec of an event 11 times and within 1.2 arcsec of shifted positions 8 times. One other nearby star (KMT-2024-BLG-1556, 198 day event) also reaches a lead of 100 in a rough fit, which may be a second case or a sign that long events pass too easily. We have not used OGLE photometry, which needs its team's permission to publish; it is an obvious independent check.
+
+One sharp image would settle it. The far star should now be 197 +/- 9 mas from the red dwarf, at position angle 256 +/- 2 degrees (west-southwest), moving away at about 22 mas per year and 4 to 5 magnitudes fainter in I. We found no such image in the Hubble, Webb, Keck, Gemini, ESO, CFHT or Las Cumbres archives. The field is best placed from April to September.
