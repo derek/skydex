@@ -1,0 +1,83 @@
+gaia_id,racat,deccat,classification,g_mag,plx,snz,s0,s0min,s0v,s1,s2,result,reason
+1037258898615762048,131.51,57.058,DA,16.786,7.566,13.348,59.626,29.804,0.0,-3.199,-5.03,known,published gas-ring star WDJ0846+5703
+4764068163850888064,73.944,-57.126,CV,18.17,4.638,12.119,44.35,18.566,100.0,-1.507,-2.804,ruled_out,survey labels it as taking gas from a partner
+5135582731875096064,25.606,-22.267,CV,18.382,2.806,9.413,43.72,17.128,150.0,-8.569,-9.351,ruled_out,survey labels it as taking gas from a partner
+3150339377539742336,117.821,10.005,CV,18.395,2.19,19.635,34.703,13.45,300.0,-12.265,-6.685,ruled_out,survey labels it as taking gas from a partner
+5242787486412627072,151.591,-70.235,CV,15.581,11.039,17.796,32.721,14.705,-300.0,-5.78,-2.804,ruled_out,survey labels it as taking gas from a partner
+462713869228951424,52.066,61.422,CV,18.222,4.06,13.21,31.188,15.463,300.0,-6.567,-4.777,ruled_out,survey labels it as taking gas from a partner
+5665509162794290944,146.462,-19.734,CV,16.783,5.511,31.301,29.386,8.976,300.0,-3.652,-1.903,ruled_out,survey labels it as taking gas from a partner
+587953535032442624,143.596,8.374,DZ:,17.887,9.19,13.386,29.109,12.704,250.0,-2.686,-6.996,ruled_out,leftover night-sky light or no clear pattern by eye
+2737597207985505664,336.135,17.78,CV:,18.856,2.207,9.859,28.11,10.843,300.0,-1.007,-2.754,ruled_out,survey labels it as taking gas from a partner
+2833849800205759360,341.414,20.276,DA,15.701,6.369,22.227,26.699,13.75,100.0,-2.857,-0.868,ruled_out,"narrow lines, probably a heated companion"
+6555925496084361344,349.012,-32.778,DA,15.893,2.159,22.405,25.997,9.974,100.0,-2.793,-4.461,ruled_out,"narrow lines, probably a heated companion"
+1827014701883095680,299.804,22.148,DBA/DB,16.78,5.73,18.437,25.054,13.297,-50.0,-5.368,-6.277,kept,"glowing calcium in all three lines, no hydrogen glow"
+3219230167633274752,85.101,-0.523,CV:,14.941,3.259,31.751,24.816,13.447,0.0,-4.209,-0.593,ruled_out,survey labels it as taking gas from a partner
+3844016380122912640,141.56,1.099,CV,19.47,2.682,24.38,23.605,9.226,150.0,-1.402,-6.27,ruled_out,survey labels it as taking gas from a partner
+2527617665632689024,9.892,-3.947,DA,18.907,2.542,6.295,23.016,9.989,0.0,-3.343,-1.47,kept,"glowing calcium in all three lines, no hydrogen glow"
+191101206879480704,85.182,40.64,DA,17.62,9.536,15.52,22.736,5.95,100.0,-0.747,0.242,ruled_out,"narrow lines, probably a heated companion"
+5163575262830783232,54.207,-10.841,DA,18.164,7.358,9.216,22.524,8.094,200.0,0.21,-6.655,ruled_out,leftover night-sky light or no clear pattern by eye
+6185371175372936064,194.464,-28.504,CV,17.951,5.504,16.433,21.33,5.532,-300.0,-7.519,-2.969,ruled_out,survey labels it as taking gas from a partner
+3797083726291435648,171.482,-0.277,CV,19.495,2.358,11.657,20.736,11.556,300.0,-7.411,-4.294,ruled_out,survey labels it as taking gas from a partner
+5145318765604748544,33.436,-15.061,DA:,19.129,4.003,4.518,19.362,3.619,-250.0,-7.109,7.615,ruled_out,leftover night-sky light or no clear pattern by eye
+1558322303741820928,204.921,48.791,CV,17.369,6.619,24.257,18.094,1.979,50.0,-5.152,-2.368,ruled_out,survey labels it as taking gas from a partner
+2200239281056542336,336.685,58.913,DA,17.913,5.157,11.852,17.254,8.171,200.0,-1.593,-8.686,ruled_out,leftover night-sky light or no clear pattern by eye
+3130088774241620608,98.255,3.059,CV,18.299,4.147,15.021,17.144,4.318,300.0,-2.499,0.569,ruled_out,survey labels it as taking gas from a partner
+4837733308311911296,63.644,-45.389,DA,18.031,4.862,10.987,17.059,2.838,-300.0,2.636,10.071,ruled_out,leftover night-sky light or no clear pattern by eye
+5678083998107235456,142.742,-19.634,DA,19.007,5.784,10.13,16.495,5.57,250.0,-2.228,-4.299,ruled_out,leftover night-sky light or no clear pattern by eye
+3596300709647565184,183.859,-6.225,CV/DC,19.482,3.077,5.24,16.408,2.629,-300.0,3.053,1.686,ruled_out,survey labels it as taking gas from a partner
+422688489185463680,1.438,58.094,DB,15.846,9.171,39.227,16.361,8.642,100.0,-1.555,-1.566,kept,"glowing calcium in all three lines, no hydrogen glow"
+4807754470945588096,84.972,-40.614,CV,18.655,2.889,9.23,15.877,3.84,150.0,-2.992,-5.118,ruled_out,survey labels it as taking gas from a partner
+6449738850666799488,317.315,-64.576,DC,17.651,8.444,13.059,15.857,3.558,250.0,1.29,-6.699,ruled_out,leftover night-sky light or no clear pattern by eye
+3987650806740051712,161.048,21.219,CV,19.351,2.425,7.381,15.537,7.118,300.0,-2.702,1.086,ruled_out,survey labels it as taking gas from a partner
+3126919298834022528,99.282,2.065,DA,17.612,3.173,20.478,14.969,7.352,50.0,-0.348,-2.108,ruled_out,"narrow lines, probably a heated companion"
+2719207566772063360,342.291,11.652,DA,18.813,3.253,6.62,14.345,4.791,200.0,0.766,-0.123,ruled_out,leftover night-sky light or no clear pattern by eye
+3834895969825628800,151.691,0.535,DA,16.703,2.968,14.321,13.704,5.306,200.0,-0.349,0.326,ruled_out,"narrow lines, probably a heated companion"
+2307289214897332480,358.254,-38.863,CV,16.26,10.679,34.716,13.662,3.657,-300.0,-1.415,1.229,ruled_out,survey labels it as taking gas from a partner
+3688359000015020800,200.263,1.891,CV,18.97,3.152,5.338,13.228,4.216,300.0,-3.773,1.388,ruled_out,survey labels it as taking gas from a partner
+578709631539357440,134.841,4.637,DA,18.341,3.823,12.448,13.029,5.656,-50.0,-4.053,-1.565,ruled_out,leftover night-sky light or no clear pattern by eye
+5165495078852659456,53.443,-8.18,DA,19.03,2.883,4.376,12.766,5.675,250.0,-1.064,-3.511,ruled_out,leftover night-sky light or no clear pattern by eye
+4821345091796910592,81.962,-36.933,DA,18.846,2.458,6.062,12.492,5.693,-250.0,-5.124,-1.859,kept,weak: broad bumps in one noisy spectrum
+2502487777623891584,41.436,2.327,DA,19.288,2.892,7.023,12.395,6.456,250.0,0.064,-3.556,ruled_out,leftover night-sky light or no clear pattern by eye
+5745881603063095680,138.558,-6.796,CV,18.671,2.948,8.874,11.637,3.263,300.0,-1.262,-1.921,ruled_out,survey labels it as taking gas from a partner
+2719163655027091328,341.922,11.662,DA,18.155,3.092,5.786,11.399,4.819,200.0,-0.49,-1.207,ruled_out,leftover night-sky light or no clear pattern by eye
+1782147167093399424,332.283,22.359,DA,18.847,2.848,4.334,11.15,4.774,250.0,-2.633,-2.141,ruled_out,leftover night-sky light or no clear pattern by eye
+1772547743388326528,325.311,15.864,DA,18.644,4.443,7.961,10.975,4.571,200.0,-0.437,-5.312,ruled_out,leftover night-sky light or no clear pattern by eye
+3666166938357148672,213.902,1.288,DA:,17.045,2.028,12.786,10.622,2.579,-250.0,3.38,-2.926,ruled_out,leftover night-sky light or no clear pattern by eye
+1606580521919520768,223.566,55.198,DA,16.025,8.595,36.888,10.609,2.09,250.0,-2.314,-4.632,ruled_out,leftover night-sky light or no clear pattern by eye
+4372422152102398720,265.642,0.973,DA,18.75,4.675,6.467,10.42,4.804,-50.0,-0.83,1.19,kept,"glowing calcium in all three lines, no hydrogen glow"
+869691123223640832,109.383,23.832,DA,19.102,2.679,6.113,10.287,2.183,250.0,5.424,-5.19,ruled_out,leftover night-sky light or no clear pattern by eye
+3286399951449571072,69.275,7.641,DA,18.848,3.796,4.172,10.185,4.06,250.0,-1.669,-4.098,ruled_out,leftover night-sky light or no clear pattern by eye
+5274820550794288000,121.627,-65.304,DA,17.419,3.832,4.637,10.175,5.142,250.0,1.277,-1.713,ruled_out,leftover night-sky light or no clear pattern by eye
+5008827870329977088,24.803,-38.234,DA,18.895,6.513,9.56,10.124,3.618,300.0,3.604,5.097,ruled_out,leftover night-sky light or no clear pattern by eye
+2836176779127265792,341.689,21.33,DA,16.445,6.227,13.177,9.867,2.527,200.0,-1.084,-4.084,ruled_out,leftover night-sky light or no clear pattern by eye
+1488904946359359488,222.527,40.926,DA,15.982,12.037,58.025,9.613,4.085,200.0,0.899,-4.263,ruled_out,leftover night-sky light or no clear pattern by eye
+4511443341484192256,282.181,17.783,DA,17.833,2.925,8.758,9.392,4.697,-200.0,0.57,0.156,ruled_out,leftover night-sky light or no clear pattern by eye
+5163876254138935808,53.086,-10.325,DA,18.04,5.896,8.136,9.108,3.153,250.0,-2.731,-4.2,ruled_out,leftover night-sky light or no clear pattern by eye
+4413820521529120640,230.191,-3.915,DA,16.484,5.236,21.581,9.107,4.19,200.0,-1.729,-0.362,ruled_out,leftover night-sky light or no clear pattern by eye
+816057633215043456,138.871,41.854,DA,18.649,3.677,7.84,9.106,2.859,250.0,-2.587,-4.507,ruled_out,leftover night-sky light or no clear pattern by eye
+6388071096051230848,351.434,-67.379,DA,16.526,3.014,11.256,8.889,3.545,150.0,-1.03,-0.972,ruled_out,leftover night-sky light or no clear pattern by eye
+2998578735359355264,87.669,-12.226,CV,15.765,7.907,27.656,8.701,3.665,0.0,5.199,4.35,ruled_out,survey labels it as taking gas from a partner
+666740896147158528,119.006,15.867,DA,18.977,2.56,5.04,8.627,4.079,300.0,-0.522,-3.891,ruled_out,leftover night-sky light or no clear pattern by eye
+1176468611268115200,218.324,10.19,DA/CV,18.555,4.287,14.506,8.382,3.546,300.0,-0.964,0.179,ruled_out,survey labels it as taking gas from a partner
+270819850044848384,67.277,50.298,DA,19.499,3.383,4.841,8.242,2.796,200.0,0.362,-1.24,ruled_out,leftover night-sky light or no clear pattern by eye
+3471231910527986432,186.911,-30.72,DA,16.729,2.035,25.972,8.081,2.864,-50.0,-1.346,-2.274,ruled_out,leftover night-sky light or no clear pattern by eye
+4512257495480187392,281.679,18.007,DA,17.559,6.976,9.641,8.07,1.84,250.0,0.881,0.276,ruled_out,leftover night-sky light or no clear pattern by eye
+3834423141170750208,149.862,1.058,DB,18.795,3.265,6.924,8.005,2.846,250.0,-1.194,-2.298,ruled_out,leftover night-sky light or no clear pattern by eye
+3367284115598791168,108.939,22.568,DA:,19.029,8.51,7.94,7.984,4.261,200.0,-1.568,-0.066,ruled_out,leftover night-sky light or no clear pattern by eye
+671450448046315520,114.677,18.586,DBZ:,17.698,5.826,15.05,7.828,3.411,-300.0,-2.4,-3.55,ruled_out,leftover night-sky light or no clear pattern by eye
+3231916676392958464,74.406,1.481,DA,17.196,2.371,13.326,7.771,1.518,-150.0,-0.425,3.845,ruled_out,"narrow lines, probably a heated companion"
+3251950332301340032,61.521,-3.333,DA,18.44,2.851,10.748,7.76,2.611,300.0,-3.224,-2.649,ruled_out,leftover night-sky light or no clear pattern by eye
+3242704191130689280,56.241,-8.799,DA,19.036,3.471,4.238,7.729,3.603,250.0,3.53,-4.103,ruled_out,leftover night-sky light or no clear pattern by eye
+1571768231436288000,186.92,51.657,CV:,18.746,2.57,15.161,7.709,3.175,-300.0,-0.738,2.055,ruled_out,survey labels it as taking gas from a partner
+958453288184344960,96.25,41.569,DA,17.755,4.131,17.057,7.644,2.534,-100.0,0.534,0.998,ruled_out,leftover night-sky light or no clear pattern by eye
+3909559715659399808,174.611,6.322,CV,18.536,4.792,4.077,7.583,2.271,150.0,-2.33,-4.007,ruled_out,survey labels it as taking gas from a partner
+6318149711371454464,234.067,-8.652,CV,18.786,5.023,7.381,7.569,1.617,300.0,4.517,0.033,ruled_out,survey labels it as taking gas from a partner
+352153783168506880,33.903,44.713,DA,18.681,3.775,5.464,7.371,2.936,250.0,0.416,-0.61,ruled_out,leftover night-sky light or no clear pattern by eye
+2157454569196529664,276.803,58.837,DA,17.297,4.557,18.684,7.358,1.917,250.0,0.121,-1.233,ruled_out,leftover night-sky light or no clear pattern by eye
+3363719361461314048,109.101,20.129,DA:,19.347,4.818,8.875,7.32,2.7,300.0,1.394,1.018,ruled_out,leftover night-sky light or no clear pattern by eye
+3275149611035586048,55.442,5.388,DA,19.305,2.127,4.927,7.292,2.571,250.0,-0.246,-1.043,ruled_out,leftover night-sky light or no clear pattern by eye
+3279595147000953728,68.036,2.75,DA,18.234,3.655,6.602,7.281,3.076,0.0,-1.531,0.258,ruled_out,leftover night-sky light or no clear pattern by eye
+632723625586010240,140.745,18.997,DA,19.029,2.299,4.05,7.133,3.514,250.0,-0.128,-2.239,ruled_out,leftover night-sky light or no clear pattern by eye
+3297624010960666624,63.36,7.352,DBAZ:,18.235,4.754,9.183,7.132,2.616,100.0,-3.274,-0.455,ruled_out,leftover night-sky light or no clear pattern by eye
+2250644433124241536,304.604,70.347,DZ:,19.415,7.169,5.698,7.123,2.259,200.0,0.064,0.187,ruled_out,leftover night-sky light or no clear pattern by eye
+3187773552279914368,71.35,-6.957,DA,18.948,7.504,5.593,7.109,3.564,200.0,-0.431,-1.874,ruled_out,leftover night-sky light or no clear pattern by eye
