@@ -133,7 +133,8 @@ known_check:
     - "VSX and two web searches"
     - "NED: both positions listed only as emission-line or H II region candidates"
     - "USNO-B1.0: lists the first star at B2 19.33 and R2 18.52 on second-epoch Palomar plates (mean epoch 1991.0) and not on the first-epoch plates"
-    - "Not checked: SIMBAD (the main site is offline and the mirror refused every connection on 24 and 25 Dec 2026); the 1999 to 2003 light curves of Vilardell et al. 2006 (CDS file server offline)"
+    - "SIMBAD, by name only, from a stored copy at the CfA name resolver (25 Dec 2026): both are typed as variable stars, with 6 and 5 references; the reference lists could not be read"
+    - "Not checked: the SIMBAD reference lists and a position search (the main site is offline and the mirror refused every connection on 24 and 25 Dec 2026); the 1999 to 2003 light curves of Vilardell et al. 2006 (CDS file server offline)"
   result: "Both stars are known symbiotic stars (Mikolajewska et al. 2014) and low-level variables (Vilardell et al. 2006). No source found reports that they were bright around 1990 or their fade."
 reported_to: "Star Hunter; no astronomical authority yet"
 ---
