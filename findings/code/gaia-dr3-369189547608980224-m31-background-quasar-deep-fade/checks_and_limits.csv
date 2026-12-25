@@ -11,4 +11,4 @@ Star or quasar?,LAMOST spectrum of 12 Dec 2014 and published spectrum of 11 Dec 
 Earlier dip,Gaia DR4 visits,"Down to 54.5 +/- 3.1% in Dec 2016, back to full by 2018",solid; one telescope
 Known before?,"SIMBAD (South African mirror), 276 of 277 VizieR tables, NED, arXiv, OpenAlex, Zenodo, Fink, Skydex, web","No report of the fade. SIMBAD lists only X-ray entries at the spot, latest paper 2012. Live TNS and one VizieR table not checked",new as far as we can tell
 What the spectrum paper says (arXiv 2602.20318),Full text read,"Redshift 1.2962, spectrum of 11 Dec 2021; object was chosen by colour and Palomar variability. No light curve, no mention of a fade","the quasar is theirs, the fade is new here"
-Other archives,"X-ray (XMM, Chandra), Hubble/Webb (MAST), CFHT, Keck, DESI, SDSS",No X-ray or spectrum since the fade; none found that could decide the cause,searched
+Other archives,"X-ray (XMM, Chandra), Hubble/Webb (MAST), CFHT, Keck, DESI, SDSS",No X-ray data from after the fade began and no spectrum from after it reached its faint level (the 2021 spectrum was taken partway down); none found that could decide the cause,searched
