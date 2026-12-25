@@ -1,0 +1,121 @@
+when,line,speed_km_s,relative_flux,error
+December 2020,Ca II triplet,-870,0.9895,0.0089
+December 2020,Ca II triplet,-810,0.9849,0.0087
+December 2020,Ca II triplet,-750,0.9967,0.0109
+December 2020,Ca II triplet,-690,1.0014,0.0102
+December 2020,Ca II triplet,-630,1.0177,0.0085
+December 2020,Ca II triplet,-570,1.0254,0.0086
+December 2020,Ca II triplet,-510,1.0074,0.0108
+December 2020,Ca II triplet,-450,1.0109,0.0089
+December 2020,Ca II triplet,-390,1.0066,0.0088
+December 2020,Ca II triplet,-330,1.0045,0.0089
+December 2020,Ca II triplet,-270,1.0136,0.0145
+December 2020,Ca II triplet,-210,1.006,0.0094
+December 2020,Ca II triplet,-150,1.0241,0.0098
+December 2020,Ca II triplet,-90,1.0336,0.0119
+December 2020,Ca II triplet,-30,1.0295,0.0091
+December 2020,Ca II triplet,30,1.0526,0.009
+December 2020,Ca II triplet,90,1.088,0.0097
+December 2020,Ca II triplet,150,1.1243,0.0124
+December 2020,Ca II triplet,210,1.1306,0.0131
+December 2020,Ca II triplet,270,1.0702,0.0102
+December 2020,Ca II triplet,330,1.0029,0.0091
+December 2020,Ca II triplet,390,0.9772,0.011
+December 2020,Ca II triplet,450,0.9809,0.0087
+December 2020,Ca II triplet,510,0.982,0.0086
+December 2020,Ca II triplet,570,0.9997,0.0087
+December 2020,Ca II triplet,630,0.9918,0.0147
+December 2020,Ca II triplet,690,1.0056,0.0087
+December 2020,Ca II triplet,750,0.9919,0.0086
+December 2020,Ca II triplet,810,0.9945,0.0106
+December 2020,Ca II triplet,870,0.9962,0.0085
+December 2020,Ca II triplet,930,1.0059,0.0085
+December 2020,Ca II triplet,990,1.0055,0.0085
+December 2020,O I 7774,-870,0.977,0.0166
+December 2020,O I 7774,-810,1.0018,0.0139
+December 2020,O I 7774,-750,1.0,0.0127
+December 2020,O I 7774,-630,1.0051,0.0133
+December 2020,O I 7774,-570,1.0128,0.0138
+December 2020,O I 7774,-510,1.0241,0.014
+December 2020,O I 7774,-450,1.0303,0.0133
+December 2020,O I 7774,-390,1.0243,0.0125
+December 2020,O I 7774,-330,1.0192,0.0126
+December 2020,O I 7774,-270,1.0162,0.0125
+December 2020,O I 7774,-150,1.0139,0.0127
+December 2020,O I 7774,-90,1.0166,0.0131
+December 2020,O I 7774,-30,1.0205,0.0133
+December 2020,O I 7774,30,1.0359,0.0134
+December 2020,O I 7774,90,1.0533,0.0127
+December 2020,O I 7774,150,1.056,0.0135
+December 2020,O I 7774,210,1.0552,0.014
+December 2020,O I 7774,330,1.0172,0.0132
+December 2020,O I 7774,390,0.9834,0.0125
+December 2020,O I 7774,450,1.0076,0.0126
+December 2020,O I 7774,510,0.9957,0.0127
+December 2020,O I 7774,570,0.9797,0.0125
+December 2020,O I 7774,630,0.9876,0.0137
+December 2020,O I 7774,750,0.9854,0.0156
+December 2020,O I 7774,810,0.9785,0.0158
+December 2020,O I 7774,870,1.0233,0.0144
+December 2020,O I 7774,930,1.0118,0.013
+December 2020,O I 7774,990,1.0002,0.0124
+October and November 2023,Ca II triplet,-870,0.993,0.0262
+October and November 2023,Ca II triplet,-810,0.9976,0.0265
+October and November 2023,Ca II triplet,-750,1.0279,0.033
+October and November 2023,Ca II triplet,-690,0.9661,0.0294
+October and November 2023,Ca II triplet,-630,1.0115,0.0256
+October and November 2023,Ca II triplet,-570,1.0144,0.0256
+October and November 2023,Ca II triplet,-510,1.0031,0.0328
+October and November 2023,Ca II triplet,-450,1.0028,0.0267
+October and November 2023,Ca II triplet,-390,1.0122,0.0272
+October and November 2023,Ca II triplet,-330,0.9749,0.0275
+October and November 2023,Ca II triplet,-270,1.0599,0.0438
+October and November 2023,Ca II triplet,-210,1.0206,0.0311
+October and November 2023,Ca II triplet,-150,1.0551,0.0323
+October and November 2023,Ca II triplet,-90,1.0457,0.0404
+October and November 2023,Ca II triplet,-30,1.0457,0.03
+October and November 2023,Ca II triplet,30,1.0462,0.0278
+October and November 2023,Ca II triplet,90,1.0357,0.0294
+October and November 2023,Ca II triplet,150,1.071,0.0392
+October and November 2023,Ca II triplet,210,1.0336,0.0417
+October and November 2023,Ca II triplet,270,1.0062,0.0352
+October and November 2023,Ca II triplet,330,1.0203,0.0307
+October and November 2023,Ca II triplet,390,1.0118,0.0346
+October and November 2023,Ca II triplet,450,0.9789,0.0267
+October and November 2023,Ca II triplet,510,0.977,0.0259
+October and November 2023,Ca II triplet,570,1.0005,0.0265
+October and November 2023,Ca II triplet,630,1.0275,0.0443
+October and November 2023,Ca II triplet,690,1.0185,0.0258
+October and November 2023,Ca II triplet,750,0.985,0.0252
+October and November 2023,Ca II triplet,810,1.0027,0.0317
+October and November 2023,Ca II triplet,870,0.9874,0.025
+October and November 2023,Ca II triplet,930,1.0121,0.0254
+October and November 2023,Ca II triplet,990,0.9983,0.0255
+October and November 2023,O I 7774,-870,1.0301,0.055
+October and November 2023,O I 7774,-810,0.9706,0.0503
+October and November 2023,O I 7774,-750,0.9975,0.041
+October and November 2023,O I 7774,-630,1.0246,0.0416
+October and November 2023,O I 7774,-570,0.9371,0.043
+October and November 2023,O I 7774,-510,0.9642,0.0451
+October and November 2023,O I 7774,-450,1.0504,0.0442
+October and November 2023,O I 7774,-390,0.9867,0.0393
+October and November 2023,O I 7774,-330,1.0158,0.0388
+October and November 2023,O I 7774,-270,1.0416,0.0402
+October and November 2023,O I 7774,-150,1.0116,0.0397
+October and November 2023,O I 7774,-90,1.0525,0.0422
+October and November 2023,O I 7774,-30,1.1115,0.045
+October and November 2023,O I 7774,30,1.0636,0.043
+October and November 2023,O I 7774,90,1.0337,0.0413
+October and November 2023,O I 7774,150,1.0135,0.0417
+October and November 2023,O I 7774,210,1.0161,0.0422
+October and November 2023,O I 7774,330,0.9855,0.0431
+October and November 2023,O I 7774,390,0.9422,0.039
+October and November 2023,O I 7774,450,0.9487,0.0377
+October and November 2023,O I 7774,510,0.9684,0.0375
+October and November 2023,O I 7774,570,1.0135,0.0407
+October and November 2023,O I 7774,630,0.9964,0.0467
+October and November 2023,O I 7774,750,0.9743,0.0523
+October and November 2023,O I 7774,810,1.0083,0.0538
+October and November 2023,O I 7774,870,1.0309,0.0508
+October and November 2023,O I 7774,930,0.9987,0.0426
+October and November 2023,O I 7774,990,0.9837,0.0391
