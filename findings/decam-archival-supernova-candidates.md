@@ -32,7 +32,7 @@ images:
     - src: findings/assets/decam-archival-supernova-candidates/2014-12-15.webp
       label: "DGB01-001 · 15 Dec 2014 · DECam r · fading"
     - src: findings/assets/decam-archival-supernova-candidates/2015-12-17.webp
-      label: "DGB01-001 · 17 Dec 2015 · DECam r · gone"
+      label: "DGB01-001 · 17 Dec 2015 · DECam r · almost gone"
     - src: findings/assets/decam-archival-supernova-candidates/2017-11-24.webp
       label: "DGB01-001 · 24 Nov 2017 · DECam r · gone"
   cutout_label: "Lead candidate, real photos, DECam r-band, one shared stretch (N up, E left) · Dark Energy Survey / NOIRLab, Legacy Surveys DR10"
@@ -174,3 +174,6 @@ By curve shape and distance, five of the others lean type Ia and two lean type I
 The false-alarm test does not cover real objects that mimic supernovae. Thirteen of the 100 sit at the centre of a faint galaxy, where a flare from the galaxy's core is possible, and a few could be stellar outbursts. Every distance assumes that the light belongs to its neighbour galaxy. The lead's galaxy is luminous, which is unusual for hydrogen-poor superluminous supernovae, so the hydrogen-rich kind is as possible. Our judgement, not a calculation, is that 5 to 15 of the 100 may be something other than a supernova. Some may also turn out to be known, because the Transient Name Server itself was searched for only one.
 
 We left out 126 lights: 123 with too few nights, filters or comparison photos, and 3 that are probably not supernovae. The lights are long gone, so the decisive next step is a proper spectrum of each neighbouring galaxy, starting with the lead's, which would fix the distances and true brightness.
+
+## Corrections
+- 2026-12-25: The lead's photo of 17 December 2015 was labelled "gone". Two follow-ups find a trace of light left at the spot in that photo (r near 23), so the label now says "almost gone". The lead was also searched for in SIMBAD through a mirror: nothing within 1 arcminute.
