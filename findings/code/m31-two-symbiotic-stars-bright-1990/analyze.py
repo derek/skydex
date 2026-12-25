@@ -19,6 +19,10 @@ for star in ("M31SyS J004421.89+415125.6", "M31SyS J004353.59+415323.3"):
     g["when"] = g.year.round(1)
     for year, q in g.groupby("when"):
         a, b = q["mag_if_B_minus_V_0.2"].mean(), q["mag_if_B_minus_V_0.8"].mean()
+        limit = q.limit_3sigma.mean()
+        if a > limit:
+            print(f"  {year:.1f}  not detected, fainter than about B {limit:.1f}")
+            continue
         left = [100 * 10 ** (-0.4 * (m - b0)) for m in (b, a)]
         print(f"  {year:.1f}  B {a:.2f} to {b:.2f}, {left[0]:.1f} to {left[1]:.1f}% of the 1990 light")
 
