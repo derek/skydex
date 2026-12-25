@@ -1,0 +1,14 @@
+check,what was done,result,status
+Is the fade real?,Second measurement with new code by a checker not told our conclusion; 482 ZTF cut-outs,"Fade confirmed: light left 17.3 +/- 1.2% g, 26.0 +/- 0.9% r, 17.1 +/- 2.3% i; steady neighbours mostly 0.8 to 1.1",solid
+Exact depth,Different ways of fitting the crowded background,"The depth moves with the method: say about 4 to 6 times fainter, not an exact number",limited
+Second telescope,Las Cumbres photos 2022 to 2025,"Also faint, reads up to twice as bright as ZTF in 2023",solid that it is faint
+Still faint?,"24 ZTF red photos of May 2026, 13 steady control stars","34.0 +/- 5.3% of its red light; controls median 102%, sd 4",solid; a slow rise is only a hint
+"Dust, visible light","Full-cover dust fitted to g, r, i",Milky Way and SMC type dust only mildly disfavoured; partial or grey dust fits as well as a real dimming,open
+"Dust, infrared","NEOWISE pictures 2014 to 2024 at 3.4 and 4.6 micrometres, 2022.5 to 2024.6 against 2014 to 2020","Down 28 +/- 8% (W1) and 23 +/- 6% (W2). A plain SMC dust screen that hides 1.9 mag of green light would take about 11% and 6%. Favours less fuel, does not prove it",leaning
+Dust that hides only the centre and dims all colours alike,No public data can separate it from a real dimming,Not ruled out,needs a new spectrum
+Gravitational lensing by a passing star,Simple single-lens curve against a step,Simple lens fits far worse (chi2 759 against 557); complex lensing not ruled out,mostly ruled out
+Star or quasar?,LAMOST spectrum of 12 Dec 2014 and published spectrum of 11 Dec 2021,Both show broad C III] and Mg II at redshift 1.296,solid: a quasar
+Earlier dip,Gaia DR4 visits,"Down to 54.5 +/- 3.1% in Dec 2016, back to full by 2018",solid; one telescope
+Known before?,"SIMBAD (South African mirror), 276 of 277 VizieR tables, NED, arXiv, OpenAlex, Zenodo, Fink, Skydex, web","No report of the fade. SIMBAD lists only X-ray entries at the spot, latest paper 2012. Live TNS and one VizieR table not checked",new as far as we can tell
+What the spectrum paper says (arXiv 2602.20318),Full text read,"Redshift 1.2962, spectrum of 11 Dec 2021; object was chosen by colour and Palomar variability. No light curve, no mention of a fade","the quasar is theirs, the fade is new here"
+Other archives,"X-ray (XMM, Chandra), Hubble/Webb (MAST), CFHT, Keck, DESI, SDSS",No X-ray or spectrum since the fade; none found that could decide the cause,searched
