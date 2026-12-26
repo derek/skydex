@@ -126,6 +126,10 @@ reproduce:
       label: "The same measurement at 29 empty places nearby"
     - path: findings/code/wise-j180442-181820-vanished-giant/wise_images.csv
       label: "The NEOWISE exposures used"
+    - path: findings/code/wise-j180442-181820-vanished-giant/decam_red_light.py
+      label: "Downloads five Dark Energy Camera pictures of 2013 and 2014 and measures the star and two neighbours"
+    - path: findings/code/wise-j180442-181820-vanished-giant/decam_red_light_2013_2014.csv
+      label: "Red-light brightness in those five pictures"
     - path: findings/code/wise-j180442-181820-vanished-giant/wise_neighbours.csv
       label: "Neighbours fitted, from VISTA pictures of the dark years"
     - path: findings/code/wise-j180442-181820-vanished-giant/pick_spherex.csv
@@ -137,7 +141,7 @@ reproduce:
     - path: findings/code/wise-j180442-181820-vanished-giant/patches.csv
       label: "The 191 patches searched"
   repo: null
-  data_inputs: "NEOWISE-R single exposures (AWS), AllWISE, VISTA VVVX pictures (ESO), Pan-STARRS DR2 detections (MAST), ZTF (SNAD), SPHEREx public images (IRSA), 2MASS, DENIS, UKIDSS GPS, VPHAS+"
+  data_inputs: "NEOWISE-R single exposures (AWS), AllWISE, VISTA VVVX pictures (ESO), Pan-STARRS DR2 detections (MAST), Dark Energy Camera pictures (NOIRLab Data Lab), ZTF (SNAD), SPHEREx public images (IRSA), 2MASS, DENIS, UKIDSS GPS, VPHAS+"
 credit:
   observed_by: "WISE and NEOWISE, VISTA (VVVX), Pan-STARRS, ZTF, SPHEREx, 2MASS, DENIS"
   measured_by: "Survey catalogues; Derek Gathright with Claude (VISTA and SPHEREx photometry)"
@@ -147,13 +151,16 @@ data:
   release: "NEOWISE 2014 to 2024; VVVX 2016 to 2019; Pan-STARRS DR2; ZTF to 2025; SPHEREx public images to September 2026"
   usage_rules: "Public archival data"
 known_check:
-  date: "2026-12-24"
+  date: "2026-12-26"
   sources:
     - "Skydex: every finding, by name and position"
     - "VizieR: 160 catalogue tables whose sky coverage includes the star"
     - "VSX; TNS copy; Rochester supernova list; Gaia DR3 and DR4 supernova classes"
     - "Papers citing Gaia17bpp (arXiv 2306.12409) by title; text of the Gattini-IR large-amplitude list (arXiv 2510.18959); web search"
-    - "SIMBAD, through its South African mirror: nothing within 20 arcsec (11 other stars within 3 arcmin, so the search works)"
+    - "SIMBAD, through its South African mirror on 24 December: nothing within 20 arcsec (11 other stars within 3 arcmin, so the search works). The mirror did not answer on 26 December"
+    - "Gaia Science Alerts, full list of 27,076 alerts: the nearest is 987 arcsec away"
+    - "Fink and ALeRCE cone searches: only ZTF20abemyzw. Star Hunter brief-light check (Rochester list, TNS copy, Open Supernova Catalog, VSX, SkyBoT): not listed"
+    - "Not checked: the live TNS search, which asks for a login"
   result: "Listed only in ordinary catalogues, in a machine-made young star candidate list (J/MNRAS/458/3479), and as the unclassified alert ZTF20abemyzw from its return. No published report of the dimming was found."
 reported_to: "Star Hunter report 180; no astronomical authority yet"
 ---
@@ -172,8 +179,10 @@ The star turned up in a search for young stars that brightened between the 2014 
 | --- | --- | --- |
 | 1998 to April 2012 | 0 | DENIS, 2MASS, WISE, Pan-STARRS |
 | April 2013 | 1.1 (y), 1.3 (z) | Pan-STARRS |
+| 6 May 2013 | about 2 (r) | Dark Energy Camera |
 | July 2013 | 2.3 (i) | Pan-STARRS |
 | April 2014 | 5.0 (y) | Pan-STARRS |
+| 28 and 29 June 2014 | more than 2.7 (r), not seen | Dark Energy Camera |
 | Mid 2016 | 4.9 (Ks) | VISTA |
 | Mid 2017 | 5.78 (J), 5.78 (H), 5.76 (Ks) | VISTA |
 | April 2019 | 5.4 (Ks) | VISTA |
@@ -182,9 +191,9 @@ The star turned up in a search for young stars that brightened between the 2014 
 | April to August 2020 | 1.1 to 0.2 (i), with dips near 23 May and 23 July | ZTF |
 | Since September 2020 | 0 | NEOWISE, ZTF, SPHEREx |
 
-The faint VISTA source lies within about 0.2 arcsec of the star's position and has the star's own colours. The September 2019 and March 2020 NEOWISE values have the steady light of the dark years taken off.
+The faint VISTA source lies within about 0.2 arcsec of the star's position and has the star's own colours. The September 2019 and March 2020 NEOWISE values have the steady light of the dark years taken off. In two Dark Energy Camera pictures of 6 May 2013 the star is at about r 23.4 (23.2 to 23.5 from sky noise, and the choice of background level moves it by up to 0.4 in this crowded field), against 21.25 when normal. In the sharpest picture of June 2014 nothing is there to r 23.9. Two neighbours of r 21.6 and 22.0 keep their brightness in all five pictures.
 
-**A glow in the dark years.** We fitted the star's place and its neighbours together in about 430 NEOWISE exposures. In 2015 to 2018, 3.4 to 3.5% of the normal 4.6 um light was still there, and 1.0 to 1.2% at 3.4 um, against 0.5% at 1.25 to 2.15 um. The same fit at 29 empty places nearby never gave more than 0.12%. The light sits within 0.6 arcsec of the star, and an unrelated source that red falls so close about once in a million tries. The separate unTimely catalogue gives the same 4.6 um brightness. From late 2014 to early 2019 it stayed between 3.1 and 4.3% at 4.6 um. A grey 0.5% leak plus dust near 540 K (460 to 620 K) fits all five wavelengths, and that dust would send out about 0.3% of the giant's light. In 2010, before the fade, the star was about 0.5 magnitudes brighter at 12 um than similar stars nearby, roughly what such dust would add. That is only a hint, because 13% of those stars show as much.
+**A glow in the dark years.** We fitted the star's place and its neighbours together in about 430 NEOWISE exposures. In 2015 to 2018, 3.4 to 3.5% of the normal 4.6 um light was still there, and 1.0 to 1.2% at 3.4 um, against 0.5% at 1.25 to 2.15 um. The same fit at 29 empty places nearby never gave more than 0.12%. The light sits within 0.6 arcsec of the star, and an unrelated source that red falls so close about once in a million tries. The separate unTimely catalogue gives the same 4.6 um brightness. From late 2014 to early 2019 it stayed between 3.1 and 4.3% at 4.6 um. A grey 0.5% leak plus dust near 540 K (460 to 620 K) fits all five wavelengths, and that dust would send out about 0.3% of the giant's light. In 2010, before the fade, the star was about 0.5 magnitudes brighter at 12 um than similar stars nearby, roughly what such dust would add. That is only a hint, because 13% of those stars show as much. The 4.6 um glow is measured two ways. The 3.4 um glow rests on our fit alone, because the unTimely catalogue lists no source there in those years. Our fit does recover a neighbour 4 arcsec away that unTimely also misses, at a sensible colour (Ks minus 3.4 um of 0.35). The dust temperature depends on that 3.4 um value.
 
 A straight line through the 2013 and 2014 readings, in magnitudes, starts near December 2012. The last normal reading is from 20 April 2012, and no picture we found fills the gap. So the event lasted about 7.8 years, with a slow fall and a faster return.
 
@@ -193,6 +202,6 @@ The dimming needs a screen in front of the star. A pulsating giant would have to
 
 The middle of the event was opaque, so the equal loss there says little about the size of the dust grains: the last 0.5% may be starlight leaking or scattered around the edge. The edges are a little red (1.3 mag in z against 1.1 in y in April 2013), as ordinary dust would be.
 
-The steady glow argues for dust that is warmed by a star, and not for a cold interstellar cloud drifting by. It fits a disc of dust around an unseen partner. Epsilon Aurigae, a star eclipsed by such a disc every 27 years, has a disc at 550 K (arXiv 1003.3694). Two other readings stay open. The 4.6 um light could be starlight coming through a very deep and very even screen. Or the giant could have made the dust itself, as R Coronae Borealis stars do. Against that, the glow is weak, the star fell for over a year and came back faster than it fell, and no other fade is known.
+The steady glow argues for dust that is warmed by a star, and not for a cold interstellar cloud drifting by. It fits a disc of dust around an unseen partner. Epsilon Aurigae, a star eclipsed by such a disc every 27 years, has a disc at 550 K (arXiv 1003.3694). Two other readings stay open. The 4.6 um light could be starlight coming through a very deep and very even screen. Or the giant could have made the dust itself, as R Coronae Borealis stars do. Against that, the glow is weak, the star fell for over a year and came back faster than it fell, and no other fade is known. The star is also in a machine-made list of young star candidates, and young stars with tilted discs can dip for years. Its colours look like a reddened giant with little extra infrared light, so we rate that reading low, but only a spectrum can rule it out. The dark years were not flat: Ks was 13.2 in mid 2016, 14.1 in 2017 and 13.75 in April 2019.
 
-The giant label rests on colours alone (J-Ks 2.50, bright at 2 um), and Gaia has no entry at its place, so its distance is unknown. No repeat is seen: readings from 1980 to 2026 leave no room for one every 22 years or less. The two dips in 2020 could be structure in the screen or the star's own small changes. A spectrum now would show whether it is an ordinary giant or a carbon-rich dust maker. Dark Energy Camera pictures from May 2013 and June 2014 exist but could not be fetched.
+The giant label rests on colours alone (J-Ks 2.50, bright at 2 um), and Gaia has no entry at its place, so its distance is unknown. No repeat is seen: readings from 1980 to 2026 leave no room for one every 22 years or less. The two dips in 2020 could be structure in the screen or the star's own small changes. A spectrum now would show whether it is an ordinary giant or a carbon-rich dust maker.
