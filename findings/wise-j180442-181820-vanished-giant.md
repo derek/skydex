@@ -1,7 +1,7 @@
 ---
 id: wise-j180442-181820-vanished-giant
 name: "WISE J180442.80-181820.8"
-short_description: "A red giant that lost over 99% of its light for years, equally in every infrared colour, then came back"
+short_description: "A likely red giant that lost over 99% of its light for years, equally in every infrared colour, then came back"
 claim: "Long, deep, colour-free dimming of a likely red giant: WISE J180442.80-181820.8 was at its normal brightness in 1998 to April 2012, 1.1 mag fainter in April 2013 and 5.0 mag fainter at 0.96 um in April 2014. In 2017 VISTA pictures put it 5.78, 5.78 and 5.76 mag below its 2MASS brightness in J, H and Ks, a factor of about 200 in each. It recovered from September 2019 to September 2020 and has stayed at its old brightness since."
 claim_type: "new behaviour of a catalogued source (candidate)"
 status: candidate
@@ -166,7 +166,7 @@ reported_to: "Star Hunter report 180; no astronomical authority yet"
 ---
 
 ## Plain-language summary
-A red giant star shone steadily for years. Then, between 2012 and 2014, more than 99 percent of its light went away. In 2017 only half a percent was left. By late 2020 all of it was back. Something huge and dark, perhaps a disc of dust around an unseen partner, may have passed in front.
+A star that looks like a red giant shone steadily for years. Then, between 2012 and 2014, more than 99 percent of its light went away. In 2017 only half a percent was left. By late 2020 all of it was back. Something huge and dark, perhaps a disc of dust around an unseen partner, may have passed in front.
 
 ## Introduction
 A few giants are known to fade for months or years when something opaque crosses them. Gaia17bpp lost 4.5 magnitudes for over 6.5 years (arXiv 2306.12409), and VVV-WIT-08 blinked for a few hundred days (arXiv 2106.05300). This star looks like a member of that group, and in Ks it faded more than 5.7 magnitudes.
