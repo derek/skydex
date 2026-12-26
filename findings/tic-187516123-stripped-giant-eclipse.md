@@ -201,12 +201,14 @@ The star came out of a search of Gaia DR4 for stars that fade (174 candidates lo
 | Spectra: gain from the 50-day swing | 192; best of 40 scrambled orders 55 |
 | Planted swing of 79 km/s | recovered as 79-80 ± 2 |
 | Second analysis from raw data, not told the first result | same eclipses, swing 75 ± 4 km/s, hot star heavier |
+| ASAS-SN V light curve, 2015-18 (blended) | 7 points within 0.6 d of predicted mid-eclipse, all 0.33-0.38 mag faint; none elsewhere |
+| Harvard plates (DASCH), 1900-89 (blended) | 7 plates of 1931-52 are 0.35-0.64 mag faint within 1 d of predicted mid-eclipse; best period 50.093 d; 600 random clocks reach at most 0.42 with 99% below 0.16 |
 | Twice-per-orbit ripple | 0.4-0.6% in ZTF r and Gaia G, as for a stretched giant |
 
 Equal masses would need two stars of about 9-10 Suns each, which their luminosities (roughly 30-150 Suns) exclude.
 
 ## Discussion
-- **Solid:** the total eclipses, the period, and that the giant's lines move on the eclipse clock.
+- **Solid:** the total eclipses, the period (unchanged since 1931), and that the giant's lines move on the eclipse clock.
 - **Unproven:** the giant's mass. Speed, bias-corrected Gaia parallax (0.256 mas) and the ripple together favour about 0.6 Suns for the giant and 3.5 for the hot star, but the second analysis found 1-2 Suns possible, and without Gaia's tentative parallax correction the numbers rise. The hot star's own speed is not detectable in these spectra.
 - **Open:** the giant's speeds lead the eclipse clock by about 0.02 cycles, probably because the hot star's hydrogen lines blend with the calcium lines; a third star is not excluded. The hot star is 9,500-16,000 K.
 - **Already known:** the eclipses and period, as ASASSN-V J072207.51-060402.8 (VSX). **Not checked:** SIMBAD (mirrors unreachable). The star's ID is in the preselection list of Frostbyrne/gaia-dr4-fading-stars, with no period or claim.
