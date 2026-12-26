@@ -1,8 +1,8 @@
 ---
 id: gaia19epm-visible-sun-like-lens
 name: "Gaia19epm"
-short_description: "A bright star like the Sun seems to be the lens that magnified a far red star in 2019; one sharp image could prove it"
-claim: "Candidate: the lens of the known microlensing event Gaia19epm (AT 2019sso, peak 21 September 2019) is the visible G 14.1 star at its position, Gaia DR4 2054551245900212096, 650 pc away. With the star's own parallax and proper motion, one model fits Gaia and ZTF brightness and Gaia positions (chi-square 2061 for 2106 points). NEOWISE, not used in the fit, rose 46 percent on 21 October 2019 as the model needs. The lens weight from gravity alone is 0.73 Suns (0.56 to 0.94); the star's light suggests about 0.94. No high-resolution image has been checked."
+short_description: "A lens moving with a bright Sun-like star (the star or a dim companion) seems to have magnified a far red star in 2019"
+claim: "Candidate: the lens of the known microlensing event Gaia19epm (AT 2019sso, peak 21 September 2019) is the visible G 14.1 star at its position, Gaia DR4 2054551245900212096, 650 pc away, or a dim companion bound to it. With the star's own parallax and proper motion, one model fits Gaia and ZTF brightness and Gaia positions (chi-square 2061 for 2106 points). NEOWISE, not used in the fit, rose 46 percent on 21 October 2019 as the model needs. The lens weight from gravity alone is 0.73 Suns (0.56 to 0.94) with flat baselines but 0.39 (0.30 to 0.49) once slow brightness drifts are allowed; the star's light suggests about 0.94, so a lighter companion may be the lens. No high-resolution image exists in the Keck, Gemini, ESO or CADC archives."
 claim_type: "candidate, archival photometry and astrometry"
 status: candidate
 kind: microlensing-lens
@@ -35,8 +35,8 @@ summary_rows:
     value: "G 14.07, 650 pc"
     dim: "Gaia DR4 parallax 1.535 +/- 0.016 mas"
   - label: "weight from gravity"
-    value: "0.73 Suns (0.56 to 0.94)"
-    dim: "reads about 20 percent low for fake 1-Sun lenses"
+    value: "0.39 Suns (0.30 to 0.49)"
+    dim: "slow drifts allowed; 0.73 (0.56 to 0.94) with flat baselines"
   - label: "weight from light"
     value: "0.94 Suns"
     dim: "TESS Input Catalog"
@@ -105,19 +105,20 @@ data:
   release: "Gaia DR4; ZTF public light curves; NEOWISE-R 2014 to 2024"
   usage_rules: "Public archives; acknowledgements below"
 known_check:
-  date: "2026-12-24"
+  date: "2026-12-26"
   sources:
     - "Skydex: every finding searched for the Gaia, TIC and event names; none appears"
     - "Gaia DR4 microlensing list, Gaia alerts and AAVSO VSX: the event is listed, as microlensing"
     - "Gaia DR4 lensing paper (arXiv 2612.04044): in its tables; its fits leave out a visible lens"
     - "ZTF lensing paper (arXiv 2112.07684) and web searches: no work on this lens found"
-    - "Couldn't check: SIMBAD (down), MAST images (timed out), other high-resolution archives"
-  result: "The event and the star are both catalogued. No report that the star is the lens was found."
+    - "Keck (NIRC2, OSIRIS, HIRES), Gemini, ESO and CADC archives and ExoFOP, 26 December 2026: no high-resolution image or spectrum"
+    - "Couldn't check: SIMBAD (Strasbourg and the South African mirror refused), the live TNS page, MAST search, NOIRLab"
+  result: "The event and the star are both catalogued. No report that the star or a companion of it is the lens was found."
 reported_to: "Star Hunter report 215 (https://starhunter.fun/result/215); no astronomical authority yet"
 ---
 
 ## Plain-language summary
-Gravity bends light, so a star passing in front of another can magnify it. Usually nobody sees the star in front. In September 2019 a bright star like our Sun seemed to brighten by about 14 percent, and more in redder light. The best explanation is that it passed almost exactly in front of a far red star and magnified that one.
+Gravity bends light, so a star passing in front of another can magnify it. Usually nobody sees the star in front. In September 2019 a bright star like our Sun seemed to brighten by about 14 percent, and more in redder light. The best explanation is that it, or a dim companion travelling with it, passed almost exactly in front of a far red star and magnified that one.
 
 ## Introduction
 When a lens is a visible star with a measured distance and motion, the flare can be predicted and the star can be weighed. Gaia's own fits do not include light from the lens. We asked which of 35 nearer stars on Gaia's DR4 lensing list could be the lens themselves. This was the clearest.
@@ -134,15 +135,19 @@ One physical model holds both stars. The near star keeps the parallax and motion
 | Star's motion reversed, brightness only | worse by 350 |
 | Other field stars that fit the brightness as well | 3 of 150 |
 | NEOWISE 3.4 micron, model against flat | 10 against 644, 21 visits |
+| Second look: random Milky Way lenses that copy the brightness as well as the star's prediction | about 1 in 100 |
+| Second look: far star moved 15 mas or more from the visible star | worse by 11 to 27 |
+| Second look: lens weight with slow drifts allowed | 0.39 Suns (0.30 to 0.49) |
+| Second look: fake flares made with 0.94 Suns, fitted the same way | read 0.81 (0.53 to 1.05) |
 
 If the lens is left unseen and free, the flare still lands 5 +/- 2 mas from the visible star. The chance of a similar red star lying that close by luck is about 2 in 100 million.
 
 The far star gives 4 percent of the blue light, 13 percent of the red and about half of the infrared, as a dust-reddened giant would. What is left in the infrared matches a star like the Sun at 650 pc.
 
 ## Discussion
-The brightness alone would accept a few other stars, so the case rests on position, motion, weight and infrared together. An unseen companion of the star could share the lensing. The far star has never been seen separately.
+The brightness alone would accept a few other stars, so the case rests on position, motion, weight and infrared together. A second look on 26 December 2026 found that the star's brightness drifts slowly (about half a percent per thousand days). With those drifts allowed, the lens weighs 0.39 Suns (0.30 to 0.49) by its gravity, and holding it at the star's 0.94 Suns makes the fit worse by 8 to 11. So the lens may be a dim companion (a red dwarf or white dwarf) that travels with the bright star. Gaia's positions show no orbit wobble, which rules out a dark companion of 0.3 Suns or more with a period from about 2 months to 8 years, except near one year. The far star has never been seen separately.
 
-One image would settle it. The stars separate by 19 mas per year. Adaptive optics in the K band should show two stars of similar brightness 0.14 arcsec apart. If only one is there, this claim is wrong.
+One image would settle it. The stars separate by 19 mas per year. Adaptive optics in the K band should show two stars of similar brightness 0.14 arcsec apart. If only one is there, this claim is wrong. Spectra of the bright star spread over months would test for a companion.
 
 ## Acknowledgements
 We acknowledge ESA Gaia, DPAC and the Photometric Science Alerts Team (http://gsaweb.ast.cam.ac.uk/alerts). This work has made use of data from ESA's Gaia mission, processed by DPAC. Based on observations obtained with the Samuel Oschin Telescope at Palomar as part of the Zwicky Transient Facility project. This publication makes use of data products from NEOWISE, a project of JPL/Caltech, funded by NASA.
