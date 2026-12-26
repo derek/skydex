@@ -144,17 +144,20 @@ reproduce:
     label: Light from 1.25 to 24 um before the climb
   data_inputs: IRSA NEOWISE-R single exposure table (neowiser_p1bs_psd) and SPHEREx level 2 images at the position above
 known_check:
-  date: '2026-12-23'
+  date: '2026-12-26'
   sources:
   - VSX
   - SIMBAD (checked 24 December 2026)
+  - Live Transient Name Server, 60 arcsec (26 December 2026)
+  - Full 717-star table of linear risers and faders, arXiv 2504.21237 (ApJ 987, 23)
+  - VarWISE
   - 99 VizieR tables that cover the position
   - Published list of eruptive young stars (553 positions)
   - Gaia Science Alerts, TNS copy, Fink and ALeRCE (Rubin), ASAS-SN
   - Skydex, arXiv and Zenodo
   result: The star is catalogued as a young-star candidate (SPICY 21017). No report of its brightening was found.
-    SIMBAD lists it only as a young-star candidate from the SPICY catalogue. The full online table of 717 linear variables in arXiv 2504.21237 was not
-    available to us and may list the early slow rise.
+    SIMBAD lists it only as a young-star candidate from the SPICY catalogue. It is not among the 717 SPICY stars
+    with linear trends in arXiv 2504.21237. The WISE-style name is built from its NEOWISE position.
 reported_to: not yet
 ---
 
