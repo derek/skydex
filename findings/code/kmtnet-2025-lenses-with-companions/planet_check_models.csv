@@ -1,0 +1,15 @@
+event,model,shape_numbers,misfit,mass_ratio,hidden_australia,hidden_chile,hidden_south_africa
+KMT-2025-BLG-0539,"one lens, one star",3,5581,,,,
+KMT-2025-BLG-0539,"one lens, two stars",5,5007,,,,
+KMT-2025-BLG-0539,lens with a planet,7,4602,0.00407,2001,1575,1789
+KMT-2025-BLG-0539,"lens with a planet, extra star",10,4589,0.00464,,,
+KMT-2025-BLG-0539,"lens with a planet, Earth's motion",9,4601,0.00402,,,
+KMT-2025-BLG-0539,"three stars, any size",11,4589,,1843,1964,1817
+KMT-2025-BLG-0539,"three stars, realistic sizes",12,4633,,1572,1869,1799
+KMT-2025-BLG-0073,"one lens, one star",3,3000,,,,
+KMT-2025-BLG-0073,"one lens, two stars",5,1519,,,,
+KMT-2025-BLG-0073,lens with a planet,7,1226,0.00505,302,1048,425
+KMT-2025-BLG-0073,"lens with a planet, extra star",10,1179,0.00586,,,
+KMT-2025-BLG-0073,"lens with a planet, Earth's motion",9,1164,0.00358,,,
+KMT-2025-BLG-0073,"three stars, any size",11,1188,,311,4036,810
+KMT-2025-BLG-0073,"three stars, realistic sizes",12,1210,,311,3133,414

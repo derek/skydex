@@ -3,7 +3,7 @@ id: kmtnet-2025-lenses-with-companions
 name: "KMT-2025-BLG-0757"
 batch_count: 23
 short_description: "Twenty-three stars or planets that seem to travel with a gravitational lens, two of them as light as planets"
-claim: "Twenty-three candidate companions to microlensing lenses in the public 2025 KMTNet season, found by searching 3,347 light curves for bumps that one lens cannot make. In each, a two-body lens beats both a single lens and two background stars, and also predicts the data of at least two observatories left out of the fit. Two have planet-like mass ratios: KMT-2025-BLG-0539 (0.0038 to 0.0050) and KMT-2025-BLG-0073 (0.0046 to 0.0069). No published two-body fit was found for any of them."
+claim: "Twenty-three candidate companions to microlensing lenses in the public 2025 KMTNet season, found by searching 3,347 light curves for bumps that one lens cannot make. In each, a two-body lens beats both a single lens and two background stars, and also predicts the data of at least two observatories left out of the fit. Two have planet-like mass ratios: KMT-2025-BLG-0539 (0.0038 to 0.0050) and KMT-2025-BLG-0073 (0.0032 to 0.0069), but three background stars without a planet are not ruled out for either. No published two-body fit was found for any of them."
 claim_type: "candidates: companions in already catalogued events"
 kind: binary-microlensing-candidates
 uat:
@@ -76,10 +76,10 @@ summary_rows:
     dim: "KMT-2025-BLG-0757; tE 27.9 days, separation 0.37"
   - label: "lightest companion"
     value: "0.38 to 0.50% of the lens"
-    dim: "KMT-2025-BLG-0539; 2 to 3 Jupiters if the lens weighs half a Sun"
+    dim: "KMT-2025-BLG-0539; about 2.5 Jupiters (1.5 to 3.4) in a simple Milky Way model"
   - label: "not settled"
     value: "actual masses"
-    dim: "only weight ratios are measured"
+    dim: "only weight ratios are measured; the two planet weights lean on a Galaxy model"
 viewer_data:
   plot:
     mode: timeseries
@@ -132,6 +132,16 @@ reproduce:
       label: "Random-start search used on KMT-2025-BLG-0539"
     - path: findings/code/kmtnet-2025-lenses-with-companions/wide_star.py
       label: "Tests a single lens crossing a wide star"
+    - path: findings/code/kmtnet-2025-lenses-with-companions/closer_look.py
+      label: "0539 and 0073: planet plus extra star, three stars, Earth's motion"
+    - path: findings/code/kmtnet-2025-lenses-with-companions/three_stars.py
+      label: "Three background stars of realistic size and no planet"
+    - path: findings/code/kmtnet-2025-lenses-with-companions/weigh.py
+      label: "Weights and distances of the two planet candidates"
+    - path: findings/code/kmtnet-2025-lenses-with-companions/planet_check_models.csv
+      label: "Misfit of every model tried on 0539 and 0073"
+    - path: findings/code/kmtnet-2025-lenses-with-companions/planet_check_weights.csv
+      label: "Weight, distance and separation ranges for 0539 and 0073"
     - path: findings/code/kmtnet-2025-lenses-with-companions/events.csv
       label: "The 23 candidates with fits and hidden-observatory margins"
     - path: findings/code/kmtnet-2025-lenses-with-companions/all_fits.csv
@@ -164,13 +174,13 @@ reported_to: "Star Hunter report 187 (https://starhunter.fun/result/187); no ast
 ---
 
 ## Plain-language summary
-When a star drifts in front of a farther one, its gravity magnifies the far star in one smooth hill. A planet or second star beside the lens adds sharp spikes. We found 23 events from 2025 that show this, and two of the companions look as light as planets.
+When a star drifts in front of a farther one, its gravity magnifies the far star in one smooth hill. A planet or second star beside the lens adds sharp spikes. We found 23 events from 2025 that show this, and two of the companions may be as light as planets.
 
 ## Introduction
 Microlensing finds planets and faint stars that give off too little light to see. KMTNet watches the Milky Way's centre from three continents, and its 2025 data became public in July 2026.
 
 ## Methods
-We fitted a single lens to 3,347 light curves and scored what was left over; 369 were flagged. We picked 71 by eye and fitted each with one lens, two background stars and a two-body lens. We then hid each observatory in turn, refitted, and scored each model on the hidden data. A candidate must gain at least 100 in misfit, fit to 2.05 per point or better, and win by 25 or more on two hidden observatories. The per-point limit was set after seeing the fits. Events that fitted poorly got a finer search. Last, we fitted a single lens crossing the face of a wide star.
+We fitted a single lens to 3,347 light curves and scored what was left over; 369 were flagged. We picked 71 by eye and fitted each with one lens, two background stars and a two-body lens. We then hid each observatory in turn, refitted, and scored each model on the hidden data. A candidate must gain at least 100 in misfit, fit to 2.05 per point or better, and win by 25 or more on two hidden observatories. The per-point limit was set after seeing the fits. Events that fitted poorly got a finer search. We fitted a single lens crossing the face of a wide star. For the two planet candidates we also tried a planet plus an extra background star, three background stars with no planet, and the effect of Earth's motion (planet_check_models.csv).
 
 ## Results
 | Event | Companion weight (% of lens) | Separation | tE (days) | Misfit gain | Observatories passed |
@@ -201,8 +211,12 @@ We fitted a single lens to 3,347 light curves and scored what was left over; 369
 
 Separation is in units of the lens's reach (its Einstein radius). Ranges cover every answer that fits nearly as well. The same fits on 16 ordinary events gained 21 at most. A single lens crossing a wide star fits all 23 worse than a lens with a companion, by 262 or more. Six published planets and pairs were among the 71. We came close to the published values for KMT-2025-BLG-0481, 0030 and 1160, but found the wrong answer for 2272.
 
+**The two planet candidates.** Adding a background star barely changes the mass ratios (0.0046 and 0.0059). Three background stars of realistic size and no planet are the closest rival. For KMT-2025-BLG-0539 their misfit is 4,633 against 4,602 with a planet, with five more free numbers. For KMT-2025-BLG-0073 it is 1,210 against 1,226, slightly better than a planet, but the three stars must line up almost exactly and the lens must move unusually slowly. With Chile hidden, the planet predicts better in both (1,575 against 1,869, and 1,048 against 3,133). With Australia hidden, the stars do better for 0539, though their starting guess included the flash that only Australia saw. The other tests are near ties.
+
+If they are planets, a simple Milky Way model gives 2.5 Jupiters (1.5 to 3.4) beside a star of 0.6 Suns for 0539, and 1.2 Jupiters (0.5 to 3.0) beside 0.2 Suns for 0073 (68% ranges).
+
 ## Discussion
-Only weight ratios are measured. For a lens of half a Sun, the companion of KMT-2025-BLG-0539 would weigh about 2 to 3 Jupiters and that of 0073 about 2 to 4. KMT-2025-BLG-2866 and 0515 would sit near the line between planets and brown dwarfs. Two South African nights of 0073 sit about 30% above its fit, and hiding South Africa removes the advantage for 0539. Eight more events beat both rivals and pass two hidden observatories, but no fit of ours is good enough, so they are left out (see all_fits.csv). KMT-2025-BLG-1322 is left out for good: a single lens crossing a wide star fits it best. We did not test a companion together with an extra background star, and a better answer may exist, as our miss on 2272 shows. Careful remeasurement of the images would test all of them.
+Only weight ratios are measured directly. A planet is the simpler answer for KMT-2025-BLG-0539 and 0073, but not a proven one. The first flash of 0539 is brighter than the planet fit (72 to 92 against about 60). For 0073, Earth's motion improves the fit by 62, mostly from Chile alone; if real, both bodies would be far lighter. KMT-2025-BLG-2866 and 0515 would sit near the line between planets and brown dwarfs. Two South African nights of 0073 sit about 30% above its fit, and hiding South Africa removes the advantage for 0539. Eight more events beat both rivals and pass two hidden observatories, but no fit of ours is good enough, so they are left out (see all_fits.csv). KMT-2025-BLG-1322 is left out for good: a single lens crossing a wide star fits it best. We did not test extra background stars on the other 21, and a better answer may exist, as our miss on 2272 shows. Careful remeasurement of the images would test all of them.
 
 ## Acknowledgements
 This research has made use of publicly available data (https://kmtnet.kasi.re.kr/ulens/) from the KMTNet system operated by the Korea Astronomy and Space Science Institute (KASI) at three host sites of CTIO in Chile, SAAO in South Africa, and SSO in Australia. Data transfer from the host site to KASI was supported by the Korea Research Environment Open NETwork (KREONET). Reference: Kim et al. 2016, JKAS 49, 37. Event names were cross-matched with the OGLE EWS lists (Udalski et al. 2015, Acta Astron. 65, 1; https://ogle.astrouw.edu.pl/ogle4/ews/ews.html); no OGLE brightness data are used.
