@@ -1,0 +1,15 @@
+name,old_name,nsc_dr2_id,galaxy_offset_arcsec,galaxy_r_mag,spherex_redshift,spherex_range_95,spherex_verdict,redshift_used,source
+DGB03-001,,162619_5537,4.5,19.4,0.17,0.15 to 0.17,clear,0.17,SPHEREx
+DGB03-002,,178417_12881,2.3,17.0,0.08,0.08 to 0.09,clear,0.08,SPHEREx
+DGB03-003,,178362_7031,3.3,19.8,0.45,0.08 to 0.46,not clear,,
+DGB03-004,,164554_5496,1.9,18.0,0.05,0.03 to 0.08,agrees with the published value,0.06397,published: LCRS B213642.3-422351 (NED)
+DGB03-007,,157980_8505,7.0,18.8,0.16,0.12 to 0.18,clear,0.16,SPHEREx
+DGB03-009,,162107_7434,4.9,20.2,0.1,0.03 to 0.49,not clear,,
+DGB03-010,,133917_8612,3.9,19.9,0.15,0.08 to 0.29,not clear,,
+DGB03-011,,126794_5340,3.5,20.2,0.32,0.06 to 0.59,not clear,,
+DGB03-014,DGB04-001,107865_6750,2.84,17.95,0.11,0.11 to 0.13,clear; agrees with DESI,0.12,DESI DR1
+DGB03-015,DGB04-002,166580_11352,3.88,19.11,0.12,0.11 to 0.13,clear,0.12,SPHEREx
+DGB03-016,DGB04-003,144191_8127,2.66,19.81,0.46,0.16 to 0.56,not clear,,
+DGB03-021,DGB04-008,125252_5778,3.92,19.43,0.48,0.43 to 0.49,clear,0.48,SPHEREx
+,DGB04-012,124229_6356,4.23,17.06,0.06,0.05 to 0.06,"clear; a brighter galaxy 4.23 arcsec away, r = 17.06",0.06,SPHEREx
+,DGB04-013,123716_6265,4.25,19.9,0.15,0.01 to 0.34,not clear,,
