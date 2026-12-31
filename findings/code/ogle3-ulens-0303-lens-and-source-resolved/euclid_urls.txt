@@ -1,0 +1,16 @@
+https://irsa.ipac.caltech.edu/ibe/data/euclid/q2/data/EUC_VIS_SWL-DET-067070-100-1__20250621T162512.505009Z.fits
+https://irsa.ipac.caltech.edu/ibe/data/euclid/q2/data/EUC_VIS_SWL-DET-067070-101-1__20250621T162523.260158Z.fits
+https://irsa.ipac.caltech.edu/ibe/data/euclid/q2/data/EUC_VIS_SWL-DET-067070-102-1__20250621T162521.370775Z.fits
+https://irsa.ipac.caltech.edu/ibe/data/euclid/q2/data/EUC_VIS_SWL-DET-067070-103-1__20250621T162512.569839Z.fits
+https://irsa.ipac.caltech.edu/ibe/data/euclid/q2/data/EUC_VIS_SWL-DET-067070-104-1__20250621T162517.634503Z.fits
+https://irsa.ipac.caltech.edu/ibe/data/euclid/q2/data/EUC_VIS_SWL-DET-067070-105-1__20250621T162516.800400Z.fits
+https://irsa.ipac.caltech.edu/ibe/data/euclid/q2/data/EUC_VIS_SWL-DET-067070-106-1__20250621T162517.194343Z.fits
+https://irsa.ipac.caltech.edu/ibe/data/euclid/q2/data/EUC_VIS_SWL-DET-067070-107-1__20250621T162514.352513Z.fits
+https://irsa.ipac.caltech.edu/ibe/data/euclid/q2/data/EUC_VIS_SWL-DET-067070-108-1__20250621T162507.407560Z.fits
+https://irsa.ipac.caltech.edu/ibe/data/euclid/q2/data/EUC_VIS_SWL-DET-067070-109-1__20250621T162517.925982Z.fits
+https://irsa.ipac.caltech.edu/ibe/data/euclid/q2/data/EUC_VIS_SWL-DET-067070-110-1__20250621T162519.123891Z.fits
+https://irsa.ipac.caltech.edu/ibe/data/euclid/q2/data/EUC_VIS_SWL-DET-067070-111-1__20250621T162516.709344Z.fits
+https://irsa.ipac.caltech.edu/ibe/data/euclid/q2/data/EUC_VIS_SWL-DET-067070-96-1__20250621T162522.215411Z.fits
+https://irsa.ipac.caltech.edu/ibe/data/euclid/q2/data/EUC_VIS_SWL-DET-067070-97-1__20250621T162508.473446Z.fits
+https://irsa.ipac.caltech.edu/ibe/data/euclid/q2/data/EUC_VIS_SWL-DET-067070-98-1__20250621T162515.702374Z.fits
+https://irsa.ipac.caltech.edu/ibe/data/euclid/q2/data/EUC_VIS_SWL-DET-067070-99-1__20250621T162513.608134Z.fits

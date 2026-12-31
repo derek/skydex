@@ -1,0 +1,99 @@
+object,ra,dec,result,reason,flare,motion_mas_yr,parallax_mas,g_mag,flare_days,forecast_days,forecast_days_low,forecast_days_high,gap_2025_mas
+Gaia DR4 4056229516111352064,269.228578,-30.096123,kept,main find: faint star near the forecast place in Euclid pictures of March 2025,OGLE-III OGLE BLG103.3.25608,26.02,2.031,18.24,37.66,48.7,41.2,61.1,369
+Gaia DR4 4064927129703039872,272.727314,-25.734957,kept,"fast nearby star on the 2010 flare, holds up in DR4, no sharp picture yet",MOA MOA-9y-5716,25.36,1.877,18.86,35.19,44.6,37.8,55.7,306
+Gaia DR4 4089593543443926272,275.30014,-23.358427,kept,"fast nearby star on the flare, holds up in DR4, no sharp picture yet",OGLE-IV BLG527.09.355,21.16,2.344,17.58,64.25,71.1,57.6,97.6,215
+Gaia DR3 4041939915021368576,266.959678,-33.315668,ruled_out,"DR4 parallax negative, not a nearby star",OGLE-IV BLG660.01.149078,19.55,5.344,19.54,32.6,40.5,35.1,48.7,296
+Gaia DR4 4107646905946264832,257.919114,-28.639409,couldnt_check,DR4 distance uncertain,OGLE-GVS BLG618.27.81400,19.53,2.338,17.81,66.7,76.7,61.0,109.8,153
+Gaia DR4 5973647124680992768,259.991139,-37.281864,kept,"fast nearby star on the flare, holds up in DR4, no sharp picture yet",VVV 77677,16.85,2.096,18.95,108.0,70.1,55.2,102.8,154
+Gaia DR3 4059507091475362816,261.134331,-29.519933,scored,nearby star stood on an old flare; as common as on random stars,EROS-2 105-5-1-14483,13.38,1.94,17.8,7.63,128.0,90.1,292.5,189
+Gaia DR3 4039086239947091456,271.588675,-34.839617,scored,nearby star stood on an old flare; as common as on random stars,OGLE-IV BLG517.08.70237,13.21,0.6,15.02,56.82,78.3,58.5,135.5,120
+Gaia DR3 4056162613250817664,268.702066,-30.540201,scored,nearby star stood on an old flare; as common as on random stars,MOA MOA-9y-1380,12.63,0.851,17.27,46.43,107.6,74.9,263.5,99
+Gaia DR3 4056073724601745280,268.398014,-31.104788,scored,nearby star stood on an old flare; as common as on random stars,MOA MOA-9y-1057,12.37,1.231,18.24,7.42,112.9,78.3,283.2,84
+Gaia DR3 4040669120147977728,267.345309,-35.595665,scored,nearby star stood on an old flare; as common as on random stars,OGLE-IV BLG599.32.17760,11.32,6.79,19.91,181.75,147.1,98.5,503.5,68
+Gaia DR3 4057658090780913280,267.504751,-27.977478,scored,nearby star stood on an old flare; as common as on random stars,VVV 34279,10.73,2.165,13.85,19.58,219.4,146.9,750.8,77
+Gaia DR3 4050311910035657088,271.381646,-29.563764,scored,nearby star stood on an old flare; as common as on random stars,OGLE-III 2005-BLG-526,10.29,0.527,16.7,45.03,139.5,88.9,758.2,88
+Gaia DR3 4050343654273551488,271.582925,-29.278837,scored,nearby star stood on an old flare; as common as on random stars,MOA MOA-9y-4686,9.68,1.939,18.85,39.23,187.2,117.3,945.6,61
+Gaia DR3 4070257841244418304,268.322823,-22.292168,scored,nearby star stood on an old flare; as common as on random stars,OGLE-IV BLG642.16.46661,9.66,4.975,19.53,33.51,137.6,94.2,379.7,65
+Gaia DR3 4062981067128119808,272.175293,-27.416591,scored,nearby star stood on an old flare; as common as on random stars,OGLE-III 2004-BLG-513,9.64,6.677,19.38,9.46,161.7,107.6,594.7,119
+Gaia DR3 4043485866960159360,267.576545,-32.674275,scored,nearby star stood on an old flare; as common as on random stars,OGLE-IV BLG535.06.64097,9.42,3.602,20.21,21.68,183.8,113.4,864.4,31
+Gaia DR3 4117256912477262976,265.18269,-21.607575,scored,nearby star stood on an old flare; as common as on random stars,OGLE-IV BLG624.20.90659,9.42,3.526,19.87,92.01,116.6,81.2,284.6,71
+Gaia DR3 4042354744364827648,268.711956,-34.261278,scored,nearby star stood on an old flare; as common as on random stars,MOA MOA-9y-515,9.24,4.989,19.63,45500.87,214.3,131.7,986.0,52
+Gaia DR3 4052990286008464896,274.80711,-26.106963,scored,nearby star stood on an old flare; as common as on random stars,MOA MOA-9y-5898,8.69,0.612,16.56,54.94,199.5,120.6,831.1,30
+Gaia DR3 4062467148546846464,270.502902,-28.75463,scored,nearby star stood on an old flare; as common as on random stars,MOA MOA-9y-3643,8.64,2.121,16.9,25.19,264.8,160.9,1142.8,36
+Gaia DR3 4040671288983490688,267.516211,-35.610771,scored,nearby star stood on an old flare; as common as on random stars,OGLE-III 2003-BLG-076,8.45,0.609,17.02,182.85,189.1,114.3,786.6,63
+Gaia DR3 4043533249044292096,268.492323,-32.686247,scored,nearby star stood on an old flare; as common as on random stars,MOA MOA-9y-657,7.98,0.95,17.46,266.81,143.4,93.3,755.0,60
+Gaia DR3 4044055036073422080,269.014044,-31.132502,scored,nearby star stood on an old flare; as common as on random stars,OGLE-IV BLG507.31.122188,7.93,0.865,18.0,126.28,199.0,119.7,792.9,31
+Gaia DR3 4044055036073422080,269.014044,-31.132502,scored,nearby star stood on an old flare; as common as on random stars,VVV 41165,7.93,0.865,18.0,107.52,199.0,119.7,792.9,31
+Gaia DR3 4044055036073422080,269.014044,-31.132502,scored,nearby star stood on an old flare; as common as on random stars,MOA MOA-9y-1335,7.93,0.865,18.0,145.42,199.0,119.7,792.9,31
+Gaia DR3 4043390793580376960,268.020485,-33.35971,scored,nearby star stood on an old flare; as common as on random stars,MOA MOA-9y-702,7.6,1.084,17.41,73.32,253.8,153.1,887.6,26
+Gaia DR3 4062341043973398912,269.417434,-29.271078,scored,nearby star stood on an old flare; as common as on random stars,MOA MOA-9y-3206,7.46,5.41,18.61,2.68,306.6,184.0,1165.3,34
+Gaia DR3 4062724880937116032,270.28261,-27.9626,scored,nearby star stood on an old flare; as common as on random stars,MOA MOA-9y-4123,7.44,2.23,18.28,89.08,303.4,183.9,1038.0,20
+Gaia DR3 4050379835142096896,270.841851,-29.258755,scored,nearby star stood on an old flare; as common as on random stars,MOA MOA-9y-4521,7.31,0.849,16.34,96.49,148.9,97.4,719.2,85
+Gaia DR3 4050379835142096896,270.841851,-29.258755,scored,nearby star stood on an old flare; as common as on random stars,OGLE-III 2008-BLG-344,7.31,0.849,16.34,118.81,148.9,97.4,719.2,85
+Gaia DR3 4050939864507738752,272.170999,-27.985307,scored,nearby star stood on an old flare; as common as on random stars,OGLE-IV BLG519.21.42486,7.27,0.829,18.03,17.22,207.7,124.6,781.5,27
+Gaia DR3 4050939864507738752,272.170999,-27.985307,scored,nearby star stood on an old flare; as common as on random stars,MOA MOA-9y-5019,7.27,0.829,18.03,7.2,207.7,124.6,781.5,27
+Gaia DR3 4041838558081958400,266.507945,-33.613141,scored,nearby star stood on an old flare; as common as on random stars,MOA MOA-9y-12,7.24,0.846,17.82,57.35,237.8,144.9,800.3,22
+Gaia DR3 5967447906354610304,252.429614,-43.66648,scored,nearby star stood on an old flare; as common as on random stars,OGLE-GVS GD1096.01.587,6.78,0.791,16.58,35.29,123.3,83.7,368.6,74
+Gaia DR3 4050805208739979520,271.76499,-28.494473,scored,nearby star stood on an old flare; as common as on random stars,OGLE-III 2005-BLG-451,6.77,0.776,17.75,147.45,143.5,91.6,784.5,90
+Gaia DR3 4049147733368492416,271.944697,-30.965856,scored,nearby star stood on an old flare; as common as on random stars,MOA MOA-9y-4410,6.59,1.893,18.4,125.37,281.0,169.6,980.9,20
+Gaia DR3 4049147733368492416,271.944697,-30.965856,scored,nearby star stood on an old flare; as common as on random stars,OGLE-IV BLG521.05.136752,6.59,1.893,18.4,102.77,281.0,169.6,980.9,20
+Gaia DR3 4040779620921905664,269.066792,-34.733323,scored,nearby star stood on an old flare; as common as on random stars,MOA MOA-9y-453,6.55,3.791,17.18,0.15,191.1,129.5,581.4,93
+Gaia DR3 4058435789155364608,262.684691,-30.285327,scored,nearby star stood on an old flare; as common as on random stars,OGLE-IV BLG662.20.93507,6.41,4.403,19.03,55.21,262.8,158.3,1061.6,38
+Gaia DR3 4063315177052897664,271.343383,-26.576849,scored,nearby star stood on an old flare; as common as on random stars,OGLE-III OGLE BLG241.7.116736,6.38,1.077,17.84,101.22,162.1,102.6,857.7,87
+Gaia DR3 4089640096666590464,274.489806,-23.391701,scored,nearby star stood on an old flare; as common as on random stars,MOA MOA-9y-5958,6.27,1.0,16.96,16.13,259.6,156.9,900.6,22
+Gaia DR3 4056405467930424704,268.182629,-29.73823,scored,nearby star stood on an old flare; as common as on random stars,MOA MOA-9y-1752,6.08,2.28,18.27,40.0,207.3,129.8,1045.3,56
+Gaia DR3 4062463265893525632,270.272024,-28.793155,scored,nearby star stood on an old flare; as common as on random stars,MOA MOA-9y-3653,6.05,1.12,17.43,277.03,146.0,95.8,661.1,92
+Gaia DR3 4056262089024375936,269.614045,-29.816248,scored,nearby star stood on an old flare; as common as on random stars,OGLE-III 2007-BLG-172,6.0,0.536,16.75,39.53,207.9,124.7,766.7,38
+Gaia DR3 4062803766722454784,270.138098,-27.478793,scored,nearby star stood on an old flare; as common as on random stars,OGLE-III OGLE BLG223.4.108182,6.0,3.021,18.93,32.4,149.4,101.0,464.1,109
+Gaia DR3 4062567960014803328,269.567657,-28.871766,scored,nearby star stood on an old flare; as common as on random stars,MOA MOA-9y-3176,5.96,0.765,17.67,50.76,216.5,130.0,786.3,25
+Gaia DR3 4062717905905981440,270.443167,-27.976402,scored,nearby star stood on an old flare; as common as on random stars,MOA MOA-9y-4110,5.95,2.772,19.45,25.91,269.7,162.6,945.5,34
+Gaia DR3 4062717905905981440,270.443167,-27.976402,scored,nearby star stood on an old flare; as common as on random stars,OGLE-III 2006-BLG-469,5.95,2.772,19.45,26.33,269.7,162.6,945.5,34
+Gaia DR3 4056392518611012480,268.157667,-29.986951,scored,nearby star stood on an old flare; as common as on random stars,OGLE-III OGLE BLG101.8.223856,5.84,0.598,16.7,11.53,74.1,55.9,123.7,201
+Gaia DR3 4068248930471762176,264.651946,-24.612146,scored,nearby star stood on an old flare; as common as on random stars,OGLE-IV BLG626.07.7526,5.81,1.353,17.66,29.67,309.7,219.5,932.4,3
+Gaia DR3 4041258050294539904,265.286776,-35.238659,scored,nearby star stood on an old flare; as common as on random stars,OGLE-IV BLG609.02.113934,5.78,4.158,20.04,72.75,214.3,129.8,903.0,40
+Gaia DR3 4059273136002009344,259.597165,-29.546087,scored,nearby star stood on an old flare; as common as on random stars,OGLE-IV BLG617.18.14621,5.64,0.99,17.53,45.01,195.2,118.9,857.2,25
+Gaia DR3 4063277591626468608,271.881308,-26.679134,scored,nearby star stood on an old flare; as common as on random stars,OGLE-IV BLG518.22.135316,5.49,0.568,16.32,69.82,190.6,115.3,795.5,28
+Gaia DR3 4041203761864700544,265.319563,-35.479217,scored,nearby star stood on an old flare; as common as on random stars,OGLE-IV BLG610.27.58625,5.38,1.454,18.33,68.48,299.4,202.3,910.8,6
+Gaia DR3 4056147568038551040,268.041171,-30.674435,scored,nearby star stood on an old flare; as common as on random stars,OGLE-III 2004-BLG-385,5.35,1.68,18.96,33.81,296.3,200.1,901.3,10
+Gaia DR3 4043344747189592832,269.01299,-32.728487,scored,nearby star stood on an old flare; as common as on random stars,MOA MOA-9y-783,5.3,0.688,16.86,103.39,264.2,172.4,815.9,9
+Gaia DR3 4056588296191176320,268.495846,-29.112773,scored,nearby star stood on an old flare; as common as on random stars,OGLE-III 2006-BLG-549,5.11,2.741,18.56,52.29,335.7,212.6,1059.7,18
+Gaia DR3 4041729534592850816,266.57816,-34.378589,scored,nearby star stood on an old flare; as common as on random stars,MOA MOA-9y-83,4.94,0.466,16.57,6.05,218.6,136.9,698.7,12
+Gaia DR3 4044185087676552832,269.439711,-30.672392,scored,nearby star stood on an old flare; as common as on random stars,OGLE-III 2006-BLG-064,4.91,1.379,17.98,31.11,240.5,144.3,916.0,45
+Gaia DR3 4058635247398078464,262.813286,-30.01741,scored,nearby star stood on an old flare; as common as on random stars,OGLE-IV BLG662.27.86728,4.64,2.75,19.72,72.98,84.6,63.5,144.2,93
+Gaia DR3 4048751526954162432,272.970122,-32.418182,scored,nearby star stood on an old flare; as common as on random stars,OGLE-IV BLG546.16.25735,4.52,4.955,19.39,27.0,247.3,149.4,1024.2,34
+Gaia DR3 4041830414820882560,266.245274,-33.76962,scored,nearby star stood on an old flare; as common as on random stars,OGLE-IV BLG603.30.88387,4.51,6.086,20.01,16.48,243.9,146.5,946.4,22
+Gaia DR3 4116955062205126912,265.35093,-22.502375,scored,nearby star stood on an old flare; as common as on random stars,OGLE-IV BLG625.27.100029,4.49,8.881,19.23,14.97,279.0,168.2,1130.9,27
+Gaia DR3 5853870622962446464,211.64689,-63.775956,scored,nearby star stood on an old flare; as common as on random stars,OGLE-GVS GD1251.03.23879,4.21,0.435,17.23,45.57,63.8,47.6,110.9,110
+Gaia DR3 4052507596225352704,273.530249,-27.070904,scored,nearby star stood on an old flare; as common as on random stars,MOA MOA-9y-5628,3.87,4.602,19.16,36.92,161.0,107.2,587.9,95
+Gaia DR3 4056788750746673664,266.582344,-30.119027,scored,nearby star stood on an old flare; as common as on random stars,UKIRT UKIRT 203,3.82,0.857,18.23,298.24,77.3,57.1,139.2,73
+Gaia DR3 4062252193983197568,269.933592,-29.812134,scored,nearby star stood on an old flare; as common as on random stars,OGLE-III 2007-BLG-498,3.81,0.453,14.22,24.68,189.5,113.8,685.8,36
+Gaia DR3 4056401314706271104,268.332365,-29.817587,scored,nearby star stood on an old flare; as common as on random stars,MOA MOA-9y-1932,3.71,6.595,19.12,63.66,282.0,169.5,1105.3,37
+Gaia DR3 4044025448071103488,269.058443,-31.509944,scored,nearby star stood on an old flare; as common as on random stars,OGLE-III OGLE BLG172.1.76458,3.69,2.672,18.84,95.88,175.5,113.6,1019.5,112
+Gaia DR3 4062468763455279872,270.500837,-28.676363,scored,nearby star stood on an old flare; as common as on random stars,OGLE-III 2007-BLG-599,3.5,1.596,18.74,29.76,215.9,130.7,907.1,51
+Gaia DR3 4063103864599039232,270.907757,-27.595959,scored,nearby star stood on an old flare; as common as on random stars,OGLE-III 2003-BLG-251,3.42,5.728,19.68,11.18,152.5,101.3,573.7,124
+Gaia DR3 4068670073424544384,267.360959,-23.355906,scored,nearby star stood on an old flare; as common as on random stars,OGLE-IV BLG638.06.43147,3.22,0.714,17.84,72.22,160.2,99.0,759.8,37
+Gaia DR3 4050837614082850560,271.874504,-28.194947,scored,nearby star stood on an old flare; as common as on random stars,OGLE-IV BLG519.13.149130,3.14,2.072,18.9,80.66,205.6,126.6,956.7,28
+Gaia DR3 4062845380527046144,271.734523,-28.234759,scored,nearby star stood on an old flare; as common as on random stars,OGLE-IV BLG519.14.95310,3.01,0.43,16.27,109.26,157.4,95.3,661.5,40
+Gaia DR3 4056568749653229568,268.141751,-29.278375,scored,nearby star stood on an old flare; as common as on random stars,UKIRT UKIRT 458,2.92,0.458,15.99,64.73,164.3,99.5,690.6,16
+Gaia DR3 4050909181279109888,273.154678,-27.887027,scored,nearby star stood on an old flare; as common as on random stars,MOA MOA-9y-5609,2.8,0.644,16.3,74.17,201.8,122.4,860.1,31
+Gaia DR3 4050909181279109888,273.154678,-27.887027,scored,nearby star stood on an old flare; as common as on random stars,OGLE-IV BLG523.06.68137,2.8,0.644,16.3,99.97,201.8,122.4,860.1,31
+Gaia DR3 4049116805296535296,271.837918,-31.261551,scored,nearby star stood on an old flare; as common as on random stars,OGLE-IV BLG573.31.86116,2.74,0.509,16.65,83.53,168.0,102.5,741.6,29
+Gaia DR3 4052262473792354432,274.861911,-27.715049,scored,nearby star stood on an old flare; as common as on random stars,OGLE-IV BLG531.21.154747,2.69,0.778,17.71,85.83,164.0,101.6,787.2,32
+Gaia DR3 4063115924763109376,270.534509,-27.556412,scored,nearby star stood on an old flare; as common as on random stars,MOA MOA-9y-4176,2.51,0.474,16.1,1.47,155.5,95.3,707.4,60
+Gaia DR3 4042922195497006848,270.322884,-32.75629,scored,nearby star stood on an old flare; as common as on random stars,MOA MOA-9y-2704,2.44,2.383,18.95,74.76,154.7,102.3,615.0,85
+Gaia DR3 4041930569175617664,266.738011,-33.542131,scored,nearby star stood on an old flare; as common as on random stars,MOA MOA-9y-13,2.37,0.436,16.84,601.81,145.1,89.2,667.6,65
+Gaia DR3 4062639698780733056,269.148304,-28.457067,scored,nearby star stood on an old flare; as common as on random stars,MOA MOA-9y-2433,2.3,0.968,16.09,477.83,133.9,91.2,386.8,75
+Gaia DR3 4060269117352125440,265.012054,-28.22748,scored,nearby star stood on an old flare; as common as on random stars,VVV 75845,2.14,3.79,19.56,3.89,193.5,120.8,960.6,50
+Gaia DR3 4041619927041327104,268.081536,-34.065198,scored,nearby star stood on an old flare; as common as on random stars,MOA MOA-9y-358,2.1,3.587,19.34,60228.12,178.8,114.4,989.8,60
+Gaia DR3 4056509822743506048,268.601829,-29.436902,scored,nearby star stood on an old flare; as common as on random stars,MOA MOA-9y-2098,1.99,0.669,17.76,26648.4,151.8,94.6,750.1,57
+Gaia DR3 4057108296296860672,266.178285,-29.088291,scored,nearby star stood on an old flare; as common as on random stars,UKIRT UKIRT 129,1.71,0.516,16.77,331.09,145.5,91.5,748.2,33
+Gaia DR3 4041743102451566976,266.829968,-34.254457,scored,nearby star stood on an old flare; as common as on random stars,OGLE-IV BLG603.10.67957,1.61,3.597,19.24,54.38,194.4,122.5,1007.4,45
+Gaia DR3 4041743102451566976,266.829968,-34.254457,scored,nearby star stood on an old flare; as common as on random stars,MOA MOA-9y-84,1.61,3.597,19.24,24.23,194.4,122.5,1007.4,45
+Gaia DR3 4041771827077361280,266.205686,-34.484314,scored,nearby star stood on an old flare; as common as on random stars,OGLE-III 2003-BLG-081,1.42,0.705,16.28,31.34,161.4,102.8,876.8,99
+Gaia DR3 4040501964214906112,269.618891,-35.424143,scored,nearby star stood on an old flare; as common as on random stars,OGLE-IV BLG510.11.22980,1.21,0.522,17.0,48.13,101.3,69.7,268.4,94
+Gaia DR3 4091460990925014528,275.531389,-20.155094,scored,nearby star stood on an old flare; as common as on random stars,OGLE-GVS BLG572.15.1672,1.19,0.692,17.1,174.7,113.0,76.8,332.7,61
+Gaia DR3 4050806037468131456,271.90566,-28.476609,scored,nearby star stood on an old flare; as common as on random stars,MOA MOA-9y-4714,1.18,0.544,15.34,1375.75,120.0,79.7,451.8,69
+Gaia DR3 4050311257199735296,271.472547,-29.586007,scored,nearby star stood on an old flare; as common as on random stars,OGLE-III OGLE BLG197.7.702,1.02,3.62,18.26,27.72,158.2,108.6,427.2,146
+Gaia DR3 4258909709842457984,283.851639,-2.278005,scored,nearby star stood on an old flare; as common as on random stars,OGLE-GVS DG1027.26.18951,1.02,0.441,16.38,11.43,118.7,76.4,673.0,55
+Gaia DR3 4054470262986072192,262.600832,-33.226658,scored,nearby star stood on an old flare; as common as on random stars,VVV 4719,0.67,0.696,16.58,5.4,121.0,81.9,367.6,82
+Gaia DR3 4043789121864149632,270.116397,-31.743449,scored,nearby star stood on an old flare; as common as on random stars,OGLE-IV BLG507.08.69586,0.32,0.665,17.09,31.77,122.9,81.6,464.6,64
