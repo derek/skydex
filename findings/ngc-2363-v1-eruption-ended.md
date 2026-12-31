@@ -105,6 +105,7 @@ known_check:
     - "SIMBAD (mirror): the 1996 to 2025 papers on the star, by title"
     - "Pustilnik & Perepelitsyna 2025 (A&A 695, L7): says no light curve after 2005 is published, and that neither the length of the eruption nor what followed is known"
     - "James et al. 2016 (ApJ 816, 40), who took the 2013 images: describe the eruption as under way (last part of the paper not read)"
+    - "Oey et al. 2023 (ApJ 958, L10): marks the star in a far-ultraviolet image, says nothing of an end"
     - "VizieR: 311 catalogue tables; VSX; a copy of the Transient Name Server list; Gaia DR3"
     - "Web searches by name"
   result: "The star and its eruption are well known. No report of its end was found."
