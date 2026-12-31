@@ -1,0 +1,33 @@
+star,obs_id,instrument,filter,year,exptime_s,flux_ujy,flux_err_ujy,mag_ab,mag_err,limit_5sig_ab,aper_factor,use,note
+V1,hst_6096_01_wfpc2_pc_f439w_u32701,wfpc2,F439W,1996.019,2300.0,3.425,0.254,22.563,0.22,23.639,1.33,False,"star not centred, not used"
+V1,hst_6096_01_wfpc2_pc_f547m_u32701,wfpc2,F547M,1996.019,1600.0,230.586,0.428,17.993,0.2,23.075,1.48,True,
+V1,hst_6096_01_wfpc2_pc_f656n_u32701,wfpc2,F656N,1996.019,1500.0,1566.315,8.72,15.913,0.2,19.801,1.33,True,
+V1,hst_7391_03_wfpc2_pc_f547m_u4cn03,wfpc2,F547M,1998.164,60.0,306.997,0.699,17.682,0.2,22.542,1.06,True,
+V1,hst_7391_03_wfpc2_pc_f336w_u4cn03,wfpc2,F336W,1998.164,100.0,256.303,0.849,17.878,0.2,22.33,1.05,True,
+V1,hst_7391_04_wfpc2_pc_f547m_u4cn04,wfpc2,F547M,1998.928,60.0,280.971,0.612,17.778,0.2,22.686,1.03,True,
+V1,hst_7391_04_wfpc2_pc_f336w_u4cn04,wfpc2,F336W,1998.928,100.0,263.948,0.709,17.846,0.2,22.526,1.05,True,
+V1,hst_8403_03_wfpc2_pc_f547m_u5gy03,wfpc2,F547M,1999.847,100.0,245.661,0.364,17.924,0.2,23.25,1.08,True,
+V1,hst_8403_03_wfpc2_pc_f336w_u5gy03,wfpc2,F336W,1999.847,100.0,246.097,0.785,17.922,0.2,22.415,1.04,True,
+V1,hst_8403_04_wfpc2_pc_f547m_u5gy04,wfpc2,F547M,2000.128,100.0,251.72,0.42,17.898,0.2,23.093,1.05,True,
+V1,hst_8403_04_wfpc2_pc_f336w_u5gy04,wfpc2,F336W,2000.128,100.0,241.634,0.904,17.942,0.2,22.262,1.03,True,
+V1,hst_8601_32_wfpc2_pc_f606w_u67232,wfpc2,F606W,2000.715,600.0,112.726,0.933,18.77,0.2,22.227,1.66,False,star overexposed in the core: magnitude is an upper limit on faintness
+V1,hst_8601_32_wfpc2_pc_f814w_u67232,wfpc2,F814W,2000.715,600.0,171.002,0.715,18.317,0.2,22.516,1.38,False,star overexposed in the core: magnitude is an upper limit on faintness
+V1,hst_8769_10_wfpc2_pc_f555w_u62z10,wfpc2,F555W,2000.946,6700.0,140.993,0.472,18.527,0.2,22.969,1.41,False,star overexposed in the core: magnitude is an upper limit on faintness
+V1,hst_8769_10_wfpc2_pc_f814w_u62z10,wfpc2,F814W,2000.946,4100.0,176.968,0.45,18.28,0.2,23.02,1.52,False,star overexposed in the core: magnitude is an upper limit on faintness
+V1,hst_8781_03_wfpc2_pc_f547m_u63u03,wfpc2,F547M,2001.037,100.0,249.916,0.461,17.906,0.2,22.994,1.06,True,
+V1,hst_8781_03_wfpc2_pc_f336w_u63u03,wfpc2,F336W,2001.037,100.0,252.51,0.956,17.894,0.2,22.202,1.08,True,
+V1,hst_8781_04_wfpc2_pc_f547m_u63u04,wfpc2,F547M,2001.319,100.0,246.067,0.409,17.922,0.2,23.124,1.07,True,
+V1,hst_8781_04_wfpc2_pc_f336w_u63u04,wfpc2,F336W,2001.319,100.0,242.05,0.773,17.94,0.2,22.432,1.03,True,
+V1,hst_10605_09_acs_wfc_f555w_j9cm09,acs,F555W,2006.858,4780.0,176.397,0.521,18.284,0.05,22.86,1.38,True,
+V1,hst_10605_09_acs_wfc_f814w_j9cm09,acs,F814W,2006.858,4780.0,176.075,0.295,18.286,0.05,23.477,1.47,True,
+V1,hst_13041_01_wfc3_uvis_f336w_ic0q01,uvis,F336W,2013.177,300.0,39.233,0.144,19.916,0.06,24.253,1.23,True,
+V1,hst_13041_01_wfc3_uvis_f438w_ic0q01,uvis,F438W,2013.177,210.0,32.3,0.158,20.127,0.06,24.155,1.24,True,
+V1,hst_13041_01_wfc3_uvis_f547m_ic0q01,uvis,F547M,2013.177,300.0,25.323,0.121,20.391,0.06,24.448,1.19,True,
+V1,hst_13041_01_wfc3_uvis_f656n_ic0q01,uvis,F656N,2013.177,720.0,247.04,10.374,17.918,0.08,19.613,1.39,True,
+V1,hst_13041_01_wfc3_uvis_f814w_ic0q01,uvis,F814W,2013.177,420.0,21.787,0.114,20.554,0.06,24.513,1.32,True,
+V1,hst_14149_21_wfc3_uvis_f814w_icuq21,uvis,F814W,2015.771,780.0,10.457,0.1,21.351,0.06,24.657,1.35,True,
+V1,hst_14149_21_wfc3_uvis_f555w_icuq21,uvis,F555W,2015.771,710.0,16.59,0.317,20.85,0.06,23.399,1.29,True,
+V1,hst_17151_10_wfc3_uvis_f275w_if0k10,uvis,F275W,2023.167,2819.0,0.189,0.055,,,25.311,1.18,False,"picture could not be lined up, not used"
+V1,hst_17151_10_wfc3_uvis_f336w_if0k10,uvis,F336W,2023.167,1350.0,20.383,0.122,20.627,0.06,24.436,1.19,True,
+V1,hst_17151_10_wfc3_uvis_f438w_if0k10,uvis,F438W,2023.167,1025.0,17.304,0.133,20.805,0.06,24.341,1.25,True,
+V1,hst_17151_12_wfc3_uvis_f275w_if0k12,uvis,F275W,2023.778,2819.0,19.162,0.102,20.694,0.06,24.628,1.22,True,
