@@ -1,0 +1,34 @@
+gaia_dr4_id,ra,dec,gaia_orbit_days,kind,note
+1432393793903358592,257.61261,56.04064,1387.42692,main six,dips at the line-up of the multi-year Gaia orbit
+1275104875980817664,228.93897,28.96439,1798.65353,main six,dips at the line-up of the multi-year Gaia orbit
+1533324941242906240,184.80631,40.74804,997.38681,main six,dips at the line-up of the multi-year Gaia orbit
+6632408349548676096,284.27362,-60.87617,1129.9001,main six,dips at the line-up of the multi-year Gaia orbit
+5846647965419749376,213.45141,-68.94479,587.81124,main six,dips at the line-up of the multi-year Gaia orbit
+5195319404772344320,131.09247,-82.09529,572.47954,main six,dips at the line-up of the multi-year Gaia orbit
+2268909730738369920,276.23467,75.27045,311.67681,known,"VSX eclipsing star BMAM-V732, 311.6 d"
+2261844509537632000,292.77886,70.28818,614.26608,known,already on a published list of predicted eclipses
+2149342548502408320,274.02546,55.81646,242.60618,known,already on a published list of predicted eclipses
+5247527893358806656,144.33292,-65.97741,511.31224,known,already on a published list of predicted eclipses
+6226425947423298432,228.57484,-25.9295,293.55426,known,in the tables of the Skydex entry gaia-dr4-astrometric-eclipses
+3432454437518768640,97.71318,26.85859,428.15996,known,"short-period dips, about 17.4 or 8.7 d; already audited on Skydex"
+6073111867126983040,188.39682,-57.13119,311.40835,known,"short-period dips, about 12.8 d; in Skydex tables"
+2103433814877155584,284.69313,40.49867,867.56009,known,known eclipsing pair KIC 5255552
+2951813035499892864,99.01569,-12.98337,695.55543,known,"VSX eclipsing star, 9.8 d"
+4892942986895012352,67.16534,-25.80881,793.15127,lead,"inner pair about 15.2 d inside a 793 d orbit; dip depth changes from 2.5% (sector 5) to 9% (31-32), 4% (98) and 2% (107-109): the pair may be tilting"
+3814319915382252672,171.37059,6.08557,1266.60249,lead,inner pair about 2.77 d
+5872703814031237760,225.2672,-66.19542,1214.15627,lead,inner pair about 28.5 d
+5139442876682125824,27.41399,-19.12916,454.74474,lead,inner pair about 11.7 or 5.9 d
+5361043741553793280,161.98529,-50.75597,938.37979,lead,"inner pair about 13.2 d, dips 4 to 10%"
+5190216502588253568,125.11517,-85.45149,650.10243,lead,inner pair about 6.7 d; named in the text of a Skydex entry
+2961508425949095552,77.9778,-23.18679,307.32281,lead,inner pair about 7.2 d
+2247173657168973824,308.67675,68.18424,502.85407,lead,inner pair about 17 d
+3030264942493363968,114.43842,-13.88487,1091.39726,lead,"dips seen, period not settled"
+5335867880238522368,173.93864,-60.31924,729.21175,lead,"dips seen, period not settled"
+6714769054734263936,290.07947,-39.53653,648.28355,lead,"dips seen, period not settled"
+5970655800276323456,251.68773,-39.89398,559.82885,lead,"dips seen, period not settled"
+3587339483724516480,177.78173,-10.85443,1126.81979,lead,"dips seen, period not settled"
+4281736632065018752,285.33493,5.30494,836.32632,unclear,"two dips, BTJD 2771.29 and 3500.67, off the Gaia line-up"
+3337255392187797760,81.04022,7.66251,944.8009,unclear,"two dips, BTJD 4015.77 and 4356.48"
+2042771658131836928,286.26142,31.4849,2203.60472,unclear,"two dips, BTJD 2788.28 and 3530.94"
+1974555551563141760,326.49296,46.12277,485.17612,unclear,"one dip, BTJD 3386.36; VSX lists a spinning spotted star"
+884950390408057600,106.88013,29.78227,2298.88234,ruled out,the dip comes from a neighbour 41 arcsec away
