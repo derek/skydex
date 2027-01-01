@@ -1,0 +1,48 @@
+name,decam_name,nsc_dr2_id,ra_deg,dec_deg,constellation,patch,counted,verdict,reason,first_seen,last_seen,nights_clearly_seen,days_covered,filters,brightest_mag,brightest_filter,strongest_change_sigma,other_year_nights_checked,other_year_nights_seen
+DGB05-001,DECam J013556.57-455907.1,168555_16408,23.985724,-45.985317,Phoenix,b76,yes,counted,passes every rule,2013-12-06,2014-01-21,5.0,45.9,grz,21.9,r,13.7,9.0,0.0
+DGB05-002,DECam J201507.92-623032.9,185757_11627,303.782982,-62.50913,Pavo,b7,yes,counted,passes every rule,2017-09-08,2017-10-15,8.0,37.0,griz,19.91,z,8.3,7.0,0.0
+DGB05-003,DECam J201351.27-623454.1,185757_2985,303.463627,-62.581701,Pavo,b7,yes,counted,passes every rule,2014-07-07,2014-07-19,2.0,12.2,griz,19.96,r,10.6,9.0,0.0
+DGB05-004,DECam J020429.45-322135.3,150828_8275,31.122726,-32.359817,Fornax,b40,yes,counted,passes every rule,2017-10-26,2018-02-04,4.0,100.7,griz,21.02,i,21.8,11.0,0.0
+DGB05-005,DECam J030354.39-591637.5,182706_9041,45.976622,-59.277081,Horologium,b14,yes,counted,passes every rule,2016-11-04,2016-12-04,2.0,29.9,gri,21.87,i,14.0,11.0,0.0
+DGB05-006,DECam J014558.06-151836.1,124198_2221,26.491934,-15.310033,Cetus,b31,yes,counted,passes every rule,2014-12-01,2015-01-12,4.0,41.9,riz,21.04,i,20.0,11.0,0.0
+DGB05-007,DECam J035159.00-142442.9,122706_7836,57.995815,-14.411923,Eridanus,b34,yes,counted,passes every rule,2015-11-08,2015-12-21,4.0,42.7,griz,21.62,z,10.2,9.0,0.0
+DGB05-008,DECam J014612.59-152306.1,124198_7365,26.552441,-15.385023,Cetus,b31,yes,counted,passes every rule,2017-12-07,2017-12-24,4.0,17.0,griz,21.14,g,7.8,13.0,0.0
+DGB05-009,DECam J005515.26-330617.6,151828_11117,13.813575,-33.104899,Sculptor,b94,yes,counted,passes every rule,2016-11-23,2016-12-19,3.0,25.9,gri,21.75,g,2.4,11.0,0.0
+DGB05-010,DECam J021208.35-640150.1,186693_8260,33.034772,-64.030591,Hydrus,b49,yes,counted,passes every rule,2016-09-25,2017-01-07,4.0,103.9,griz,21.38,z,3.0,11.0,0.0
+DGB05-011,DECam J051921.95-332625.3,152433_7376,79.841452,-33.440351,Columba,b64,yes,counted,passes every rule,2015-01-30,2015-02-13,4.0,14.0,griz,21.8,z,0.0,12.0,0.0
+DGB05-012,DECam J005303.25-322852.3,150803_8166,13.263561,-32.481199,Sculptor,b94,yes,counted,passes every rule,2017-09-25,2017-11-20,4.0,56.0,griz,22.24,z,1.2,10.0,0.0
+DGB05-013,DECam J051832.72-330233.7,151921_10138,79.636352,-33.042681,Columba,b64,yes,counted,passes every rule,2015-11-22,2015-12-01,2.0,9.0,giz,21.73,i,9.5,13.0,0.0
+DGB05-014,DECam J011256.96-452324.8,168072_2399,18.237317,-45.390215,Phoenix,b78,yes,counted,passes every rule,2013-10-03,2013-10-12,2.0,8.9,gr,22.59,r,9.1,13.0,0.0
+,DECam J020831.41-322617.8,150830_7170,32.130866,-32.438271,Fornax,b40,no,possible,"two nights only, in different filters, so no change can be measured in one filter; beside a galaxy at redshift 0.1006 (NED)",2017-10-26,2017-12-07,2.0,41.9,gz,19.77,g,0.0,11.0,0.0
+,DECam J000021.33-395601.4,161024_7792,0.088879,-39.933719,Phoenix,b67,no,possible,three nights over 9 days (rule: 10) and a 4.2 sigma change (rule: 5),2017-10-12,2017-10-21,3.0,9.1,gri,21.82,i,4.2,15.0,0.0
+,DECam J201914.58-503929.5,174703_7665,304.81075,-50.658183,Telescopium,b108,no,possible,only the r filter is above 5 sigma (rule: two filters),2013-09-03,2013-09-28,3.0,25.9,r,22.45,r,3.2,11.0,0.0
+,DECam J035100.53-133332.2,121170_4424,57.752225,-13.558944,Eridanus,b34,no,possible,"passes the numbers, but CatWISE lists a fast-moving infrared source at the spot (1.87 arcsec a year)",2014-09-04,2014-09-30,4.0,25.9,ri,22.56,r,3.1,13.0,0.0
+,DECam J021053.32-460125.0,169038_11513,32.722162,-46.023617,Phoenix,b47,no,possible,only the i filter is above 5 sigma (rule: two filters),2017-01-05,2017-01-19,4.0,14.0,i,21.74,i,8.0,13.0,0.0
+,DECam J015604.48-222408.1,135465_12050,29.018648,-22.402244,Cetus,b89,no,possible,"two nights three days apart, no change measured",2016-10-02,2016-10-05,2.0,2.9,ri,21.65,r,0.0,14.0,0.0
+,DECam J203010.37-571627.5,181244_12993,307.543217,-57.274307,Indus,b13,no,possible,one visit only (two consecutive nights),2016-09-21,2016-09-22,1.0,0.1,gri,21.07,r,0.0,9.0,0.0
+,DECam J232452.25-381809.9,159476_5565,351.21769,-38.302762,Grus,b109,no,possible,no photos from other years to subtract the galaxy with,,,,,,,,,3.0,3.0
+,DECam J013920.39-461930.4,169028_9071,24.834951,-46.325108,Phoenix,b76,no,possible,already listed as possible in DGB01 and DGB02 (8-H); no usable photos of its own days here,,,,,,,,,11.0,0.0
+,DECam J203239.46-565836.8,180892_12832,308.164425,-56.976885,Indus,b13,no,known,"SN 2016ggp, type Ia (Transient Name Server)",2016-09-21,2016-09-22,1.0,0.1,gri,17.8,r,0.0,11.0,0.0
+,DECam J030627.03-591138.5,182371_9445,46.61261,-59.194033,Horologium,b14,no,known,already DGB02-036,,,,,,,,,,
+,DECam J201234.07-625436.2,185757_9943,303.141974,-62.91005,Pavo,b7,no,ruled out,camera edge,,,,,,,,,10.0,0.0
+,DECam J020956.77-464222.6,169969_12732,32.486553,-46.706282,Phoenix,b47,no,ruled out,misplaced photos; absent the night before and after,,,,,,,,,11.0,0.0
+,DECam J020718.45-465933.3,169968_7549,31.826894,-46.992573,Phoenix,b47,no,ruled out,nothing there in the photos,,,,,,,,,11.0,0.0
+,DECam J030956.35-590542.8,182372_7769,47.484773,-59.095217,Horologium,b14,no,ruled out,nothing there in the photos,,,,,,,,,9.0,0.0
+,DECam J210717.79-420509.7,164034_13238,316.824138,-42.086039,Microscopium,main,no,ruled out,bright in z on two nights of October 2014 but absent on two nights between them,2014-10-26,2014-10-26,1.0,0.0,z,20.43,z,20.6,8.0,0.0
+,DECam J021125.47-644150.4,186973_11475,32.856131,-64.69732,Hydrus,b49,no,ruled out,nothing there in the photos,,,,,,,,,13.0,0.0
+,DECam J015637.83-221028.6,134953_14469,29.157605,-22.17462,Cetus,b89,no,ruled out,nothing there in the photos,,,,,,,,,12.0,0.0
+,DECam J021119.10-640135.3,186693_11777,32.829602,-64.026465,Hydrus,b49,no,ruled out,nothing there in the photos,,,,,,,,,11.0,0.0
+,DECam J225639.28-643809.0,187211_13376,344.163651,-64.635847,Tucana,b92,no,ruled out,nothing there in the photos,,,,,,,,,13.0,0.0
+,DECam J225259.34-644510.9,187483_13627,343.247254,-64.753029,Tucana,b92,no,ruled out,nothing there in the photos,,,,,,,,,12.0,0.0
+,DECam J225011.49-644800.7,187210_13141,342.547876,-64.800197,Tucana,b92,no,ruled out,nothing there in the photos,,,,,,,,,10.0,0.0
+,DECam J021028.63-462626.8,169038_10121,32.619305,-46.440772,Phoenix,b47,no,not measurable,too few usable photos,,,,,,,,,,
+,DECam J011535.14-453150.0,168548_1546,18.896418,-45.530559,Phoenix,b78,no,not measurable,bad camera columns at the spot,,,,,,,,,,
+,DECam J011527.49-453154.2,168548_8117,18.864561,-45.531712,Phoenix,b78,no,not measurable,bad camera columns at the spot,,,,,,,,,,
+,DECam J030149.26-132744.3,120640_7135,45.455244,-13.462314,Eridanus,b111,no,ruled out,"a steady faint galaxy, no brighter than in other years",,,,,,,,,11.0,0.0
+,DECam J030137.36-132733.8,120640_7311,45.405661,-13.459384,Eridanus,b111,no,ruled out,"a steady faint galaxy, no brighter than in other years",,,,,,,,,11.0,0.0
+,DECam J030145.40-133916.5,121664_8107,45.439166,-13.654585,Eridanus,b111,no,ruled out,"a steady faint galaxy, no brighter than in other years",,,,,,,,,13.0,0.0
+,DECam J030427.87-135205.2,121665_9622,46.116119,-13.868103,Eridanus,b111,no,ruled out,"a steady faint galaxy, no brighter than in other years",,,,,,,,,12.0,0.0
+,DECam J030236.80-135153.3,121664_7388,45.653331,-13.864807,Eridanus,b111,no,ruled out,nothing extra there in the photos; beside a galaxy,,,,,,,,,11.0,0.0
+,DECam J011440.36-364005.6,156442_8164,18.66818,-36.668235,Sculptor,b55,no,ruled out,nothing extra there in the photos; on a galaxy,,,,,,,,,12.0,0.0
+,DECam J030419.36-134300.5,121665_8363,46.080668,-13.716801,Eridanus,b111,no,ruled out,nothing extra there in the photos; beside a galaxy,,,,,,,,,12.0,0.0
+,DECam J030337.10-134815.0,121665_8093,45.904564,-13.804179,Eridanus,b111,no,ruled out,nothing there in the photos,,,,,,,,,12.0,0.0

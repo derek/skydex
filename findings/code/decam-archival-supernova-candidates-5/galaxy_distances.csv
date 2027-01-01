@@ -1,0 +1,6 @@
+name,nsc_dr2_id,galaxy_offset_arcsec,galaxy_r_mag,spherex_redshift,spherex_range_95,spherex_verdict,redshift_used,source
+DGB05-006,124198_2221,2.42,19.84,0.30,0.11 to 0.47,"not clear: too faint, readings disagree",,
+DGB05-008,124198_7365,2.9,19.95,0.29,0.20 to 0.37,not clear: too faint,,
+DGB05-011,152433_7376,3.61,18.7,0.01,0.01 to 0.06,clear,0.01,SPHEREx
+DGB05-012,150803_8166,2.65,20.31,0.25,0.19 to 0.77,"not clear: too faint, range too wide",,
+DGB05-014,168072_2399,3.0,20.25,0.46,0.38 to 0.47,not clear: two readings disagree,,
