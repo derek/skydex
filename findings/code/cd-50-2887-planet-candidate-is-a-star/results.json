@@ -1,0 +1,11 @@
+{
+ "eccentricity": 0.14217,
+ "inclination_deg": 89.6223,
+ "speed_swing_km_s": 7.15535,
+ "size_ratio": 0.18786,
+ "brightness_per_area_ratio": 0.06224,
+ "assumed_big_star_mass": 0.745,
+ "small_star_mass": 0.11184,
+ "big_star_radius": 0.7462,
+ "small_star_radius": 0.14018
+}
