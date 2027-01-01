@@ -2,7 +2,7 @@
 id: hd-87416-periastron-eclipses
 name: HD 87416
 short_description: "A bright, very stretched double star eclipses for 3.5 hours each time its two stars pass closest"
-claim: "HD 87416 (TIC 309025566, V = 7.3) is a known quadruple whose inner pair Aa,Ab has a published 44.5 d double-lined orbit with eccentricity 0.83 (Tokovinin 2020). TESS shows that the pair eclipses at every closest approach it covered: 15.7% of the system's light for 3.5 h in sectors 9, 35, 62 and 110. The eclipses come 2.5 min from the time forecast by the speeds alone and give masses of 1.385 and 1.128 Suns and radii of about 1.49 and 1.14 Suns. We found no earlier report of eclipses."
+claim: "HD 87416 (TIC 309025566, V = 7.3) is a known quadruple whose inner pair Aa,Ab has a published 44.5 d double-lined orbit with eccentricity 0.83 (Tokovinin 2020). TESS shows that the pair eclipses at every closest approach it covered: 15.7% of the system's light for 3.5 h in sectors 9, 35, 62 and 110. The eclipses come 2.5 min from the time forecast by the speeds alone and give masses of 1.385 and 1.128 Suns and radii of about 1.49 and 1.14 Suns. We found no earlier published period, depth or fit. The live TESS eclipsing-binary database holds a blank, unconfirmed row for the star."
 claim_type: archival candidate
 kind: eclipsing-binary
 uat:
@@ -94,7 +94,7 @@ known_check:
   - "Tokovinin 2020 and Tokovinin 2023 (arXiv 2304.01861), which give the orbits"
   - "1,012 files from 134 Zenodo records on TESS and Gaia DR4 binaries"
   - "Skydex, by HD, HIP, TIC and Gaia number"
-  result: "The quadruple and all its orbits are known. We found no report that Aa,Ab eclipses. Not checked: NASA ADS full text, and 78 Zenodo files over 15 MB."
+  result: "The quadruple and all its orbits are known. The live TESS eclipsing-binary database (tessebs.villanova.edu) has a row for the star with no period, no epoch and the note that it is not in the catalog, so somebody flagged its light before us. We found no published report that Aa,Ab eclipses. Not checked: NASA ADS full text, and 78 Zenodo files over 15 MB."
 reported_to: "not yet"
 viewer_data:
   plot:
@@ -150,7 +150,7 @@ We searched sector 110 for stars with a single dip, then pulled every TESS secto
 | Light expected from the sizes | 3.6 Suns; distance and brightness give 3.5 |
 
 ## Discussion
-- **What is new** is the eclipse, and with it the tilt, true masses and sizes. The stars, the orbit and the quadruple were known.
+- **What is new** is the measured eclipse, and with it the tilt, true masses and sizes. Someone had already flagged the star: the live TESS eclipsing-binary database has an empty, unconfirmed row for it. The stars, the orbit and the quadruple were known.
 - **Weakest number:** how the summed radius splits between the two stars. It leans on a light share taken from the strength of the spectral lines. Holding the orbit's shape fixed, as `analysis.py` does, gives 1.50 and 1.12; letting it vary gives the values quoted.
 - **Not explained:** the sector 89 full-frame light shows a deeper dip (27%). The star saturates TESS, so that light curve's aperture is a likely cause.
 - **No independent telescope yet:** neither Hipparcos nor Gaia looked during an eclipse.
