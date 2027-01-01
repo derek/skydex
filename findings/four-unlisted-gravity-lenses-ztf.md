@@ -1,9 +1,9 @@
 ---
 id: four-unlisted-gravity-lenses-ztf
-name: "AT 2025mmn and three more unlisted lens candidates"
+name: "AT 2025mmn and three more lens candidates from ZTF"
 batch_count: 4
-short_description: "Four stars that flared once, as if unseen objects passed in front and magnified them; on no lens list"
-claim: "Candidate gravitational microlensing events, four of them, all in the Transient Name Server as type unknown and on none of the lens lists we checked. AT 2025mmn = ZTF25aanzxdg = Gaia DR4 4149050321968631424 (7 times brighter on 4 September 2025, crossing time 99 days), AT 2025vjk = ZTF25abcwzci = Gaia DR4 4078221191620409216 (12 times, 28 August 2025, 21 days), AT 2021abhy = ZTF21achpmif = Gaia DR4 4202626774775488000 (roughly 50 to 100 times, 15 October 2021, about 55 to 95 days) and AT 2021lhv = ZTF21aazezpu = Gaia DR4 4115924991509047936 (roughly 50 to 85 times, 5 May 2021, about 25 to 40 days). A single lens beats a free lopsided bump by 52 to 244 in misfit with one parameter fewer. SPHEREx saw both 2025 stars change by the same factor in all infrared bands. Not confirmed; no spectra."
+short_description: "Four stars that flared once, as if unseen objects passed in front and magnified them; one was already reported"
+claim: "Candidate gravitational microlensing events, four of them, all in the Transient Name Server as type unknown. The KATS survey had already reported AT 2025vjk as a lens candidate (KATS25Q005, 22 August 2025); the other three are on none of the lens lists we checked. AT 2025mmn = ZTF25aanzxdg = Gaia DR4 4149050321968631424 (7 times brighter on 4 September 2025, crossing time 99 days), AT 2025vjk = ZTF25abcwzci = Gaia DR4 4078221191620409216 (12 times, 28 August 2025, 21 days), AT 2021abhy = ZTF21achpmif = Gaia DR4 4202626774775488000 (roughly 50 to 100 times, 15 October 2021, about 55 to 95 days) and AT 2021lhv = ZTF21aazezpu = Gaia DR4 4115924991509047936 (roughly 50 to 85 times, 5 May 2021, about 25 to 40 days). A single lens beats a free lopsided bump by 52 to 244 in misfit with one parameter fewer. SPHEREx saw both 2025 stars change by the same factor in all infrared bands. Not confirmed; no spectra."
 claim_type: "candidate, archival photometry search"
 status: candidate
 kind: microlensing-candidate
@@ -116,6 +116,8 @@ reproduce:
   repo: null
   data_inputs: "ZTF DR24 light curves (IRSA public bucket); ZTF alerts through ALeRCE; SPHEREx spectral images (IRSA); 2MASS; Gaia DR4"
 links:
+  - label: "KATS25Q005 = AT 2025vjk, the KATS report"
+    url: "https://xjltp.china-vo.org/kats25q005.html"
   - label: "Star Hunter report 237, with pictures and tables"
     url: "https://starhunter.fun/result/237"
   - label: "Lensing events in five years of ZTF (Zhai et al. 2025)"
@@ -123,7 +125,7 @@ links:
 credit:
   observed_by: "ZTF; ATLAS; SPHEREx (NASA/JPL-Caltech); Gaia (ESA, DPAC); 2MASS; Pan-STARRS"
   measured_by: "ZTF DR24 and ZTF alerts; Derek Gathright with Claude (search, fits and SPHEREx brightness)"
-  found_by: "The flares were first reported by ZTF and ATLAS. Fink and ALeRCE software tagged AT 2025mmn as a possible lens, and Fink also AT 2025vjk. Derek Gathright (@derek), with Claude (Anthropic), fitted and tested them in a Star Hunter darklens hunt"
+  found_by: "The flares were first reported by ZTF and ATLAS. Fink and ALeRCE software tagged AT 2025mmn as a possible lens, and Fink also AT 2025vjk. The KATS team (Xingming Observatory) found AT 2025vjk and reported it as a lens candidate, KATS25Q005, on 22 August 2025. Derek Gathright (@derek), with Claude (Anthropic), fitted and tested them in a Star Hunter darklens hunt"
 data:
   survey: "ZTF, SPHEREx, Gaia, 2MASS"
   release: "ZTF DR24 and alerts to 2026; SPHEREx quick release; Gaia DR4"
@@ -136,13 +138,14 @@ known_check:
     - "Lens lists: Gaia DR4 lensing table, Gaia alerts, OGLE and KMTNet event lists that were open, Zhai et al. 2025, Medford et al. 2023, Rodriguez et al. 2022: none has them"
     - "SIMBAD and VSX (mirrors): not listed"
     - "Skydex: every finding searched by Gaia number, name and position. The 344-million-star ZTF plane sweep covers the band inside 7.27 degrees, which this search left out"
+    - "KATS survey site (added 2027-01-01): AT 2025vjk is listed there as a lens candidate, KATS25Q005; the other three are not"
     - "Zenodo and web searches: nothing found"
-  result: "The flares are catalogued as unknown transients. No report naming or testing them as lenses was found, beyond the automatic broker tags."
+  result: "AT 2025vjk was already reported as a lens candidate by KATS. For the other three, no report naming or testing them as lenses was found, beyond the automatic broker tags."
 reported_to: "Star Hunter report 237 (https://starhunter.fun/result/237); no astronomical authority yet"
 ---
 
 ## Plain-language summary
-When an unseen object passes almost exactly in front of a distant star, its gravity works like a magnifying glass. The star brightens smoothly, once, by the same factor in every colour, then goes back to normal. We found four flares that look like this. Each was already logged by sky surveys, but only as an unknown light. Two rose so far that a star too faint for most telescopes became about 50 times brighter for a few days.
+When an unseen object passes almost exactly in front of a distant star, its gravity works like a magnifying glass. The star brightens smoothly, once, by the same factor in every colour, then goes back to normal. We found four flares that look like this. Each was already logged by sky surveys. One, AT 2025vjk, had been reported as a likely lens by the KATS survey; the others were logged only as unknown lights. Two rose so far that a star too faint for most telescopes became about 50 times brighter for a few days.
 
 ## Introduction
 Lens hunters mostly watch the crowded centre of the Milky Way. Lenses farther out are rarer and easier to miss. We searched ZTF's newest public release there.
