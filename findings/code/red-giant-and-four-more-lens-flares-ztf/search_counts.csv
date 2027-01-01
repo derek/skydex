@@ -1,0 +1,15 @@
+step,count
+Rubin objects looked at near the Milky Way,27354
+Rubin objects looked at in the deep fields,14173
+convincing lenses among the Rubin objects,0
+ZTF alert objects first seen or active since mid 2025,73182
+ZTF objects with one single flare,11485
+flares given the lens against bump test (rest had too few nights),11460
+of those left out of our tables because they match event lists that are not public yet,3
+flares with a type (exploding stars and outbursts) used as the control with a fair fit (misfit under 3 per point and 12 nights or more),289
+of those where a lens wins by more than 6,2
+of those where a lens wins by more than 10,1
+untyped flares where a lens wins by more than 6 with a fair fit (all looked at by eye),60
+strong flares kept,5
+weaker flares kept,5
+flares already reported as lenses by the KATS survey and found again here,4

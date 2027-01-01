@@ -1,0 +1,5 @@
+model,gain_in_misfit_over_plain_lens,same_gain_reached_in_24_fake_flares,reading
+plain lens (point star and still Earth),0,,misfit 192.5 for 156 nights
+free lopsided bump,-37.0,,a lens is better
+lens with the star's disc seen (disc radius 0.30 Einstein radii),26,largest gain in the fakes was 22,a hint only
+lens with the Earth's motion,37,3 to 4 of 24,not significant
