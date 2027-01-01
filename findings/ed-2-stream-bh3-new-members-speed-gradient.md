@@ -37,8 +37,8 @@ summary_rows:
   value: "median [Fe/H] -2.29"
   dim: "without choosing on iron; neighbours in speed -1.72"
 - label: Gaia BH3
-  value: "within 3, 10 and 12 km/s of the model"
-  dim: "outward, around and up, at the black hole's place"
+  value: "1.6 km/s from the stream's speed at its own place"
+  dim: "and 6 +- 8 pc from the middle of the stream's thin sheet"
 reproduce:
   command: python3 findings/code/ed-2-stream-bh3-new-members-speed-gradient/recount.py
   files:
@@ -50,6 +50,8 @@ reproduce:
     label: DESI stars on the stream, and the comparison stars
   - path: findings/code/ed-2-stream-bh3-new-members-speed-gradient/sdss.csv
     label: SDSS stars for the real and the altered models
+  - path: findings/code/ed-2-stream-bh3-new-members-speed-gradient/near-sun.csv
+    label: Stream stars within 2 kpc in Gaia DR4, with their height from the sheet
   - path: findings/code/ed-2-stream-bh3-new-members-speed-gradient/README.md
     label: Columns and the speed model
   repo: null
@@ -128,6 +130,21 @@ No astronomer has checked this result.
 | Along the Galaxy's spin | **-6.3 +- 0.5** | +5.1 +- 1.2 | +3.8 +- 0.8 |
 | Away from the disc | +6.2 +- 1.5 | +11.2 +- 2.3 | +1.3 +- 1.3 |
 | Toward the Galaxy's centre | +2.1 +- 2.8 | -15.1 +- 2.6 | -2.8 +- 1.4 |
+
+## Near the Sun and the black hole (Gaia DR4)
+
+Balbinot and others (2023) showed that the stream looks like a pancake here. Gaia DR4 shows that the black hole lies on it.
+
+| Test | Result |
+|---|---|
+| Stars with measured speeds within 2 kpc | 64 besides Gaia BH3; 0 in three mirrored models |
+| Gaia BH3 against the stream's speed at its place | 1.6 km/s apart, about the size of the error |
+| Sheet fitted to 43 of these stars, without BH3 | half lie within 51 pc; BH3 is 6 +- 8 pc from its middle |
+| Stars picked without any measured speed | 51 of 82 within 100 pc of the sheet; ordinary fast stars, 17% |
+
+About a quarter of the stars picked without a speed are chance matches.
+
+Sixteen more of these stars have orbits in Gaia DR4. Gaia's upper limits for their partners stay at or below 1.6 Suns, so none looks like a second black hole.
 
 ## Methods
 

@@ -10,4 +10,6 @@
 
 **speeds-chart.csv**: the chart. Outward speeds corrected to x = -8.1, z = 1.5.
 
+**near-sun.csv**: Gaia DR4 stars near the Sun on the stream's speed model. `speed_kms`: measured line-of-sight speed, empty when there is none. `v_out`, `v_spin`, `v_up`: speeds in the Milky Way's frame (km/s). `from_sheet_pc`: height from the flat sheet fitted to the stars with measured speeds within 1 kpc. `kind`: how the star was picked. Gaia BH3 is source 4318465066420528000.
+
 Run `python3 recount.py`.
