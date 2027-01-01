@@ -1,0 +1,77 @@
+{
+ "sectors": [
+  9,
+  35,
+  62,
+  110
+ ],
+ "middles_btjd": [
+  1564.54788,
+  2276.80869,
+  2989.0696,
+  4369.07537
+ ],
+ "middle_errors_min": [
+  0.02,
+  0.02,
+  0.02,
+  0.02
+ ],
+ "period_d": [
+  44.51631,
+  2.5e-06
+ ],
+ "t0_btjd": [
+  1876.16196,
+  7.5e-05
+ ],
+ "clock_residuals_min": [
+  0.13,
+  -0.09,
+  -0.14,
+  0.1
+ ],
+ "forecast_from_speeds_btjd": [
+  1876.1602,
+  0.001
+ ],
+ "eclipse_minus_forecast_min": 2.5,
+ "chance_of_match_at_random": 7.8e-05,
+ "depth_pct": 15.72,
+ "duration_h": 3.54,
+ "rms_ppm": 286,
+ "red_noise_factor": 1.17,
+ "inclination_deg": [
+  85.49,
+  0.09
+ ],
+ "light_share_star1": [
+  0.385,
+  0.004
+ ],
+ "a_rsun": [
+  71.8418,
+  0.1456
+ ],
+ "m1_msun": [
+  1.3837,
+  0.0097
+ ],
+ "m2_msun": [
+  1.1269,
+  0.0058
+ ],
+ "r1_rsun": [
+  1.504,
+  0.0108
+ ],
+ "r2_rsun": [
+  1.1177,
+  0.0163
+ ],
+ "r_sum_rsun": [
+  2.6217,
+  0.0093
+ ],
+ "closest_gap_at_other_crossing_rsun": 10.3
+}
