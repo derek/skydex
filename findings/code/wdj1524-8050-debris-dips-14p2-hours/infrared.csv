@@ -1,0 +1,10 @@
+source,wavelength_um,flux_uJy,error_uJy
+Pan-STARRS DR2 g,0.481,165.1,2.6
+Pan-STARRS DR2 r,0.617,148.0,0.8
+Pan-STARRS DR2 i,0.752,116.3,2.0
+Pan-STARRS DR2 z,0.866,106.0,2.0
+Pan-STARRS DR2 y,0.962,88.7,4.2
+CatWISE2020 W1,3.353,41.1,1.8
+CatWISE2020 W2,4.603,32.7,2.7
+Legacy Surveys DR9 forced W1,3.353,36.0,1.4
+Legacy Surveys DR9 forced W2,4.603,30.4,2.5
