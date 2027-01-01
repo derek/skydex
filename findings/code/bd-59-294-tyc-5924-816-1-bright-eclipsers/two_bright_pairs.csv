@@ -1,0 +1,3 @@
+star,tic,gaia_dr4,ra,dec,g_mag,distance_pc,period_days,eccentricity,tilt_deg,mass1_suns,mass2_suns,mass_error,width_sum_suns,width_sum_error,radius1_suns,radius2_suns,radius_split_error,separation_suns,tess_dips,gaia_visits_in_eclipse
+BD+59 294,390341749,509600863276267392,24.56418,60.15003,10.08,314,34.62131,0.613,89.9,1.5,1.48,0.07,3.13,0.06,1.58,1.55,0.05,64.3,4,4
+TYC 5924-816-1,420963339,2968137072322637184,82.12224,-20.48213,10.97,533,40.44753,0.337,88.4,1.28,1.21,0.08,3.87,0.1,2.2,1.6,0.4,67.2,11,7

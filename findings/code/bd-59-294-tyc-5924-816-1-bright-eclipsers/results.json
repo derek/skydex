@@ -1,0 +1,76 @@
+{
+ "bd59294": {
+  "period_days": 34.62131,
+  "eccentricity": 0.6121,
+  "tilt_deg": 89.91,
+  "mass1_suns": 1.499,
+  "mass2_suns": 1.484,
+  "radius1_suns": 1.62,
+  "radius2_suns": 1.51,
+  "width_sum_suns": 3.13,
+  "gaia_visits_in_eclipse": [
+   [
+    0.963,
+    0.958
+   ],
+   [
+    0.695,
+    0.688
+   ],
+   [
+    0.611,
+    0.601
+   ],
+   [
+    0.56,
+    0.564
+   ]
+  ],
+  "gaia_visits_outside": 163,
+  "outside_and_3_percent_low": 0
+ },
+ "tyc5924": {
+  "period_days": 40.44753,
+  "eccentricity": 0.3366,
+  "tilt_deg": 88.43,
+  "mass1_suns": 1.284,
+  "mass2_suns": 1.206,
+  "radius1_suns": 2.27,
+  "radius2_suns": 1.59,
+  "width_sum_suns": 3.86,
+  "gaia_visits_in_eclipse": [
+   [
+    0.94,
+    0.941
+   ],
+   [
+    0.94,
+    0.941
+   ],
+   [
+    0.697,
+    0.701
+   ],
+   [
+    0.73,
+    0.736
+   ],
+   [
+    0.991,
+    0.991
+   ],
+   [
+    0.898,
+    0.889
+   ],
+   [
+    0.898,
+    0.896
+   ]
+  ],
+  "gaia_visits_outside": 180,
+  "outside_and_3_percent_low": 1,
+  "asas_match_on_time": 13.5,
+  "asas_best_match_at_other_shifts": 5.7
+ }
+}
