@@ -1,0 +1,77 @@
+spectrum,wavelength,flux,error
+"DESI, June 2021",3896.6,0.8690,0.0687
+"DESI, June 2021",3899.8,0.9932,0.0674
+"DESI, June 2021",3903.1,1.0358,0.0673
+"DESI, June 2021",3906.2,1.0020,0.0673
+"DESI, June 2021",3909.4,1.0463,0.0681
+"DESI, June 2021",3912.6,0.8885,0.0678
+"DESI, June 2021",3915.0,1.1018,0.0992
+"DESI, June 2021",3917.4,0.9223,0.0637
+"DESI, June 2021",3920.6,1.0386,0.0632
+"DESI, June 2021",3923.8,0.8707,0.0595
+"DESI, June 2021",3927.0,1.0328,0.0584
+"DESI, June 2021",3930.2,0.9657,0.0557
+"DESI, June 2021",3933.5,0.5134,0.0496
+"DESI, June 2021",3936.6,0.8246,0.0533
+"DESI, June 2021",3939.0,0.9916,0.0815
+"DESI, June 2021",3941.4,1.0371,0.0599
+"DESI, June 2021",3944.6,0.8808,0.0557
+"DESI, June 2021",3947.8,1.1347,0.0610
+"DESI, June 2021",3951.0,1.0651,0.0626
+"DESI, June 2021",3954.2,1.0764,0.0611
+"DESI, June 2021",3957.4,1.0564,0.0602
+"DESI, June 2021",3960.7,0.8038,0.0562
+"DESI, June 2021",3963.0,0.8792,0.0793
+"DESI, June 2021",3965.4,1.0067,0.0568
+"DESI, June 2021",3968.6,0.6619,0.0511
+"DESI, June 2021",3971.8,0.9128,0.0522
+"DESI, June 2021",3975.0,1.0802,0.0561
+"DESI, June 2021",3978.2,0.8941,0.0556
+"DESI, June 2021",3981.4,1.0298,0.0593
+"DESI, June 2021",3984.6,1.0244,0.0574
+"DESI, June 2021",3987.0,1.0946,0.0865
+"DESI, June 2021",3989.4,0.9489,0.0577
+"DESI, June 2021",3992.6,1.1033,0.0596
+"DESI, June 2021",3995.8,1.0066,0.0606
+"DESI, June 2021",3999.0,1.0645,0.0573
+"DESI, June 2021",4002.2,0.9588,0.0591
+"DESI, June 2021",4005.5,0.9450,0.0580
+"DESI, June 2021",4008.6,1.0465,0.0556
+"March 2011 and April 2012, averaged (raised by 0.6)",3896.5,1.6832,0.0753
+"March 2011 and April 2012, averaged (raised by 0.6)",3899.5,1.5888,0.0751
+"March 2011 and April 2012, averaged (raised by 0.6)",3902.5,1.5191,0.0761
+"March 2011 and April 2012, averaged (raised by 0.6)",3905.5,1.5839,0.0745
+"March 2011 and April 2012, averaged (raised by 0.6)",3908.5,1.6007,0.0755
+"March 2011 and April 2012, averaged (raised by 0.6)",3911.5,1.5811,0.0756
+"March 2011 and April 2012, averaged (raised by 0.6)",3914.5,1.5916,0.0591
+"March 2011 and April 2012, averaged (raised by 0.6)",3917.5,1.5368,0.0753
+"March 2011 and April 2012, averaged (raised by 0.6)",3920.5,1.5841,0.0758
+"March 2011 and April 2012, averaged (raised by 0.6)",3923.5,1.6708,0.0762
+"March 2011 and April 2012, averaged (raised by 0.6)",3926.5,1.5973,0.0751
+"March 2011 and April 2012, averaged (raised by 0.6)",3929.5,1.4513,0.0647
+"March 2011 and April 2012, averaged (raised by 0.6)",3932.5,1.3180,0.0744
+"March 2011 and April 2012, averaged (raised by 0.6)",3935.5,1.4034,0.0741
+"March 2011 and April 2012, averaged (raised by 0.6)",3938.5,1.4679,0.0737
+"March 2011 and April 2012, averaged (raised by 0.6)",3941.5,1.5468,0.0727
+"March 2011 and April 2012, averaged (raised by 0.6)",3944.5,1.5266,0.0730
+"March 2011 and April 2012, averaged (raised by 0.6)",3947.5,1.6667,0.0684
+"March 2011 and April 2012, averaged (raised by 0.6)",3950.5,1.6644,0.0542
+"March 2011 and April 2012, averaged (raised by 0.6)",3953.5,1.7135,0.0682
+"March 2011 and April 2012, averaged (raised by 0.6)",3956.5,1.5438,0.0678
+"March 2011 and April 2012, averaged (raised by 0.6)",3959.5,1.4750,0.0643
+"March 2011 and April 2012, averaged (raised by 0.6)",3962.5,1.5125,0.0659
+"March 2011 and April 2012, averaged (raised by 0.6)",3965.5,1.4257,0.0584
+"March 2011 and April 2012, averaged (raised by 0.6)",3968.5,1.4686,0.0665
+"March 2011 and April 2012, averaged (raised by 0.6)",3971.5,1.5059,0.0662
+"March 2011 and April 2012, averaged (raised by 0.6)",3974.5,1.5211,0.0653
+"March 2011 and April 2012, averaged (raised by 0.6)",3977.5,1.5876,0.0638
+"March 2011 and April 2012, averaged (raised by 0.6)",3980.5,1.5043,0.0637
+"March 2011 and April 2012, averaged (raised by 0.6)",3983.5,1.6231,0.0495
+"March 2011 and April 2012, averaged (raised by 0.6)",3986.5,1.6500,0.0647
+"March 2011 and April 2012, averaged (raised by 0.6)",3989.5,1.5461,0.0636
+"March 2011 and April 2012, averaged (raised by 0.6)",3992.5,1.6074,0.0633
+"March 2011 and April 2012, averaged (raised by 0.6)",3995.5,1.4967,0.0638
+"March 2011 and April 2012, averaged (raised by 0.6)",3998.5,1.5074,0.0639
+"March 2011 and April 2012, averaged (raised by 0.6)",4001.5,1.6575,0.0584
+"March 2011 and April 2012, averaged (raised by 0.6)",4004.5,1.5900,0.0648
+"March 2011 and April 2012, averaged (raised by 0.6)",4007.5,1.5814,0.0645
