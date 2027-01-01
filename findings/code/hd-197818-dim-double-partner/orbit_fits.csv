@@ -1,0 +1,5 @@
+source,period_d,period_err,ecc,ecc_err,wobble_mas,wobble_err,incl_deg,incl_err,parallax,parallax_err,chi2,visits
+Gaia DR4 Orbital,1169.49,6.89,0.314,0.038,9.62,0.27,123.1,1.6,27.319,0.163,,
+"own fit, 65 visits",1166.6,11.3,0.291,0.045,9.66,0.28,120.9,1.6,27.137,0.17,119.9,65
+"own fit, 42 visits with the background star out of the way",1169.0,,0.28,,9.57,,121.9,,27.149,,51.2,42
+"no orbit, 65 visits",,,,,,,,,27.293,,7017.8,65
