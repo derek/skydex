@@ -68,7 +68,7 @@ summary_rows:
     dim: "empty spots beside the 14 lights above 4 sigma, and light-seasons with two nights above 5 sigma at the same places in other years"
   - label: lead, brightness
     value: "r = 23.96 ± 0.26 to 21.90 ± 0.04 in 74 days"
-    dim: "5 clear nights over 46 days in g, r and z, after two fainter nights at 3.7 and 4.2 sigma; 9 nights in other years are empty"
+    dim: "5 clear nights over 46 days in g, r and z, after two fainter nights at 3.7 and 4.2 sigma; empty on 10 September 2014 and on 8 nights from 2015 to 2019"
   - label: lead, curve fits
     value: "best chi-squared 23 for 8 measurements"
     dim: "117 published curves at 13 redshifts; best a IIn at 0.8, then a IIP at 0.1 (25); every type Ia is above 110"
