@@ -96,7 +96,7 @@ known_check:
   date: "2027-01-01"
   sources:
   - "VSX (live), SIMBAD (IDIA mirror) with every listed paper"
-  - "Kostov et al. 2025 (J/ApJS/279/50), Prsa et al. 2022 (J/ApJS/258/16), IJspeert et al. 2021 and 2024, ASAS-SN (II/366), ATLAS, GCVS"
+  - "Kostov et al. 2025 (J/ApJS/279/50), Prsa et al. 2022 and the live TESS eclipsing binary catalogue, IJspeert et al. 2021 and 2024, ASAS-SN (II/366), ATLAS, GCVS"
   - "Gaia DR4 vari_eclipsing_binary"
   - "OpenAlex by Gaia number, web search, Zenodo 25311292, 24867256, 24923266 and 24886983"
   - "Skydex (4,194 findings, by identifier)"
